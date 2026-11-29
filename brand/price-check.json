@@ -3210,9 +3210,240 @@
      "seen": "$299.99 in search result"
     }
    ]
+  },
+  {
+   "key": "ray-ban-meta-gen-2",
+   "category": "tech",
+   "name": "Ray-Ban Meta Gen 2",
+   "guide": "glasses",
+   "card": [
+    "posts/2026-09-best-smart-glasses",
+    "gen2"
+   ],
+   "model": "Ray-Ban Meta Gen 2 (Wayfarer, Skyler or Headliner), not the $449 Gen 3 or the clearance Gen 1.",
+   "street": "$379 list; $284 in Meta's sale through Nov 30, 2026",
+   "good": "$322 or less",
+   "great": "$284 or less",
+   "verdict": "buy",
+   "why": "$284 is 25% off and the lowest price of 2026; the Gen 3 is excluded from the sale and adds only about an hour of battery.",
+   "sources": "Meta.com sale via vr.org, Nov 28, 2026; Best Buy via 9to5Toys, Nov 25, 2026; Walmart via dealnews, Nov 28, 2026",
+   "checked": "2026-11-29",
+   "stores": [
+    {
+     "name": "Meta",
+     "url": "https://www.meta.com/ai-glasses/ray-ban-meta-wayfarer-matte-black-clear-gen-2/",
+     "seen": "$284 sale, Nov 20–30, 2026"
+    },
+    {
+     "name": "Best Buy",
+     "url": "https://www.bestbuy.com/product/ray-ban--meta-wayfarer-gen-2-matte-clear-lenses-black/BCKFSGRX3H",
+     "seen": "$284, Nov 25, 2026"
+    },
+    {
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/19623220810",
+     "seen": "$284, sale ended Nov 29, 2026"
+    }
+   ]
+  },
+  {
+   "key": "viture-luma-pro",
+   "category": "tech",
+   "name": "Viture Luma Pro",
+   "guide": "glasses",
+   "card": [
+    "posts/2026-09-best-smart-glasses",
+    "viture"
+   ],
+   "model": "Viture Luma Pro XR glasses (not the Luma, Luma Ultra or Beast).",
+   "street": "$499 list; $339 at Viture through Nov 30, 2026",
+   "good": "$379 or less",
+   "great": "$339 or less",
+   "verdict": "buy",
+   "why": "$339 at Viture is 32% off and below its Prime Day 2026 low of about $359–$379.",
+   "sources": "viture.com Black Friday page, Nov 29, 2026",
+   "checked": "2026-11-29",
+   "stores": [
+    {
+     "name": "Viture",
+     "url": "https://www.viture.com/en-US/product/viture-luma-pro-xr-glasses",
+     "seen": "$339 sale, ends Nov 30, 2026"
+    },
+    {
+     "name": "Best Buy",
+     "url": "https://www.bestbuy.com/product/viture-luma-pro-xr-glasses-152-1200p-ultra-sharp-display-1000-nits-52-fov-myopia-adjustments-regular-black/J3R84H925W",
+     "seen": "$499.99 regular, Nov 2026"
+    }
+   ]
+  },
+  {
+   "key": "oakley-meta-vanguard",
+   "category": "tech",
+   "name": "Oakley Meta Vanguard",
+   "guide": "glasses",
+   "card": [
+    "posts/2026-09-best-smart-glasses",
+    "vanguard"
+   ],
+   "model": "Oakley Meta Vanguard sports glasses (not the Oakley Meta HSTN).",
+   "street": "$499 list; $424 at Meta.com and Best Buy through Nov 30, 2026",
+   "good": "$449 or less",
+   "great": "$424 or less",
+   "verdict": "buy",
+   "why": "15% off is the first meaningful cut since its October 2025 launch; no prescription option.",
+   "sources": "Meta.com sale via vr.org, Nov 28, 2026; Best Buy via 9to5Toys, Nov 25, 2026",
+   "checked": "2026-11-29",
+   "stores": [
+    {
+     "name": "Meta",
+     "url": "https://www.meta.com/ai-glasses/oakley-meta-vanguard/",
+     "seen": "$424 sale, Nov 20–30, 2026"
+    },
+    {
+     "name": "Best Buy",
+     "url": "https://www.bestbuy.com/product/oakley-meta-vanguard-with-meta-ai-audio-photo-video-compatibility-prizm-road-lenses-black/J3Z64PGXHW",
+     "seen": "$424, Nov 25, 2026"
+    },
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/oakley-meta-vanguard-with-meta-ai-audio-photo-video-compatibility/-/A-94985143",
+     "seen": "$499.99 listing, Nov 2026"
+    }
+   ]
+  },
+  {
+   "key": "xreal-one-pro",
+   "category": "tech",
+   "name": "Xreal One Pro",
+   "guide": "glasses",
+   "card": [
+    "posts/2026-09-best-smart-glasses",
+    "xreal"
+   ],
+   "model": "Xreal One Pro (not the newer Xreal 1 Pro+ or the One).",
+   "street": "$599 list; $499 at Xreal's store, Nov 29, 2026",
+   "good": "$539 or less",
+   "great": "$499 or less",
+   "verdict": "buy",
+   "why": "$499 is the lowest price in every capture we found; Xreal refunds a further drop within 30 days. Both sizes showed sold out on Nov 29.",
+   "sources": "us.shop.xreal.com, Nov 29, 2026; vr.org, Nov 19, 2026",
+   "checked": "2026-11-29",
+   "stores": [
+    {
+     "name": "Xreal",
+     "url": "https://us.shop.xreal.com/products/xreal-one-pro",
+     "seen": "$499, sold out, Nov 29, 2026"
+    },
+    {
+     "name": "Best Buy",
+     "url": "https://www.bestbuy.com/product/xreal-one-pro-ar-glasses-w-x1-chip-171-fhd-120hz-display-w-sound-by-bose-for-iphone16-15-steam-rog-mac-pc-android-ios-57-66mm-ipd/CZTVG22GYF",
+     "seen": "$599.99 listing, undated"
+    }
+   ]
+  },
+  {
+   "key": "rokid-ai-glasses-style",
+   "category": "tech",
+   "name": "Rokid AI Glasses Style",
+   "guide": "glasses",
+   "card": [
+    "posts/2026-09-best-smart-glasses",
+    "rokid-style"
+   ],
+   "model": "Rokid AI Glasses Style (camera, no display), not the Rokid Glasses.",
+   "street": "$299 at launch; $150 at Rokid through Dec 1, 2026",
+   "good": "$249 or less",
+   "great": "$199 or less",
+   "verdict": "buy",
+   "why": "$150 is half its launch price; budget for the charging case, sold separately.",
+   "sources": "global.rokid.com, Nov 29, 2026; vr.org, Nov 27, 2026",
+   "checked": "2026-11-29",
+   "stores": [
+    {
+     "name": "Rokid",
+     "url": "https://global.rokid.com/products/rokid-ai-glasses-style",
+     "seen": "$150, through Dec 1, 2026"
+    }
+   ]
+  },
+  {
+   "key": "rokid-glasses",
+   "category": "tech",
+   "name": "Rokid Glasses",
+   "guide": "glasses",
+   "card": [
+    "posts/2026-09-best-smart-glasses",
+    "rokid"
+   ],
+   "model": "Rokid Glasses (display in both lenses), not the AI Glasses Style.",
+   "street": "$699 at Rokid's store, Nov 29, 2026 ($599 at launch)",
+   "good": "$599 or less",
+   "great": "$549 or less",
+   "verdict": "wait",
+   "why": "It costs $100 more than at launch and is not in Rokid's sale; Google and Samsung's Android XR glasses arrive December 10.",
+   "sources": "global.rokid.com, Nov 29, 2026; vr.org, Nov 27, 2026",
+   "checked": "2026-11-29",
+   "stores": [
+    {
+     "name": "Rokid",
+     "url": "https://global.rokid.com/products/rokid-glasses",
+     "seen": "$699, Nov 29, 2026"
+    }
+   ]
+  },
+  {
+   "key": "meta-ray-ban-display",
+   "category": "tech",
+   "name": "Meta Ray-Ban Display",
+   "guide": "glasses",
+   "card": [
+    "posts/2026-09-best-smart-glasses",
+    "display"
+   ],
+   "model": "Meta Ray-Ban Display with the Neural Band.",
+   "street": "$799 list, no Black Friday cut",
+   "good": "$749 or less",
+   "great": "$699 or less",
+   "verdict": "ok",
+   "why": "No discount this season; buy only if you need it now, within the 30-day return window.",
+   "sources": "Best Buy and Meta, Nov 2026",
+   "checked": "2026-11-29",
+   "stores": [
+    {
+     "name": "Best Buy",
+     "url": "https://www.bestbuy.com/product/meta-ray-ban-display-neural-band--ai-glasses-with-in-lens-display-shiny-frame-standard-band-size-1-black/J3LHRV8TTX",
+     "seen": "$799, Nov 2026"
+    }
+   ]
+  },
+  {
+   "key": "even-realities-g2",
+   "category": "tech",
+   "name": "Even Realities G2",
+   "guide": "glasses",
+   "card": [
+    "posts/2026-09-best-smart-glasses",
+    "even"
+   ],
+   "model": "Even Realities G2 (not the G1).",
+   "street": "$599 list; sold only by Even Realities",
+   "good": "$549 or less",
+   "great": "$499 or less",
+   "verdict": "ok",
+   "why": "No cut on the glasses; the R1 ring ($179) and clip-on ($49) are discounted with a G2 through Dec 26. Returns are only 14 days.",
+   "sources": "evenrealities.com, Nov 29, 2026",
+   "checked": "2026-11-29",
+   "stores": [
+    {
+     "name": "Even Realities",
+     "url": "https://www.evenrealities.com/products/g2-b",
+     "seen": "$599, Nov 29, 2026"
+    }
+   ]
   }
  ],
  "changelog": [
+  "Week of Nov 29: smart glasses added on Cyber Monday weekend. Buy: Ray-Ban Meta Gen 2 ($284), Viture Luma Pro ($339), Oakley Meta Vanguard ($424), Xreal One Pro ($499, if in stock), Rokid AI Glasses Style ($150). Wait: Rokid Glasses ($699, up from $599). Ok: Meta Ray-Ban Display ($799), Even Realities G2 ($599).",
   "Week of Nov 28, 2026 (weekly refresh, the day after Black Friday): AirTag 2 4-pack $79.99 at Target, now buy (was wait). ThermoPop 2 $19.99 ThermoWorks doorbuster, the lowest we have recorded: buy. Thermapen ONE regular colours sold out; one $89 edition left and the NANO succeeds it: now wait. Owala FreeSip 24 oz about $23.99 with Owala.com's 20% off through Nov 30: buy. Bissell Little Green 1400B: store pages blocked, last confirmed $94.99 (Nov 20) stands, ok. No CPSC recall for any of them.",
   "Nov 27, 2026 (Black Friday): four KitchenAid stand mixers added for the Classic vs Artisan vs Mini guide. Classic K45SS $279.99 at Target: ok (great at $230). Artisan KSM150 $349.99 at Target, flat since early November: wait for under $300. Artisan Mini $329.99 at KitchenAid.com: wait. 5.5-quart bowl-lift KSM55 $299.99 at Target: buy. No CPSC recall of any KitchenAid stand mixer.",
   "Nov 26, 2026: earbuds guide re-checked for Black Friday week. AirPods Pro 3 $149 at Walmart (buy, new great line $150); Sony WF-1000XM6 $250 at Best Buy (now buy, was wait); added Bose QC Ultra Earbuds 2nd Gen ($229 at Bose, buy), Galaxy Buds4 Pro ($179.99 at Samsung, buy), Pixel Buds Pro 2 ($169 at Google, buy), Soundcore Liberty 4 NC ($69.99 at Best Buy, buy) and Technics EAH-AZ100 ($149.99 at Technics, buy). No CPSC recall found for any of them.",

@@ -34,3 +34,5 @@ Removed on October 5, 2026: the dashed placeholder boxes showed on the live page
 * **Updated September 13, 2026:** studio-style renders, hero-render cover, Vera verdict banner and four-panel strip; republished in place.
 
 *Title changed on September 14, 2026 (search brief: no exact prices, roughly 60–90 characters). First published as: Best Smart Glasses of 2026: Meta Ray-Ban Display vs Ray-Ban Meta Gen 2, Rokid, Xreal, Even Realities — and the AI-Glasses Exam Scandal*
+
+* **Improved November 29, 2026:** Cyber Monday price table, comic episode 12, what fails first, Rokid price correction ($699), Android XR date, Price Check entries. Research: research/daily-2026-11-29-smart-glasses-*.md.

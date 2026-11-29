@@ -1,0 +1,113 @@
+{
+ "id": "ep12",
+ "title": "Three Kinds of Glasses",
+ "panels": 12,
+ "ai_art": true,
+ "series": "Verdict Picks Toon",
+ "slices": [
+  {
+   "file": "ep12-1.webp",
+   "w": 800,
+   "h": 620,
+   "alt": "Comic, part 1 of 13: Verdict Picks Toon: Three Kinds of Glasses"
+  },
+  {
+   "file": "ep12-2.webp",
+   "w": 800,
+   "h": 1362,
+   "alt": "Comic, part 2 of 13: Caption: Saturday at the dog park. Sam: Every great jump, I'm still unlocking my phone."
+  },
+  {
+   "file": "ep12-3.webp",
+   "w": 800,
+   "h": 747,
+   "alt": "Comic, part 3 of 13: Caption: The search said \"smart glasses.\" The results showed three very different things."
+  },
+  {
+   "file": "ep12-4.webp",
+   "w": 800,
+   "h": 1572,
+   "alt": "Comic, part 4 of 13: Sam: This pair has a camera. This one has a screen. This one plays movies? Sam: Which one films a beagle?"
+  },
+  {
+   "file": "ep12-5.webp",
+   "w": 800,
+   "h": 1160,
+   "alt": "Comic, part 5 of 13: Sam: THERE ARE THREE KINDS?!"
+  },
+  {
+   "file": "ep12-6.webp",
+   "w": 800,
+   "h": 1352,
+   "alt": "Comic, part 6 of 13: Vera: Camera glasses take photos and answer out loud. No screen. Vera: Display glasses add text in the lens. XR glasses are a movie screen on a cable."
+  },
+  {
+   "file": "ep12-7.webp",
+   "w": 800,
+   "h": 600,
+   "alt": "Comic, part 7 of 13: Board, Pick the kind first, then the pair: Camera + AI Ray-Ban Meta Gen 2, $379 list; Text in the lens Rokid Glasses, $699; Movie screen Viture Luma Pro, $499 list; No camera at all Even Realities G2, $599 Makers' list prices; Rokid's store price on Nov 29, 2026."
+  },
+  {
+   "file": "ep12-8.webp",
+   "w": 800,
+   "h": 960,
+   "alt": "Comic, part 8 of 13: Sam: So for Biscuit videos, camera glasses. Vera: Right. And this week, check the sale price against the list price."
+  },
+  {
+   "file": "ep12-9.webp",
+   "w": 800,
+   "h": 780,
+   "alt": "Comic, part 9 of 13: Board, Cyber Monday week: list vs. seen: Ray-Ban Meta Gen 2 $379 → $284; Oakley Meta Vanguard $499 → $424; Ray-Ban Meta Gen 3 $449, no cut Meta.com sale Nov 20–30 (vr.org, Nov 28); Gen 3 excluded (9to5Google, Nov 17, 2026)."
+  },
+  {
+   "file": "ep12-10.webp",
+   "w": 800,
+   "h": 877,
+   "alt": "Comic, part 10 of 13: Caption: A few days later. Sam: Oh! They're not recording. I'll take them off."
+  },
+  {
+   "file": "ep12-11.webp",
+   "w": 800,
+   "h": 897,
+   "alt": "Comic, part 11 of 13: Vera: Change the privacy settings on day one. And carry the case. Vera: Meta rates the Gen 2 at up to 8 hours. The warranty is one year."
+  },
+  {
+   "file": "ep12-12.webp",
+   "w": 800,
+   "h": 1582,
+   "alt": "Comic, part 12 of 13: Sam: Got the whole jump. Both hands free. Caption: Outdoors and in public: fine. Indoors: ask first."
+  },
+  {
+   "file": "ep12-13.webp",
+   "w": 800,
+   "h": 1095,
+   "alt": "Comic, part 13 of 13: Caption: Kind first, rules second, price third. Verdict Picks compares ten smart glasses below. Vera: Find your row in the table. Which kind is yours? Ten pairs, compared below."
+  }
+ ],
+ "transcript": [
+  "Verdict Picks Toon: Three Kinds of Glasses",
+  "Caption: Saturday at the dog park.",
+  "Sam: Every great jump, I'm still unlocking my phone.",
+  "Caption: The search said \"smart glasses.\" The results showed three very different things.",
+  "Sam: This pair has a camera. This one has a screen. This one plays movies?",
+  "Sam: Which one films a beagle?",
+  "Sam: THERE ARE THREE KINDS?!",
+  "Vera: Camera glasses take photos and answer out loud. No screen.",
+  "Vera: Display glasses add text in the lens. XR glasses are a movie screen on a cable.",
+  "Board, Pick the kind first, then the pair: Camera + AI Ray-Ban Meta Gen 2, $379 list; Text in the lens Rokid Glasses, $699; Movie screen Viture Luma Pro, $499 list; No camera at all Even Realities G2, $599",
+  "Makers' list prices; Rokid's store price on Nov 29, 2026.",
+  "Sam: So for Biscuit videos, camera glasses.",
+  "Vera: Right. And this week, check the sale price against the list price.",
+  "Board, Cyber Monday week: list vs. seen: Ray-Ban Meta Gen 2 $379 → $284; Oakley Meta Vanguard $499 → $424; Ray-Ban Meta Gen 3 $449, no cut",
+  "Meta.com sale Nov 20–30 (vr.org, Nov 28); Gen 3 excluded (9to5Google, Nov 17, 2026).",
+  "Caption: A few days later.",
+  "Sam: Oh! They're not recording. I'll take them off.",
+  "Vera: Change the privacy settings on day one. And carry the case.",
+  "Vera: Meta rates the Gen 2 at up to 8 hours. The warranty is one year.",
+  "Sam: Got the whole jump. Both hands free.",
+  "Caption: Outdoors and in public: fine. Indoors: ask first.",
+  "Caption: Kind first, rules second, price third. Verdict Picks compares ten smart glasses below.",
+  "Vera: Find your row in the table.",
+  "Which kind is yours? Ten pairs, compared below."
+ ]
+}
