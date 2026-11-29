@@ -7,75 +7,377 @@
  "subtitle": "Sam wants to film Biscuit without a phone in his hand. The first question is which kind of smart glasses.",
  "end": "Which kind is yours? Ten pairs, compared below.",
  "panels": [
-  {"gap": 120, "full": true,
-   "art": {"size": "1024x1536", "prompt": "A sunny autumn dog park with orange leaves. Sam stands holding a plain smartphone up at arm's length, trying to film, frowning, while Biscuit the beagle puppy leaps mid-air after a ball, already half out of frame. Medium-wide shot, the upper third is soft blue sky and tree tops.", "cast": ["sam", "biscuit"]},
+  {
+   "gap": 120,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "prompt": "A sunny autumn dog park with orange leaves. Sam stands holding a plain smartphone up at arm's length, trying to film, frowning, while Biscuit the beagle puppy leaps mid-air after a ball, already half out of frame. Medium-wide shot, the upper third is soft blue sky and tree tops. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "sam",
+     "biscuit"
+    ]
+   },
    "items": [
-    {"t": "narr", "text": "Saturday at the dog park.", "x": 30, "y": 30, "w": 380, "dark": true},
-    {"t": "say", "who": "sam", "text": "Every great jump, I'm still unlocking my phone.", "x": 480, "y": 150, "w": 440}
-   ]},
-  {"gap": 220, "full": true,
-   "art": {"size": "1536x1024", "prompt": "Evening, a cozy apartment. Close-up on a wooden coffee table: three different generic unbranded pairs of eyeglasses laid side by side: one with thick plain black frames and a tiny round lens dot at one corner, one thin wire frame with clear lenses, one chunky pair with dark tinted lenses and a thin short cable coiled next to it. Warm lamp light, shallow depth of field. No people, no logos."},
+    {
+     "t": "narr",
+     "text": "Saturday at the dog park.",
+     "x": 30,
+     "y": 30,
+     "w": 380,
+     "dark": true
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Every great jump, I'm still unlocking my phone.",
+     "x": 480,
+     "y": 150,
+     "w": 440
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Evening, a cozy apartment. Close-up on a wooden coffee table: three different generic unbranded pairs of eyeglasses laid side by side: one with thick plain black frames and a tiny round lens dot at one corner, one thin wire frame with clear lenses, one chunky pair with dark tinted lenses and a thin short cable coiled next to it. Warm lamp light, shallow depth of field. No people, no logos. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color)."
+   },
    "items": [
-    {"t": "narr", "text": "The search said \"smart glasses.\" The results showed three very different things.", "x": 30, "y": 24, "w": 660}
-   ]},
-  {"gap": 200, "full": true,
-   "art": {"size": "1024x1536", "prompt": "Sam sits on a sofa with a plain laptop on his knees (the back of the lid matte gray, no emblem), seen from the side so the blank screen glow lights his confused face, one hand scratching his head. Biscuit sleeps curled on a cushion beside him. Cozy evening room; the upper third is a plain warm wall.", "cast": ["sam", "biscuit"]},
+    {
+     "t": "narr",
+     "text": "The search said \"smart glasses.\" The results showed three very different things.",
+     "x": 30,
+     "y": 24,
+     "w": 660
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "prompt": "Sam sits on a sofa with a plain laptop on his knees (the back of the lid matte gray, no emblem), seen from the side so the blank screen glow lights his confused face, one hand scratching his head. Biscuit sleeps curled on a cushion beside him. Cozy evening room; the upper third is a plain warm wall. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "sam",
+     "biscuit"
+    ]
+   },
    "items": [
-    {"t": "say", "who": "sam", "text": "This pair has a camera. This one has a screen. This one plays movies?", "x": 420, "y": 40, "w": 460},
-    {"t": "say", "who": "sam", "text": "Which one films a beagle?", "x": 470, "y": 240, "w": 380}
-   ]},
-  {"gap": 560, "full": true,
-   "art": {"size": "1024x1024", "prompt": "Comedic super-deformed chibi version of Sam in shock, eyes as huge white circles, mouth wide open, hands on cheeks, tiny body, bright yellow background with radiating burst lines. Funny reaction panel.", "cast": ["sam"]},
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "This pair has a camera. This one has a screen. This one plays movies?",
+     "x": 420,
+     "y": 40,
+     "w": 460
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Which one films a beagle?",
+     "x": 470,
+     "y": 240,
+     "w": 380
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "prompt": "Comedic super-deformed chibi version of Sam in shock, eyes as huge white circles, mouth wide open, hands on cheeks, tiny body, bright yellow background with radiating burst lines. Funny reaction panel. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "sam"
+    ]
+   },
    "items": [
-    {"t": "say", "who": "sam", "kind": "shout", "text": "THERE ARE THREE KINDS?!", "x": 380, "y": 40, "w": 580, "size": 42}
-   ]},
-  {"gap": 160, "full": true,
-   "art": {"size": "1024x1536", "prompt": "Vera makes a confident entrance in a bright tidy living room, one hand raised presenting three glowing holographic icons floating in a row: a simple eyeglasses outline with a small camera dot, an eyeglasses outline with a small glowing rectangle in one lens, and an eyeglasses outline with a large floating screen rectangle in front of it. Dynamic pose, sparkles of light. The top third is a plain bright wall.", "cast": ["vera"]},
+    {
+     "t": "say",
+     "who": "sam",
+     "kind": "shout",
+     "text": "THERE ARE THREE KINDS?!",
+     "x": 380,
+     "y": 40,
+     "w": 580,
+     "size": 42
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "prompt": "Vera makes a confident entrance in a bright tidy living room, one hand raised presenting three glowing holographic icons floating in a row: a simple eyeglasses outline with a small camera dot, an eyeglasses outline with a small glowing rectangle in one lens, and an eyeglasses outline with a large floating screen rectangle in front of it. Dynamic pose, sparkles of light. The top third is a plain bright wall. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "vera"
+    ]
+   },
    "items": [
-    {"t": "say", "who": "vera", "text": "Camera glasses take photos and answer out loud. No screen.", "x": 420, "y": 50, "w": 460},
-    {"t": "say", "who": "vera", "text": "Display glasses add text in the lens. XR glasses are a movie screen on a cable.", "x": 420, "y": 240, "w": 470, "size": 24}
-   ]},
-  {"gap": 160, "h": 440, "bg": "board",
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Camera glasses take photos and answer out loud. No screen.",
+     "x": 420,
+     "y": 50,
+     "w": 460
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Display glasses add text in the lens. XR glasses are a movie screen on a cable.",
+     "x": 420,
+     "y": 240,
+     "w": 470,
+     "size": 24
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 440,
+   "bg": "board",
    "items": [
-    {"t": "card", "x": 40, "y": 40, "w": 640, "size": 23, "title": "Pick the kind first, then the pair", "color": "#1B2A41",
-     "rows": [["Camera + AI", "Ray-Ban Meta Gen 2, $379", "#1E8E5A"], ["Text in the lens", "Rokid Glasses, $599", "#1E8E5A"], ["Movie screen", "Xreal One Pro, $599", "#1E8E5A"], ["No camera at all", "Even Realities G2, $599", "#1B2A41"]]},
-    {"t": "text", "text": "Makers' US list prices; our guide's picker table, November 2026.", "x": 360, "y": 350, "w": 640, "size": 19, "color": "#555"}
-   ]},
-  {"gap": 160, "full": true,
-   "art": {"size": "1024x1024", "prompt": "Sam stands holding his plain closed laptop against his chest, hopeful; Vera stands beside him with a calm half-smile, one finger raised as if making a point. Biscuit sits at their feet looking up. Bright living room, the upper part is calm empty wall space of the same room.", "cast": ["sam", "vera", "biscuit"]},
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Pick the kind first, then the pair",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Camera + AI",
+       "Ray-Ban Meta Gen 2, $379",
+       "#1E8E5A"
+      ],
+      [
+       "Text in the lens",
+       "Rokid Glasses, $599",
+       "#1E8E5A"
+      ],
+      [
+       "Movie screen",
+       "Xreal One Pro, $599",
+       "#1E8E5A"
+      ],
+      [
+       "No camera at all",
+       "Even Realities G2, $599",
+       "#1B2A41"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Makers' US list prices; our guide's picker table, November 2026.",
+     "x": 360,
+     "y": 350,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "prompt": "Sam stands holding his plain closed laptop against his chest, hopeful; Vera stands beside him with a calm half-smile, one finger raised as if making a point. Biscuit sits at their feet looking up. Bright living room, the upper part is calm empty wall space of the same room. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "sam",
+     "vera",
+     "biscuit"
+    ]
+   },
    "items": [
-    {"t": "say", "who": "sam", "text": "So for Biscuit videos, camera glasses.", "x": 200, "y": 14, "w": 360},
-    {"t": "say", "who": "vera", "text": "Right. And this week, check the sale price against the list price.", "x": 590, "y": 14, "w": 380, "size": 25}
-   ]},
-  {"gap": 160, "h": 440, "bg": "board",
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "So for Biscuit videos, camera glasses.",
+     "x": 200,
+     "y": 14,
+     "w": 360
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Right. And this week, check the sale price against the list price.",
+     "x": 590,
+     "y": 14,
+     "w": 380,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 440,
+   "bg": "board",
    "items": [
-    {"t": "card", "x": 40, "y": 40, "w": 640, "size": 23, "title": "Cyber Monday week: list vs. seen", "color": "#1B2A41",
-     "rows": [["ROW1", "VAL1", "#1E8E5A"], ["ROW2", "VAL2", "#1E8E5A"], ["ROW3", "VAL3", "#1E8E5A"]]},
-    {"t": "text", "text": "SOURCES", "x": 360, "y": 330, "w": 640, "size": 19, "color": "#555"}
-   ]},
-  {"gap": 520, "full": true,
-   "art": {"size": "1536x1024", "prompt": "A few days later, inside a small bright neighborhood cafe. Sam, wearing generic plain thick black eyeglasses frames, stands at the counter holding Biscuit on a leash; a friendly barista behind the counter points politely at her own eye with a questioning smile. Sam touches the frame, slightly embarrassed. Warm morning light, the upper third is the cafe's plain wall.", "cast": ["sam", "biscuit"]},
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Cyber Monday week: list vs. seen",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "ROW1",
+       "VAL1",
+       "#1E8E5A"
+      ],
+      [
+       "ROW2",
+       "VAL2",
+       "#1E8E5A"
+      ],
+      [
+       "ROW3",
+       "VAL3",
+       "#1E8E5A"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "SOURCES",
+     "x": 360,
+     "y": 330,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 520,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "A few days later, inside a small bright neighborhood cafe. Sam, wearing generic plain thick black eyeglasses frames, stands at the counter holding Biscuit on a leash; a friendly barista behind the counter points politely at her own eye with a questioning smile. Sam touches the frame, slightly embarrassed. Warm morning light, the upper third is the cafe's plain wall. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "sam",
+     "biscuit"
+    ]
+   },
    "items": [
-    {"t": "narr", "text": "A few days later.", "x": 30, "y": 30, "w": 280, "dark": true},
-    {"t": "say", "who": "sam", "text": "Oh! They're not recording. I'll take them off.", "x": 560, "y": 40, "w": 400}
-   ]},
-  {"gap": 160, "full": true,
-   "art": {"size": "1536x1024", "prompt": "Vera sits at a tidy desk explaining with an open palm, friendly and patient. On the desk: a pair of generic plain thick black eyeglasses frames lying folded next to a small plain charging case, and a closed plain notebook. Soft daylight, the upper part is calm empty wall space.", "cast": ["vera"]},
+    {
+     "t": "narr",
+     "text": "A few days later.",
+     "x": 30,
+     "y": 30,
+     "w": 280,
+     "dark": true
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Oh! They're not recording. I'll take them off.",
+     "x": 560,
+     "y": 40,
+     "w": 400
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Vera sits at a tidy desk explaining with an open palm, friendly and patient. On the desk: a pair of generic plain thick black eyeglasses frames lying folded next to a small plain charging case, and a closed plain notebook. Soft daylight, the upper part is calm empty wall space. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "vera"
+    ]
+   },
    "items": [
-    {"t": "say", "who": "vera", "text": "VERA1", "x": 560, "y": 30, "w": 420},
-    {"t": "say", "who": "vera", "text": "VERA2", "x": 560, "y": 200, "w": 420, "size": 24}
-   ]},
-  {"gap": 560, "full": true,
-   "art": {"size": "1024x1536", "prompt": "Golden late-afternoon light at the autumn dog park. Sam, wearing generic plain thick black eyeglasses frames, both hands free and open in delight, laughs as Biscuit the beagle puppy leaps joyfully toward him through a pile of orange leaves. The upper third is sky and tree tops.", "cast": ["sam", "biscuit"]},
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "VERA1",
+     "x": 560,
+     "y": 30,
+     "w": 420
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "VERA2",
+     "x": 560,
+     "y": 200,
+     "w": 420,
+     "size": 24
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "prompt": "Golden late-afternoon light at the autumn dog park. Sam, wearing generic plain thick black eyeglasses frames, both hands free and open in delight, laughs as Biscuit the beagle puppy leaps joyfully toward him through a pile of orange leaves. The upper third is sky and tree tops. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "sam",
+     "biscuit"
+    ]
+   },
    "items": [
-    {"t": "say", "who": "sam", "text": "Got the whole jump. Both hands free.", "x": 420, "y": 40, "w": 420},
-    {"t": "narr", "text": "Outdoors and in public: fine. Indoors: ask first.", "x": 30, "y": 240, "w": 460, "dark": true}
-   ]},
-  {"gap": 220, "full": true,
-   "art": {"size": "1536x1024", "prompt": "Wide warm group shot in Sam's living room at dusk: Sam on the sofa scrolling a plain phone with Biscuit asleep on his lap, Vera standing nearby giving a friendly wave to the viewer. String lights in the window. The upper part is calm empty wall space of the same room.", "cast": ["sam", "biscuit", "vera"]},
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Got the whole jump. Both hands free.",
+     "x": 420,
+     "y": 40,
+     "w": 420
+    },
+    {
+     "t": "narr",
+     "text": "Outdoors and in public: fine. Indoors: ask first.",
+     "x": 30,
+     "y": 240,
+     "w": 460,
+     "dark": true
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Wide warm group shot in Sam's living room at dusk: Sam (warm brown skin, short dark curly hair, mustard-yellow hoodie, exactly as in his character sheet) sits on the sofa smiling at a plain phone, Biscuit the beagle puppy asleep on his lap; Vera stands nearby giving a friendly wave to the viewer. String lights in the window. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "sam",
+     "biscuit",
+     "vera"
+    ]
+   },
    "items": [
-    {"t": "narr", "text": "Kind first, rules second, price third. Verdict Picks compares ten smart glasses below.", "x": 30, "y": 24, "w": 740},
-    {"t": "say", "who": "vera", "text": "Find your row in the table.", "x": 640, "y": 340, "w": 300, "size": 24}
-   ]}
+    {
+     "t": "narr",
+     "text": "Kind first, rules second, price third. Verdict Picks compares ten smart glasses below.",
+     "x": 30,
+     "y": 24,
+     "w": 740
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Find your row in the table.",
+     "x": 640,
+     "y": 340,
+     "w": 300,
+     "size": 24
+    }
+   ]
+  }
  ]
 }
