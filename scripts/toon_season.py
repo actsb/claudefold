@@ -159,6 +159,7 @@ def main(cfg_path, out):
         for i in range(1, len(files)):
             off += lens[i - 1] - XF; chain.append(f"{last}[{i}:v]xfade=transition=fade:duration={XF}:offset={off:.3f}[x{i}]"); last = f"[x{i}]"
         TS.run(FF, "-y", *ins, *extra_in, "-filter_complex", ";".join(chain) or "[0:v]null[x0]", "-map", last if chain else "[x0]", *extra_map, *enc, dest)
+    # about 670 kbit/s in all keeps a 19-minute video under GitHub's 100 MB file limit (mostly still comic art compresses well)
     # join in groups of 12 (one ffmpeg graph with ~100 inputs runs out of memory), then join the groups the same way
     segs, seg_lens = [], []
     for g in range(0, len(clips), 12):
@@ -167,8 +168,8 @@ def main(cfg_path, out):
         segs.append(sf); seg_lens.append(sum(ls) - XF * (len(ls) - 1))
     mp4 = out / f"{sid}.mp4"
     xfade(segs, seg_lens, ["-i", str(mixed)], ["-map", f"{len(segs)}:a", "-t", f"{total:.2f}"],
-          ["-c:v", "libx264", "-preset", "slow", "-crf", "24", "-maxrate", "1800k", "-bufsize", "3600k", "-pix_fmt", "yuv420p",
-           "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart"], mp4)
+          ["-c:v", "libx264", "-preset", "slower", "-tune", "animation", "-b:v", "540k", "-maxrate", "760k", "-bufsize", "1520k", "-pix_fmt", "yuv420p",
+           "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-movflags", "+faststart"], mp4)
     def ts(s): s = int(s); return f"{s//60}:{s%60:02d}"
     chap = "\n".join(f"{ts(starts[i])} {name}" for name, i in chapters)
     desc_en = cfg["description"].replace("{chapters}", chap)
