@@ -83,7 +83,9 @@ def still_clip(png, D, out, zoom=0.04):
 
 def main(cfg_path, out):
     cfg = json.loads(pathlib.Path(cfg_path).read_text(encoding="utf-8")); out = pathlib.Path(out); sid = cfg["id"]
-    work = out / f"{sid}-work"; png = work / "png"; shutil.rmtree(work, ignore_errors=True); png.mkdir(parents=True)
+    work = out / f"{sid}-work"; png = work / "png"; reuse = os.environ.get("REUSE_CLIPS") == "1"   # after a failed join: keep the rendered clips
+    if not reuse: shutil.rmtree(work, ignore_errors=True)
+    png.mkdir(parents=True, exist_ok=True)
     shots, chapters, new_lines = [], [], []    # shot: (kind, file, art, band, seconds, ref); ref = ("ep", eid, idx) | ("new", k)
     def new(text): new_lines.append(text); return ("new", len(new_lines) - 1)
     specs, open_cast = {}, {}
@@ -139,7 +141,8 @@ def main(cfg_path, out):
     clips = []
     for k, ((kind, p, a, b, D, ref), D2) in enumerate(zip(shots, dur)):
         c = work / f"c{k:03d}.mp4"
-        (still_clip(p, D2, c) if kind == "still" else L.clip(p, a, D2, b, c)); clips.append(c)
+        if not (reuse and c.exists() and c.stat().st_size > 0): (still_clip(p, D2, c) if kind == "still" else L.clip(p, a, D2, b, c))
+        clips.append(c)
     starts, x = [], 0.0
     for D in dur: starts.append(x); x += D - XF
     total = x + XF
@@ -150,14 +153,22 @@ def main(cfg_path, out):
     music = work / "music.wav"; mixed = work / "mix.wav"
     subprocess.run([sys.executable, str(ROOT / "scripts" / "make_music.py"), str(music), str(int(total) + 2), str(cfg.get("music_seed", 5))], check=True, stdout=subprocess.DEVNULL)
     V.mix(placed, total, music, mixed)
-    ins = []; [ins.extend(["-i", str(c)]) for c in clips]
-    chain, last, off = [], "[0:v]", 0.0
-    for i in range(1, len(clips)):
-        off += dur[i - 1] - XF; chain.append(f"{last}[{i}:v]xfade=transition=fade:duration={XF}:offset={off:.3f}[x{i}]"); last = f"[x{i}]"
+    def xfade(files, lens, extra_in, extra_map, enc, dest):
+        ins = []; [ins.extend(["-i", str(c)]) for c in files]
+        chain, last, off = [], "[0:v]", 0.0
+        for i in range(1, len(files)):
+            off += lens[i - 1] - XF; chain.append(f"{last}[{i}:v]xfade=transition=fade:duration={XF}:offset={off:.3f}[x{i}]"); last = f"[x{i}]"
+        TS.run(FF, "-y", *ins, *extra_in, "-filter_complex", ";".join(chain) or "[0:v]null[x0]", "-map", last if chain else "[x0]", *extra_map, *enc, dest)
+    # join in groups of 12 (one ffmpeg graph with ~100 inputs runs out of memory), then join the groups the same way
+    segs, seg_lens = [], []
+    for g in range(0, len(clips), 12):
+        fs, ls = clips[g:g + 12], dur[g:g + 12]; sf = work / f"seg{g // 12:02d}.mp4"
+        xfade(fs, ls, [], [], ["-c:v", "libx264", "-preset", "fast", "-crf", "16", "-pix_fmt", "yuv420p"], sf)
+        segs.append(sf); seg_lens.append(sum(ls) - XF * (len(ls) - 1))
     mp4 = out / f"{sid}.mp4"
-    TS.run(FF, "-y", *ins, "-i", mixed, "-filter_complex", ";".join(chain), "-map", last, "-map", f"{len(clips)}:a", "-t", f"{total:.2f}",
-           "-c:v", "libx264", "-preset", "slow", "-crf", "24", "-maxrate", "1800k", "-bufsize", "3600k", "-pix_fmt", "yuv420p",
-           "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", mp4)
+    xfade(segs, seg_lens, ["-i", str(mixed)], ["-map", f"{len(segs)}:a", "-t", f"{total:.2f}"],
+          ["-c:v", "libx264", "-preset", "slow", "-crf", "24", "-maxrate", "1800k", "-bufsize", "3600k", "-pix_fmt", "yuv420p",
+           "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart"], mp4)
     def ts(s): s = int(s); return f"{s//60}:{s%60:02d}"
     chap = "\n".join(f"{ts(starts[i])} {name}" for name, i in chapters)
     desc_en = cfg["description"].replace("{chapters}", chap)
