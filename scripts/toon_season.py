@@ -44,7 +44,11 @@ def slide_svg(bg, s, label):
         size = 34 if len(rows) <= 5 else 30; step = size + 30
         for a, b in rows:
             body.append(f'<line x1="{x0+50}" y1="{y-size-8}" x2="{x0+w-50}" y2="{y-size-8}" stroke="#E3E8EF" stroke-width="2"/>')
-            body.append(t(x0 + 50, y, a, size, 700, INK)); body.append(t(x0 + w - 50, y, b, size, 600, "#1E8E5A", "end")); y += step
+            if (len(a) + len(b)) * size * 0.56 + 40 > w - 100:      # too long for one line: the value goes on its own line, right-aligned
+                body.append(t(x0 + 50, y, a, size, 700, INK)); y += size + 10
+                body.append(t(x0 + w - 50, y, b, size - 4, 600, "#1E8E5A", "end")); y += step
+            else:
+                body.append(t(x0 + 50, y, a, size, 700, INK)); body.append(t(x0 + w - 50, y, b, size, 600, "#1E8E5A", "end")); y += step
     else:
         for b in bullets:
             lines = webtoon.wrap(b, w - 150, 34)
