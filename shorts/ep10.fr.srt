@@ -1,0 +1,56 @@
+1
+00:00:00,150 --> 00:00:01,966
+Trois robots ont l'air identiques.
+
+2
+00:00:02,466 --> 00:00:06,074
+Douze douzaines de cookies ! Mon bras a déclaré forfait !
+
+3
+00:00:06,474 --> 00:00:08,110
+Je vais t'offrir un robot pâtissier.
+
+4
+00:00:08,510 --> 00:00:09,579
+Le petit est bon marché.
+
+5
+00:00:09,979 --> 00:00:11,293
+Loin de là !
+
+6
+00:00:11,693 --> 00:00:18,477
+Le Classic 4.5 qt est à $279.99 sur target.com. L'Artisan Mini 3.5 qt est à $329.99 sur KitchenAid.com !
+
+7
+00:00:18,877 --> 00:00:21,005
+Le plus petit coûte plus cher ?!
+
+8
+00:00:21,405 --> 00:00:22,791
+Les capacités annoncées sont trompeuses.
+
+9
+00:00:23,191 --> 00:00:26,442
+America's Test Kitchen dit que l'Artisan 5 qt contient 3 qt utiles.
+
+10
+00:00:26,842 --> 00:00:29,624
+Douze douzaines, c'est deux fournées dans tous les cas.
+
+11
+00:00:30,024 --> 00:00:33,654
+Target vend un 5.5-quart à bol relevable pour $299.99 !
+
+12
+00:00:34,055 --> 00:00:37,844
+Le Classic ! Il coûte $70 de moins que l'Artisan.
+
+13
+00:00:38,244 --> 00:00:40,830
+Manuel KitchenAid : pâte levée sur la vitesse 2.
+
+14
+00:00:41,230 --> 00:00:42,562
+Test complet sur Verdict Picks !
+
