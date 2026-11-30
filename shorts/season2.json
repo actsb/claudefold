@@ -1,0 +1,591 @@
+{
+ "id": "season2",
+ "orient": "landscape",
+ "music_seed": 9,
+ "label": "Season 2",
+ "words": 1600,
+ "brief": "13-to-15-minute landscape YouTube video: six comic stories, each followed by Vera explaining the facts on a whiteboard",
+ "title": "Verdict Picks Toon Season 2: Hand Warmers, Earbuds, Mixers, Smart Glasses & More, Explained",
+ "intro": {
+  "art": "A cozy small-town main street on a snowy winter evening, shop windows glowing with holiday lights; in the foreground Vera, Sam holding Biscuit, Jo and Grandma June walk together carrying shopping bags and smiling toward the viewer, friendly ensemble key art. Wide cinematic 16:9 composition, one single continuous scene.",
+  "cast": [
+   "vera",
+   "sam",
+   "biscuit",
+   "jo",
+   "june"
+  ],
+  "card": [
+   "Season 2"
+  ],
+  "sub": [
+   "Six stories, then the facts behind them:",
+   "a hand warmer recall, earbuds, stand mixers, Black Friday, smart glasses and the CREAMi."
+  ]
+ },
+ "outro": {
+  "card": [
+   "Read the full guides"
+  ],
+  "sub": [
+   "Every number in this video has a source.",
+   "Links in the description."
+  ]
+ },
+ "description": "Six short webtoon stories, then the facts behind each one: Grandma June's hand warmer and the recall list, which earbuds fit which phone, a stand mixer for twelve dozen cookies, the Black Friday deals people actually bought, three kinds of smart glasses, and the ice-cream maker pint that didn't fit. After each story, Vera's whiteboard explains the comparison, the cost and the checklist, with sources.\n\nChapters\n{chapters}\n\nThe full guides, with every source:\nEpisode 8, rechargeable hand warmer recalls: https://acts39.blogspot.com/2026/11/rechargeable-hand-warmer-recalls-2026.html\nEpisode 9, best wireless earbuds: https://acts39.blogspot.com/2026/09/best-wireless-earbuds-2026.html\nEpisode 10, KitchenAid Classic vs Artisan vs Mini: https://acts39.blogspot.com/2026/11/kitchenaid-classic-vs-artisan-vs-mini.html\nEpisode 11, Black Friday 2026 best sellers: https://acts39.blogspot.com/2026/11/black-friday-2026-best-sellers.html\nEpisode 12, best smart glasses: https://acts39.blogspot.com/2026/09/best-smart-glasses-2026.html\nEpisode 13, Ninja CREAMi vs Deluxe vs Swirl: https://acts39.blogspot.com/2026/11/ninja-creami-vs-deluxe-vs-swirl-2026.html\n\nPrices in this video are dated: they were seen on the days shown and may have changed. Check today's price in each guide.\n\nCharacters and scenes are fictional. Art and voices generated with Google Gemini (AI); story, lettering and facts by Verdict Picks. Not sponsored by any brand. Our guides contain affiliate links: as an Amazon Associate we earn from qualifying purchases.\n\n#Webtoon #BuyingGuide #Earbuds #SmartGlasses #KitchenAid #NinjaCREAMi",
+ "thumb": {
+  "art": "Explosive comic key art. All characters are in the RIGHT 55 percent of the frame: Vera in front pointing at the viewer with a confident grin, Grandma June holding up a small glowing gray pocket hand warmer, Jo wearing chunky sunglasses-style smart glasses with a surprised face, Sam holding a pint of ice cream while Biscuit leaps for it, a big generic pastel stand mixer and a pair of white earbuds flying through the air. The LEFT 45 percent of the frame is only a bold radial burst background in yellow and teal with no people and no objects.",
+  "cast": [
+   "vera",
+   "sam",
+   "biscuit",
+   "jo",
+   "june"
+  ],
+  "lines": [
+   "6 STORIES.",
+   "THE REAL",
+   "FACTS."
+  ],
+  "accent": "#FFD23F",
+  "badge": "SEASON 2",
+  "align": "left"
+ },
+ "tags": [
+  "webtoon",
+  "animated story",
+  "buying guide",
+  "hand warmer recall",
+  "best earbuds 2026",
+  "KitchenAid mixer",
+  "smart glasses",
+  "Ninja CREAMi",
+  "Black Friday 2026",
+  "Cyber Monday 2026",
+  "Verdict Picks",
+  "웹툰",
+  "ウェブトゥーン",
+  "historieta",
+  "bande dessinée",
+  "Webcomic",
+  "quadrinhos",
+  "条漫"
+ ],
+ "episodes": [
+  {
+   "dir": "posts/2026-11-rechargeable-hand-warmer-recalls-2026",
+   "open": {
+    "art": "A snowy small-town sidewalk on an early December morning, soft falling snow and warm shop-window light; Grandma June in a long winter coat and knitted hat walks with one gloved hand tucked happily into her coat pocket, from which a faint warm orange glow leaks out; her breath steams in the cold air; behind her, Jo hurries out of a front door holding up her smartphone (the screen faces away from the viewer) with a worried face. Cozy but ominous. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "june",
+     "jo"
+    ],
+    "caption": "Episode 8. Grandma June's favorite winter gadget has been in her pocket all week."
+   },
+   "board": {
+    "art": "Vera stands at the left third of a bright winter-themed studio beside a large blank whiteboard that fills the right 60 percent of the frame, snow visible through a big window behind her, holding up a small plain gray generic hand warmer (no logo) in one hand and gesturing toward the board with the other, confident smile. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "vera"
+    ]
+   },
+   "slides": [
+    {
+     "title": "Three recalls, eight model numbers",
+     "rows": [
+      [
+       "OCOOPA (July 30)",
+       "about 1.5 million; 15 fires, one death"
+      ],
+      [
+       "HotHands electric H163650 (Oct 1)",
+       "about 77,000; no incidents reported"
+      ],
+      [
+       "Gobi Heat UT3053 (Oct 1)",
+       "about 5,500; no incidents reported"
+      ],
+      [
+       "Remedy for all three",
+       "full refund (Gobi Heat: or store credit +20%)"
+      ]
+     ],
+     "source": "CPSC recalls 26-659, 27-011 and 27-009, read November 25, 2026"
+    },
+    {
+     "title": "Is yours recalled? Six steps",
+     "bullets": [
+      "Flip it over and read the model number on the bottom",
+      "Match it against the eight numbers, whatever the brand",
+      "If it matches, stop: do not charge it again",
+      "Write RECALLED on it in marker",
+      "Send the refund photo: the mark, model and batch number",
+      "Take it to household hazardous waste, never the trash"
+     ],
+     "source": "CPSC recall notices; OCOOPA and HotHands recall pages; CPSC battery advice"
+    },
+    {
+     "title": "Rechargeable or disposable?",
+     "rows": [
+      [
+       "HotHands air-activated, 10 pairs",
+       "$7.49 at Target: about 75 cents a pair"
+      ],
+      [
+       "THAW 2K 2-pack",
+       "$24.99 at Target: pays back after about 33 cold days"
+      ],
+      [
+       "Zippo HeatBank 9s",
+       "$44.96 sale at zippo.com: about 60 days for one hand"
+      ],
+      [
+       "A few cold days a season",
+       "buy disposables"
+      ],
+      [
+       "Small child or numb hands",
+       "skip skin-contact heat"
+      ]
+     ],
+     "source": "Our guide's arithmetic from prices read November 25, 2026 (Target, zippo.com); HotHands FAQ"
+    }
+   ]
+  },
+  {
+   "dir": "posts/2026-09-best-wireless-earbuds",
+   "open": {
+    "art": "Thanksgiving night seen through the frosted window of a warm small-town kitchen: string lights inside, a half-eaten pie on the counter, Jo hunched over a glowing plain laptop at the wooden table while Grandma June dries a dish behind her and smiles. Snow on the windowsill outside, cozy golden light against blue night. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "jo",
+     "june"
+    ],
+    "caption": "Episode 9. Jo is buying Grandma June earbuds on Black Friday. One question changes the order."
+   },
+   "board": {
+    "art": "Vera stands at the left third of a bright, tidy music-studio room beside a large blank whiteboard that fills the right 60 percent of the frame; on a small table beside her lie a few plain unbranded earbud cases. She gestures toward the board with an open hand, friendly confident smile. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "vera"
+    ]
+   },
+   "slides": [
+    {
+     "title": "Which earbuds keep their features on your phone?",
+     "rows": [
+      [
+       "AirPods Pro 3 on iPhone",
+       "full features"
+      ],
+      [
+       "AirPods on Android",
+       "basic Bluetooth: no Find My, no fit test, no app"
+      ],
+      [
+       "Galaxy Buds4 Pro on iPhone",
+       "no app: no ANC adjustment, no EQ"
+      ],
+      [
+       "Pixel Buds Pro 2 on iPhone",
+       "no app"
+      ],
+      [
+       "Sony WF-1000XM6 or Bose QC Ultra",
+       "full features on every phone"
+      ]
+     ],
+     "source": "Our guide's ecosystem table, from the makers' apps and support pages (November 2026)"
+    },
+    {
+     "title": "Battery per charge, noise cancelling on",
+     "rows": [
+      [
+       "Sony WF-1000XM6",
+       "8 h claimed, 9 h 41 m measured"
+      ],
+      [
+       "AirPods Pro 3 · Pixel Buds Pro 2 · Liberty 4 NC",
+       "8 h"
+      ],
+      [
+       "Galaxy Buds4 Pro · Bose QC Ultra (2nd Gen)",
+       "6 h"
+      ],
+      [
+       "AirPods 5 ($129 model)",
+       "4 h"
+      ],
+      [
+       "Every brand",
+       "batteries can't be replaced: plan on 2 to 3 years"
+      ]
+     ],
+     "source": "Maker claims; SoundGuys measurement (Nov 3, 2026) and battery-life note (June 2026)"
+    },
+    {
+     "title": "Our price lines: buy at or under Great",
+     "rows": [
+      [
+       "Sony WF-1000XM6",
+       "Great: $260 or less (seen $250)"
+      ],
+      [
+       "Bose QC Ultra Earbuds (2nd Gen)",
+       "Great: $229 or less (to Jan 3)"
+      ],
+      [
+       "Galaxy Buds4 Pro",
+       "Great: $180 or less (seen $179.99)"
+      ],
+      [
+       "Pixel Buds Pro 2",
+       "Great: $169 or less (offer ends Dec 1)"
+      ],
+      [
+       "Soundcore Liberty 4 NC",
+       "Great: $65 or less (seen $69.99)"
+      ]
+     ],
+     "source": "Our Price Check, prices seen at Best Buy, Bose, Samsung, Google Store (Nov 23 to 26, 2026); CNN Underscored"
+    }
+   ]
+  },
+  {
+   "dir": "posts/2026-11-kitchenaid-classic-vs-artisan-vs-artisan-mini",
+   "open": {
+    "art": "Night before a holiday bake sale, a small warm home kitchen seen from the doorway: every surface is covered with cooling trays of decorated gingerbread and sugar cookies, flour dust hangs in the golden lamp light, and Grandma June sits at the table rubbing her tired right arm beside a big ceramic mixing bowl and a wooden spoon; snow falls past the dark window. Cozy, tender and a little funny. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "june"
+    ],
+    "caption": "Episode 10. Twelve dozen cookies for the whole street. Grandma June's arm gave up at six."
+   },
+   "board": {
+    "art": "Vera stands at the left third of a bright, warm home-baking studio beside a large blank whiteboard that fills the right 60 percent of the frame, a few plates of cookies and a plain unbranded stand mixer on a counter behind her, gesturing toward the board with an open hand, confident smile. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "vera"
+    ]
+   },
+   "slides": [
+    {
+     "title": "Four KitchenAids, spec by spec",
+     "rows": [
+      [
+       "Classic K45SS: motor, usable bowl",
+       "275 W, 3.25 qt"
+      ],
+      [
+       "Artisan KSM150: motor, usable bowl",
+       "325 W, 3 qt"
+      ],
+      [
+       "Artisan Mini: motor, usable bowl",
+       "250 W, 1.9 qt"
+      ],
+      [
+       "5.5-qt bowl-lift KSM55: motor",
+       "500 W (Target listing)"
+      ],
+      [
+       "Height head-down: tilt-head / Mini / bowl-lift",
+       "about 14 / 12.3 / 16.5 in"
+      ],
+      [
+       "Warranty, all four",
+       "1 year, replacement shipped"
+      ]
+     ],
+     "source": "America's Test Kitchen (Oct 1, 2026); KitchenAid help pages; Target listings (Nov 27, 2026)"
+    },
+    {
+     "title": "Is today's price good?",
+     "rows": [
+      [
+       "Bowl-lift 5.5 qt: $299.99",
+       "buy (good under $300)"
+      ],
+      [
+       "Classic: $279.99",
+       "fair (great at $230 or less)"
+      ],
+      [
+       "Artisan: $349.99",
+       "wait for under $300"
+      ],
+      [
+       "Artisan Mini: $329.99",
+       "wait (it sold for $240 in Nov 2023)"
+      ]
+     ],
+     "source": "target.com (Nov 27, 2026); KitchenAid.com via The Dialed-In Home (Nov 19, 2026); Slickdeals price history"
+    },
+    {
+     "title": "Read the model number before the discount",
+     "bullets": [
+      "Target's KSM96 is also $279.99, with a 300 W motor and a bigger \"reg\" price: not the Classic ATK tested",
+      "The Deluxe KSM97 is another 4.5-quart look-alike at the same price",
+      "\"Artisan Plus\" is a different $599.99-list mixer; ATK called it \"not our favorite KitchenAid mixer\"",
+      "Yeast dough on speed 2, never higher (KitchenAid's manual)"
+     ],
+     "source": "target.com and KitchenAid.com (Nov 19 to 27, 2026); America's Test Kitchen; KitchenAid manual"
+    }
+   ]
+  },
+  {
+   "dir": "posts/2026-11-black-friday-2026-best-sellers",
+   "open": {
+    "art": "Predawn winter city street in deep blue light: a long queue of shoppers in coats and scarves waits outside a big generic store whose windows glow warm but carry no signs, no words and no logos; in the foreground, framed by an apartment window above the street, Sam in a hoodie holds a glowing phone close to his face while Biscuit the beagle puppy presses his nose to the glass beside him. Light snow, breath clouds, quiet anticipation. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "caption": "Episode 11. Black Friday, before sunrise. Forty deal tabs, one budget."
+   },
+   "board": {
+    "art": "Vera stands at the left third of a bright modern studio beside a large blank whiteboard that fills the right 60 percent of the frame, a few blank red sale tags and empty paper shopping bags scattered on the floor near her feet, one hand on her hip and the other pointing at the board with a knowing smile. No words anywhere. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "vera"
+    ]
+   },
+   "slides": [
+    {
+     "title": "Price seen vs regular (Nov 12-27)",
+     "rows": [
+      [
+       "AirPods Pro 3, Target",
+       "$179.99 (reg $249.99)"
+      ],
+      [
+       "AirTag 2nd gen, Best Buy",
+       "$18 (reg $29)"
+      ],
+      [
+       "Vertuo Pop, Walmart",
+       "$59 (reg $119)"
+      ],
+      [
+       "Roomba 105 Vac, Walmart",
+       "$149 (reg $299.99)"
+      ],
+      [
+       "Ray-Ban Meta Gen 2, Best Buy",
+       "$284 (reg $379)"
+      ],
+      [
+       "Switch 2 + Mario Kart",
+       "$499.99 (reg $549.99)"
+      ]
+     ],
+     "source": "Non-Amazon store prices, Nov 12-27, 2026: NBC Select, MacRumors, 9to5Toys, Siliconera"
+    },
+    {
+     "title": "Popular is not the same as a deal",
+     "rows": [
+      [
+       "Switch 2 bundle, $499.99",
+       "same as 2025 ($499)"
+      ],
+      [
+       "PS5 and Xbox consoles",
+       "no console discount"
+      ],
+      [
+       "Ring doorbell, $39.99",
+       "no saved video without a plan"
+      ],
+      [
+       "Dyson Airwrap, $499.99",
+       "Shark FlexStyle $199-229"
+      ],
+      [
+       "Pokémon ETB, about $116",
+       "resale; lists near $60"
+      ]
+     ],
+     "source": "Siliconera, Push Square (Nov 16), 9to5Toys, NBC Select (Nov 27), DealNews (Nov 25-26), 2026"
+    },
+    {
+     "title": "Is it a real deal? Check before you click",
+     "bullets": [
+      "Match the full model number: doorbuster TVs and bundles can be store-only versions",
+      "Compare with the lowest price of the past year, not the crossed-out \"reg\" price",
+      "Example: one store showed a $209.99 \"reg\" on the Cuisinart ClearView; two others sold it for $99.95",
+      "Buy from the store or the maker, not a marketplace seller, and search cpsc.gov for recalls"
+     ],
+     "source": "Our deal checklist; store listings via NBC Select (Nov 27, 2026); Consumer Reports on derivative TV models"
+    }
+   ]
+  },
+  {
+   "dir": "posts/2026-09-best-smart-glasses",
+   "open": {
+    "art": "Golden late-afternoon autumn dog park with orange leaves drifting: Sam stands in the foreground holding a plain smartphone up at arm's length, frowning at it, while far behind him Biscuit the beagle puppy is caught mid-leap after a ball, the moment already slipping away. Warm low sun, long shadows, comic and wistful. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "caption": "Episode 12. Sam wants to film Biscuit without a phone in his hand."
+   },
+   "board": {
+    "art": "Vera stands at the left third of a bright modern studio with autumn light through a tall window, beside a large blank whiteboard that fills the right 60 percent of the frame; on a small side table next to her lie three generic unbranded pairs of eyeglasses. She gestures toward the board with an open hand, confident smile. No logos. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "vera"
+    ]
+   },
+   "slides": [
+    {
+     "title": "Cyber Monday: buy now or wait?",
+     "rows": [
+      [
+       "Buy now: Ray-Ban Meta Gen 2",
+       "$284 (list $379)"
+      ],
+      [
+       "Buy now: Viture Luma Pro",
+       "$339 (list $499)"
+      ],
+      [
+       "Buy now: Oakley Meta Vanguard",
+       "$424 (list $499)"
+      ],
+      [
+       "Skip for now: Ray-Ban Meta Gen 3",
+       "$449, not in the sale"
+      ],
+      [
+       "Wait: Rokid Glasses",
+       "$699, $100 over launch"
+      ],
+      [
+       "Fair price, no cut: Meta Ray-Ban Display",
+       "$799"
+      ]
+     ],
+     "source": "Meta.com, Best Buy, Viture and Rokid stores, checked November 29, 2026; sales end November 30"
+    },
+    {
+     "title": "What fails first on camera glasses",
+     "rows": [
+      [
+       "Charging in the case",
+       "Clean the contacts; a new case is $99"
+      ],
+      [
+       "Battery after an update",
+       "Check the forums first; it is sealed"
+      ],
+      [
+       "One speaker goes silent",
+       "Warranty claim within two months"
+      ],
+      [
+       "Hinge or arm",
+       "Fold them before the case"
+      ]
+     ],
+     "source": "Meta community forums (Dec 2025 to Aug 2026), Best Buy reviews, PiunikaWeb (May 22, 2026); owner reports, not failure rates"
+    },
+    {
+     "title": "Day one on Meta glasses",
+     "bullets": [
+      "Decide about \"Hey Meta\": off means button-only capture",
+      "Voice recordings are stored by default; delete them in voice history",
+      "Review the \"Meta AI with camera\" toggle in Settings, Privacy",
+      "The recording light is small: tell people, ask first indoors"
+     ],
+     "source": "Meta's 2025 privacy policy and Meta AI app settings, as summarised in our guide (November 2026)"
+    }
+   ]
+  },
+  {
+   "dir": "posts/2026-11-ninja-creami-vs-deluxe-vs-swirl",
+   "open": {
+    "art": "Late evening in a small apartment kitchen lit by one warm lamp and the blue glow of a city window: Sam in his hoodie stands at the counter staring at three plain unlabeled clear plastic food containers of clearly different sizes lined up in a row, chin in hand, puzzled; a plain generic white countertop frozen-dessert machine with no logo sits beside them; Biscuit the beagle puppy sits on a stool watching with his head tilted. Calm, curious and funny. Unbranded, no text. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "caption": "Episode 13. Sam wants soft serve at home. Three CREAMi models, three kinds of pints."
+   },
+   "board": {
+    "art": "Vera stands at the left third of a bright modern kitchen studio beside a large blank whiteboard that fills the right 60 percent of the frame, holding a plain bowl of ice cream in one hand and gesturing toward the board with the other, cheerful confident smile. No text anywhere. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "vera"
+    ]
+   },
+   "slides": [
+    {
+     "title": "Which CREAMi for whom?",
+     "rows": [
+      [
+       "Dessert for one or two",
+       "7-in-1 NC301"
+      ],
+      [
+       "Three or four people",
+       "XL Gen 2 NC601 (24-oz tubs)"
+      ],
+      [
+       "Soft serve from a handle",
+       "Scoop & Swirl NC701"
+      ],
+      [
+       "Old Deluxe NC501",
+       "only at $200 or less"
+      ],
+      [
+       "Ice cream twice a summer",
+       "none: a freeze-ahead canister maker"
+      ]
+     ],
+     "source": "Our guide; SharkNinja listings and owner's guides, Target, November 30, 2026"
+    },
+    {
+     "title": "Is today's price good?",
+     "rows": [
+      [
+       "Scoop & Swirl: $279.99",
+       "buy; great under $200"
+      ],
+      [
+       "7-in-1: $199.99",
+       "fair; buy at $180 or less"
+      ],
+      [
+       "XL Gen 2: $249.99",
+       "wait; Costco had $159.99 with 3 tubs"
+      ],
+      [
+       "Deluxe NC501: $249.99",
+       "only at $200 or less"
+      ]
+     ],
+     "source": "target.com, November 30, 2026; Costco (Nov 17-29, 2026); Slickdeals threads; our buy lines"
+    },
+    {
+     "title": "What fails first, and the fix",
+     "rows": [
+      [
+       "Paddle scrapes the pint or comes loose",
+       "fill only to MAX FILL; a new 16-oz paddle is $23.99"
+      ],
+      [
+       "Powdery first spin",
+       "normal: re-spin once"
+      ],
+      [
+       "Motor stops or smells hot",
+       "unplug, cool about 15 minutes"
+      ],
+      [
+       "Breaks near one year",
+       "1-year warranty: register, keep the receipt"
+      ],
+      [
+       "Any CREAMi recalled?",
+       "No (CPSC, checked Nov 30, 2026)"
+      ]
+     ],
+     "source": "SharkNinja owner's guides; Target, Best Buy and r/ninjacreami owner reports; CPSC recall database"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+1
+00:00:00,150 --> 00:00:01,484
+Sam muốn ăn kem tươi!
+
+2
+00:00:01,984 --> 00:00:03,923
+Kem tươi. Bất cứ lúc nào mình muốn.
+
+3
+00:00:04,323 --> 00:00:06,727
+Mười ba chế độ! Nhiều nhất là thắng, đúng không?
+
+4
+00:00:07,127 --> 00:00:08,569
+Hãy đếm số cốc trước đã.
+
+5
+00:00:08,969 --> 00:00:11,155
+Mỗi dòng máy CREAMi lại xài một loại cốc khác nhau.
+
+6
+00:00:12,219 --> 00:00:14,303
+Không dùng chung được á? Dù chỉ một chút?
+
+7
+00:00:14,703 --> 00:00:16,718
+Mua thêm cốc Swirl còn ĐẮT HƠN á?
+
+8
+00:00:17,118 --> 00:00:20,374
+$34.99 trên target.com, ngày 30 tháng 11 năm 2026.
+
+9
+00:00:20,774 --> 00:00:25,407
+Ồn tới 80 đến 96 dB, vang như máy xay sinh tố. Xin đừng ăn vặt lúc 2 giờ sáng.
+
+10
+00:00:25,807 --> 00:00:29,138
+Đông đá suốt 24 giờ. Muốn ăn tráng miệng thì để mai tính nhé.
+
+11
+00:00:29,538 --> 00:00:33,746
+Dòng 7-in-1 có giá $199.99 tại Target, ngày 30 tháng 11 năm 2026.
+
+12
+00:00:34,146 --> 00:00:36,239
+Cốc rẻ hơn. Nghe hợp lý đấy.
+
+13
+00:00:36,639 --> 00:00:39,832
+Vẫn bị tơi xốp? Thêm chút sữa rồi xoay thêm lần nữa.
+
+14
+00:00:40,232 --> 00:00:41,564
+Đánh giá chi tiết trên Verdict Picks nha!
+
