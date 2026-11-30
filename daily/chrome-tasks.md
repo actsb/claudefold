@@ -61,3 +61,6 @@ The owner already has an AdSense account (publisher pub-2877545320607107, used b
 
 ## 9. Amazon Associates account check (view only; ask before any change)
 https://affiliate-program.amazon.com → **Account Settings** → **Edit Your Website and Mobile App List**: report whether `https://acts39.blogspot.com` and the full Pinterest profile URL are listed. Adding a missing one is a change: ask first. Also report the account's sign-up date (for the 180-day, three-sale deadline) if the home page shows it. Do not open the tax or payment pages; the owner does those.
+
+## 10. YouTube: Verdict Picks Toon ep8-ep13 Shorts and the Season 2 long-form (built 2026-11-30)
+Seven public uploads to Prof H Lab with 11-language titles, descriptions, tags, subtitles and thumbnails, then the playlist, the related video and the pinned comments. Everything (files, settings, comment text) is in `daily/youtube-upload-2026-11-30.md`. Report the seven video IDs.
