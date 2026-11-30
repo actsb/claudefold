@@ -1,0 +1,85 @@
+{
+ "dir": "posts/2026-11-black-friday-2026-best-sellers",
+ "open": {
+  "art": "Predawn winter city street in deep blue light: a long queue of shoppers in coats and scarves waits outside a big generic store whose windows glow warm but carry no signs, no words and no logos; in the foreground, framed by an apartment window above the street, Sam in a hoodie holds a glowing phone close to his face while Biscuit the beagle puppy presses his nose to the glass beside him. Light snow, breath clouds, quiet anticipation. Wide cinematic 16:9 composition, one single continuous scene.",
+  "cast": [
+   "sam",
+   "biscuit"
+  ],
+  "caption": "Episode 11. Black Friday, before sunrise. Forty deal tabs, one budget."
+ },
+ "board": {
+  "art": "Vera stands at the left third of a bright modern studio beside a large blank whiteboard that fills the right 60 percent of the frame, a few blank red sale tags and empty paper shopping bags scattered on the floor near her feet, one hand on her hip and the other pointing at the board with a knowing smile. No words anywhere. Wide cinematic 16:9 composition, one single continuous scene.",
+  "cast": [
+   "vera"
+  ]
+ },
+ "slides": [
+  {
+   "title": "Price seen vs regular (Nov 12-27)",
+   "rows": [
+    [
+     "AirPods Pro 3, Target",
+     "$179.99 (reg $249.99)"
+    ],
+    [
+     "AirTag 2nd gen, Best Buy",
+     "$18 (reg $29)"
+    ],
+    [
+     "Vertuo Pop, Walmart",
+     "$59 (reg $119)"
+    ],
+    [
+     "Roomba 105 Vac, Walmart",
+     "$149 (reg $299.99)"
+    ],
+    [
+     "Ray-Ban Meta Gen 2, Best Buy",
+     "$284 (reg $379)"
+    ],
+    [
+     "Switch 2 + Mario Kart",
+     "$499.99 (reg $549.99)"
+    ]
+   ],
+   "source": "Non-Amazon store prices, Nov 12-27, 2026: NBC Select, MacRumors, 9to5Toys, Siliconera"
+  },
+  {
+   "title": "Popular is not the same as a deal",
+   "rows": [
+    [
+     "Switch 2 bundle, $499.99",
+     "same as 2025 ($499)"
+    ],
+    [
+     "PS5 and Xbox consoles",
+     "no console discount"
+    ],
+    [
+     "Ring doorbell, $39.99",
+     "no saved video without a plan"
+    ],
+    [
+     "Dyson Airwrap, $499.99",
+     "Shark FlexStyle $199-229"
+    ],
+    [
+     "Pokémon ETB, about $116",
+     "resale; lists near $60"
+    ]
+   ],
+   "source": "Siliconera, Push Square (Nov 16), 9to5Toys, NBC Select (Nov 27), DealNews (Nov 25-26), 2026"
+  },
+  {
+   "title": "Is it a real deal? Check before you click",
+   "bullets": [
+    "Match the full model number: doorbuster TVs and bundles can be store-only versions",
+    "Compare with the lowest price of the past year, not the crossed-out \"reg\" price",
+    "Example: one store showed a $209.99 \"reg\" on the Cuisinart ClearView; two others sold it for $99.95",
+    "Buy from the store or the maker, not a marketplace seller, and search cpsc.gov for recalls"
+   ],
+   "source": "Our deal checklist; store listings via NBC Select (Nov 27, 2026); Consumer Reports on derivative TV models"
+  }
+ ]
+}

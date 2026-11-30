@@ -1,0 +1,90 @@
+[
+ [
+  {
+   "who": "narrator",
+   "text": "Jo's buying earbuds for Grandma."
+  }
+ ],
+ [
+  {
+   "who": "jo",
+   "text": "Grandma, the fancy white ones are on sale!"
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "But ads rarely say which phone they fit."
+  }
+ ],
+ [
+  {
+   "who": "june",
+   "text": "Mine is not an iPhone."
+  }
+ ],
+ [
+  {
+   "who": "jo",
+   "text": "NOT AN IPHONE?!"
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "On Android, AirPods lose Find My."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "Match your phone first. iPhone means AirPods Pro 3."
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "Phone first, then compare price."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "AirPods Pro 3 hit $149 at Walmart, says Macworld."
+  }
+ ],
+ [
+  {
+   "who": "june",
+   "text": "This one feels loose."
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "Keep the receipt if one stops charging."
+  }
+ ],
+ [
+  {
+   "who": "june",
+   "text": "Jo! The dishwasher stopped!"
+  },
+  {
+   "who": "jo",
+   "text": "That's noise cancelling, Grandma!"
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "Phone first, fit second, price third."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "Get the full review on Verdict Picks!"
+  }
+ ]
+]

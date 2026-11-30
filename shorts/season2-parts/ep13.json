@@ -1,0 +1,93 @@
+{
+ "dir": "posts/2026-11-ninja-creami-vs-deluxe-vs-swirl",
+ "open": {
+  "art": "Late evening in a small apartment kitchen lit by one warm lamp and the blue glow of a city window: Sam in his hoodie stands at the counter staring at three plain unlabeled clear plastic food containers of clearly different sizes lined up in a row, chin in hand, puzzled; a plain generic white countertop frozen-dessert machine with no logo sits beside them; Biscuit the beagle puppy sits on a stool watching with his head tilted. Calm, curious and funny. Unbranded, no text. Wide cinematic 16:9 composition, one single continuous scene.",
+  "cast": [
+   "sam",
+   "biscuit"
+  ],
+  "caption": "Episode 13. Sam wants soft serve at home. Three CREAMi models, three kinds of pints."
+ },
+ "board": {
+  "art": "Vera stands at the left third of a bright modern kitchen studio beside a large blank whiteboard that fills the right 60 percent of the frame, holding a plain bowl of ice cream in one hand and gesturing toward the board with the other, cheerful confident smile. No text anywhere. Wide cinematic 16:9 composition, one single continuous scene.",
+  "cast": [
+   "vera"
+  ]
+ },
+ "slides": [
+  {
+   "title": "Which CREAMi for whom?",
+   "rows": [
+    [
+     "Dessert for one or two",
+     "7-in-1 NC301"
+    ],
+    [
+     "Three or four people",
+     "XL Gen 2 NC601 (24-oz tubs)"
+    ],
+    [
+     "Soft serve from a handle",
+     "Scoop & Swirl NC701"
+    ],
+    [
+     "Old Deluxe NC501",
+     "only at $200 or less"
+    ],
+    [
+     "Ice cream twice a summer",
+     "none: a freeze-ahead canister maker"
+    ]
+   ],
+   "source": "Our guide; SharkNinja listings and owner's guides, Target, November 30, 2026"
+  },
+  {
+   "title": "Is today's price good?",
+   "rows": [
+    [
+     "Scoop & Swirl: $279.99",
+     "buy; great under $200"
+    ],
+    [
+     "7-in-1: $199.99",
+     "fair; buy at $180 or less"
+    ],
+    [
+     "XL Gen 2: $249.99",
+     "wait; Costco had $159.99 with 3 tubs"
+    ],
+    [
+     "Deluxe NC501: $249.99",
+     "only at $200 or less"
+    ]
+   ],
+   "source": "target.com, November 30, 2026; Costco (Nov 17-29, 2026); Slickdeals threads; our buy lines"
+  },
+  {
+   "title": "What fails first, and the fix",
+   "rows": [
+    [
+     "Paddle scrapes the pint or comes loose",
+     "fill only to MAX FILL; a new 16-oz paddle is $23.99"
+    ],
+    [
+     "Powdery first spin",
+     "normal: re-spin once"
+    ],
+    [
+     "Motor stops or smells hot",
+     "unplug, cool about 15 minutes"
+    ],
+    [
+     "Breaks near one year",
+     "1-year warranty: register, keep the receipt"
+    ],
+    [
+     "Any CREAMi recalled?",
+     "No (CPSC, checked Nov 30, 2026)"
+    ]
+   ],
+   "source": "SharkNinja owner's guides; Target, Best Buy and r/ninjacreami owner reports; CPSC recall database"
+  }
+ ]
+}
