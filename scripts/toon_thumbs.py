@@ -51,7 +51,7 @@ def letter(bg, spec, W, H, out):
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}">{shade}'
            f'<image href="data:image/jpeg;base64,{base64.b64encode(bg.read_bytes()).decode()}" width="{W}" height="{H}" preserveAspectRatio="xMidYMid slice"/>'
            f'<rect width="{W}" height="{H}" fill="url(#s)"/><rect width="{W}" height="{H}" fill="url(#b)"/>{txt}{badge}</svg>')
-    work = OUT / "work"; work.mkdir(exist_ok=True)
+    work = OUT / f"work-{out.stem}"; work.mkdir(exist_ok=True)   # one folder per cover, so parallel builds never swap lettering
     for f in work.glob("*"): f.unlink()
     (work / "t.svg").write_text(svg, encoding="utf-8")
     subprocess.run(["node", str(ROOT / "scripts" / "render_png.mjs"), str(work)], check=True, stdout=subprocess.DEVNULL)
