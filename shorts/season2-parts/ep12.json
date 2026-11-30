@@ -1,0 +1,81 @@
+{
+ "dir": "posts/2026-09-best-smart-glasses",
+ "open": {
+  "art": "Golden late-afternoon autumn dog park with orange leaves drifting: Sam stands in the foreground holding a plain smartphone up at arm's length, frowning at it, while far behind him Biscuit the beagle puppy is caught mid-leap after a ball, the moment already slipping away. Warm low sun, long shadows, comic and wistful. Wide cinematic 16:9 composition, one single continuous scene.",
+  "cast": [
+   "sam",
+   "biscuit"
+  ],
+  "caption": "Episode 12. Sam wants to film Biscuit without a phone in his hand."
+ },
+ "board": {
+  "art": "Vera stands at the left third of a bright modern studio with autumn light through a tall window, beside a large blank whiteboard that fills the right 60 percent of the frame; on a small side table next to her lie three generic unbranded pairs of eyeglasses. She gestures toward the board with an open hand, confident smile. No logos. Wide cinematic 16:9 composition, one single continuous scene.",
+  "cast": [
+   "vera"
+  ]
+ },
+ "slides": [
+  {
+   "title": "Cyber Monday: buy now or wait?",
+   "rows": [
+    [
+     "Buy now: Ray-Ban Meta Gen 2",
+     "$284 (list $379)"
+    ],
+    [
+     "Buy now: Viture Luma Pro",
+     "$339 (list $499)"
+    ],
+    [
+     "Buy now: Oakley Meta Vanguard",
+     "$424 (list $499)"
+    ],
+    [
+     "Skip for now: Ray-Ban Meta Gen 3",
+     "$449, not in the sale"
+    ],
+    [
+     "Wait: Rokid Glasses",
+     "$699, $100 over launch"
+    ],
+    [
+     "Fair price, no cut: Meta Ray-Ban Display",
+     "$799"
+    ]
+   ],
+   "source": "Meta.com, Best Buy, Viture and Rokid stores, checked November 29, 2026; sales end November 30"
+  },
+  {
+   "title": "What fails first on camera glasses",
+   "rows": [
+    [
+     "Charging in the case",
+     "Clean the contacts; a new case is $99"
+    ],
+    [
+     "Battery after an update",
+     "Check the forums first; it is sealed"
+    ],
+    [
+     "One speaker goes silent",
+     "Warranty claim within two months"
+    ],
+    [
+     "Hinge or arm",
+     "Fold them before the case"
+    ]
+   ],
+   "source": "Meta community forums (Dec 2025 to Aug 2026), Best Buy reviews, PiunikaWeb (May 22, 2026); owner reports, not failure rates"
+  },
+  {
+   "title": "Day one on Meta glasses",
+   "bullets": [
+    "Decide about \"Hey Meta\": off means button-only capture",
+    "Voice recordings are stored by default; delete them in voice history",
+    "Review the \"Meta AI with camera\" toggle in Settings, Privacy",
+    "The recording light is small: tell people, ask first indoors"
+   ],
+   "source": "Meta's 2025 privacy policy and Meta AI app settings, as summarised in our guide (November 2026)"
+  }
+ ]
+}

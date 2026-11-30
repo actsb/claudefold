@@ -1,0 +1,97 @@
+{
+ "dir": "posts/2026-09-best-wireless-earbuds",
+ "open": {
+  "art": "Thanksgiving night seen through the frosted window of a warm small-town kitchen: string lights inside, a half-eaten pie on the counter, Jo hunched over a glowing plain laptop at the wooden table while Grandma June dries a dish behind her and smiles. Snow on the windowsill outside, cozy golden light against blue night. Wide cinematic 16:9 composition, one single continuous scene.",
+  "cast": [
+   "jo",
+   "june"
+  ],
+  "caption": "Episode 9. Jo is buying Grandma June earbuds on Black Friday. One question changes the order."
+ },
+ "board": {
+  "art": "Vera stands at the left third of a bright, tidy music-studio room beside a large blank whiteboard that fills the right 60 percent of the frame; on a small table beside her lie a few plain unbranded earbud cases. She gestures toward the board with an open hand, friendly confident smile. Wide cinematic 16:9 composition, one single continuous scene.",
+  "cast": [
+   "vera"
+  ]
+ },
+ "slides": [
+  {
+   "title": "Which earbuds keep their features on your phone?",
+   "rows": [
+    [
+     "AirPods Pro 3 on iPhone",
+     "full features"
+    ],
+    [
+     "AirPods on Android",
+     "basic Bluetooth: no Find My, no fit test, no app"
+    ],
+    [
+     "Galaxy Buds4 Pro on iPhone",
+     "no app: no ANC adjustment, no EQ"
+    ],
+    [
+     "Pixel Buds Pro 2 on iPhone",
+     "no app"
+    ],
+    [
+     "Sony WF-1000XM6 or Bose QC Ultra",
+     "full features on every phone"
+    ]
+   ],
+   "source": "Our guide's ecosystem table, from the makers' apps and support pages (November 2026)"
+  },
+  {
+   "title": "Battery per charge, noise cancelling on",
+   "rows": [
+    [
+     "Sony WF-1000XM6",
+     "8 h claimed, 9 h 41 m measured"
+    ],
+    [
+     "AirPods Pro 3 · Pixel Buds Pro 2 · Liberty 4 NC",
+     "8 h"
+    ],
+    [
+     "Galaxy Buds4 Pro · Bose QC Ultra (2nd Gen)",
+     "6 h"
+    ],
+    [
+     "AirPods 5 ($129 model)",
+     "4 h"
+    ],
+    [
+     "Every brand",
+     "batteries can't be replaced: plan on 2 to 3 years"
+    ]
+   ],
+   "source": "Maker claims; SoundGuys measurement (Nov 3, 2026) and battery-life note (June 2026)"
+  },
+  {
+   "title": "Our price lines: buy at or under Great",
+   "rows": [
+    [
+     "Sony WF-1000XM6",
+     "Great: $260 or less (seen $250)"
+    ],
+    [
+     "Bose QC Ultra Earbuds (2nd Gen)",
+     "Great: $229 or less (to Jan 3)"
+    ],
+    [
+     "Galaxy Buds4 Pro",
+     "Great: $180 or less (seen $179.99)"
+    ],
+    [
+     "Pixel Buds Pro 2",
+     "Great: $169 or less (offer ends Dec 1)"
+    ],
+    [
+     "Soundcore Liberty 4 NC",
+     "Great: $65 or less (seen $69.99)"
+    ]
+   ],
+   "source": "Our Price Check, prices seen at Best Buy, Bose, Samsung, Google Store (Nov 23 to 26, 2026); CNN Underscored"
+  }
+ ]
+}

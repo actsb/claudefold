@@ -1,0 +1,50 @@
+{
+ "dir": "posts/2026-11-kitchenaid-classic-vs-artisan-vs-artisan-mini",
+ "open": {
+  "art": "Night before a holiday bake sale, a small warm home kitchen seen from the doorway: every surface is covered with cooling trays of decorated gingerbread and sugar cookies, flour dust hangs in the golden lamp light, and Grandma June sits at the table rubbing her tired right arm beside a big ceramic mixing bowl and a wooden spoon; snow falls past the dark window. Cozy, tender and a little funny. Wide cinematic 16:9 composition, one single continuous scene.",
+  "cast": [
+   "june"
+  ],
+  "caption": "Episode 10. Twelve dozen cookies for the whole street. Grandma June's arm gave up at six."
+ },
+ "board": {
+  "art": "Vera stands at the left third of a bright, warm home-baking studio beside a large blank whiteboard that fills the right 60 percent of the frame, a few plates of cookies and a plain unbranded stand mixer on a counter behind her, gesturing toward the board with an open hand, confident smile. Wide cinematic 16:9 composition, one single continuous scene.",
+  "cast": [
+   "vera"
+  ]
+ },
+ "slides": [
+  {
+   "title": "Four KitchenAids, spec by spec",
+   "rows": [
+    ["Classic K45SS: motor, usable bowl", "275 W, 3.25 qt"],
+    ["Artisan KSM150: motor, usable bowl", "325 W, 3 qt"],
+    ["Artisan Mini: motor, usable bowl", "250 W, 1.9 qt"],
+    ["5.5-qt bowl-lift KSM55: motor", "500 W (Target listing)"],
+    ["Height head-down: tilt-head / Mini / bowl-lift", "about 14 / 12.3 / 16.5 in"],
+    ["Warranty, all four", "1 year, replacement shipped"]
+   ],
+   "source": "America's Test Kitchen (Oct 1, 2026); KitchenAid help pages; Target listings (Nov 27, 2026)"
+  },
+  {
+   "title": "Is today's price good?",
+   "rows": [
+    ["Bowl-lift 5.5 qt: $299.99", "buy (good under $300)"],
+    ["Classic: $279.99", "fair (great at $230 or less)"],
+    ["Artisan: $349.99", "wait for under $300"],
+    ["Artisan Mini: $329.99", "wait (it sold for $240 in Nov 2023)"]
+   ],
+   "source": "target.com (Nov 27, 2026); KitchenAid.com via The Dialed-In Home (Nov 19, 2026); Slickdeals price history"
+  },
+  {
+   "title": "Read the model number before the discount",
+   "bullets": [
+    "Target's KSM96 is also $279.99, with a 300 W motor and a bigger \"reg\" price: not the Classic ATK tested",
+    "The Deluxe KSM97 is another 4.5-quart look-alike at the same price",
+    "\"Artisan Plus\" is a different $599.99-list mixer; ATK called it \"not our favorite KitchenAid mixer\"",
+    "Yeast dough on speed 2, never higher (KitchenAid's manual)"
+   ],
+   "source": "target.com and KitchenAid.com (Nov 19 to 27, 2026); America's Test Kitchen; KitchenAid manual"
+  }
+ ]
+}
