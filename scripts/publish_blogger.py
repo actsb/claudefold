@@ -358,6 +358,7 @@ POSTS = {
     },
     "ninja-creami-models": {
         "dir": "posts/2026-11-ninja-creami-vs-deluxe-vs-swirl",
+        "url": "https://acts39.blogspot.com/2026/11/ninja-creami-vs-deluxe-vs-swirl-2026.html",
         "title": "Ninja CREAMi vs CREAMi Deluxe vs Swirl 2026: Which One, and the Price Worth Paying",
         "slug_title": "Ninja CREAMi vs Deluxe vs Swirl 2026",
         "labels": ["Kitchen", "Ninja", "Comparison", "Price Check", "Gift Ideas", "Amazon Finds"],
