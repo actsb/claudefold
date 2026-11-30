@@ -85,7 +85,7 @@ def main(cfg_path, out):
     specs, open_cast = {}, {}
     # intro
     key = art(f"{sid}-intro", cfg["intro"]["art"], cfg["intro"]["cast"], out)
-    (png / "intro.svg").write_text(caption_svg(key, " ".join(cfg["intro"]["card"] + cfg["intro"]["sub"]), "Season 1"), encoding="utf-8")
+    (png / "intro.svg").write_text(caption_svg(key, " ".join(cfg["intro"]["card"] + cfg["intro"]["sub"]), cfg.get("label", "Season 1")), encoding="utf-8")
     shots.append(("still", png / "intro.png", None, None, 5.5, new(" ".join(cfg["intro"]["card"] + cfg["intro"]["sub"]))))
     for e in cfg["episodes"]:
         d = ROOT / e["dir"]; spec, blocks = webtoon.build(d, return_blocks=True); eid = spec["id"]; label = f"Episode {eid[2:]} · {spec['title']}"
@@ -120,8 +120,9 @@ def main(cfg_path, out):
         elif k == len(shots) - 1: plan.append({"kind": "outro card", "text": [new_lines[ref[1]], "Links to the full guides are in the description."], "speakers": ["narrator", "vera"]})
         elif ref[1] in open_cast: plan.append({"kind": "episode cold open", "text": [new_lines[ref[1]]], "speakers": ["narrator"] + open_cast[ref[1]]})
         else: plan.append({"kind": "Vera's whiteboard slide: read the key facts clearly, with one quick joke at most", "text": [new_lines[ref[1]]], "speakers": ["vera", "narrator"]})
-    script = V.write_script(plan, "6-to-7-minute landscape YouTube video: three comic stories, each followed by Vera explaining the facts on a whiteboard",
-                            out / f"{sid}-narration.json", 900,
+    n = len(cfg["episodes"]); words = {3: "three"}.get(n, str(n))
+    script = V.write_script(plan, cfg.get("brief", f"6-to-7-minute landscape YouTube video: {words} comic stories, each followed by Vera explaining the facts on a whiteboard"),
+                            out / f"{sid}-narration.json", cfg.get("words", 900),
                             extra="Be a lively sitcom: in most story shots the narrator adds a quick joke or reaction, and characters banter. On whiteboard slides the rows are "
                                   "already on screen, so Vera does NOT read every row: she picks the two or three that matter most, says them with energy, and the narrator "
                                   "adds one playful line; never read the word 'Source' or dashes aloud (name the source naturally once, e.g. 'says CNET').")
