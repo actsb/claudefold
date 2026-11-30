@@ -18,7 +18,7 @@ Art: Google Gemini (gemini-2.5-flash-image) from our scripts, via `scripts/toon_
 | 12 | Three Kinds of Glasses | posts/2026-09-best-smart-glasses | 12 | 2026-11-29 (improve day) |
 | 13 | The Pint That Didn't Fit | posts/2026-11-ninja-creami-vs-deluxe-vs-swirl | 12 | 2026-11-30 |
 
-Videos (shorts/): ep1.mp4, ep2.mp4, ep3.mp4, ep5.mp4, ep6.mp4, ep7.mp4 (YouTube IDs in shorts/youtube-ids.json) (YouTube Shorts, 1080x1920) and season1.mp4 (episodes 1-3, 1920x1080, 4:13, chapters), each with 11-language subtitles and metadata; Blogger page "Verdict Picks Toon" (brand/pages/toon.html, scripts/toon_page.py).
+Videos (shorts/): ep1.mp4, ep2.mp4, ep3.mp4, ep5.mp4, ep6.mp4, ep7.mp4, ep8.mp4 to ep13.mp4 (built 2026-11-30; YouTube IDs in shorts/youtube-ids.json) (YouTube Shorts, 1080x1920) season1.mp4 (episodes 1-3, 1920x1080, 4:13, chapters) and season2.mp4 (episodes 8-13, 1920x1080, 18:43, chapters, built 2026-11-30; upload request in daily/youtube-upload-2026-11-30.md), each with 11-language subtitles and metadata; Blogger page "Verdict Picks Toon" (brand/pages/toon.html, scripts/toon_page.py).
 
 ## 규칙 (운영자 지시, 2026-11-24)
 - 쇼츠는 세로(1080×1920), 롱폼은 가로(1920×1080)로 따로 만든다.

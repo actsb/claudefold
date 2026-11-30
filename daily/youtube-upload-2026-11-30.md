@@ -19,7 +19,7 @@ Prof H Lab 유튜브 채널에 Verdict Picks Toon 영상 7편을 **공개**로 �
 | ep11 | 쇼츠, 세로 | ep11.mp4 | ep11-youtube.json | ep11-thumb.jpg | 36초 |
 | ep12 | 쇼츠, 세로 | ep12.mp4 | ep12-youtube.json | ep12-thumb.jpg | 38초 |
 | ep13 | 쇼츠, 세로 | ep13.mp4 | ep13-youtube.json | ep13-thumb.jpg | 42초 |
-| season2 | 롱폼, 가로 | season2.mp4 | season2-youtube.json | season2-thumb.jpg | SEASON2_LENGTH |
+| season2 | 롱폼, 가로 | season2.mp4 | season2-youtube.json | season2-thumb.jpg | 18분 43초 |
 
 - 자막: 영상마다 `<id>.<언어>.srt` 11개 (en es pt fr de ja ko zh-Hans hi id vi). 예: `ep8.ko.srt`, `season2.ja.srt`.
 - 각 json의 `metadata.en`이 기본 제목·설명·태그이고, 나머지 10개 언어는 번역 제목·설명입니다. 태그는 `metadata.en.tags`에 다른 언어 태그 몇 개를 더해 500자 안에서 넣습니다.
