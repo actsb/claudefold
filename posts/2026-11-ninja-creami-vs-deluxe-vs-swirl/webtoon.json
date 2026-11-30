@@ -1,0 +1,292 @@
+{
+ "id": "ep13",
+ "series": "Verdict Picks Toon",
+ "episode": "Episode 13 · Ninja CREAMi vs Deluxe vs Swirl",
+ "ai_art": true,
+ "title": "The Pint That Didn't Fit",
+ "subtitle": "Sam wants soft serve at home. Three Ninja CREAMi models, three kinds of pints, and one very loud evening for Biscuit.",
+ "end": "Which CREAMi, and what price is worth it? The models, side by side, are below.",
+ "panels": [
+  {
+   "gap": 120,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Cozy small apartment living room at night, a frosty window with city lights. Sam sits cross-legged on the couch with a plain laptop (screen facing away, plain lid with no logo), eating the last spoonful from an empty plain paper ice cream cup with a wistful face. Biscuit the beagle puppy sits beside him staring hopefully at the spoon. Warm lamp light. Medium-wide shot. Keep the top third of the image calm and simple. Full-bleed single image, edge to edge, no split frames."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Cyber Monday. Sam has decided he needs an ice cream maker.",
+     "x": 24,
+     "y": 440,
+     "w": 470,
+     "dark": true
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Soft serve. At home. Any time I want.",
+     "x": 500,
+     "y": 24,
+     "w": 280
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "sam"
+    ],
+    "prompt": "Close-up of Sam leaning toward a plain laptop (screen facing away from viewer, no logo), eyes sparkling, grinning, counting on his fingers. Blue screen glow on his face, dark room. Keep the top third of the image calm and simple. Full-bleed single image, edge to edge, no split frames."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Seven programs. Eleven. Thirteen! The one with the most wins, right?",
+     "x": 360,
+     "y": 30,
+     "w": 410
+    }
+   ]
+  },
+  {
+   "gap": 540,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "vera"
+    ],
+    "prompt": "Dynamic impact panel: Vera leans in from the side with a confident smile, one hand raised like a stop sign, the other holding a clipboard. Bright burst background with radiating light lines in mint green and cream, little sparkles. Playful, heroic energy. The background fills the whole frame from the very top edge to the bottom with no horizontal line, no panel border and no blank strip. Keep the top third of the image calm and simple. Full-bleed single image, edge to edge, no split frames."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "kind": "shout",
+     "text": "Count the pints first.",
+     "x": 400,
+     "y": 40,
+     "w": 370,
+     "size": 34
+    },
+    {
+     "t": "sfx",
+     "text": "!!",
+     "x": 80,
+     "y": 600,
+     "size": 100,
+     "rot": -8
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "h": 400,
+   "bg": "board",
+   "items": "BOARD1"
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "vera",
+     "sam"
+    ],
+    "prompt": "Bright kitchen. Vera holds up three plain, unlabeled, generic clear plastic food containers with lids of clearly different sizes and shapes (one small round, one taller wider round, one small with a twist base), presenting them like a magician. Sam peers at them, puzzled, scratching his head. Biscuit sniffs one on the counter. No logos, no labels. Keep the top third of the image calm and simple. Full-bleed single image, edge to edge, no split frames."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Each family takes only its own pints. They don't swap between models.",
+     "x": 24,
+     "y": 22,
+     "w": 470
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Not even a little?",
+     "x": 560,
+     "y": 260,
+     "w": 220
+    }
+   ]
+  },
+  {
+   "gap": 140,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "sam"
+    ],
+    "prompt": "Comedic super-deformed chibi version of Sam in his hoodie, eyes huge and round, both hands clutching his head in shock, little sweat drops flying, bright pink background with radiating burst lines. Funny reaction panel. The background fills the whole frame from the very top edge to the bottom with no horizontal line, no panel border and no blank strip. Keep the top third of the image calm and simple. Full-bleed single image, edge to edge, no split frames."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "kind": "shout",
+     "text": "Extra Swirl pints cost MORE?",
+     "x": 40,
+     "y": 600,
+     "w": 440,
+     "size": 36
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "h": 400,
+   "bg": "board",
+   "items": "BOARD2"
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "biscuit",
+     "vera"
+    ],
+    "prompt": "Night kitchen scene seen from floor level: Biscuit the beagle puppy lies on the kitchen floor with both paws pressed over his long ears and eyes squeezed shut, comic motion lines in the air above suggesting a loud noise off-screen. Vera crouches beside him with a sympathetic smile and gently pats his head. Moody blue night light from the window, warm under-cabinet glow. Keep the top third of the image calm and simple. Full-bleed single image, edge to edge, no split frames."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Every test calls these machines loud: about 80 to 96 dB, depending on the model and who measured.",
+     "x": 24,
+     "y": 22,
+     "w": 560,
+     "dark": true
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Blender-loud. Not a 2 a.m. snack.",
+     "x": 520,
+     "y": 300,
+     "w": 260
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "sam",
+     "vera"
+    ],
+    "prompt": "Sam opens a home freezer door, cold mist rolling out, revealing neat rows of plain unlabeled round containers; he looks comically impatient. Vera stands beside him holding up one finger and smiling. Cool blue freezer light mixed with warm kitchen light. Keep the top third of the image calm and simple. Full-bleed single image, edge to edge, no split frames."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "And every pint freezes for 24 hours before it spins.",
+     "x": 24,
+     "y": 22,
+     "w": 420
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "So dessert is a tomorrow problem.",
+     "x": 470,
+     "y": 560,
+     "w": 300
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "h": 400,
+   "bg": "board",
+   "items": "BOARD3"
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Warm morning in the apartment kitchen: Sam, relaxed and happy, sits at the counter with a plain laptop closed beside him (no logo), holding a large plain cardboard box with no printing, no logo and no picture on it on his lap. Biscuit wags his tail excitedly at the box. Golden morning sunlight. Keep the top third of the image calm and simple. Full-bleed single image, edge to edge, no split frames."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "DECISION",
+     "x": 24,
+     "y": 22,
+     "w": 580,
+     "dark": true
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Fewer programs, cheaper pints. I can live with that.",
+     "x": 520,
+     "y": 240,
+     "w": 260
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "cast": [
+     "vera",
+     "sam"
+    ],
+    "prompt": "Vera and Sam at a kitchen counter; Vera points to a plain round bowl of ice cream that looks crumbly and powdery on top, with a playful wink, while Sam holds a small glass jug of milk, curious. Soft afternoon light, peaceful and warm. Keep the top third of the image calm and simple. Full-bleed single image, edge to edge, no split frames."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "One tip from the manuals and the owners: a powdery first spin is normal.",
+     "x": 24,
+     "y": 22,
+     "w": 500,
+     "dark": true
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Re-spin once. Still crumbly? A splash of milk, then spin again.",
+     "x": 30,
+     "y": 250,
+     "w": 320
+    },
+    {
+     "t": "narr",
+     "text": "Verdict Picks: Ninja CREAMi vs Deluxe vs Swirl, and the price worth paying.",
+     "x": 24,
+     "y": 1000,
+     "w": 520,
+     "dark": true
+    }
+   ]
+  }
+ ]
+}
