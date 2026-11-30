@@ -1115,7 +1115,7 @@
    "key": "ninja-creami-models",
    "slug": "ninja-creami-vs-deluxe-vs-swirl",
    "date": "2026-11-30",
-   "status": "queued",
+   "status": "writing",
    "format": "roundup",
    "model": "posts/2026-10-best-bidet-2026",
    "name": "Ninja CREAMi vs Deluxe vs Swirl",
@@ -1126,7 +1126,7 @@
     "label": "Ninja CREAMi models"
    },
    "search": "Ninja CREAMi",
-   "title": "Ninja CREAMi vs CREAMi Deluxe vs Swirl 2026: Which One, and What's a Good Black Friday Price?",
+   "title": "Ninja CREAMi vs CREAMi Deluxe vs Swirl 2026: Which One, and the Price Worth Paying",
    "slug_title": "Ninja CREAMi vs Deluxe vs Swirl 2026",
    "labels": [
     "Kitchen",
@@ -1139,7 +1139,9 @@
    "hook": "the CREAMi Swirl was in Google's Holiday 100 (2025); list prices $199.99/$249.99/$349.99 at Ninja; big sites post deals, not cross-store verdict lines",
    "picks": "the three models: pint size, programs, Swirl soft-serve, noise, pints and replacement cost, model-number traps (store bundles), Price Check lines. Stores: Target, Walmart, Best Buy, Kohl's, Costco, ninjakitchen.com",
    "cluster": "kitchen",
-   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
+   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)",
+   "url": "https://acts39.blogspot.com/2026/11/ninja-creami-vs-deluxe-vs-swirl-2026.html",
+   "dir": "posts/2026-11-ninja-creami-vs-deluxe-vs-swirl"
   },
   {
    "key": "humidifier-distilled-water-cost",

@@ -356,6 +356,12 @@ POSTS = {
         "slug_title": "Black Friday 2026 Best Sellers",
         "labels": ["Black Friday", "Deals", "Best Sellers", "Gifts", "Buying Guide", "Amazon Finds"],
     },
+    "ninja-creami-models": {
+        "dir": "posts/2026-11-ninja-creami-vs-deluxe-vs-swirl",
+        "title": "Ninja CREAMi vs CREAMi Deluxe vs Swirl 2026: Which One, and the Price Worth Paying",
+        "slug_title": "Ninja CREAMi vs Deluxe vs Swirl 2026",
+        "labels": ["Kitchen", "Ninja", "Comparison", "Price Check", "Gift Ideas", "Amazon Finds"],
+    },
 }
 PAGES = [
     ("About Verdict Picks", "brand/pages/about.html"),
