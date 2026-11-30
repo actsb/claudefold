@@ -1,84 +1,210 @@
 [
-  {
-    "type": "steps",
-    "name": "howto",
-    "title": "The Ninja CREAMi models in five minutes",
-    "sub": "WRITE: what the steps get you",
-    "footer": "WRITE: source (the manual, the brand's page)",
-    "items": [
-      {
-        "head": "WRITE",
-        "body": "WRITE"
-      },
-      {
-        "head": "WRITE",
-        "body": "WRITE"
-      },
-      {
-        "head": "WRITE",
-        "body": "WRITE"
-      },
-      {
-        "head": "WRITE",
-        "body": "WRITE"
-      },
-      {
-        "head": "WRITE",
-        "body": "WRITE"
-      },
-      {
-        "head": "WRITE",
-        "body": "WRITE"
-      }
+ {
+  "type": "matrix",
+  "name": "specs",
+  "title": "Four Ninja CREAMi models, spec by spec",
+  "sub": "Pint, programs, size, extra pints and the price seen at Target on Nov 30, 2026",
+  "footer": "Sources: SharkNinja product listings and owner's guides (programs, pints, 800 W, 1-year warranty); Target listings (prices, pint packs), Nov 30, 2026; Engadget and TechRadar (Swirl size).",
+  "columns": [
+   {
+    "head": "Model",
+    "w": 250
+   },
+   {
+    "head": "Pint · programs",
+    "w": 250
+   },
+   {
+    "head": "Two extra pints",
+    "w": 220
+   },
+   {
+    "head": "Price seen",
+    "w": 300
+   }
+  ],
+  "rows": [
+   {
+    "verdict": "win",
+    "cells": [
+     "7-in-1 NC301",
+     "16 oz · 7",
+     "$19.99",
+     "$199.99 (Target, Nov 30)"
     ]
-  },
-  {
-    "type": "stores",
-    "name": "stores",
-    "title": "Where to buy it, and why Amazon usually wins",
-    "sub": "WRITE: month, what was compared",
-    "footer": "Prices and policies as seen in the month of writing; the buttons show today's.",
-    "rows": [
-      {
-        "store": "Amazon",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
-        "verdict": "win"
-      },
-      {
-        "store": "Walmart",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
-        "verdict": "ok"
-      },
-      {
-        "store": "Target",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
-        "verdict": "ok"
-      },
-      {
-        "store": "Brand store",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
-        "verdict": "ok"
-      },
-      {
-        "store": "Temu / look-alikes",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
-        "verdict": "no"
-      }
+   },
+   {
+    "verdict": "win",
+    "cells": [
+     "XL Gen 2 NC601",
+     "24 oz · 11",
+     "$29.99–$35.99",
+     "$249.99 (Target, Nov 30)"
     ]
-  }
+   },
+   {
+    "verdict": "ok",
+    "cells": [
+     "Scoop & Swirl NC701",
+     "16 oz Swirl · 13",
+     "$34.99",
+     "$279.99 (Target, Nov 30)"
+    ]
+   },
+   {
+    "verdict": "no",
+    "cells": [
+     "Deluxe NC501 (1st Gen)",
+     "24 oz · 11",
+     "$29.99–$35.99",
+     "$249.99 (Target, Nov 30)"
+    ]
+   }
+  ]
+ },
+ {
+  "type": "matrix",
+  "name": "prices",
+  "title": "Is today's price good? Our lines for each CREAMi",
+  "sub": "Price seen Nov 30, 2026, the lowest price we found at stores other than Amazon, and our buy lines",
+  "footer": "Sources: target.com Nov 30, 2026; Slickdeals threads (Apr 12 and Jun 17, 2026; Costco Oct 8, 2026); Costco Guides (Nov 23, 2026); ShopBack (Black Friday 2025). Costco and Sam's Club prices need a membership.",
+  "columns": [
+   {
+    "head": "Model",
+    "w": 230
+   },
+   {
+    "head": "Seen now",
+    "w": 190
+   },
+   {
+    "head": "Past low (store, date)",
+    "w": 340
+   },
+   {
+    "head": "Good / great",
+    "w": 260
+   }
+  ],
+  "rows": [
+   {
+    "verdict": "win",
+    "cells": [
+     "Scoop & Swirl",
+     "$279.99",
+     "$199.99 Target, Walmart (Apr 12, 2026)",
+     "under $240 / $200"
+    ]
+   },
+   {
+    "verdict": "ok",
+    "cells": [
+     "7-in-1 NC301",
+     "$199.99",
+     "$139.98 Sam's Club, 4 pints (Jun 17, 2026)",
+     "under $180 / $150"
+    ]
+   },
+   {
+    "verdict": "ok",
+    "cells": [
+     "XL Gen 2 NC601",
+     "$249.99",
+     "$159.99 Costco, 3 tubs (Nov 17–29, 2026)",
+     "under $210 / $160"
+    ]
+   },
+   {
+    "verdict": "no",
+    "cells": [
+     "Deluxe NC501",
+     "$249.99",
+     "$149.99 Costco, 3 tubs (Oct 8, 2026)",
+     "under $200 / $150"
+    ]
+   }
+  ]
+ },
+ {
+  "type": "steps",
+  "name": "howto",
+  "title": "Your first CREAMi pint, the way the manual says",
+  "sub": "Six steps from base to bowl; the re-spin is the one people skip",
+  "footer": "From SharkNinja's owner's guides for the NC300, NC500 and NC700 series (retailer-hosted copies), read Nov 30, 2026.",
+  "items": [
+   {
+    "head": "Fill to MAX FILL",
+    "body": "Pour the base into the pint and stop at the line. An overfilled pint can jam the paddle."
+   },
+   {
+    "head": "Freeze 24 hours, level",
+    "body": "Lid on, flat in the freezer. A tilted pint freezes with a hump that strains the machine."
+   },
+   {
+    "head": "Paddle in, lid locked",
+    "body": "Pint into the outer bowl, paddle into the lid, twist until it clicks onto the base."
+   },
+   {
+    "head": "Pick the program",
+    "body": "Deluxe and XL: choose TOP, FULL or BOTTOM first. Swirl: choose SCOOP or SOFT SERVE first."
+   },
+   {
+    "head": "Re-spin if powdery",
+    "body": "A crumbly first spin is normal when the base is very cold. Re-spin, then add a splash of milk."
+   },
+   {
+    "head": "Mix-ins last",
+    "body": "Make a 1.5-inch hole to the bottom, add up to 1/4 cup of mix-ins, run MIX-IN."
+   }
+  ]
+ },
+ {
+  "type": "stores",
+  "name": "stores",
+  "title": "Where to buy a CREAMi this week",
+  "sub": "What we saw at each store, Nov 23 to 30, 2026",
+  "footer": "Policies as published in Nov 2026. Costco's Shop Card is non-refundable and comes off any refund. The buttons show today's price.",
+  "rows": [
+   {
+    "store": "Target",
+    "price": "7-in-1 $199.99, XL $249.99, Swirl $279.99",
+    "ship": "Free over $35 or pickup",
+    "returns": "90 days",
+    "note": "Page also showed an extra 15% in cart on select appliances",
+    "verdict": "win"
+   },
+   {
+    "store": "Amazon",
+    "price": "See today's price (button)",
+    "ship": "Free with Prime",
+    "returns": "Per Amazon's policy",
+    "note": "Check \"sold by\" and the model number",
+    "verdict": "ok"
+   },
+   {
+    "store": "Costco",
+    "price": "Swirl $299.99 + $70 Shop Card",
+    "ship": "Members",
+    "returns": "Generous",
+    "note": "Three-tub CN501CO / CN601CO deals recur",
+    "verdict": "ok"
+   },
+   {
+    "store": "SharkNinja",
+    "price": "7-in-1 bundle $199.99 (Nov 21–23)",
+    "ship": "Per SharkNinja",
+    "returns": "60 days",
+    "note": "Every colour, pints and paddles",
+    "verdict": "ok"
+   },
+   {
+    "store": "Best Buy",
+    "price": "7-in-1 $199.99, Swirl $306.99 (search results)",
+    "ship": "Per Best Buy",
+    "returns": "15 days standard",
+    "note": "Shortest return window here",
+    "verdict": "no"
+   }
+  ]
+ }
 ]

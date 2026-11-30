@@ -45,7 +45,7 @@
     "cast": [
      "sam"
     ],
-    "prompt": "Close-up of Sam leaning toward a plain laptop (screen facing away from viewer, no logo), eyes sparkling, grinning, counting on his fingers. Blue screen glow on his face, dark room. Keep the top third of the image calm and simple. Full-bleed single image, edge to edge, no split frames."
+    "prompt": "Close-up of Sam leaning toward a plain laptop (screen facing away from viewer, no logo), eyes sparkling, grinning, counting on his fingers. Blue screen glow on his face, dark room. Keep the top third of the image calm and simple. Full-bleed single image, edge to edge, no split frames. The scene fills the whole frame from the very top edge, with no black, flat or blank band at the top."
    },
    "items": [
     {
@@ -93,7 +93,43 @@
    "gap": 200,
    "h": 400,
    "bg": "board",
-   "items": "BOARD1"
+   "items": [
+    {
+     "t": "card",
+     "x": 30,
+     "y": 36,
+     "w": 700,
+     "size": 23,
+     "title": "Three CREAMi families, three kinds of pint",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "7-in-1 (NC301): 16-oz pints",
+       "7 programs",
+       "#1E8E5A"
+      ],
+      [
+       "XL Deluxe (NC501, NC601): 24-oz tubs",
+       "11 programs",
+       "#1B2A41"
+      ],
+      [
+       "Scoop & Swirl (NC701): Swirl pints",
+       "13 programs",
+       "#C1121F"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Sources: SharkNinja and Target listings, read Nov 30, 2026. The pints fit only their own family.",
+     "x": 380,
+     "y": 300,
+     "w": 680,
+     "size": 18,
+     "color": "#555"
+    }
+   ]
   },
   {
    "gap": 220,
@@ -102,9 +138,10 @@
     "size": "1536x1024",
     "cast": [
      "vera",
-     "sam"
+     "sam",
+     "biscuit"
     ],
-    "prompt": "Bright kitchen. Vera holds up three plain, unlabeled, generic clear plastic food containers with lids of clearly different sizes and shapes (one small round, one taller wider round, one small with a twist base), presenting them like a magician. Sam peers at them, puzzled, scratching his head. Biscuit sniffs one on the counter. No logos, no labels. Keep the top third of the image calm and simple. Full-bleed single image, edge to edge, no split frames."
+    "prompt": "Bright kitchen. Vera holds up three plain, unlabeled, generic clear plastic food containers with lids of clearly different sizes and shapes (one small round, one taller wider round, one small with a twist base), presenting them like a magician. Sam peers at them, puzzled, scratching his head. Biscuit the small tricolor beagle puppy sits on the floor looking up curiously. No logos, no labels. Keep the top third of the image calm and simple. Full-bleed single image, edge to edge, no split frames."
    },
    "items": [
     {
@@ -133,7 +170,7 @@
     "cast": [
      "sam"
     ],
-    "prompt": "Comedic super-deformed chibi version of Sam in his hoodie, eyes huge and round, both hands clutching his head in shock, little sweat drops flying, bright pink background with radiating burst lines. Funny reaction panel. The background fills the whole frame from the very top edge to the bottom with no horizontal line, no panel border and no blank strip. Keep the top third of the image calm and simple. Full-bleed single image, edge to edge, no split frames."
+    "prompt": "Comedic super-deformed chibi version of Sam in his hoodie, eyes huge and round, both hands clutching his head in shock, little sweat drops flying, bright pink background with radiating burst lines. Funny reaction panel. The background fills the whole frame from the very top edge to the bottom with no horizontal line, no panel border and no blank strip. Keep the top third of the image calm and simple. Full-bleed single image, edge to edge, no split frames. The scene fills the whole frame from the very top edge, with no black, flat or blank band at the top."
    },
    "items": [
     {
@@ -141,8 +178,8 @@
      "who": "sam",
      "kind": "shout",
      "text": "Extra Swirl pints cost MORE?",
-     "x": 40,
-     "y": 600,
+     "x": 30,
+     "y": 460,
      "w": 440,
      "size": 36
     }
@@ -152,7 +189,43 @@
    "gap": 200,
    "h": 400,
    "bg": "board",
-   "items": "BOARD2"
+   "items": [
+    {
+     "t": "card",
+     "x": 30,
+     "y": 36,
+     "w": 700,
+     "size": 23,
+     "title": "Two extra pints, from Ninja's own range",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "16-oz pints (7-in-1)",
+       "$19.99",
+       "#1E8E5A"
+      ],
+      [
+       "24-oz XL tubs (Deluxe, XL)",
+       "$29.99–$35.99",
+       "#1B2A41"
+      ],
+      [
+       "Swirl 2-in-1 pints",
+       "$34.99",
+       "#C1121F"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Sources: target.com (16-oz and Swirl pints) and SharkNinja listings (XL tubs), Nov 30, 2026.",
+     "x": 380,
+     "y": 300,
+     "w": 680,
+     "size": 18,
+     "color": "#555"
+    }
+   ]
   },
   {
    "gap": 560,
@@ -171,16 +244,16 @@
      "text": "Every test calls these machines loud: about 80 to 96 dB, depending on the model and who measured.",
      "x": 24,
      "y": 22,
-     "w": 560,
+     "w": 430,
      "dark": true
     },
     {
      "t": "say",
      "who": "vera",
      "text": "Blender-loud. Not a 2 a.m. snack.",
-     "x": 520,
-     "y": 300,
-     "w": 260
+     "x": 30,
+     "y": 200,
+     "w": 250
     }
    ]
   },
@@ -218,26 +291,62 @@
    "gap": 200,
    "h": 400,
    "bg": "board",
-   "items": "BOARD3"
+   "items": [
+    {
+     "t": "card",
+     "x": 30,
+     "y": 36,
+     "w": 700,
+     "size": 23,
+     "title": "Prices seen at Target, Nov 30, 2026",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "7-in-1 NC301 (list $229.99)",
+       "$199.99",
+       "#1E8E5A"
+      ],
+      [
+       "XL Gen 2 NC601 (list $249.99)",
+       "$249.99",
+       "#1B2A41"
+      ],
+      [
+       "Scoop & Swirl NC701 (list $349.99)",
+       "$279.99",
+       "#C1121F"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Source: target.com product pages, Nov 30, 2026; list prices from SharkNinja.",
+     "x": 380,
+     "y": 300,
+     "w": 680,
+     "size": 18,
+     "color": "#555"
+    }
+   ]
   },
   {
    "gap": 560,
    "full": true,
    "art": {
-    "size": "1536x1024",
+    "size": "1024x1024",
     "cast": [
      "sam",
      "biscuit"
     ],
-    "prompt": "Warm morning in the apartment kitchen: Sam, relaxed and happy, sits at the counter with a plain laptop closed beside him (no logo), holding a large plain cardboard box with no printing, no logo and no picture on it on his lap. Biscuit wags his tail excitedly at the box. Golden morning sunlight. Keep the top third of the image calm and simple. Full-bleed single image, edge to edge, no split frames."
+    "prompt": "Medium shot in a sunny apartment kitchen: Sam sits on a stool, smiling, hugging a large plain cardboard box with no printing, no logo and no picture on it; Biscuit the beagle puppy stands up against his knee wagging his tail. Morning light, warm wood cabinets and plants fill the background all the way to the top edge of the frame, with no ceiling band, no black, flat or blank strip at the top. Full-bleed single image, edge to edge, no split frames."
    },
    "items": [
     {
      "t": "narr",
-     "text": "DECISION",
+     "text": "The decision: the 7-in-1 for one or two people. The XL for a family. The Swirl only if soft serve is the point.",
      "x": 24,
-     "y": 22,
-     "w": 580,
+     "y": 640,
+     "w": 560,
      "dark": true
     },
     {
@@ -245,7 +354,7 @@
      "who": "sam",
      "text": "Fewer programs, cheaper pints. I can live with that.",
      "x": 520,
-     "y": 240,
+     "y": 200,
      "w": 260
     }
    ]

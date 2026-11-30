@@ -1,32 +1,113 @@
 {
   "category": "generic",
-  "buy_title": "The exact Ninja CREAMi models to order, and what to check on the listing",
-  "buy_total": "The button shows today's price; as an Amazon Associate we earn from qualifying purchases, and it never changes what you pay.",
+  "buy_title": "The exact Ninja CREAMi models to order, and the model number to check",
+  "buy_total": "The buttons are paid links: as an Amazon Associate we earn from qualifying purchases, and it never changes what you pay. Prices in this guide come from Target, Costco, Best Buy, Walmart and SharkNinja between November 23 and 30, 2026 and move with sales; the buttons show today's price.",
   "cards": [
     {
-      "id": "ninja-creami-models",
       "category": "generic",
-      "name": "Ninja CREAMi vs Deluxe vs Swirl",
-      "short": "Ninja CREAMi models",
-      "badge": "WRITE: category · why it is the value pick",
-      "chip": "WRITE: three spec words",
-      "art": {
-        "shape": "tile",
-        "label": "Ninja CREAMi models"
-      },
-      "price": "WRITE: a price band, or a non-Amazon price with source and date (never an Amazon price)",
-      "buy_if": "WRITE: who it is for",
-      "skip_if": "WRITE: who should skip it and what to buy instead",
-      "owners": "WRITE: praise / complaints from owner reviews at non-Amazon retailers or forums, with source and date (never Amazon stars, counts or quotes)",
-      "cta": "https://www.amazon.com/s?k=Ninja+CREAMi&tag=verdictpicks-20",
       "video": "",
       "video_title": "",
       "video_channel": "",
       "video_why": "",
+      "id": "creami-7-in-1",
+      "name": "Ninja CREAMi 7-in-1 Ice Cream Maker (NC301)",
+      "short": "CREAMi 7-in-1",
+      "badge": "Our top pick · for one or two people",
+      "chip": "16-oz pints · 7 programs · 800 W · 13 lb",
+      "art": {
+        "shape": "tile",
+        "label": "Ninja CREAMi 7-in-1 NC301"
+      },
+      "price": "$199.99 at Target on Nov 30, 2026 (list $229.99, SharkNinja); Best Buy and Walmart showed $199.99 too. Past lows: $179.99 plus four free pints at SharkNinja (Black Friday 2025) and $139.98 with four pints at Sam's Club (June 17, 2026).",
+      "buy_if": "you make dessert for one or two: the cheapest machine and the cheapest pints ($19.99 for two at Target), about 1 minute 40 seconds per spin in America's Test Kitchen's test, and Reviewed's best overall ice cream maker (April 2025).",
+      "skip_if": "you feed four or more (a 16-oz pint is one batch; the XL makes 24 oz), or soft serve is the reason you are buying (only the Swirl dispenses it).",
+      "owners": "4.46 of 5 from 2,160 ratings at Target (Nov 30, 2026). Praise: parlor-smooth texture, simple buttons. Complaints: loud, a powdery first spin that needs a re-spin, and a few paddles that came loose or scraped the pint after a year (Target, Best Buy, r/ninjacreami).",
+      "cta": "https://www.amazon.com/dp/B08QXB9BH5?tag=verdictpicks-20",
       "buy": {
-        "tier": "The pick",
-        "pick": "WRITE: exact variant/size/colour",
-        "check": "WRITE: sold-by line, model number, what marks a counterfeit",
+        "tier": "Top pick",
+        "pick": "CREAMi 7-in-1, model NC301 (or the NC351 \"2nd Gen\", the same machine in new colours). Not Walmart's NC300WMWH, a 5-in-1 without the smoothie-bowl program",
+        "check": "NC301 or NC351 in the title, two 16-oz pints in the box, sold by Amazon.com or SharkNinja; skip \"renewed\" listings unless you accept a shorter warranty",
+        "label": "See today's price"
+      }
+    },
+    {
+      "category": "generic",
+      "video": "",
+      "video_title": "",
+      "video_channel": "",
+      "video_why": "",
+      "id": "creami-xl-nc601",
+      "name": "Ninja CREAMi XL Deluxe Gen 2, 11-in-1 (NC601)",
+      "short": "CREAMi XL Gen 2",
+      "badge": "For families · the 2026 Deluxe",
+      "chip": "24-oz tubs · 11 programs · 800 W",
+      "art": {
+        "shape": "tile",
+        "label": "Ninja CREAMi XL NC601"
+      },
+      "price": "$249.99 at Target on Nov 30, 2026 (\"New at Target\"; list $249.99 at SharkNinja). Costco sold it as CN601CO with three tubs for $159.99 from Nov 17 to 29, 2026.",
+      "buy_if": "three or four people share dessert: each 24-oz tub holds 50% more than a 16-oz pint, you can process just the top or bottom half, and SharkNinja pitches it at households of 3 to 4.",
+      "skip_if": "you live alone (a 7-in-1 is $50 less on list) or you are a Costco member who can wait: the $159.99 three-tub deal has run twice since October.",
+      "owners": "Too new for a body of owner reviews outside Amazon; its sister NC501 holds 4.31 of 5 from 840 ratings at Target (Nov 30, 2026), with the same loudness and 24-hour-freeze gripes as the 7-in-1.",
+      "cta": "https://www.amazon.com/s?k=Ninja+CREAMi+XL+Deluxe+Gen+2+NC601&tag=verdictpicks-20",
+      "buy": {
+        "tier": "For families",
+        "pick": "CREAMi XL 11-in-1, model NC601 (Navy; NC601BR Mocha and NC601PU Plum are colours). At Target, \"CREAMi XL Deluxe\" is the older NC501, \"CREAMi XL\" is this one",
+        "check": "NC601 in the title, two 24-oz XL tubs in the box, sold by Amazon.com or SharkNinja",
+        "label": "See today's price"
+      }
+    },
+    {
+      "category": "generic",
+      "video": "",
+      "video_title": "",
+      "video_channel": "",
+      "video_why": "",
+      "id": "creami-swirl",
+      "name": "Ninja CREAMi Scoop & Swirl 13-in-1 (NC701)",
+      "short": "CREAMi Scoop & Swirl",
+      "badge": "Soft serve fans only · best deal today",
+      "chip": "Swirl pints · 13 programs · dispenser · 20 lb",
+      "art": {
+        "shape": "tile",
+        "label": "Ninja CREAMi Scoop & Swirl NC701"
+      },
+      "price": "$279.99 at Target on Nov 30, 2026 (\"reg\" $349.99); Costco $299.99 with a $70 Shop Card (Nov 23). Past low: $199.99 at Target and Walmart on April 12, 2026.",
+      "buy_if": "soft serve is the point: it is the only CREAMi with a pull-handle dispenser, Engadget scored it 91 of 100 (March 2025), and Reviewed calls it the pick for soft-serve fans.",
+      "skip_if": "you want scoops for a family (it has no 24-oz pint), your cabinets are under 18 inches high (it stands 17.5 in), or you mind pints that cost $34.99 a pair.",
+      "owners": "4.22 of 5 from 461 ratings at Target, with 12% one-star and value rated 3.0 of 5 (Nov 30, 2026). Praise: texture in 9 of the 20 newest reviews. Complaints: noise (3 of 20), a fiddly seal, the price.",
+      "cta": "https://www.amazon.com/dp/B0DSJW8SFG?tag=verdictpicks-20",
+      "buy": {
+        "tier": "For soft serve",
+        "pick": "CREAMi Scoop & Swirl 13-in-1, model NC701 (Silver/Gray; NC701BL, BR, GN1 and IV are colours of the same machine)",
+        "check": "NC701 in the title, two Swirl 2-in-1 pints in the box, sold by Amazon.com or SharkNinja; old CREAMi pints will not fit it",
+        "label": "See today's price"
+      }
+    },
+    {
+      "category": "generic",
+      "video": "",
+      "video_title": "",
+      "video_channel": "",
+      "video_why": "",
+      "id": "creami-deluxe-nc501",
+      "name": "Ninja CREAMi Deluxe 11-in-1 (NC501, 1st Gen)",
+      "short": "CREAMi Deluxe NC501",
+      "badge": "Only on a deep sale · the outgoing Deluxe",
+      "chip": "24-oz tubs · 11 programs · 800 W",
+      "art": {
+        "shape": "tile",
+        "label": "Ninja CREAMi Deluxe NC501"
+      },
+      "price": "$249.99 at Target on Nov 30, 2026, with a $50 Target gift card offer; Costco has sold it as CN501CO with three tubs for $149.99 at least four times since Nov 2025, most recently Oct 8, 2026.",
+      "buy_if": "you find it at $200 or less: it takes the same 24-oz tubs as the new XL, and NBC Select's testers and Best Buy owners (about 4.7 of 5 in search results) liked its bigger batches.",
+      "skip_if": "it costs the same as the NC601: SharkNinja now labels it \"1st Gen\" and the XL Gen 2 replaced it at the same $249.99 list.",
+      "owners": "4.31 of 5 from 840 ratings at Target and about 4.4 from 1,929 at Kohl's (search result), seen Nov 30, 2026. Complaints: a pint lid that did not seal, a blade that scratched the pint, the 24-hour wait.",
+      "cta": "https://www.amazon.com/dp/B0B9CZ6XBQ?tag=verdictpicks-20",
+      "buy": {
+        "tier": "On a deep sale",
+        "pick": "CREAMi Deluxe 11-in-1, model NC501 (Costco's CN501CO is the same machine with a third tub)",
+        "check": "NC501 in the title, two 24-oz tubs; at $249.99, buy the NC601 instead",
         "label": "See today's price"
       }
     }

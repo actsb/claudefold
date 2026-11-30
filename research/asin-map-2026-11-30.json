@@ -1,0 +1,14 @@
+[
+  {"post": "ninja-creami-models", "dir": "posts/2026-11-ninja-creami-vs-deluxe-vs-swirl", "id": "creami-7-in-1", "name": "Ninja CREAMi 7-in-1 NC301", "asin": "B08QXB9BH5", "variant": "NC301", "confidence": "high",
+   "evidence": ["https://www.amazon.com/Ninja-NC301-placeholder-Cream-Maker/dp/B08QXB9BH5", "https://www.techradar.com/home/small-appliances/ninja-creami-black-friday-deals", "https://www.homesandgardens.com/kitchens/appliances/ninja-creami-black-friday-deals"],
+   "notes": "Search-result title names NC301 (read from the URL, page not opened); TechRadar and Homes & Gardens link the same ASIN. dp link used."},
+  {"post": "ninja-creami-models", "dir": "posts/2026-11-ninja-creami-vs-deluxe-vs-swirl", "id": "creami-deluxe-nc501", "name": "Ninja CREAMi Deluxe 11-in-1 NC501", "asin": "B0B9CZ6XBQ", "variant": "NC501", "confidence": "high",
+   "evidence": ["https://www.amazon.com/Ninja-NC501-Milkshakes-Programs-Containers/dp/B0B9CZ6XBQ", "https://www.nbcnews.com/select/shopping/ninja-creami-review-rcna95316"],
+   "notes": "Search-result title names NC501; NBC Select links the same ASIN. dp link used."},
+  {"post": "ninja-creami-models", "dir": "posts/2026-11-ninja-creami-vs-deluxe-vs-swirl", "id": "creami-swirl", "name": "Ninja CREAMi Scoop & Swirl NC701", "asin": "B0DSJW8SFG", "variant": "NC701 (silver)", "confidence": "high",
+   "evidence": ["https://www.amazon.com/Ninja-Milkshake-Calories-Program-NC701/dp/B0DSJW8SFG", "https://www.techradar.com/home/small-appliances/ninja-creami-black-friday-deals"],
+   "notes": "Search-result title names NC701; TechRadar links the same ASIN. dp link used."},
+  {"post": "ninja-creami-models", "dir": "posts/2026-11-ninja-creami-vs-deluxe-vs-swirl", "id": "creami-xl-nc601", "name": "Ninja CREAMi XL Deluxe Gen 2 NC601", "asin": "B0GZWRHSG4", "variant": "NC601 Navy", "confidence": "medium",
+   "evidence": ["https://www.amazon.com/CREAMi%C2%AE-NC601-Ninja-anything-ingredient/dp/B0GZWRHSG4", "https://www.techeblog.com/ninja-creami-xl-11-in-1-ice-cream-maker-nc601-features-price-review/"],
+   "notes": "Second source is a small blog, not a reputable review site: search link kept."}
+]

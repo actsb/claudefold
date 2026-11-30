@@ -1,38 +1,38 @@
 {
-  "strips": [
+ "strips": [
+  {
+   "id": "in-real-life",
+   "card": "creami-7-in-1",
+   "title": "A new CREAMi in its first week: in real life",
+   "panels": [
     {
-      "id": "in-real-life",
-      "card": "ninja-creami-models",
-      "title": "A day with the Ninja CREAMi models — in real life",
-      "panels": [
-        {
-          "glyph": "clock",
-          "head": "WRITE",
-          "text": "WRITE",
-          "host": {
-            "pose": "present"
-          }
-        },
-        {
-          "glyph": "check",
-          "product": true,
-          "head": "WRITE",
-          "text": "WRITE"
-        },
-        {
-          "glyph": "warning",
-          "head": "WRITE",
-          "text": "WRITE"
-        },
-        {
-          "glyph": "sun",
-          "head": "WRITE",
-          "text": "WRITE",
-          "host": {
-            "pose": "thumbsup"
-          }
-        }
-      ]
+     "glyph": "clock",
+     "head": "Before you buy",
+     "text": "Count the people at dessert and measure under the cabinets. That picks the model.",
+     "host": {
+      "pose": "present"
+     }
+    },
+    {
+     "glyph": "check",
+     "product": true,
+     "head": "Day one",
+     "text": "Wash the pint, fill to MAX FILL, freeze level for 24 hours."
+    },
+    {
+     "glyph": "warning",
+     "head": "First spin",
+     "text": "Powdery? Normal. Re-spin once, then add a splash of milk."
+    },
+    {
+     "glyph": "sun",
+     "head": "Day 30",
+     "text": "Paddle scraping or a loose blade? It is still inside the return window.",
+     "host": {
+      "pose": "thumbsup"
+     }
     }
-  ]
+   ]
+  }
+ ]
 }

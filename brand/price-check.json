@@ -3440,9 +3440,150 @@
      "seen": "$599, Nov 29, 2026"
     }
    ]
+  },
+  {
+   "key": "ninja-creami-nc301",
+   "category": "kitchen",
+   "name": "Ninja CREAMi 7-in-1 Ice Cream Maker (NC301)",
+   "guide": "ninja-creami-models",
+   "card": [
+    "posts/2026-11-ninja-creami-vs-deluxe-vs-swirl",
+    "creami-7-in-1"
+   ],
+   "model": "NC301 (or NC351, the 2nd Gen in new colours), 16-oz pints. Not Walmart's NC300WMWH, a 5-in-1.",
+   "street": "List $229.99 (SharkNinja); $199.99 at Target (Nov 30, 2026), Best Buy and Walmart (search results); $179.99 + 4 free pints at SharkNinja (Black Friday 2025); $139.98 with 4 pints at Sam's Club (Jun 17, 2026)",
+   "good": "under $180",
+   "great": "$150 or less",
+   "verdict": "ok",
+   "why": "$199.99 is its everyday sale price in 2026; buy now only if you need it, and at $180 or less if a stacked offer appears (Nov 30, 2026).",
+   "sources": "target.com, Nov 30, 2026; ShopBack (Black Friday 2025); Slickdeals, Jun 17, 2026",
+   "checked": "2026-11-30",
+   "stores": [
+    {
+     "name": "SharkNinja",
+     "url": "https://www.sharkninja.com/ninja-creami-7-in-1-ice-cream-maker/NC301.html",
+     "seen": "$229.99 list, Nov 2026"
+    },
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/-/A-94966452",
+     "seen": "$199.99, Nov 30, 2026"
+    },
+    {
+     "name": "Best Buy",
+     "url": "https://www.bestbuy.com/site/6448312.p",
+     "seen": "$199.99 (search result), Nov 2026"
+    }
+   ]
+  },
+  {
+   "key": "ninja-creami-nc601",
+   "category": "kitchen",
+   "name": "Ninja CREAMi XL Deluxe Gen 2 (NC601)",
+   "guide": "ninja-creami-models",
+   "card": [
+    "posts/2026-11-ninja-creami-vs-deluxe-vs-swirl",
+    "creami-xl-nc601"
+   ],
+   "model": "NC601 (Navy; NC601BR, NC601PU colours), 24-oz XL tubs. Target's \"CREAMi XL Deluxe\" is the older NC501.",
+   "street": "List $249.99 (SharkNinja); $249.99 at Target (Nov 30, 2026); Costco CN601CO with 3 tubs $159.99 (Oct 9 and Nov 17-29, 2026)",
+   "good": "under $210",
+   "great": "$160 or less",
+   "verdict": "wait",
+   "why": "Costco has run its $159.99 three-tub deal twice since October 2026, and Target's $249.99 is the list price (Nov 30, 2026).",
+   "sources": "target.com, Nov 30, 2026; Costco Guides, Nov 23, 2026; Slickdeals, Oct 9 and Nov 17, 2026",
+   "checked": "2026-11-30",
+   "stores": [
+    {
+     "name": "SharkNinja",
+     "url": "https://www.sharkninja.com/ninja-creami-xl-11-in-1-ice-cream-maker-navy/NC601.html",
+     "seen": "$249.99 list, Nov 2026"
+    },
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/-/A-1010062858",
+     "seen": "$249.99, Nov 30, 2026"
+    },
+    {
+     "name": "Kohl's",
+     "url": "https://www.kohls.com/product/prd-8369042/ninja-creami-xl-11-in-1-ice-cream-maker.jsp",
+     "seen": "$249.99 (search result), Nov 2026"
+    }
+   ]
+  },
+  {
+   "key": "ninja-creami-nc701",
+   "category": "kitchen",
+   "name": "Ninja CREAMi Scoop & Swirl (NC701)",
+   "guide": "ninja-creami-models",
+   "card": [
+    "posts/2026-11-ninja-creami-vs-deluxe-vs-swirl",
+    "creami-swirl"
+   ],
+   "model": "NC701 (Silver/Gray; BL, BR, GN1 colours), Swirl 2-in-1 pints that fit only the NC700 series.",
+   "street": "List $349.99 (SharkNinja); $279.99 at Target (Nov 30, 2026); Costco $299.99 + $70 Shop Card (Nov 23, 2026); $199.99 at Target and Walmart (Apr 12, 2026)",
+   "good": "under $240",
+   "great": "$200 or less",
+   "verdict": "buy",
+   "why": "$279.99 is 20% off and Target showed an extra 15% in cart on select appliances, which would match its Cyber Monday 2025 price of $237.99 (Nov 30, 2026).",
+   "sources": "target.com, Nov 30, 2026; Costco Guides, Nov 23, 2026; Slickdeals, Apr 12, 2026 and Nov 30, 2025",
+   "checked": "2026-11-30",
+   "stores": [
+    {
+     "name": "SharkNinja",
+     "url": "https://www.sharkninja.com/ninja-creami-scoop-swirl-ice-cream-soft-serve-maker/NC701.html",
+     "seen": "$349.99 list, Nov 2026"
+    },
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/-/A-95185548",
+     "seen": "$279.99, Nov 30, 2026"
+    },
+    {
+     "name": "Best Buy",
+     "url": "https://www.bestbuy.com/site/ninja-creami-scoop-swirl-ice-cream-soft-serve-maker-13-one-touch-programs-silver/6589082.p",
+     "seen": "$306.99 (search result), Nov 2026"
+    }
+   ]
+  },
+  {
+   "key": "ninja-creami-nc501",
+   "category": "kitchen",
+   "name": "Ninja CREAMi Deluxe 11-in-1 (NC501)",
+   "guide": "ninja-creami-models",
+   "card": [
+    "posts/2026-11-ninja-creami-vs-deluxe-vs-swirl",
+    "creami-deluxe-nc501"
+   ],
+   "model": "NC501 (1st Gen), 24-oz XL tubs; Costco's CN501CO adds a third tub.",
+   "street": "List $249.99; $249.99 + $50 gift card offer at Target (Nov 30, 2026); Costco CN501CO with 3 tubs $149.99 (four times since Nov 2025, last Oct 8, 2026)",
+   "good": "under $200",
+   "great": "$150 or less",
+   "verdict": "wait",
+   "why": "The NC601 replaced it at the same list price, and Costco keeps selling it at $149.99 with three tubs (Nov 30, 2026).",
+   "sources": "target.com, Nov 30, 2026; Slickdeals Costco threads, Nov 21, 2025 to Oct 8, 2026",
+   "checked": "2026-11-30",
+   "stores": [
+    {
+     "name": "SharkNinja",
+     "url": "https://www.sharkninja.com/ninja-creami-deluxe-11-in-1-ice-cream-maker/NC501.html",
+     "seen": "$249.99 list, Nov 2026"
+    },
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/-/A-86314672",
+     "seen": "$249.99, Nov 30, 2026"
+    },
+    {
+     "name": "Kohl's",
+     "url": "https://www.kohls.com/product/prd-5805950/ninja-creami-deluxe-11-in-1-ice-cream-frozen-treat-maker.jsp",
+     "seen": "$249.99 (search result), Nov 2026"
+    }
+   ]
   }
  ],
  "changelog": [
+  "Nov 30, 2026: added the four Ninja CREAMi models (7-in-1 NC301 ok, XL Gen 2 NC601 wait, Scoop & Swirl NC701 buy, Deluxe NC501 wait) from Target prices seen on Cyber Monday and Costco, Sam's Club and SharkNinja sale records.",
   "Week of Nov 29: smart glasses added on Cyber Monday weekend. Buy: Ray-Ban Meta Gen 2 ($284), Viture Luma Pro ($339), Oakley Meta Vanguard ($424), Xreal One Pro ($499, if in stock), Rokid AI Glasses Style ($150). Wait: Rokid Glasses ($699, up from $599). Ok: Meta Ray-Ban Display ($799), Even Realities G2 ($599).",
   "Week of Nov 28, 2026 (weekly refresh, the day after Black Friday): AirTag 2 4-pack $79.99 at Target, now buy (was wait). ThermoPop 2 $19.99 ThermoWorks doorbuster, the lowest we have recorded: buy. Thermapen ONE regular colours sold out; one $89 edition left and the NANO succeeds it: now wait. Owala FreeSip 24 oz about $23.99 with Owala.com's 20% off through Nov 30: buy. Bissell Little Green 1400B: store pages blocked, last confirmed $94.99 (Nov 20) stands, ok. No CPSC recall for any of them.",
   "Nov 27, 2026 (Black Friday): four KitchenAid stand mixers added for the Classic vs Artisan vs Mini guide. Classic K45SS $279.99 at Target: ok (great at $230). Artisan KSM150 $349.99 at Target, flat since early November: wait for under $300. Artisan Mini $329.99 at KitchenAid.com: wait. 5.5-quart bowl-lift KSM55 $299.99 at Target: buy. No CPSC recall of any KitchenAid stand mixer.",
