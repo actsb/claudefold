@@ -6,11 +6,11 @@
       "name": "Apple AirTag 2 (4-pack)",
       "short": "Apple AirTag 2 · 4-pack",
       "badge": "Our top pick for iPhone",
-      "price": "$99 for four, $29 for one (Apple list prices, apple.com, 2026) · often about 20% less on sale",
-      "chip": "Louder · finds from 50% farther · Apple Watch finding",
+      "price": "$99 for four, $29 for one (Apple list) · $89.99 for four at Target, Dec 1, 2026",
+      "chip": "85 dB in Macworld's test · Precision Finding · Apple Watch finding",
       "buy_if": "you have an iPhone and keys, a wallet, luggage or a kid's backpack that goes missing.",
       "skip_if": "you're on Android — it won't pair. Get the Chipolo Pop instead.",
-      "owners": "Reviewers measured it much louder (about 85 dB against 66 dB) and found it easier to find. Complaints: still no keyring hole, and the same coin battery.",
+      "owners": "Target: 4.33 of 5 from 316 reviews, 70% recommend (Dec 1, 2026). Praise: easy iPhone pairing, keys and luggage, value on sale. Complaints: delivery mix-ups, no keyring hole.",
       "cta": "https://www.amazon.com/s?k=Apple+AirTag+2+4+pack&tag=verdictpicks-20",
       "video": "LAihNivnoYQ",
       "video_title": "AirTag 2 review — what's different vs AirTag 1? (Brian Tong)",
@@ -24,11 +24,11 @@
       "name": "Chipolo Pop",
       "short": "Chipolo Pop",
       "badge": "Best for Android and mixed homes",
-      "price": "under $35",
-      "chip": "Apple Find My or Google Find Hub · keyring hole · 120 dB",
+      "price": "$29 list for one (Chipolo) · $89 for four at Target, Dec 1, 2026",
+      "chip": "Apple Find My or Google Find Hub · keyring hole · 88 dB in Macworld's test",
       "buy_if": "your household mixes iPhones and Androids, or you want a hole for the keyring.",
       "skip_if": "you want the on-screen arrows — only AirTag does Precision Finding on iPhone.",
-      "owners": "Owners like the loud ring and the hole. Complaint: no precision finding.",
+      "owners": "Target: 4.75 of 5 from 131 reviews (Dec 1, 2026). Praise: the loud ring and both networks. Complaint: Android pairing hiccups after a reset.",
       "cta": "https://www.amazon.com/s?k=Chipolo+Pop+bluetooth+tracker&tag=verdictpicks-20",
       "art": {
         "shape": "tile",
@@ -36,19 +36,19 @@
       }
     },
     {
-      "id": "smarttag2",
-      "name": "Samsung Galaxy SmartTag2",
-      "short": "Samsung SmartTag2",
+      "id": "smarttag3",
+      "name": "Samsung Galaxy SmartTag3",
+      "short": "Samsung SmartTag3",
       "badge": "Best for Galaxy phones",
-      "price": "under $35",
-      "chip": "SmartThings Find · UWB on Galaxy · built-in loop",
+      "price": "$29.99 for one, $99.99 for four (Samsung US, Nov 2026)",
+      "chip": "SmartThings Find · up to 550-day battery · partial iPhone support",
       "buy_if": "you carry a Samsung Galaxy phone.",
-      "skip_if": "you don't — it pairs only with Samsung phones.",
-      "owners": "Owners praise the range and the built-in loop. Complaint: Samsung-only.",
-      "cta": "https://www.amazon.com/s?k=Samsung+Galaxy+SmartTag2&tag=verdictpicks-20",
+      "skip_if": "you're on iPhone: it works through SmartThings, but Compass View, Ring Phone and Left Behind alerts stay Galaxy-only.",
+      "owners": "New on Nov 6, 2026, so few owner reviews yet. Samsung rates the battery at up to 550 days (Samsung US newsroom).",
+      "cta": "https://www.amazon.com/s?k=Samsung+Galaxy+SmartTag3&tag=verdictpicks-20",
       "art": {
         "shape": "tile",
-        "label": "Samsung SmartTag2"
+        "label": "Samsung SmartTag3"
       }
     }
   ]

@@ -773,27 +773,62 @@
     "airtag2"
    ],
    "model": "AirTag 2nd generation, 4-pack (a single is $29 list).",
-   "street": "List $99 at Apple; Target $79.99 (was $99.99), Nov 28, 2026",
-   "good": "under $90",
+   "street": "List $99 at Apple; Target $89.99 (was $99.99), Dec 1, 2026; Target $79.99 Nov 28; Best Buy $69.99 Oct 30, 2026 (MacRumors)",
+   "good": "under $85",
    "great": "$80 or less",
-   "verdict": "buy",
-   "why": "Target had the 4-pack at $79.99 on Nov 28, 2026, the day after Black Friday: right at our great line and about 20% off list, matching the deepest cut reported since launch (about 19%, Aug 24, 2026). Apple's own store stays at $99 with free engraving.",
-   "sources": "target.com and apple.com, fetched Nov 28, 2026; MacRumors, Aug 24, 2026",
-   "checked": "2026-11-28",
+   "verdict": "ok",
+   "why": "Target is at $89.99 on Dec 1, 2026, after $79.99 on Nov 28; the record is Best Buy's $69.99 (MacRumors, Oct 30, 2026). Fine if you need tags for a trip or a gift this month; otherwise wait for $80. Costco members: four plus a fifth tag for $99.99 (Slickdeals, May 2026).",
+   "sources": "target.com and apple.com, fetched Dec 1, 2026; MacRumors, Oct 30, 2026; Slickdeals, May 2026",
+   "checked": "2026-12-01",
    "stores": [
     {
      "name": "Apple",
      "url": "https://www.apple.com/shop/buy-airtag/airtag/4-pack",
-     "seen": "$99.00 list, Nov 28, 2026"
+     "seen": "$99.00 list, Dec 1, 2026"
     },
     {
      "name": "Target",
      "url": "https://www.target.com/p/apple-airtag-4-pack-2nd-generation/-/A-85990990",
-     "seen": "$79.99, Nov 28, 2026"
+     "seen": "$89.99, Dec 1, 2026"
     },
     {
      "name": "Best Buy",
-     "url": "https://www.bestbuy.com/product/apple-airtag-4-pack-2nd-generation-2026-white/JJGCQLTTF3"
+     "url": "https://www.bestbuy.com/site/6377586.p",
+     "seen": "$69.99, Oct 30, 2026 (MacRumors)"
+    }
+   ]
+  },
+  {
+   "key": "chipolo-pop",
+   "category": "tech",
+   "name": "Chipolo Pop",
+   "guide": "airtag",
+   "card": [
+    "posts/2026-09-apple-airtag-2",
+    "chipolo"
+   ],
+   "model": "Chipolo POP (Apple Find My or Google Find Hub, set up on one network); sold single or as a 4-pack.",
+   "street": "List $29 for one (TechCrunch, Apr 2025); Target 4-pack $89 (was $97.90), Dec 1, 2026",
+   "good": "under $25 a tag",
+   "great": "$20 a tag or less",
+   "verdict": "ok",
+   "why": "Target's 4-pack at $89 ($22.25 a tag) on Dec 1, 2026 is under list; chipolo.net showed an 'up to 45% off' Black Week banner on Dec 1 without dollar prices, so check the maker's store first.",
+   "sources": "target.com and chipolo.net, fetched Dec 1, 2026; TechCrunch, Apr 14, 2025",
+   "checked": "2026-12-01",
+   "stores": [
+    {
+     "name": "Chipolo",
+     "url": "https://chipolo.net/en-us/products/chipolo-pop",
+     "seen": "'Black Week Sale, up to 45% off' banner, Dec 1, 2026"
+    },
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/chipolo-pop-device-tracking-tag-4-pack-black/-/A-1007933997",
+     "seen": "$89 4-pack, Dec 1, 2026"
+    },
+    {
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/Chipolo-POP-Device-Tracking-Tag-4-Pack-Black-RWS-0000007/18277655282"
     }
    ]
   },
@@ -3583,6 +3618,7 @@
   }
  ],
  "changelog": [
+  "Dec 1, 2026: AirTag 2 4-pack re-checked ($89.99 at Target, up from $79.99 on Nov 28; verdict now ok, wait for $80 unless you need it this month); Chipolo Pop added ($89 for four at Target).",
   "Nov 30, 2026: added the four Ninja CREAMi models (7-in-1 NC301 ok, XL Gen 2 NC601 wait, Scoop & Swirl NC701 buy, Deluxe NC501 wait) from Target prices seen on Cyber Monday and Costco, Sam's Club and SharkNinja sale records.",
   "Week of Nov 29: smart glasses added on Cyber Monday weekend. Buy: Ray-Ban Meta Gen 2 ($284), Viture Luma Pro ($339), Oakley Meta Vanguard ($424), Xreal One Pro ($499, if in stock), Rokid AI Glasses Style ($150). Wait: Rokid Glasses ($699, up from $599). Ok: Meta Ray-Ban Display ($799), Even Realities G2 ($599).",
   "Week of Nov 28, 2026 (weekly refresh, the day after Black Friday): AirTag 2 4-pack $79.99 at Target, now buy (was wait). ThermoPop 2 $19.99 ThermoWorks doorbuster, the lowest we have recorded: buy. Thermapen ONE regular colours sold out; one $89 edition left and the NANO succeeds it: now wait. Owala FreeSip 24 oz about $23.99 with Owala.com's 20% off through Nov 30: buy. Bissell Little Green 1400B: store pages blocked, last confirmed $94.99 (Nov 20) stands, ok. No CPSC recall for any of them.",

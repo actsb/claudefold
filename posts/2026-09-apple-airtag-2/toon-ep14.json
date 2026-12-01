@@ -1,0 +1,108 @@
+{
+ "id": "ep14",
+ "title": "Trackers Pick a Side",
+ "panels": 12,
+ "ai_art": true,
+ "series": "Verdict Picks Toon",
+ "slices": [
+  {
+   "file": "ep14-1.webp",
+   "w": 800,
+   "h": 620,
+   "alt": "Comic, part 1 of 12: Verdict Picks Toon: Trackers Pick a Side"
+  },
+  {
+   "file": "ep14-2.webp",
+   "w": 800,
+   "h": 1362,
+   "alt": "Comic, part 2 of 12: Caption: Ten days before the holiday trip. Grandma June: My keys were right here. Again."
+  },
+  {
+   "file": "ep14-3.webp",
+   "w": 800,
+   "h": 747,
+   "alt": "Comic, part 3 of 12: Caption: Last winter, Grandma's suitcase took its own two-day holiday."
+  },
+  {
+   "file": "ep14-4.webp",
+   "w": 800,
+   "h": 1572,
+   "alt": "Comic, part 4 of 12: Jo: Let's put a tracker on your keys. I'll help find them from my phone. Grandma June: Dear, my phone is an iPhone. Yours isn't."
+  },
+  {
+   "file": "ep14-5.webp",
+   "w": 800,
+   "h": 1160,
+   "alt": "Comic, part 5 of 12: Jo: WAIT. TRACKERS PICK A SIDE?!"
+  },
+  {
+   "file": "ep14-6.webp",
+   "w": 800,
+   "h": 1352,
+   "alt": "Comic, part 6 of 12: Vera: An AirTag 2 talks only to iPhones. Vera: Android? Pick a tag made for your phone's network."
+  },
+  {
+   "file": "ep14-7.webp",
+   "w": 800,
+   "h": 1297,
+   "alt": "Comic, part 7 of 12: Board, One tag per phone: iPhone AirTag 2, $29 or $99 for four; iPhone or Android Chipolo Pop, $29 list; Galaxy phone SmartTag3, $29.99 Apple list prices; Chipolo list (TechCrunch, Apr 2025); Samsung US newsroom, Nov 2026. Grandma June: Is the new one any louder? I can't hear the old kind. Vera: Macworld measured 85 dB. The first AirTag: 66."
+  },
+  {
+   "file": "ep14-8.webp",
+   "w": 800,
+   "h": 780,
+   "alt": "Comic, part 8 of 12: Board, AirTag 2 4-pack: $99 list: Best Buy, Oct 30 $69.99; Target, Nov 28 $79.99; Target, Dec 1 $89.99 MacRumors, Oct 30, 2026; target.com, Nov 28 and Dec 1, 2026."
+  },
+  {
+   "file": "ep14-9.webp",
+   "w": 800,
+   "h": 877,
+   "alt": "Comic, part 9 of 12: Grandma June: One in the suitcase, one on my keys. Jo: No keyring hole, though. It needs a holder."
+  },
+  {
+   "file": "ep14-10.webp",
+   "w": 800,
+   "h": 897,
+   "alt": "Comic, part 10 of 12: Vera: The battery is a CR2032 coin cell. Vera: Apple says some bitter-coated cells may not work. Check the pack."
+  },
+  {
+   "file": "ep14-11.webp",
+   "w": 800,
+   "h": 1582,
+   "alt": "Comic, part 11 of 12: Caption: Holiday week. Grandma June: There it is. Right on the map. Jo: Before we even reached the carousel."
+  },
+  {
+   "file": "ep14-12.webp",
+   "w": 800,
+   "h": 1134,
+   "alt": "Comic, part 12 of 12: Caption: Match the tag to the phone. Verdict Picks compares the AirTag 2 and two alternatives below. Vera: Which phone is in your pocket? Which tag fits your phone? The AirTag 2 and two alternatives, compared below."
+  }
+ ],
+ "transcript": [
+  "Verdict Picks Toon: Trackers Pick a Side",
+  "Caption: Ten days before the holiday trip.",
+  "Grandma June: My keys were right here. Again.",
+  "Caption: Last winter, Grandma's suitcase took its own two-day holiday.",
+  "Jo: Let's put a tracker on your keys. I'll help find them from my phone.",
+  "Grandma June: Dear, my phone is an iPhone. Yours isn't.",
+  "Jo: WAIT. TRACKERS PICK A SIDE?!",
+  "Vera: An AirTag 2 talks only to iPhones.",
+  "Vera: Android? Pick a tag made for your phone's network.",
+  "Board, One tag per phone: iPhone AirTag 2, $29 or $99 for four; iPhone or Android Chipolo Pop, $29 list; Galaxy phone SmartTag3, $29.99",
+  "Apple list prices; Chipolo list (TechCrunch, Apr 2025); Samsung US newsroom, Nov 2026.",
+  "Grandma June: Is the new one any louder? I can't hear the old kind.",
+  "Vera: Macworld measured 85 dB. The first AirTag: 66.",
+  "Board, AirTag 2 4-pack: $99 list: Best Buy, Oct 30 $69.99; Target, Nov 28 $79.99; Target, Dec 1 $89.99",
+  "MacRumors, Oct 30, 2026; target.com, Nov 28 and Dec 1, 2026.",
+  "Grandma June: One in the suitcase, one on my keys.",
+  "Jo: No keyring hole, though. It needs a holder.",
+  "Vera: The battery is a CR2032 coin cell.",
+  "Vera: Apple says some bitter-coated cells may not work. Check the pack.",
+  "Caption: Holiday week.",
+  "Grandma June: There it is. Right on the map.",
+  "Jo: Before we even reached the carousel.",
+  "Caption: Match the tag to the phone. Verdict Picks compares the AirTag 2 and two alternatives below.",
+  "Vera: Which phone is in your pocket?",
+  "Which tag fits your phone? The AirTag 2 and two alternatives, compared below."
+ ]
+}

@@ -1,0 +1,60 @@
+1
+00:00:00,150 --> 00:00:01,485
+A Jo tem o celular errado.
+
+2
+00:00:01,985 --> 00:00:04,153
+Minhas chaves estavam bem aqui.
+
+3
+00:00:04,553 --> 00:00:06,600
+A mala da Vó tirou dois dias de férias.
+
+4
+00:00:07,000 --> 00:00:07,809
+Vamos rastreá-las!
+
+5
+00:00:07,929 --> 00:00:11,411
+Meu celular é um iPhone. O seu não.
+
+6
+00:00:11,811 --> 00:00:13,324
+Rastreadores escolhem lado?!
+
+7
+00:00:13,724 --> 00:00:16,232
+Um AirTag 2 só conversa com iPhones.
+
+8
+00:00:16,632 --> 00:00:18,557
+O preço de tabela na Apple é $29.
+
+9
+00:00:19,882 --> 00:00:22,260
+A Macworld mediu 85 dB.
+
+10
+00:00:22,660 --> 00:00:27,842
+O MacRumors diz que a Best Buy vendeu o pacote de 4 de $99 por $69.99 em 30 de out.
+
+11
+00:00:28,242 --> 00:00:29,489
+Mas não tem furo pro chaveiro.
+
+12
+00:00:29,889 --> 00:00:32,712
+A Apple diz que algumas baterias moeda com revestimento amargo podem não funcionar.
+
+13
+00:00:33,112 --> 00:00:34,245
+Bem aqui no mapa!
+
+14
+00:00:34,645 --> 00:00:36,016
+Qual celular está no seu bolso?
+
+15
+00:00:36,416 --> 00:00:38,889
+Confira a análise completa no Verdict Picks!
+

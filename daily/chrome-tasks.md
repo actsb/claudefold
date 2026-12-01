@@ -64,3 +64,13 @@ https://affiliate-program.amazon.com → **Account Settings** → **Edit Your We
 
 ## 10. YouTube: Verdict Picks Toon ep8-ep13 Shorts and the Season 2 long-form (built 2026-11-30)
 Seven public uploads to Prof H Lab with 11-language titles, descriptions, tags, subtitles and thumbnails, then the playlist, the related video and the pinned comments. Everything (files, settings, comment text) is in `daily/youtube-upload-2026-11-30.md`. Report the seven video IDs.
+
+## 11. YouTube: Verdict Picks Toon ep14 Short (built 2026-12-01)
+The cloud run had no `YOUTUBE_*` variables, so this Short waits for Studio.
+* **Files** (branch `claude/sharp-lovelace-n7vhzq`): `shorts/ep14.mp4` (1080x1920, 39 s), thumbnail `shorts/ep14-thumb.jpg`, subtitles `shorts/ep14.<lang>.srt` (en, es, pt, fr, de, ja, ko, zh-Hans, hi, id, vi), titles, descriptions and tags per language in `shorts/ep14-youtube.json`.
+* **Title (English):** Grandma's Tracker Won't Talk to My Phone?! 🔑 | Verdict Picks Toon Ep.14 #Shorts
+* **Visibility:** Public; not made for kids; altered/synthetic content: yes (AI art); no paid promotion.
+* **Playlist:** Verdict Picks Toon.
+* **Related video:** the Season 2 long-form once it is uploaded (task 10); until then the Season 1 video https://youtu.be/VXqBhjOERLk.
+* **Pinned comment (Prof H Lab):** `Full review, today's price and the safety check: https://acts39.blogspot.com/2026/09/apple-airtag-2-review-2026.html`
+* **Report** the video ID; it goes into `shorts/youtube-ids.json` under `ep14`, then the AirTag post and the Toon page are republished.

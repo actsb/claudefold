@@ -1,0 +1,90 @@
+[
+ [
+  {
+   "who": "narrator",
+   "text": "Jo has the wrong phone."
+  }
+ ],
+ [
+  {
+   "who": "june",
+   "text": "My keys were right here."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "Grandma's suitcase took a two-day holiday."
+  }
+ ],
+ [
+  {
+   "who": "jo",
+   "text": "Let's track them!"
+  },
+  {
+   "who": "june",
+   "text": "My phone is an iPhone. Yours isn't."
+  }
+ ],
+ [
+  {
+   "who": "jo",
+   "text": "Trackers pick a side?!"
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "An AirTag 2 talks only to iPhones."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "Apple lists it at $29."
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "Macworld measured 85 dB."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "MacRumors says Best Buy had the $99 list 4-pack for $69.99 on Oct 30."
+  }
+ ],
+ [
+  {
+   "who": "jo",
+   "text": "No keyring hole, though."
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "Apple says some bitter-coated coin cells may not work."
+  }
+ ],
+ [
+  {
+   "who": "jo",
+   "text": "Right on the map!"
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "Which phone is in your pocket?"
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "Catch the full review on Verdict Picks!"
+  }
+ ]
+]

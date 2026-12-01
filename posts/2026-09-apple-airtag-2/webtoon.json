@@ -117,13 +117,67 @@
      "vera"
     ]
    },
-   "items": []
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "An AirTag 2 talks only to iPhones.",
+     "x": 40,
+     "y": 40,
+     "w": 440
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Android? Pick a tag made for your phone's network.",
+     "x": 480,
+     "y": 200,
+     "w": 470,
+     "size": 25
+    }
+   ]
   },
   {
    "gap": 160,
    "h": 440,
    "bg": "board",
-   "items": []
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "One tag per phone",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "iPhone",
+       "AirTag 2, $29 or $99 for four",
+       "#1E8E5A"
+      ],
+      [
+       "iPhone or Android",
+       "Chipolo Pop, $29 list",
+       "#1E8E5A"
+      ],
+      [
+       "Galaxy phone",
+       "SmartTag3, $29.99",
+       "#1B2A41"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Apple list prices; Chipolo list (TechCrunch, Apr 2025); Samsung US newsroom, Nov 2026.",
+     "x": 360,
+     "y": 330,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
   },
   {
    "gap": 160,
@@ -136,13 +190,68 @@
      "vera"
     ]
    },
-   "items": []
+   "items": [
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Is the new one any louder? I can't hear the old kind.",
+     "x": 30,
+     "y": 14,
+     "w": 380,
+     "size": 24
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Macworld measured 85 dB. The first AirTag: 66.",
+     "x": 560,
+     "y": 14,
+     "w": 400,
+     "size": 24
+    }
+   ]
   },
   {
    "gap": 160,
    "h": 440,
    "bg": "board",
-   "items": []
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "AirTag 2 4-pack: $99 list",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Best Buy, Oct 30",
+       "$69.99",
+       "#1E8E5A"
+      ],
+      [
+       "Target, Nov 28",
+       "$79.99",
+       "#1E8E5A"
+      ],
+      [
+       "Target, Dec 1",
+       "$89.99",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "MacRumors, Oct 30, 2026; target.com, Nov 28 and Dec 1, 2026.",
+     "x": 360,
+     "y": 330,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
   },
   {
    "gap": 520,
@@ -155,7 +264,26 @@
      "jo"
     ]
    },
-   "items": []
+   "items": [
+    {
+     "t": "say",
+     "who": "june",
+     "text": "One in the suitcase, one on my keys.",
+     "x": 290,
+     "y": 14,
+     "w": 330,
+     "size": 22
+    },
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "No keyring hole, though. It needs a holder.",
+     "x": 650,
+     "y": 14,
+     "w": 330,
+     "size": 22
+    }
+   ]
   },
   {
    "gap": 160,
@@ -167,7 +295,26 @@
      "vera"
     ]
    },
-   "items": []
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "The battery is a CR2032 coin cell.",
+     "x": 520,
+     "y": 20,
+     "w": 440,
+     "size": 24
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Apple says some bitter-coated cells may not work. Check the pack.",
+     "x": 520,
+     "y": 150,
+     "w": 440,
+     "size": 22
+    }
+   ]
   },
   {
    "gap": 560,
@@ -180,7 +327,33 @@
      "jo"
     ]
    },
-   "items": []
+   "items": [
+    {
+     "t": "narr",
+     "text": "Holiday week.",
+     "x": 30,
+     "y": 30,
+     "w": 260,
+     "dark": true
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "There it is. Right on the map.",
+     "x": 480,
+     "y": 120,
+     "w": 420
+    },
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "Before we even reached the carousel.",
+     "x": 60,
+     "y": 300,
+     "w": 400,
+     "size": 24
+    }
+   ]
   },
   {
    "gap": 220,
@@ -194,7 +367,24 @@
      "vera"
     ]
    },
-   "items": []
+   "items": [
+    {
+     "t": "narr",
+     "text": "Match the tag to the phone. Verdict Picks compares the AirTag 2 and two alternatives below.",
+     "x": 30,
+     "y": 24,
+     "w": 740
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Which phone is in your pocket?",
+     "x": 420,
+     "y": 110,
+     "w": 300,
+     "size": 24
+    }
+   ]
   }
  ]
 }
