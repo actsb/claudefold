@@ -1,0 +1,200 @@
+{
+ "id": "ep14",
+ "series": "Verdict Picks Toon",
+ "episode": "Episode 14 · Apple AirTag 2 review",
+ "ai_art": true,
+ "title": "Trackers Pick a Side",
+ "subtitle": "Grandma June keeps losing her keys before the holiday trip. Jo has a plan, and the wrong phone.",
+ "end": "Which tag fits your phone? The AirTag 2 and two alternatives, compared below.",
+ "panels": [
+  {
+   "gap": 120,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "prompt": "A cozy living room on a December morning with a small decorated holiday tree in the corner. June kneels on the sofa digging between the cushions with both hands, looking flustered; Jo stands by the front door in a winter coat holding car keys of her own, amused and patient. Medium-wide shot; the upper third is a plain warm wall. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "june",
+     "jo"
+    ]
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Ten days before the holiday trip.",
+     "x": 30,
+     "y": 30,
+     "w": 420,
+     "dark": true
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "My keys were right here. Again.",
+     "x": 480,
+     "y": 150,
+     "w": 440
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Close-up of an open plain navy suitcase on a bed, half packed with folded sweaters, a plain paper luggage tag with a blank label hanging from the handle. Soft window light, shallow depth of field. No people, no logos. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color)."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Last winter, Grandma's suitcase took its own two-day holiday.",
+     "x": 30,
+     "y": 24,
+     "w": 660
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "prompt": "June and Jo sit side by side on the sofa, each holding a plain smartphone with a blank glowing screen (no logos on the backs). Jo leans in eagerly pointing at June's phone; June looks a little doubtful over her reading glasses. Cozy room; the upper third is a plain warm wall. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "jo",
+     "june"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "Let's put a tracker on your keys. I'll help find them from my phone.",
+     "x": 420,
+     "y": 40,
+     "w": 480
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Dear, my phone is an iPhone. Yours isn't.",
+     "x": 470,
+     "y": 270,
+     "w": 420
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "prompt": "Comedic super-deformed chibi version of Jo in shock, eyes as huge white circles behind her round glasses, mouth wide open, hands on cheeks, tiny body, bright yellow background with radiating burst lines. Funny reaction panel. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "jo"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "jo",
+     "kind": "shout",
+     "text": "WAIT. TRACKERS PICK A SIDE?!",
+     "x": 380,
+     "y": 40,
+     "w": 580,
+     "size": 40
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "prompt": "Vera makes a confident entrance in a bright tidy living room, one hand raised presenting three glowing holographic icons floating in a row: a small plain white coin-shaped disc, a small rounded square tag with a hole in one corner, and a small rounded tag with a built-in loop. Dynamic pose, sparkles of light. The top third is a plain bright wall. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "vera"
+    ]
+   },
+   "items": []
+  },
+  {
+   "gap": 160,
+   "h": 440,
+   "bg": "board",
+   "items": []
+  },
+  {
+   "gap": 160,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "June sits in an armchair holding a small plain white coin-shaped disc up to her ear with a curious, delighted face; Vera stands beside her with a calm half-smile, one finger raised as if making a point. Bright living room; the upper part is calm empty wall space. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "june",
+     "vera"
+    ]
+   },
+   "items": []
+  },
+  {
+   "gap": 160,
+   "h": 440,
+   "bg": "board",
+   "items": []
+  },
+  {
+   "gap": 520,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "A few days later, the night before the trip, in June's bedroom. June zips a small plain white coin-shaped disc into an inner pocket of her open navy suitcase; Jo sits on the bed beside her holding a plain leather key fob and a ring of keys, smiling. Warm lamp light; the upper third is a plain wall. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "june",
+     "jo"
+    ]
+   },
+   "items": []
+  },
+  {
+   "gap": 160,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Vera sits at a tidy desk explaining with an open palm, friendly and patient. On the desk: a small plain white coin-shaped disc lying open next to its removed back cover and a single plain silver coin-cell battery, and a closed plain notebook. Soft daylight; the upper part is calm empty wall space. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "vera"
+    ]
+   },
+   "items": []
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "prompt": "A bright airport baggage claim hall with a moving carousel. June, in a lavender coat, smiles and points at a plain phone screen that shows only an abstract map with a single round pin; Jo stands beside her laughing, pulling the plain navy suitcase off the carousel. Cheerful holiday atmosphere, the upper third is the hall's high plain ceiling with soft light. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "june",
+     "jo"
+    ]
+   },
+   "items": []
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Wide warm group shot in June's living room at dusk with a small decorated holiday tree: June sits in her armchair smiling, holding a ring of keys with a small plain key fob; Jo sits on the arm of the chair; Vera stands nearby giving a friendly wave to the viewer. String lights in the window. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "june",
+     "jo",
+     "vera"
+    ]
+   },
+   "items": []
+  }
+ ]
+}
