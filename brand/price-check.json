@@ -3615,9 +3615,175 @@
      "seen": "$249.99 (search result), Nov 2026"
     }
    ]
+  },
+  {
+   "key": "honeywell-hev320b",
+   "category": "comfort",
+   "name": "Honeywell Cool Moisture Humidifier (HEV320B)",
+   "guide": "humidifier-distilled-water-cost",
+   "card": [
+    "posts/2026-12-humidifier-distilled-water-monthly-cost",
+    "honeywell-hev320b"
+   ],
+   "model": "HEV320B (black); the white HEV320W is discontinued. Wick: Filter C, HC-888.",
+   "street": "List $68.95; $49.95 at Honeywell's store (out of stock, Dec 2, 2026); Sylvane $52.99, Zoro $74.29 (search results, Dec 2026)",
+   "good": "under $55",
+   "great": "$45 or less",
+   "verdict": "buy",
+   "why": "$49.95 is 27% under list and the cheapest wick humidifier here to own for three winters (Dec 2, 2026); buy it wherever it is in stock near that price.",
+   "sources": "honeywellstore.com, Dec 2, 2026; sylvane.com and zoro.com search results, Dec 2, 2026",
+   "checked": "2026-12-02",
+   "stores": [
+    {
+     "name": "Honeywell",
+     "url": "https://www.honeywellstore.com/store/products/honeywell-cool-mist-humidifier-black-hev320b.htm",
+     "seen": "$49.95 (was $68.95), out of stock Dec 2, 2026"
+    },
+    {
+     "name": "Sylvane",
+     "url": "https://www.sylvane.com/products/honeywell-hev320b-cool-moisture-humidifier",
+     "seen": "$52.99 (search result), Dec 2026"
+    }
+   ]
+  },
+  {
+   "key": "vornado-evap40",
+   "category": "comfort",
+   "name": "Vornado Evap40 Evaporative Humidifier",
+   "guide": "humidifier-distilled-water-cost",
+   "card": [
+    "posts/2026-12-humidifier-distilled-water-monthly-cost",
+    "vornado-evap40"
+   ],
+   "model": "Evap40 (HU1-0045), 4 gal a day on high, two wicks (MD1-0034 per Vornado's FAQ).",
+   "street": "List $149.99 at Vornado (out of stock Dec 2, 2026); Best Buy and Walmart $149.99 (search results, Dec 2026); $119 to $139.99 at smaller dealers (undated search results)",
+   "good": "under $135",
+   "great": "$120 or less",
+   "verdict": "ok",
+   "why": "$149.99 is list price everywhere we looked on Dec 2, 2026; dealers have shown $119 to $139.99, so buy now only if your big room needs it this week.",
+   "sources": "vornado.com, Dec 2, 2026; bestbuy.com, walmart.com, Electronic Express, Sylvane search results, Dec 2026",
+   "checked": "2026-12-02",
+   "stores": [
+    {
+     "name": "Vornado",
+     "url": "https://vornado.com/products/evap40-evaporative-humidifier",
+     "seen": "$149.99, out of stock Dec 2, 2026"
+    },
+    {
+     "name": "Best Buy",
+     "url": "https://www.bestbuy.com/site/6606643.p",
+     "seen": "$149.99 (search result), Dec 2026"
+    },
+    {
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/522782074",
+     "seen": "$149.99 (search result), Dec 2026"
+    }
+   ]
+  },
+  {
+   "key": "levoit-classic-300s",
+   "category": "comfort",
+   "name": "Levoit Classic 300S Smart Ultrasonic Humidifier",
+   "guide": "humidifier-distilled-water-cost",
+   "card": [
+    "posts/2026-12-humidifier-distilled-water-monthly-cost",
+    "levoit-classic-300s"
+   ],
+   "model": "Classic 300S, 6 L, 26 W, VeSync app.",
+   "street": "List $79.99 (Levoit, sold out Dec 2, 2026; Target, Kohl's); Walmart $60 to $69.99 (search results, Dec 2026); past sale $63.99 at Target and Best Buy",
+   "good": "under $65",
+   "great": "$60 or less",
+   "verdict": "buy",
+   "why": "$60 at Walmart matches the deepest sale we found (25% off list, Dec 2, 2026); budget about $15 a month for distilled water on top.",
+   "sources": "levoit.com, Dec 2, 2026; walmart.com, target.com and kohls.com search results, Dec 2026",
+   "checked": "2026-12-02",
+   "stores": [
+    {
+     "name": "Levoit",
+     "url": "https://levoit.com/collections/gifts-for-pet-owners/products/classic-300s-smart-ultrasonic-top-fill-cool-mist-humidifier",
+     "seen": "$79.99, sold out Dec 2, 2026"
+    },
+    {
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/428491807",
+     "seen": "$60 to $69.99 (search results), Dec 2026"
+    },
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/levoit-vesync-classic-300s-ultrasonic-smart-humidifier/-/A-84588500",
+     "seen": "$79.99 (search result), Dec 2026"
+    }
+   ]
+  },
+  {
+   "key": "levoit-lv600hh",
+   "category": "comfort",
+   "name": "Levoit LV600HH Hybrid Ultrasonic Humidifier",
+   "guide": "humidifier-distilled-water-cost",
+   "card": [
+    "posts/2026-12-humidifier-distilled-water-monthly-cost",
+    "levoit-lv600hh"
+   ],
+   "model": "LV600HH, 6 L, warm and cool mist, 280 W; Best Buy and Lowe's list it as HEAPHULVNUS0031 (Aerapy Hybrid 1.6-gal).",
+   "street": "$99.99 at Levoit and Best Buy, no markdown (Dec 2, 2026)",
+   "good": "under $85",
+   "great": "$75 or less",
+   "verdict": "wait",
+   "why": "Full price at both stores we could confirm on Dec 2, 2026, and it needs $26 to $130 a month of distilled water; wait for a sale or choose a wick model.",
+   "sources": "levoit.com, Dec 2, 2026; bestbuy.com search result, Dec 2026",
+   "checked": "2026-12-02",
+   "stores": [
+    {
+     "name": "Levoit",
+     "url": "https://levoit.com/products/lv600hh-hybrid-ultrasonic-humidifier",
+     "seen": "$99.99, Dec 2, 2026"
+    },
+    {
+     "name": "Best Buy",
+     "url": "https://www.bestbuy.com/site/levoit-aerapy-hybrid-1-6-gal-ultrasonic-humidifier-white/11065044.p",
+     "seen": "$99.99 (search result), Dec 2026"
+    },
+    {
+     "name": "Lowe's",
+     "url": "https://www.lowes.com/pd/-/5013314651",
+     "seen": "listed, price not seen, Dec 2026"
+    }
+   ]
+  },
+  {
+   "key": "vicks-v750",
+   "category": "comfort",
+   "name": "Vicks Warm Mist Humidifier (V750)",
+   "guide": "humidifier-distilled-water-cost",
+   "card": [
+    "posts/2026-12-humidifier-distilled-water-monthly-cost",
+    "vicks-v750"
+   ],
+   "model": "V750 (Walmart: V750D1V3), 1 gal, boils water, no filter. Target's Vicks Warm Moisture Humidifier is the VWM845.",
+   "street": "Walmart $38.66 rollback, was $42.96 (search result, Dec 2026); Office Depot $56.59",
+   "good": "under $40",
+   "great": "$32 or less",
+   "verdict": "buy",
+   "why": "$38.66 is about 10% off Walmart's regular price (Dec 2026); for adult rooms only, and expect about $11 a month of electricity at 8 hours.",
+   "sources": "walmart.com and officedepot.com search results, Dec 2026",
+   "checked": "2026-12-02",
+   "stores": [
+    {
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/29765912",
+     "seen": "$38.66 (search result), Dec 2026"
+    },
+    {
+     "name": "Office Depot",
+     "url": "https://www.officedepot.com/a/products/510305/Vicks-Warm-Moisture-Humidifier/",
+     "seen": "$56.59 (search result), Dec 2026"
+    }
+   ]
   }
  ],
  "changelog": [
+  "Dec 2, 2026: five humidifiers added for the distilled-water running-cost guide. Honeywell HEV320B $49.95 at Honeywell (out of stock that day): buy. Vornado Evap40 $149.99 list everywhere: ok. Levoit Classic 300S $60 at Walmart: buy. Levoit LV600HH $99.99 at Levoit and Best Buy: wait. Vicks V750 $38.66 at Walmart: buy. No CPSC recall found for any of them.",
   "Dec 1, 2026: AirTag 2 4-pack re-checked ($89.99 at Target, up from $79.99 on Nov 28; verdict now ok, wait for $80 unless you need it this month); Chipolo Pop added ($89 for four at Target).",
   "Nov 30, 2026: added the four Ninja CREAMi models (7-in-1 NC301 ok, XL Gen 2 NC601 wait, Scoop & Swirl NC701 buy, Deluxe NC501 wait) from Target prices seen on Cyber Monday and Costco, Sam's Club and SharkNinja sale records.",
   "Week of Nov 29: smart glasses added on Cyber Monday weekend. Buy: Ray-Ban Meta Gen 2 ($284), Viture Luma Pro ($339), Oakley Meta Vanguard ($424), Xreal One Pro ($499, if in stock), Rokid AI Glasses Style ($150). Wait: Rokid Glasses ($699, up from $599). Ok: Meta Ray-Ban Display ($799), Even Realities G2 ($599).",

@@ -1,0 +1,113 @@
+{
+ "id": "ep15",
+ "title": "Grandma's Snowy Bookshelf",
+ "panels": 12,
+ "ai_art": true,
+ "series": "Verdict Picks Toon",
+ "slices": [
+  {
+   "file": "ep15-1.webp",
+   "w": 800,
+   "h": 1327,
+   "alt": "Comic, part 1 of 13: Verdict Picks Toon: Grandma's Snowy Bookshelf Caption: December. Grandma June's air is so dry her sweater crackles. Grandma June: My new humidifier! The air feels lovely."
+  },
+  {
+   "file": "ep15-2.webp",
+   "w": 800,
+   "h": 1180,
+   "alt": "Comic, part 2 of 13: Jo: Grandma... why are your books snowing?"
+  },
+  {
+   "file": "ep15-3.webp",
+   "w": 800,
+   "h": 1150,
+   "alt": "Comic, part 3 of 13: Vera: That's your tap water, flying! (Sound: !!)"
+  },
+  {
+   "file": "ep15-4.webp",
+   "w": 800,
+   "h": 650,
+   "alt": "Comic, part 4 of 13: Board, What the EPA says: Water low in minerals; distilled first; White dust minerals not removed; Cleaning every third day; Humidity never above 50% EPA, Use and Care of Home Humidifiers, updated Apr 29, 2026."
+  },
+  {
+   "file": "ep15-5.webp",
+   "w": 800,
+   "h": 717,
+   "alt": "Comic, part 5 of 13: Grandma June: Then I'll buy distilled. How much can water cost? Vera: Let's do the math for a 6-liter hybrid."
+  },
+  {
+   "file": "ep15-6.webp",
+   "w": 800,
+   "h": 850,
+   "alt": "Comic, part 6 of 13: Board, Distilled water a month (Levoit LV600HH): Cool, 300 mL/h, 8 h 0.63 gal a day = $26; Warm, 500 mL/h, 24 h 3.17 gal a day = $130; Per gallon $1.37, Walmart store brand Max output from Levoit's manual; $1.37 Great Value gallon at Walmart (2026). Our arithmetic, 30 days."
+  },
+  {
+   "file": "ep15-7.webp",
+   "w": 800,
+   "h": 1170,
+   "alt": "Comic, part 7 of 13: Grandma June: A HUNDRED AND THIRTY DOLLARS?!"
+  },
+  {
+   "file": "ep15-8.webp",
+   "w": 800,
+   "h": 1372,
+   "alt": "Comic, part 8 of 13: Vera: Ultrasonic mist throws the minerals into the air. Vera: A wick type leaves them in the filter. Tap water is fine."
+  },
+  {
+   "file": "ep15-9.webp",
+   "w": 800,
+   "h": 850,
+   "alt": "Comic, part 9 of 13: Board, Three kinds, three bills: Ultrasonic distilled water or white dust; Evaporative (wick) tap water + a wick; Warm mist (boils) no dust, but watts + burns EPA (Apr 2026); Mayo Clinic on burn risk; maker manuals. Full costs in the guide."
+  },
+  {
+   "file": "ep15-10.webp",
+   "w": 800,
+   "h": 937,
+   "alt": "Comic, part 10 of 13: Caption: Next morning. Jo brings a $10-ish gadget first. Jo: Measure first. Aim for 30 to 50%."
+  },
+  {
+   "file": "ep15-11.webp",
+   "w": 800,
+   "h": 737,
+   "alt": "Comic, part 11 of 13: Grandma June: A wick one for me. I'm not hauling jugs up the stairs. Jo: And your books stay brown."
+  },
+  {
+   "file": "ep15-12.webp",
+   "w": 800,
+   "h": 940,
+   "alt": "Comic, part 12 of 13: Vera: Any kind: empty, dry and refill daily. Clean every third day. Caption: EPA advice. Characters and scenes are fictional; no product was used or tested in this story."
+  },
+  {
+   "file": "ep15-13.webp",
+   "w": 800,
+   "h": 447,
+   "alt": "Comic, part 13 of 13: What a humidifier really costs a month, and which kind skips the distilled water, is below."
+  }
+ ],
+ "transcript": [
+  "Verdict Picks Toon: Grandma's Snowy Bookshelf",
+  "Caption: December. Grandma June's air is so dry her sweater crackles.",
+  "Grandma June: My new humidifier! The air feels lovely.",
+  "Jo: Grandma... why are your books snowing?",
+  "Vera: That's your tap water, flying!",
+  "(Sound: !!)",
+  "Board, What the EPA says: Water low in minerals; distilled first; White dust minerals not removed; Cleaning every third day; Humidity never above 50%",
+  "EPA, Use and Care of Home Humidifiers, updated Apr 29, 2026.",
+  "Grandma June: Then I'll buy distilled. How much can water cost?",
+  "Vera: Let's do the math for a 6-liter hybrid.",
+  "Board, Distilled water a month (Levoit LV600HH): Cool, 300 mL/h, 8 h 0.63 gal a day = $26; Warm, 500 mL/h, 24 h 3.17 gal a day = $130; Per gallon $1.37, Walmart store brand",
+  "Max output from Levoit's manual; $1.37 Great Value gallon at Walmart (2026). Our arithmetic, 30 days.",
+  "Grandma June: A HUNDRED AND THIRTY DOLLARS?!",
+  "Vera: Ultrasonic mist throws the minerals into the air.",
+  "Vera: A wick type leaves them in the filter. Tap water is fine.",
+  "Board, Three kinds, three bills: Ultrasonic distilled water or white dust; Evaporative (wick) tap water + a wick; Warm mist (boils) no dust, but watts + burns",
+  "EPA (Apr 2026); Mayo Clinic on burn risk; maker manuals. Full costs in the guide.",
+  "Caption: Next morning. Jo brings a $10-ish gadget first.",
+  "Jo: Measure first. Aim for 30 to 50%.",
+  "Grandma June: A wick one for me. I'm not hauling jugs up the stairs.",
+  "Jo: And your books stay brown.",
+  "Vera: Any kind: empty, dry and refill daily. Clean every third day.",
+  "Caption: EPA advice. Characters and scenes are fictional; no product was used or tested in this story.",
+  "What a humidifier really costs a month, and which kind skips the distilled water, is below."
+ ]
+}

@@ -1,34 +1,143 @@
 {
   "category": "generic",
-  "buy_title": "The exact humidifier real cost to order, and what to check on the listing",
-  "buy_total": "The button shows today's price; as an Amazon Associate we earn from qualifying purchases, and it never changes what you pay.",
+  "buy_title": "Skip the distilled-water bill: the humidifier to order, and the others",
+  "buy_total": "The buttons are paid links: as an Amazon Associate we earn from qualifying purchases, and it never changes what you pay. Prices in this guide come from Honeywell, Vornado, Levoit, Walmart, Best Buy, Target and Sylvane on December 2, 2026 and move with sales; the buttons show today's price.",
   "cards": [
     {
-      "id": "humidifier-distilled-water-cost",
+      "id": "honeywell-hev320b",
       "category": "generic",
-      "name": "Humidifier running cost with distilled water",
-      "short": "humidifier real cost",
-      "badge": "WRITE: category · why it is the value pick",
-      "chip": "WRITE: three spec words",
+      "name": "Honeywell Cool Moisture Humidifier (HEV320B), evaporative",
+      "short": "Honeywell HEV320B",
+      "badge": "Our top pick · tap water, no white dust",
+      "chip": "Evaporative wick · 0.8 gal tank · small to medium rooms",
       "art": {
         "shape": "tile",
-        "label": "humidifier real cost"
+        "label": "Honeywell HEV320B"
       },
-      "price": "WRITE: a price band, or a non-Amazon price with source and date (never an Amazon price)",
-      "buy_if": "WRITE: who it is for",
-      "skip_if": "WRITE: who should skip it and what to buy instead",
-      "owners": "WRITE: praise / complaints from owner reviews at non-Amazon retailers or forums, with source and date (never Amazon stars, counts or quotes)",
-      "cta": "https://www.amazon.com/s?k=Levoit+LV600HH+humidifier&tag=verdictpicks-20",
+      "price": "$49.95 at Honeywell's store on Dec 2, 2026 (marked down from $68.95, out of stock that day); $52.99 at Sylvane (search result, Dec 2026)",
+      "buy_if": "you want a bedroom or office humidifier that runs on tap water: a wick traps the minerals, so there is no distilled-water bill and no white dust. Filters cost about $7.50 each (Honeywell's 2-pack, $14.95, Dec 2, 2026), every 30 to 60 days.",
+      "skip_if": "you need to humidify a big open room or a whole floor (RTINGS sizes it for about 300 to 500 sq ft), or you want app control and a humidity display: it has two speeds and nothing else.",
+      "owners": "RTINGS reviewed the HEV320B (Nov 2024) for small to medium rooms and listed its low power draw as a strength. Honeywell's 3-year limited warranty covers it. The white HEV320W is discontinued; the black HEV320B is the one to order.",
+      "cta": "https://www.amazon.com/s?k=Honeywell+HEV320B+cool+moisture+humidifier&tag=verdictpicks-20",
       "video": "",
       "video_title": "",
       "video_channel": "",
       "video_why": "",
       "buy": {
-        "tier": "The pick",
-        "pick": "WRITE: exact variant/size/colour",
-        "check": "WRITE: sold-by line, model number, what marks a counterfeit",
+        "tier": "Top pick",
+        "pick": "Honeywell HEV320B (black). The white HEV320W is discontinued at Honeywell's store.",
+        "check": "HEV320B in the title, Filter C (HC-888) named as its wick, sold by Honeywell or a major retailer; skip listings that call it top-fill (it fills from a rear tank)",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "vornado-evap40",
+      "category": "generic",
+      "name": "Vornado Evap40 4-Gallon Evaporative Humidifier",
+      "short": "Vornado Evap40",
+      "badge": "For big rooms · tap water, 4 gallons a day",
+      "chip": "Evaporative, two wicks · 4 gal a day on high · 5-year warranty",
+      "art": {
+        "shape": "tile",
+        "label": "Vornado Evap40"
+      },
+      "price": "$149.99 at Vornado (out of stock Dec 2, 2026), Best Buy and Walmart (search results, Dec 2026); $119 to $139.99 at smaller dealers (undated search results)",
+      "buy_if": "you need to humidify a living room or an open floor: Vornado's manual rates it at 4.0 gallons in 24 hours on high and says to refill with tap water. Owners at Home Depot rate it 4.4 of 5 (263 reviews, seen Dec 2, 2026).",
+      "skip_if": "it goes in a bedroom (Bob Vila calls it better for common spaces) or you hate hauling heavy tanks; two wicks every 4 to 8 weeks cost $8 to $16 a month.",
+      "owners": "Home Depot 4.4 of 5 from 263 reviews, 92% recommend; Walmart 4.5 from 196 (search results, Dec 2, 2026). Praise: raises humidity fast in big rooms, no white dust. Complaints: wicks harden in 1 to 2 months with hard water, heavy tanks, loud on high.",
+      "cta": "https://www.amazon.com/s?k=Vornado+Evap40+evaporative+humidifier&tag=verdictpicks-20",
+      "video": "",
+      "video_title": "",
+      "video_channel": "",
+      "video_why": "",
+      "buy": {
+        "tier": "For big rooms",
+        "pick": "Vornado Evap40 (model HU1-0045), with its two wicks",
+        "check": "Evap40 in the title, sold by Vornado or a major retailer; replacement wicks per Vornado's FAQ are part MD1-0034",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "levoit-classic-300s",
+      "category": "generic",
+      "name": "Levoit Classic 300S Smart Ultrasonic Cool Mist Humidifier",
+      "short": "Levoit Classic 300S",
+      "badge": "If you want ultrasonic · about $15 a month in distilled water",
+      "chip": "Ultrasonic cool mist · 6 L tank · 26 W · app and humidistat",
+      "art": {
+        "shape": "tile",
+        "label": "Levoit Classic 300S"
+      },
+      "price": "$79.99 at Levoit (sold out Dec 2, 2026), Target and Kohl's; $60 to $69.99 at Walmart (search results, Dec 2026)",
+      "buy_if": "you want a quiet top-fill bedroom humidifier with an app and an auto humidity mode, and you will buy distilled water: about $15 a month at 8 hours a night by our estimate. RTINGS names it its budget pick (Nov 2026).",
+      "skip_if": "you will not buy distilled water (Levoit's manual recommends purified or distilled, and tap water in an ultrasonic means white dust), or you want parts that go in the dishwasher (RTINGS: none do).",
+      "owners": "Walmart 4.5 of 5 (about 450 ratings), Best Buy 4.7 (about 200), seen Dec 2, 2026. Praise: app and auto mode, big top-fill tank, quiet. Complaints in owner round-ups: units that stop misting after months or years (about 1 in 5), base leaks (about 1 in 8), white dust on tap water.",
+      "cta": "https://www.amazon.com/s?k=Levoit+Classic+300S+smart+humidifier&tag=verdictpicks-20",
+      "video": "",
+      "video_title": "",
+      "video_channel": "",
+      "video_why": "",
+      "buy": {
+        "tier": "If you want ultrasonic",
+        "pick": "Levoit Classic 300S (white or blue), the 6 L smart model",
+        "check": "Classic 300S in the title and the VeSync app named, sold by Levoit or a major retailer",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "levoit-lv600hh",
+      "category": "generic",
+      "name": "Levoit LV600HH Hybrid Ultrasonic Warm and Cool Mist Humidifier, 6 L",
+      "short": "Levoit LV600HH",
+      "badge": "Only with a distilled-water budget · $26 to $130 a month",
+      "chip": "Ultrasonic warm + cool mist · 6 L · 280 W · remote",
+      "art": {
+        "shape": "tile",
+        "label": "Levoit LV600HH"
+      },
+      "price": "$99.99 at Levoit and Best Buy (sold there as the Aerapy Hybrid 1.6-gal, HEAPHULVNUS0031), Dec 2, 2026",
+      "buy_if": "you want warm mist and a big-room ultrasonic and accept the bill: Levoit's manual says to fill it only with purified or distilled water, which is $26 a month at 8 hours on cool and up to $130 on warm around the clock at $1.37 a gallon.",
+      "skip_if": "you planned to use tap water (white dust, per Levoit's own support page), or you mind a bottom-fill tank: the off-centre handle is the complaint owners at Home Depot and Walmart repeat most.",
+      "owners": "Walmart 4.2 of 5 (285 reviews) and 4.1 (114) for the white and black listings; Macy's 4.3 (115), seen Dec 2, 2026. Praise: quiet (Live Science measured 31 dB on high), strong output. Complaints: tank handle, a humidistat that drifts, a few base leaks after one or two winters.",
+      "cta": "https://www.amazon.com/s?k=Levoit+LV600HH+hybrid+humidifier&tag=verdictpicks-20",
+      "video": "",
+      "video_title": "",
+      "video_channel": "",
+      "video_why": "",
+      "buy": {
+        "tier": "With distilled water",
+        "pick": "Levoit LV600HH (white or black), the 6 L hybrid with warm mist",
+        "check": "LV600HH in the title; Best Buy and Lowe's list it as HEAPHULVNUS0031; extra absorption pads are Levoit's 10-pack ($14.99 at Levoit)",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "vicks-v750",
+      "category": "generic",
+      "name": "Vicks Warm Mist Humidifier (V750), 1 gallon",
+      "short": "Vicks V750",
+      "badge": "Cheapest to buy · warm mist, keep it away from kids",
+      "chip": "Boils water · 1 gal tank · no filter",
+      "art": {
+        "shape": "tile",
+        "label": "Vicks V750"
+      },
+      "price": "$38.66 at Walmart (rollback, was $42.96, search result Dec 2026); $56.59 at Office Depot",
+      "buy_if": "you want warm mist on a budget for an adult bedroom: it boils the water, so the minerals stay behind as scale, not white dust, and there is no filter to buy. RTINGS calls its humidification capacity impressive.",
+      "skip_if": "children or pets share the room (Vicks' manual: it produces hot steam; Mayo Clinic advises cool mist for children), or you mind an electric bill: a heater uses far more power than a wick fan (about $11 a month at 8 hours if it draws 260 W).",
+      "owners": "Walmart about 4.1 of 5 from about 2,300 reviews (seen Dec 2, 2026). Praise: warm steam, quiet, shuts off when empty. Most common complaint: scale on the heating element that stops it early unless it is descaled weekly.",
+      "cta": "https://www.amazon.com/s?k=Vicks+V750+warm+mist+humidifier&tag=verdictpicks-20",
+      "video": "",
+      "video_title": "",
+      "video_channel": "",
+      "video_why": "",
+      "buy": {
+        "tier": "Warm mist on a budget",
+        "pick": "Vicks Warm Mist Humidifier V750 (Walmart lists it as V750D1V3)",
+        "check": "V750 in the title; Target's \"Vicks Warm Moisture Humidifier\" is a different model (VWM845)",
         "label": "See today's price"
       }
     }
-  ]
+  ],
+  "buy_kicker": "Our first pick, and our last word"
 }

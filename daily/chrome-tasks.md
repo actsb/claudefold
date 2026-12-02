@@ -74,3 +74,13 @@ The cloud run had no `YOUTUBE_*` variables, so this Short waits for Studio.
 * **Related video:** the Season 2 long-form once it is uploaded (task 10); until then the Season 1 video https://youtu.be/VXqBhjOERLk.
 * **Pinned comment (Prof H Lab):** `Full review, today's price and the safety check: https://acts39.blogspot.com/2026/09/apple-airtag-2-review-2026.html`
 * **Report** the video ID; it goes into `shorts/youtube-ids.json` under `ep14`, then the AirTag post and the Toon page are republished.
+
+## 12. YouTube: Verdict Picks Toon ep15 Short (built 2026-12-02)
+The cloud run had no `YOUTUBE_*` variables, so this Short waits for Studio.
+* **Files** (branch `claude/sharp-lovelace-n7vhzq`): `shorts/ep15.mp4` (1080x1920, 42 s), thumbnail `shorts/ep15-thumb.jpg`, subtitles `shorts/ep15.<lang>.srt` (en, es, pt, fr, de, ja, ko, zh-Hans, hi, id, vi), titles, descriptions and tags per language in `shorts/ep15-youtube.json`.
+* **Title (English):** $130 a Month for Humidifier WATER? Grandma's Snowy Bookshelf 💧 | Verdict Picks Toon Ep.15 #Shorts
+* **Visibility:** Public; not made for kids; altered/synthetic content: yes (AI art); no paid promotion.
+* **Playlist:** Verdict Picks Toon.
+* **Related video:** the Season 2 long-form once it is uploaded (task 10); until then the Season 1 video https://youtu.be/VXqBhjOERLk.
+* **Pinned comment (Prof H Lab):** `Full review, today's price and the safety check: https://acts39.blogspot.com/2026/12/humidifier-distilled-water-cost-2026.html`
+* **Report** the video ID; it goes into `shorts/youtube-ids.json` under `ep15`, then the humidifier post and the Toon page are republished.

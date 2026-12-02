@@ -2,13 +2,13 @@
   "strips": [
     {
       "id": "in-real-life",
-      "card": "humidifier-distilled-water-cost",
-      "title": "A day with the humidifier real cost — in real life",
+      "card": "honeywell-hev320b",
+      "title": "A wick humidifier's first month: in real life",
       "panels": [
         {
           "glyph": "clock",
-          "head": "WRITE",
-          "text": "WRITE",
+          "head": "Before you buy",
+          "text": "Put a $10 hygrometer in the room for a day. Under 30%? Humidify. Over 50%? The EPA says don't.",
           "host": {
             "pose": "present"
           }
@@ -16,18 +16,18 @@
         {
           "glyph": "check",
           "product": true,
-          "head": "WRITE",
-          "text": "WRITE"
+          "head": "Day one",
+          "text": "Soak the wick, fill the tank with tap water, run it on low overnight."
         },
         {
           "glyph": "warning",
-          "head": "WRITE",
-          "text": "WRITE"
+          "head": "Every day, every third day",
+          "text": "Empty, dry, refill daily. Scrub the tank every third day, as the EPA advises."
         },
         {
           "glyph": "sun",
-          "head": "WRITE",
-          "text": "WRITE",
+          "head": "Day 30 to 60",
+          "text": "Wick crusty or smelly? Swap it: about $7.50 at Honeywell's price.",
           "host": {
             "pose": "thumbsup"
           }

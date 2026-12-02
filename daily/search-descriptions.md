@@ -10,6 +10,12 @@ Blogger uses this text for each post's `<meta name="description">` and its share
 
 Every description is 150 characters or fewer (Blogger's limit). Newest first; the daily Routine adds each new post at the top of the list.
 
+## "Use Distilled Water," Says the EPA: That's $26 to $130 a Month for One Popular 6-Liter Humidifier
+https://acts39.blogspot.com/2026/12/humidifier-distilled-water-cost-2026.html
+```text
+Distilled water in a humidifier: $26 to $130 a month for one ultrasonic, by our math with EPA and EIA data, and the wick type that runs on tap water.
+```
+
 ## Apple AirTag 2 Review: Is the 4-Pack Worth It for Your iPhone?
 
 https://acts39.blogspot.com/2026/09/apple-airtag-2-review-2026.html

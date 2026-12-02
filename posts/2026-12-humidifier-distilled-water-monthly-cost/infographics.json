@@ -1,82 +1,264 @@
 [
   {
+    "type": "matrix",
+    "name": "monthly",
+    "title": "What one month costs, 8 hours a day",
+    "sub": "Water or wicks plus electricity, 30 days; maker output and watts, Dec 2, 2026 prices",
+    "footer": "Distilled water $1.37 a gallon (Walmart Great Value). Electricity 18.17¢/kWh (EIA, US residential, Sep 2026). Outputs and watts from maker manuals except where marked: Classic 300S output is our estimate from RTINGS' runtime; Evap40 43 W and V750 260 W are third-party figures. Our arithmetic.",
+    "columns": [
+      {
+        "head": "Humidifier",
+        "w": 280
+      },
+      {
+        "head": "Water",
+        "w": 130
+      },
+      {
+        "head": "Water/month",
+        "w": 150
+      },
+      {
+        "head": "Wick or pad",
+        "w": 140
+      },
+      {
+        "head": "Power/month",
+        "w": 140
+      }
+    ],
+    "rows": [
+      {
+        "verdict": "win",
+        "cells": [
+          "Honeywell HEV320B (wick)",
+          "tap",
+          "pennies",
+          "$3.74–$7.48",
+          "low, unpublished"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "Vornado Evap40 (wick)",
+          "tap",
+          "pennies",
+          "$8.03–$16.06",
+          "$1.88"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "Vicks V750 (boils)",
+          "tap",
+          "pennies",
+          "none",
+          "$11.34"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "Levoit Classic 300S",
+          "distilled",
+          "$14.77",
+          "unpublished",
+          "$1.13"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "Levoit LV600HH, cool",
+          "distilled",
+          "$26.06",
+          "$1.61–$3.21",
+          "unpublished"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "Levoit LV600HH, warm",
+          "distilled",
+          "$43.43",
+          "$1.61–$3.21",
+          "up to $12.21"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "LV600HH, warm, 24 h",
+          "distilled",
+          "$130.29",
+          "$1.61–$3.21",
+          "up to $36.63"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "matrix",
+    "name": "winters",
+    "title": "Three winters, four months each",
+    "sub": "Price paid + 12 months of water, wicks and power at 8 hours a day",
+    "footer": "Prices seen Dec 2, 2026: Honeywell store, Vornado, Levoit, Walmart. Monthly costs from the table above; ranges come from the wick or pad interval the maker gives. Unpublished costs are left out and marked +. Our arithmetic.",
+    "columns": [
+      {
+        "head": "Humidifier",
+        "w": 300
+      },
+      {
+        "head": "Price",
+        "w": 140
+      },
+      {
+        "head": "12 months",
+        "w": 170
+      },
+      {
+        "head": "3 winters",
+        "w": 200
+      }
+    ],
+    "rows": [
+      {
+        "verdict": "win",
+        "cells": [
+          "Honeywell HEV320B",
+          "$49.95",
+          "$45–$90 +",
+          "$95–$140 +"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "Vicks V750",
+          "$38.66",
+          "$136",
+          "$175 + vinegar"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "Vornado Evap40",
+          "$149.99",
+          "$119–$215",
+          "$269–$365"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "Levoit Classic 300S",
+          "$79.99",
+          "$191 +",
+          "$271 +"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "Levoit LV600HH, cool",
+          "$99.99",
+          "$332–$351 +",
+          "$432–$451 +"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "Levoit LV600HH, warm",
+          "$99.99",
+          "$687–$706",
+          "$787–$806"
+        ]
+      }
+    ]
+  },
+  {
     "type": "steps",
     "name": "howto",
-    "title": "The humidifier real cost in five minutes",
-    "sub": "WRITE: what the steps get you",
-    "footer": "WRITE: source (the manual, the brand's page)",
+    "title": "Run any humidifier the way the EPA says",
+    "sub": "Six habits; the every-third-day scrub is the one people skip",
+    "footer": "EPA, Use and Care of Home Humidifiers (updated Apr 29, 2026); Levoit, Vornado, Honeywell and Vicks manuals, read Dec 2, 2026.",
     "items": [
       {
-        "head": "WRITE",
-        "body": "WRITE"
+        "head": "Measure first",
+        "body": "A hygrometer (about $10 to $12 at Walmart or Target). Aim for 30 to 50% (Mayo Clinic)."
       },
       {
-        "head": "WRITE",
-        "body": "WRITE"
+        "head": "Never above 50%",
+        "body": "The EPA's ceiling. Wet windows mean it is too high; turn it down."
       },
       {
-        "head": "WRITE",
-        "body": "WRITE"
+        "head": "Right water",
+        "body": "Ultrasonic: distilled. Wick or warm mist: tap water is fine, per their manuals."
       },
       {
-        "head": "WRITE",
-        "body": "WRITE"
+        "head": "Empty daily",
+        "body": "Empty, dry and refill the tank every day; no standing water."
       },
       {
-        "head": "WRITE",
-        "body": "WRITE"
+        "head": "Scrub every 3rd day",
+        "body": "EPA advice. Some manuals say weekly; the EPA's interval is the safer one."
       },
       {
-        "head": "WRITE",
-        "body": "WRITE"
+        "head": "Swap the wick",
+        "body": "Honeywell: every 30–60 days. Vornado: 4–8 weeks. Crusty or smelly means now."
       }
     ]
   },
   {
     "type": "stores",
     "name": "stores",
-    "title": "Where to buy it, and why Amazon usually wins",
-    "sub": "WRITE: month, what was compared",
-    "footer": "Prices and policies as seen in the month of writing; the buttons show today's.",
+    "title": "Where we found each humidifier",
+    "sub": "What each store showed on Dec 2, 2026",
+    "footer": "Prices from store pages and search results on Dec 2, 2026; several maker stores were sold out. The buttons show today's price.",
     "rows": [
       {
-        "store": "Amazon",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
+        "store": "Honeywell store",
+        "price": "HEV320B $49.95 (was $68.95)",
+        "ship": "Per Honeywell",
+        "returns": "Per Honeywell",
+        "note": "Out of stock Dec 2; Filter C 2-pack $14.95",
         "verdict": "win"
       },
       {
+        "store": "Amazon",
+        "price": "See today's price (button)",
+        "ship": "Free with Prime",
+        "returns": "Per Amazon's policy",
+        "note": "Check the model number and \"sold by\"",
+        "verdict": "ok"
+      },
+      {
         "store": "Walmart",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
+        "price": "V750 $38.66; Classic 300S $60–$69.99",
+        "ship": "Per Walmart",
+        "returns": "Per Walmart",
+        "note": "Distilled water $1.37 a gallon",
         "verdict": "ok"
       },
       {
-        "store": "Target",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
+        "store": "Best Buy",
+        "price": "Evap40 $149.99; LV600HH $99.99",
+        "ship": "Per Best Buy",
+        "returns": "Per Best Buy",
+        "note": "LV600HH listed as Aerapy Hybrid",
         "verdict": "ok"
       },
       {
-        "store": "Brand store",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
-        "verdict": "ok"
-      },
-      {
-        "store": "Temu / look-alikes",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
+        "store": "Maker stores",
+        "price": "Levoit, Vornado sold out",
+        "ship": "—",
+        "returns": "30 days",
+        "note": "Classic 300S and Evap40 out of stock",
         "verdict": "no"
       }
     ]
