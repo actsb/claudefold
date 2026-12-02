@@ -365,6 +365,7 @@ POSTS = {
     },
     "humidifier-distilled-water-cost": {
         "dir": "posts/2026-12-humidifier-distilled-water-monthly-cost",
+        "url": "https://acts39.blogspot.com/2026/12/humidifier-distilled-water-cost-2026.html",
         "title": "\"Use Distilled Water,\" Says the EPA: That's $26 to $130 a Month for One Popular 6-Liter Humidifier",
         "slug_title": "Humidifier Distilled Water Cost 2026",
         "labels": ["Winter", "Humidifiers", "Running Cost", "Home Comfort", "Buying Guide", "Amazon Finds"],

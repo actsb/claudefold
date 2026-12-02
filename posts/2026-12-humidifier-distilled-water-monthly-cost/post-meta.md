@@ -6,4 +6,4 @@
 * **Search description (≤150 chars):** Distilled water in a humidifier: $26 to $130 a month for one ultrasonic, by our math with EPA and EIA data, and the wick type that runs on tap water.
 * **Format:** roundup (daily/README.md section 11; model: posts/2026-10-best-bidet-2026)
 * **Research:** research/daily-2026-12-02-humidifier-distilled-water-monthly-cost.md
-* **Status:** built 2026-12-02; comic ep15 (12 panels); Short shorts/ep15.mp4
+* **Status:** published 2026-12-02 (https://acts39.blogspot.com/2026/12/humidifier-distilled-water-cost-2026.html); comic ep15 (12 panels); Short shorts/ep15.mp4
