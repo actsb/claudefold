@@ -1,0 +1,153 @@
+{
+ "id": "ep15",
+ "series": "Verdict Picks Toon",
+ "episode": "Episode 15 · Humidifier running cost with distilled water",
+ "ai_art": true,
+ "title": "Grandma's Snowy Bookshelf",
+ "subtitle": "Grandma June's new humidifier makes the air feel lovely. Then Jo finds white dust on every book, and the EPA's fix comes by the gallon.",
+ "end": "What a humidifier really costs a month, and which kind skips the distilled water, is below.",
+ "panels": [
+  {
+   "gap": 120,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": ["june", "jo"],
+    "prompt": "Cozy living room on a snowy December evening, frost on the window. Grandma June sits in her armchair under a knitted throw, smiling contentedly, while a plain generic white tabletop humidifier with no logo puffs a soft column of cool mist on a side table beside a wooden bookshelf. Jo, her granddaughter, stands in the doorway taking off her winter scarf, smiling. Warm lamp light. Medium-wide shot. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames."
+   },
+   "items": [
+    {"t": "narr", "text": "December. Grandma June's air is so dry her sweater crackles.", "x": 24, "y": 440, "w": 470, "dark": true},
+    {"t": "say", "who": "june", "text": "My new humidifier! The air feels lovely.", "x": 520, "y": 24, "w": 260}
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": ["jo"],
+    "prompt": "Close-up of Jo's hand running one finger along a dark wooden bookshelf beside the plain white humidifier; her fingertip leaves a clear line through a fine film of powdery white dust that coats the dark wood and the book spines. Jo's face in the background, puzzled, eyebrows raised. Warm lamp light. The scene fills the whole frame from the very top edge, with the shelf's wall continuing calmly at the top. Full-bleed single image, edge to edge, no split frames, no bands, no text."
+   },
+   "items": [
+    {"t": "say", "who": "jo", "text": "Grandma... why are your books snowing?", "x": 400, "y": 30, "w": 380}
+   ]
+  },
+  {
+   "gap": 540,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": ["vera"],
+    "prompt": "Dynamic impact panel: Vera leans in from the side with a confident smile, one hand raised like a stop sign, the other holding a clipboard. Bright burst background with radiating light lines in mint green and cream, little sparkles. Playful, heroic energy. The background fills the whole frame from the very top edge to the bottom with no horizontal line, no panel border and no blank strip. Keep the top third of the image calm and simple. Full-bleed single image, edge to edge, no split frames."
+   },
+   "items": [
+    {"t": "say", "who": "vera", "kind": "shout", "text": "That's your tap water, flying!", "x": 400, "y": 40, "w": 400, "size": 34},
+    {"t": "sfx", "text": "!!", "x": 90, "y": 600, "size": 100, "rot": -8}
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 470,
+   "bg": "board",
+   "items": [
+    {"t": "card", "x": 40, "y": 40, "w": 640, "size": 23, "title": "What the EPA says", "color": "#1B2A41", "rows": [["Water", "low in minerals; distilled first", "#1E8E5A"], ["White dust", "minerals not removed", "#C9781B"], ["Cleaning", "every third day", "#1B2A41"], ["Humidity", "never above 50%", "#1B2A41"]]},
+    {"t": "text", "text": "EPA, Use and Care of Home Humidifiers, updated Apr 29, 2026.", "x": 360, "y": 380, "w": 640, "size": 19, "color": "#555"}
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": ["june", "vera"],
+    "prompt": "Grandma June in her kitchen proudly lifts a plain unlabeled clear plastic one-gallon water jug with a handle, like a trophy, smiling; Vera stands beside her with a calm half-smile and a clipboard. Bright kitchen, winter light from a window. The camera is pulled back so the kitchen's own wall fills the top third naturally, calm and plain, with no horizontal line, pasted strip or blank area. Full-bleed single image, edge to edge, no split frames."
+   },
+   "items": [
+    {"t": "say", "who": "june", "text": "Then I'll buy distilled. How much can water cost?", "x": 30, "y": 14, "w": 400, "size": 25},
+    {"t": "say", "who": "vera", "text": "Let's do the math for a 6-liter hybrid.", "x": 560, "y": 14, "w": 380, "size": 25}
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 500,
+   "bg": "board",
+   "items": [
+    {"t": "card", "x": 40, "y": 40, "w": 640, "size": 23, "title": "Distilled water a month (Levoit LV600HH)", "color": "#1B2A41", "rows": [["Cool, 300 mL/h, 8 h", "0.63 gal a day = $26", "#C9781B"], ["Warm, 500 mL/h, 24 h", "3.17 gal a day = $130", "#E63946"], ["Per gallon", "$1.37, Walmart store brand", "#1B2A41"]]},
+    {"t": "text", "text": "Max output from Levoit's manual; $1.37 Great Value gallon at Walmart (2026). Our arithmetic, 30 days.", "x": 360, "y": 380, "w": 640, "size": 19, "color": "#555"}
+   ]
+  },
+  {
+   "gap": 540,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": ["june"],
+    "prompt": "Comedic super-deformed chibi version of Grandma June in shock, eyes as huge white circles behind her glasses, mouth wide open, both hands on her cheeks, tiny body, a plain unlabeled water jug tumbling from her hands, bright yellow background with radiating burst lines. Funny reaction panel. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space with no line or change of color."
+   },
+   "items": [
+    {"t": "say", "who": "june", "kind": "shout", "text": "A HUNDRED AND THIRTY DOLLARS?!", "x": 380, "y": 40, "w": 560, "size": 38}
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "cast": ["vera"],
+    "prompt": "Vera stands in a bright tidy living room presenting three glowing holographic icons floating in a row beside her raised hand: a plain white box with a soft mist plume, a plain box with a visible honeycomb paper wick panel inside, and a plain round kettle-like steam pot with a wisp of steam. Dynamic confident pose, sparkles of light. The top third is a plain bright wall. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {"t": "say", "who": "vera", "text": "Ultrasonic mist throws the minerals into the air.", "x": 40, "y": 40, "w": 440, "size": 25},
+    {"t": "say", "who": "vera", "text": "A wick type leaves them in the filter. Tap water is fine.", "x": 470, "y": 210, "w": 480, "size": 25}
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 470,
+   "bg": "board",
+   "items": [
+    {"t": "card", "x": 40, "y": 40, "w": 640, "size": 23, "title": "Three kinds, three bills", "color": "#1B2A41", "rows": [["Ultrasonic", "distilled water or white dust", "#C9781B"], ["Evaporative (wick)", "tap water + a wick", "#1E8E5A"], ["Warm mist (boils)", "no dust, but watts + burns", "#1B2A41"]]},
+    {"t": "text", "text": "EPA (Apr 2026); Mayo Clinic on burn risk; maker manuals. Full costs in the guide.", "x": 360, "y": 350, "w": 640, "size": 19, "color": "#555"}
+   ]
+  },
+  {
+   "gap": 600,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": ["jo", "june"],
+    "prompt": "Next morning in the living room: Jo crouches beside Grandma June's armchair holding up a small plain generic digital hygrometer with a blank screen, showing it to June, both curious and smiling. Snowy window, soft morning light. One continuous seamless scene: the room's wall and ceiling fill the top third calmly, no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
+   },
+   "items": [
+    {"t": "narr", "text": "Next morning. Jo brings a $10-ish gadget first.", "x": 24, "y": 24, "w": 430},
+    {"t": "say", "who": "jo", "text": "Measure first. Aim for 30 to 50%.", "x": 560, "y": 24, "w": 360, "size": 26}
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": ["june", "jo"],
+    "prompt": "Grandma June sits in her armchair with a decisive, cheerful face, one finger raised as if announcing a decision, while Jo laughs beside her holding a plain unlabeled water jug down at her side. The bookshelf behind them is clean dark wood. Warm afternoon light. The camera is pulled back so the room's own wall fills the top third, calm and plain, no horizontal line or blank strip. Full-bleed single image, edge to edge, no split frames."
+   },
+   "items": [
+    {"t": "say", "who": "june", "text": "A wick one for me. I'm not hauling jugs up the stairs.", "x": 30, "y": 14, "w": 420, "size": 25},
+    {"t": "say", "who": "jo", "text": "And your books stay brown.", "x": 620, "y": 30, "w": 300, "size": 25}
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": ["vera"],
+    "prompt": "Vera, cheerful, gives a thumbs-up while holding a plain open humidifier water tank upside down to drain over a sink, a folded towel beside it, bright clean kitchen, warm light. The kitchen wall fills the top third calmly with no line or band. Full-bleed single image, edge to edge, no split frames, no text, no logos."
+   },
+   "items": [
+    {"t": "say", "who": "vera", "text": "Any kind: empty, dry and refill daily. Clean every third day.", "x": 400, "y": 30, "w": 440, "size": 25},
+    {"t": "narr", "text": "EPA advice. Characters and scenes are fictional; no product was used or tested in this story.", "x": 24, "y": 560, "w": 560, "size": 21, "dark": true}
+   ]
+  }
+ ]
+}

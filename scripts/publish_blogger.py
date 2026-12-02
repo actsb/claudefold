@@ -363,6 +363,12 @@ POSTS = {
         "slug_title": "Ninja CREAMi vs Deluxe vs Swirl 2026",
         "labels": ["Kitchen", "Ninja", "Comparison", "Price Check", "Gift Ideas", "Amazon Finds"],
     },
+    "humidifier-distilled-water-cost": {
+        "dir": "posts/2026-12-humidifier-distilled-water-monthly-cost",
+        "title": "\"Use Distilled Water,\" Says the EPA: That's $26 to $130 a Month for One Popular 6-Liter Humidifier",
+        "slug_title": "Humidifier Distilled Water Cost 2026",
+        "labels": ["Winter", "Humidifiers", "Running Cost", "Home Comfort", "Buying Guide", "Amazon Finds"],
+    },
 }
 PAGES = [
     ("About Verdict Picks", "brand/pages/about.html"),
