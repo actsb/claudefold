@@ -6,14 +6,14 @@
       "name": "Owala FreeSip (24 oz)",
       "short": "Owala FreeSip 24 oz",
       "badge": "Our top pick",
-      "price": "$29.99 list for the 24 oz (NBC News, Yahoo, 2026) · under $25 on sale · 32 oz lists at $35–$40",
+      "price": "$23.99 at Target, $29.99 at Owala (Dec 3, 2026) · 32 oz $27.99 at Target",
       "chip": "Sip or chug · locks shut · cold for 24 h",
       "buy_if": "you want to drink more water without thinking about it — desk, car, gym, school.",
-      "skip_if": "you want coffee in it (not for hot drinks) or a dishwasher-safe body.",
-      "owners": "Walmart: 4.7 out of 5 from about 29,700 ratings (24 oz Very, Very Black, October 2026). Praise: the lid. Complaints: clean the gasket or it molds; lock it or it leaks.",
+      "skip_if": "you want coffee in it (cold drinks only) or a fully dishwasher-safe bottle.",
+      "owners": "Target (24 oz Tangy Tango): 4.3 of 5 from 6,357 ratings, Dec 3, 2026. Praise: the lid, cold overnight. Complaints: lids and loops that break; mold if the gasket never comes out.",
       "cta": "https://www.amazon.com/s?k=Owala+FreeSip+24+oz+water+bottle&tag=verdictpicks-20",
       "video": "SlrfnGX7mVk",
-      "video_title": "Owala FreeSip review — the best water bottle?",
+      "video_title": "Owala FreeSip Review (24oz Due North) | The BEST Water Bottle?",
       "art": {
         "style": "freesip",
         "body": "#3D6FA8",
@@ -38,11 +38,11 @@
       "name": "Stanley Quencher H2.0 FlowState (40 oz)",
       "short": "Stanley Quencher 40 oz",
       "badge": "Best for big desk sipping",
-      "price": "under $50 (about $38 at Walmart, September 2026)",
+      "price": "$45 at Target, $50 at Stanley (Dec 3, 2026)",
       "chip": "Handle · 3-position lid · hot or cold",
       "buy_if": "you want 40 ounces with a handle, and hot drinks too.",
       "skip_if": "you need it to fit a cup holder, or to survive a fall without a dent.",
-      "owners": "Praise: the handle and the colours. Complaint: it leaks when tipped.",
+      "owners": "Praise: the handle, the size and hot drinks. Complaint: it is a tumbler, so it leaks when tipped. Stanley's lifetime warranty leaves out lids, seals and straws.",
       "cta": "https://www.amazon.com/s?k=Stanley+Quencher+H2.0+40+oz&tag=verdictpicks-20",
       "art": {
         "shape": "tile",
@@ -51,18 +51,18 @@
     },
     {
       "id": "yeti",
-      "name": "Yeti Rambler 26 oz Straw Bottle",
-      "short": "Yeti Rambler 26 oz",
+      "name": "YETI Rambler 26 oz Straw Bottle",
+      "short": "YETI Rambler 26 oz",
       "badge": "Toughest build",
-      "price": "under $50",
-      "chip": "Dishwasher-safe · dent-resistant · straw lid",
-      "buy_if": "you want the most durable bottle and dishwasher-safe everything.",
+      "price": "$40 at YETI (Dec 3, 2026); some colours $32 at Dick's",
+      "chip": "Hot or cold · dent-resistant · straw cap · 5-year warranty",
+      "buy_if": "you want hot drinks, the most durable build and a five-year warranty.",
       "skip_if": "you're buying for the sip-or-chug lid — Yeti's is straw-only.",
-      "owners": "Praise: it survives anything. Complaints: price and weight.",
+      "owners": "Praise: it survives drops (CNN Underscored's drop test). Complaints: price and weight; colder than the Owala without ice, warmer with ice in two 2026 tests.",
       "cta": "https://www.amazon.com/s?k=YETI+Rambler+26+oz+straw+bottle&tag=verdictpicks-20",
       "art": {
         "shape": "tile",
-        "label": "Yeti Rambler 26 oz"
+        "label": "YETI Rambler 26 oz"
       }
     }
   ]

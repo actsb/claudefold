@@ -225,29 +225,29 @@
      "y": 40,
      "w": 640,
      "size": 23,
-     "title": "FREEPRICE",
+     "title": "FreeSip today, Dec 3, 2026",
      "color": "#1B2A41",
      "rows": [
       [
-       "ROW1A",
-       "ROW1B",
-       "#1E8E5A"
-      ],
-      [
-       "ROW2A",
-       "ROW2B",
-       "#1E8E5A"
-      ],
-      [
-       "ROW3A",
-       "ROW3B",
+       "24 oz at Owala",
+       "$29.99 (sale ended Nov 30)",
        "#C9781B"
+      ],
+      [
+       "24 oz at Target",
+       "$23.99",
+       "#1E8E5A"
+      ],
+      [
+       "32 oz at Target",
+       "$27.99 (Owala $34.99)",
+       "#1E8E5A"
       ]
      ]
     },
     {
      "t": "text",
-     "text": "FREESRC",
+     "text": "owalalife.com and target.com, checked Dec 3, 2026.",
      "x": 360,
      "y": 330,
      "w": 640,
@@ -279,11 +279,11 @@
     {
      "t": "say",
      "who": "sam",
-     "text": "And the lid locks before it goes in my bag.",
+     "text": "Food Network's test: only the 24-ounce size fits a cup holder.",
      "x": 560,
      "y": 14,
-     "w": 400,
-     "size": 24
+     "w": 420,
+     "size": 23
     }
    ]
   },
@@ -302,7 +302,7 @@
      "t": "say",
      "who": "vera",
      "text": "Coffee? Owala says no hot drinks in this one.",
-     "x": 520,
+     "x": 40,
      "y": 20,
      "w": 440,
      "size": 24
@@ -311,7 +311,7 @@
      "t": "say",
      "who": "vera",
      "text": "For hot drinks, the Stanley and the Yeti are below.",
-     "x": 520,
+     "x": 40,
      "y": 150,
      "w": 440,
      "size": 22
@@ -349,8 +349,8 @@
     {
      "t": "sfx",
      "text": "WOOF!",
-     "x": 230,
-     "y": 420,
+     "x": 260,
+     "y": 1080,
      "size": 60,
      "rot": -10,
      "color": "#E63946"
@@ -381,8 +381,8 @@
      "t": "say",
      "who": "vera",
      "text": "When did you last pull yours?",
-     "x": 420,
-     "y": 110,
+     "x": 300,
+     "y": 120,
      "w": 300,
      "size": 24
     }

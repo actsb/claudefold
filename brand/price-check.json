@@ -159,27 +159,93 @@
     "freesip"
    ],
    "model": "FreeSip 24 oz stainless (the 32 oz lists at $35–$40).",
-   "street": "$29.99 list; Owala.com 20% off sitewide Nov 22–30, 2026 (about $23.99); Target $29.99, Nov 28, 2026",
+   "street": "$29.99 list at Owala (prints $34.99); Target $23.99, Dec 3, 2026; Walmart $29.97 (search listing, Dec 3, 2026); Owala's 20% sale ended Nov 30, 2026",
    "good": "under $25",
-   "great": "about $24",
+   "great": "$24 or less",
    "verdict": "buy",
-   "why": "Owala.com takes 20% off sitewide at checkout from Nov 22 to Nov 30, 2026 (11:59 pm MT), which puts the 24 oz FreeSip at about $23.99, our great line; Target was at the full $29.99 on Nov 28, 2026.",
-   "sources": "owalalife.com Black Friday page and FreeSip page, fetched Nov 28, 2026; target.com, fetched Nov 28, 2026",
-   "checked": "2026-11-28",
+   "why": "Target had the 24 oz at $23.99 on Dec 3, 2026, our great line, after Owala's own 20% sitewide sale ended Nov 30; Owala is back to $29.99 and does not discount holiday colours or Color Drops.",
+   "sources": "owalalife.com FreeSip and Black Friday pages, fetched Dec 3, 2026; target.com, fetched Dec 3, 2026; walmart.com search listing, Dec 3, 2026",
+   "checked": "2026-12-03",
    "stores": [
     {
      "name": "Owala",
      "url": "https://owalalife.com/products/freesip",
-     "seen": "$29.99 list, 20% off at checkout through Nov 30, 2026"
+     "seen": "$29.99 list, Dec 3, 2026"
     },
     {
      "name": "Target",
-     "url": "https://www.target.com/p/owala-freesip-24oz-stainless-steel-water-bottle-alpine-sport/-/A-86722059",
-     "seen": "$29.99, Nov 28, 2026"
+     "url": "https://www.target.com/p/owala-freesip-24oz-stainless-steel-water-bottle-black/-/A-80310908",
+     "seen": "$23.99, Dec 3, 2026"
     },
     {
      "name": "Walmart",
-     "url": "https://www.walmart.com/ip/Owala-FreeSip-Stainless-Steel-Water-Bottle-24oz-Black/785624932"
+     "url": "https://www.walmart.com/ip/Owala-FreeSip-Stainless-Steel-Water-Bottle-24oz-Black/785624932",
+     "seen": "$29.97 (search listing), Dec 3, 2026"
+    }
+   ]
+  },
+  {
+   "key": "stanley-quencher-40",
+   "category": "kitchen",
+   "name": "Stanley Quencher H2.0 FlowState 40 oz",
+   "guide": "owala",
+   "card": [
+    "posts/2026-09-owala-freesip",
+    "stanley"
+   ],
+   "model": "Quencher H2.0 FlowState 40 oz, standard colours (licensed and Luxe editions cost more).",
+   "street": "$50.00 at Stanley, $45.00 at Target, Dec 3, 2026; clearance near $25–$30 in Aug–Sep 2026 has ended",
+   "good": "under $40",
+   "great": "$35 or less",
+   "verdict": "wait",
+   "why": "Target's $45 on Dec 3, 2026 is only 10% under Stanley's $50; late-summer clearance went much lower, so wait unless you need it for a gift this month.",
+   "sources": "stanley1913.com and target.com, fetched Dec 3, 2026",
+   "checked": "2026-12-03",
+   "stores": [
+    {
+     "name": "Stanley",
+     "url": "https://www.stanley1913.com/products/the-quencher-h2-0-flowstate%E2%84%A2-tumbler-40-oz",
+     "seen": "$50.00, Dec 3, 2026"
+    },
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/stanley-40-oz-stainless-steel-h2-0-flowstate-quencher-tumbler/-/A-88429520",
+     "seen": "$45.00, Dec 3, 2026"
+    }
+   ]
+  },
+  {
+   "key": "yeti-rambler-26-straw",
+   "category": "kitchen",
+   "name": "YETI Rambler 26 oz Straw Bottle",
+   "guide": "owala",
+   "card": [
+    "posts/2026-09-owala-freesip",
+    "yeti"
+   ],
+   "model": "Rambler 26 oz bottle with Color Cap straw lid.",
+   "street": "$40.00 at YETI and REI; $32 on some colours at Dick's (search listings, Dec 3, 2026)",
+   "good": "under $35",
+   "great": "$32 or less",
+   "verdict": "ok",
+   "why": "$40 is YETI's everyday price; Dick's showed some colours at $32 on Dec 3, 2026 (search listing, not confirmed on the page). Buy at $32 if your colour is there; $40 is fair for a five-year warranty.",
+   "sources": "yeti.com, dickssportinggoods.com and rei.com search listings, Dec 3, 2026 (pages blocked our fetch)",
+   "checked": "2026-12-03",
+   "stores": [
+    {
+     "name": "YETI",
+     "url": "https://www.yeti.com/drinkware/hydration/color-cap-straw-bottle-26oz.html",
+     "seen": "$40.00, Dec 3, 2026"
+    },
+    {
+     "name": "Dick's Sporting Goods",
+     "url": "https://www.dickssportinggoods.com/p/yeti-26-ozrambler-bottle-with-color-matched-straw-cap-23yetu26zytstrwbthyd/23yetu26zytstrwbthyd",
+     "seen": "$32–$40 by colour (search listing), Dec 3, 2026"
+    },
+    {
+     "name": "REI",
+     "url": "https://www.rei.com/product/249037/yeti-rambler-vacuum-water-bottle-with-straw-cap-26-fl-oz",
+     "seen": "$40.00 (search listing), Dec 3, 2026"
     }
    ]
   },
@@ -3783,6 +3849,7 @@
   }
  ],
  "changelog": [
+  "Dec 3, 2026: Owala FreeSip 24 oz re-checked for the improve day: $23.99 at Target (Owala back to $29.99 after its Nov 22–30 sale), verdict stays buy. Added Stanley Quencher H2.0 40 oz ($45 Target, $50 Stanley: wait) and YETI Rambler 26 oz Straw Bottle ($40 YETI, $32 some colours at Dick's: ok). No CPSC recall for any of them.",
   "Dec 2, 2026: five humidifiers added for the distilled-water running-cost guide. Honeywell HEV320B $49.95 at Honeywell (out of stock that day): buy. Vornado Evap40 $149.99 list everywhere: ok. Levoit Classic 300S $60 at Walmart: buy. Levoit LV600HH $99.99 at Levoit and Best Buy: wait. Vicks V750 $38.66 at Walmart: buy. No CPSC recall found for any of them.",
   "Dec 1, 2026: AirTag 2 4-pack re-checked ($89.99 at Target, up from $79.99 on Nov 28; verdict now ok, wait for $80 unless you need it this month); Chipolo Pop added ($89 for four at Target).",
   "Nov 30, 2026: added the four Ninja CREAMi models (7-in-1 NC301 ok, XL Gen 2 NC601 wait, Scoop & Swirl NC701 buy, Deluxe NC501 wait) from Target prices seen on Cyber Monday and Costco, Sam's Club and SharkNinja sale records.",
