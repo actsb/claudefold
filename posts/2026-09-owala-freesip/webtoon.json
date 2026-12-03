@@ -1,0 +1,157 @@
+{
+ "id": "ep16",
+ "series": "Verdict Picks Toon",
+ "episode": "Episode 16 · Owala FreeSip review",
+ "ai_art": true,
+ "title": "The Ring Under the Lid",
+ "subtitle": "Sam's water tastes like a basement. Biscuit noticed first.",
+ "end": "Which bottle, which size, and the two-minute clean: the FreeSip, Stanley and Yeti compared below.",
+ "panels": [
+  {
+   "gap": 120,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "prompt": "A small bright apartment kitchen on a gray December morning. Sam stands at the counter holding a plain matte-blue insulated steel water bottle with a dark flip-top lid (no logo, no label), mid-sip, grimacing in disgust; Biscuit sits on the counter-height stool beside him sniffing toward the bottle, then recoiling with his ears flying back. Medium-wide shot; the upper third is a plain pale kitchen wall. Full-bleed single image, edge to edge, no split frames, no bands. One continuous seamless scene from top to bottom: the camera is pulled back so the room's own wall and ceiling fill the top of the frame naturally, with no horizontal line, no pasted strip, no blank area and no change of color anywhere.",
+    "cast": ["sam", "biscuit"]
+   },
+   "items": [
+    {"t": "narr", "text": "Monday, 7:40 a.m.", "x": 30, "y": 30, "w": 300, "dark": true},
+    {"t": "say", "who": "sam", "text": "Why does my water taste like a basement?", "x": 470, "y": 140, "w": 440}
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Extreme close-up of the underside of a plain dark plastic flip-top bottle lid held up to the light: a thin translucent silicone sealing ring sits in its groove, and along the ring and the short straw base there are small dark speckles of grime. Soft kitchen window light, shallow depth of field, slightly gross but not horrifying. No people, no logos, no text. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm blurred kitchen background (it continues upward without any line, band, frame or change of color)."
+   },
+   "items": [
+    {"t": "narr", "text": "Under the lid: a silicone ring nobody has ever taken out.", "x": 30, "y": 24, "w": 640}
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "prompt": "Sam sits at a small kitchen table holding the plain blue bottle at arm's length, indignant, the other hand raised as if swearing an oath; Biscuit sits on the floor looking up at him with his head tilted and one ear flipped inside out, skeptical. Cozy morning light; the upper third is a plain pale wall. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room (it continues upward without any line, band, frame or change of color).",
+    "cast": ["sam", "biscuit"]
+   },
+   "items": [
+    {"t": "say", "who": "sam", "text": "I rinse it every single day!", "x": 420, "y": 40, "w": 440},
+    {"t": "say", "who": "sam", "text": "Biscuit, don't look at me like that.", "x": 470, "y": 250, "w": 420, "size": 24}
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "prompt": "Comedic super-deformed chibi version of Sam in shock, eyes as huge white circles, mouth wide open, holding up a tiny thin translucent ring between two fingers like it is a monster, tiny body; a chibi beagle puppy beside him also shocked with ears straight up. Bright yellow background with radiating burst lines. Funny reaction panel. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space (it continues upward without any line, band, frame or change of color).",
+    "cast": ["sam", "biscuit"]
+   },
+   "items": [
+    {"t": "say", "who": "sam", "kind": "shout", "text": "WAIT. THE RING COMES OUT?!", "x": 380, "y": 40, "w": 580, "size": 40}
+   ]
+  },
+  {
+   "gap": 160,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "prompt": "Vera makes a confident entrance in a bright tidy kitchen, one hand raised presenting three glowing holographic icons floating in a row: a plain flip-top bottle lid, a thin silicone ring, and a short plastic straw. Dynamic pose, sparkles of light. The top third is a plain bright wall. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room (it continues upward without any line, band, frame or change of color).",
+    "cast": ["vera"]
+   },
+   "items": [
+    {"t": "say", "who": "vera", "text": "The mold owners complain about lives in that ring.", "x": 40, "y": 40, "w": 460},
+    {"t": "say", "who": "vera", "text": "Pull it out with its tab. Wash all three parts.", "x": 480, "y": 210, "w": 470, "size": 25}
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 440,
+   "bg": "board",
+   "items": [
+    {"t": "card", "x": 40, "y": 40, "w": 640, "size": 23, "title": "FreeSip care, by the maker", "color": "#1B2A41", "rows": [["Lid and straw", "top rack of the dishwasher", "#1E8E5A"], ["Steel body", "hand wash only", "#C9781B"], ["Hot drinks", "no: cold drinks only", "#C9781B"]]},
+    {"t": "text", "text": "Owala care instructions, owalalife.com, checked Dec 3, 2026.", "x": 360, "y": 330, "w": 640, "size": 19, "color": "#555"}
+   ]
+  },
+  {
+   "gap": 160,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Sam stands at the kitchen sink carefully peeling a thin translucent silicone ring out of the underside of a plain dark flip-top lid by a small tab, concentrating with his tongue slightly out; Vera stands beside him with a calm half-smile, one finger raised as if making a point; Biscuit's front paws are up on the cabinet, watching. Bright kitchen; the upper part is calm empty wall space. Full-bleed single image, edge to edge, no split frames, no bands. One continuous seamless scene from top to bottom: the camera is pulled back so the room's own wall and ceiling fill the top of the frame naturally, with no horizontal line, no pasted strip, no blank area and no change of color anywhere.",
+    "cast": ["sam", "vera", "biscuit"]
+   },
+   "items": [
+    {"t": "say", "who": "sam", "text": "That's it? How long does this take?", "x": 30, "y": 14, "w": 380, "size": 24},
+    {"t": "say", "who": "vera", "text": "About two minutes. Once a week.", "x": 560, "y": 14, "w": 400, "size": 24}
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 440,
+   "bg": "board",
+   "items": [
+    {"t": "card", "x": 40, "y": 40, "w": 640, "size": 23, "title": "FREEPRICE", "color": "#1B2A41", "rows": [["ROW1A", "ROW1B", "#1E8E5A"], ["ROW2A", "ROW2B", "#1E8E5A"], ["ROW3A", "ROW3B", "#C9781B"]]},
+    {"t": "text", "text": "FREESRC", "x": 360, "y": 330, "w": 640, "size": 19, "color": "#555"}
+   ]
+  },
+  {
+   "gap": 520,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Inside a small car on a sunny winter afternoon, seen from the passenger side: a plain matte-blue insulated bottle sits snugly in the center-console cup holder; Sam in the driver's seat glances at it with a satisfied grin; Biscuit sits buckled in a dog harness in the back seat with his head poking between the front seats. Bright, cheerful. No logos, no text, no brand on the steering wheel. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space (the car's light headliner and windshield sky continue upward without any line, band, frame or change of color).",
+    "cast": ["sam", "biscuit"]
+   },
+   "items": [
+    {"t": "narr", "text": "Wednesday.", "x": 30, "y": 24, "w": 220, "dark": true},
+    {"t": "say", "who": "sam", "text": "And the lid locks before it goes in my bag.", "x": 560, "y": 14, "w": 400, "size": 24}
+   ]
+  },
+  {
+   "gap": 160,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Vera sits at a tidy desk explaining with an open palm, friendly and patient. On the desk: a plain blue insulated bottle with its flip lid open, a small steaming coffee mug pushed firmly to the side, and a glass of ice water. Warm office light; the upper part is calm empty wall space. No logos, no text. Full-bleed single image, edge to edge, no split frames, no bands. One continuous seamless scene from top to bottom: the camera is pulled back so the room's own wall and ceiling fill the top of the frame naturally, with no horizontal line, no pasted strip, no blank area and no change of color anywhere.",
+    "cast": ["vera"]
+   },
+   "items": [
+    {"t": "say", "who": "vera", "text": "Coffee? Owala says not in a FreeSip.", "x": 520, "y": 20, "w": 440, "size": 24},
+    {"t": "say", "who": "vera", "text": "For hot drinks, the Stanley and the Yeti are below.", "x": 520, "y": 150, "w": 440, "size": 22}
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "prompt": "Sunday morning in the same bright apartment kitchen. Sam stands at the counter in a relaxed pose smiling, next to a small dish rack where a plain flip-top lid, a thin silicone ring and a short straw are drying side by side, and the plain blue bottle body stands upside down on a towel. Biscuit sits proudly at his feet wagging his tail. Morning sunlight. The upper third is a plain pale wall. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room (it continues upward without any line, band, frame or change of color).",
+    "cast": ["sam", "biscuit"]
+   },
+   "items": [
+    {"t": "narr", "text": "Sunday.", "x": 30, "y": 30, "w": 200, "dark": true},
+    {"t": "say", "who": "sam", "text": "Ring out, top rack, body by hand. Done.", "x": 470, "y": 120, "w": 430},
+    {"t": "sfx", "text": "WOOF!", "x": 230, "y": 420, "size": 60, "rot": -10, "color": "#E63946"}
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Wide warm group shot in Sam's living room in the late afternoon: Sam sits on the sofa raising a plain blue insulated bottle in a cheerful toast; Biscuit sits next to him with a happy open mouth; Vera stands nearby giving a friendly wave to the viewer. A small potted plant and a window with soft winter light. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room (it continues upward without any line, band, frame or change of color).",
+    "cast": ["sam", "biscuit", "vera"]
+   },
+   "items": [
+    {"t": "narr", "text": "Pull the ring once a week. Verdict Picks compares the Owala FreeSip, Stanley and Yeti below.", "x": 30, "y": 24, "w": 740},
+    {"t": "say", "who": "vera", "text": "When did you last pull yours?", "x": 420, "y": 110, "w": 300, "size": 24}
+   ]
+  }
+ ]
+}
