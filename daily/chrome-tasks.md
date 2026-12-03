@@ -84,3 +84,13 @@ The cloud run had no `YOUTUBE_*` variables, so this Short waits for Studio.
 * **Related video:** the Season 2 long-form once it is uploaded (task 10); until then the Season 1 video https://youtu.be/VXqBhjOERLk.
 * **Pinned comment (Prof H Lab):** `Full review, today's price and the safety check: https://acts39.blogspot.com/2026/12/humidifier-distilled-water-cost-2026.html`
 * **Report** the video ID; it goes into `shorts/youtube-ids.json` under `ep15`, then the humidifier post and the Toon page are republished.
+
+## 13. YouTube: Verdict Picks Toon ep16 Short (built 2026-12-03)
+The cloud run had no `YOUTUBE_*` variables, so this Short waits for Studio.
+* **Files** (branch `claude/sharp-lovelace-n7vhzq`): `shorts/ep16.mp4` (1080x1920, 36 s), thumbnail `shorts/ep16-thumb.jpg`, subtitles `shorts/ep16.<lang>.srt` (en, es, pt, fr, de, ja, ko, zh-Hans, hi, id, vi), titles, descriptions and tags per language in `shorts/ep16-youtube.json`.
+* **Title (English):** My Water Tastes Like a BASEMENT?! The Ring Under the Lid 💧 | Verdict Picks Toon Ep.16 #Shorts
+* **Visibility:** Public; not made for kids; altered/synthetic content: yes (AI art); no paid promotion.
+* **Playlist:** Verdict Picks Toon.
+* **Related video:** the Season 2 long-form once it is uploaded (task 10); until then the Season 1 video https://youtu.be/VXqBhjOERLk.
+* **Pinned comment (Prof H Lab):** `Full review, today's price and the safety check: https://acts39.blogspot.com/2026/09/owala-freesip-review-2026.html`
+* **Report** the video ID; it goes into `shorts/youtube-ids.json` under `ep16`, then the Owala post and the Toon page are republished.
