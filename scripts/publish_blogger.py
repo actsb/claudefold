@@ -372,6 +372,7 @@ POSTS = {
     },
     "sad-lamps-10000-lux": {
         "dir": "posts/2026-12-sad-lamp-10000-lux-distance",
+        "url": "https://acts39.blogspot.com/2026/12/10000-lux-sad-lamps-2026.html",
         "title": "\"10,000 Lux\" SAD Lamps: In a 24-Device Test, Only 7 Light Boxes Hit It at the Maker's Own Distance",
         "slug_title": "10,000 Lux SAD Lamps 2026",
         "labels": ["Winter", "Light Therapy", "Health", "Comparison", "Buying Guide", "Amazon Finds"],

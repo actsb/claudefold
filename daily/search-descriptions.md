@@ -12,7 +12,7 @@ Every description is 150 characters or fewer (Blogger's limit). Newest first; th
 
 ## "10,000 Lux" SAD Lamps: In a 24-Device Test, Only 7 Light Boxes Hit It at the Maker's Own Distance
 
-https://acts39.blogspot.com/2026/12/10-000-lux-sad-lamps-2026.html
+https://acts39.blogspot.com/2026/12/10000-lux-sad-lamps-2026.html
 
 ```text
 10,000 lux SAD lamps: only 7 of 24 hit it at the maker's distance in a lab test. Which light boxes Yale measured, our 40-listing audit, which to buy.
