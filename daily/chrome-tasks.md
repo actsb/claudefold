@@ -94,3 +94,13 @@ The cloud run had no `YOUTUBE_*` variables, so this Short waits for Studio.
 * **Related video:** the Season 2 long-form once it is uploaded (task 10); until then the Season 1 video https://youtu.be/VXqBhjOERLk.
 * **Pinned comment (Prof H Lab):** `Full review, today's price and the safety check: https://acts39.blogspot.com/2026/09/owala-freesip-review-2026.html`
 * **Report** the video ID; it goes into `shorts/youtube-ids.json` under `ep16`, then the Owala post and the Toon page are republished.
+
+## 14. YouTube: Verdict Picks Toon ep17 Short (built 2026-12-04)
+The cloud run had no `YOUTUBE_*` variables, so this Short waits for Studio.
+* **Files** (branch `claude/sharp-lovelace-n7vhzq`): `shorts/ep17.mp4` (1080x1920, 43 s), thumbnail `shorts/ep17-thumb.jpg`, subtitles `shorts/ep17.<lang>.srt` (en, es, pt, fr, de, ja, ko, zh-Hans, hi, id, vi), titles, descriptions and tags per language in `shorts/ep17-youtube.json`.
+* **Title (English):** 10,000 Lux... From HOW Far? Grandma's Light Box Question ☀️ | Verdict Picks Toon Ep.17 #Shorts
+* **Visibility:** Public; not made for kids; altered/synthetic content: yes (AI art); no paid promotion.
+* **Playlist:** Verdict Picks Toon.
+* **Related video:** the Season 2 long-form once it is uploaded (task 10); until then the Season 1 video https://youtu.be/VXqBhjOERLk.
+* **Pinned comment (Prof H Lab):** `Full review, today's price and what to ask your doctor first: https://acts39.blogspot.com/2026/12/10000-lux-sad-lamps-2026.html`
+* **Report** the video ID; it goes into `shorts/youtube-ids.json` under `ep17`, then the SAD lamp post and the Toon page are republished.
