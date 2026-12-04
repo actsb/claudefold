@@ -10,6 +10,14 @@ Blogger uses this text for each post's `<meta name="description">` and its share
 
 Every description is 150 characters or fewer (Blogger's limit). Newest first; the daily Routine adds each new post at the top of the list.
 
+## "10,000 Lux" SAD Lamps: In a 24-Device Test, Only 7 Light Boxes Hit It at the Maker's Own Distance
+
+https://acts39.blogspot.com/2026/12/10-000-lux-sad-lamps-2026.html
+
+```text
+10,000 lux SAD lamps: only 7 of 24 hit it at the maker's distance in a lab test. Which light boxes Yale measured, our 40-listing audit, which to buy.
+```
+
 ## Owala FreeSip Review: Why One Lid Made It the Water Bottle to Beat
 
 https://acts39.blogspot.com/2026/09/owala-freesip-review-2026.html

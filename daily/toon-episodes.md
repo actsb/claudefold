@@ -20,6 +20,7 @@ Art: Google Gemini (gemini-2.5-flash-image) from our scripts, via `scripts/toon_
 | 14 | Trackers Pick a Side | posts/2026-09-apple-airtag-2 | 12 | 2026-12-01 (improve day) |
 | 15 | Grandma's Snowy Bookshelf | posts/2026-12-humidifier-distilled-water-monthly-cost | 12 | 2026-12-02 |
 | 16 | The Ring Under the Lid | posts/2026-09-owala-freesip | 12 | 2026-12-03 (improve day) |
+| 17 | Ten Thousand Lux, From Where? | posts/2026-12-sad-lamp-10000-lux-distance | 12 | 2026-12-04 |
 
 Videos (shorts/): ep1.mp4, ep2.mp4, ep3.mp4, ep5.mp4, ep6.mp4, ep7.mp4, ep8.mp4 to ep13.mp4 (built 2026-11-30), ep14.mp4 (built 2026-12-01), ep15.mp4 (built 2026-12-02), ep16.mp4 (built 2026-12-03; YouTube IDs in shorts/youtube-ids.json) (YouTube Shorts, 1080x1920) season1.mp4 (episodes 1-3, 1920x1080, 4:13, chapters) and season2.mp4 (episodes 8-13, 1920x1080, 18:43, chapters, built 2026-11-30; upload request in daily/youtube-upload-2026-11-30.md), each with 11-language subtitles and metadata; Blogger page "Verdict Picks Toon" (brand/pages/toon.html, scripts/toon_page.py).
 

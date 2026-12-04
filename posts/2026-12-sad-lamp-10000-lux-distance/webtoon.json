@@ -12,12 +12,29 @@
    "full": true,
    "art": {
     "size": "1536x1024",
-    "cast": ["june", "jo"],
+    "cast": [
+     "june",
+     "jo"
+    ],
     "prompt": "A cozy kitchen at 7 a.m. in January, still pitch dark outside the window with a few snowflakes, one small warm ceiling light on. Grandma June sits at the kitchen table in her lavender cardigan holding a mug of tea in both hands, yawning sleepily, shoulders slumped. Jo comes in through the doorway in a winter coat, cheerful, unwinding her scarf. Medium-wide shot. One continuous seamless scene: the dark kitchen wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames."
    },
    "items": [
-    {"t": "narr", "text": "January. 7 a.m. Still dark outside.", "x": 24, "y": 440, "w": 420, "dark": true},
-    {"t": "say", "who": "june", "text": "Wake me when it's spring.", "x": 560, "y": 24, "w": 300}
+    {
+     "t": "narr",
+     "text": "January. 7 a.m. Still dark outside.",
+     "x": 24,
+     "y": 440,
+     "w": 420,
+     "dark": true
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Wake me when it's spring.",
+     "x": 560,
+     "y": 24,
+     "w": 300
+    }
    ]
   },
   {
@@ -25,11 +42,21 @@
    "full": true,
    "art": {
     "size": "1024x1024",
-    "cast": ["jo"],
+    "cast": [
+     "jo"
+    ],
     "prompt": "Close-up of Jo sitting at a kitchen table, excitedly holding up a plain smartphone with a blank glowing screen toward the viewer, eyebrows raised, big smile, round tortoiseshell glasses. Dark window behind her, warm kitchen light. The scene fills the whole frame from the very top edge, the kitchen wall continuing calmly at the top. Full-bleed single image, edge to edge, no split frames, no bands, no text."
    },
    "items": [
-    {"t": "say", "who": "jo", "text": "Grandma, a light box! This little one says 10,000 lux.", "x": 400, "y": 30, "w": 420, "size": 26}
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "Grandma, a light box! This little one says 10,000 lux.",
+     "x": 400,
+     "y": 30,
+     "w": 420,
+     "size": 26
+    }
    ]
   },
   {
@@ -37,12 +64,30 @@
    "full": true,
    "art": {
     "size": "1024x1024",
-    "cast": ["vera"],
+    "cast": [
+     "vera"
+    ],
     "prompt": "Dynamic impact panel: Vera leans in from the side with a sly, confident smile, one index finger raised as if asking a sharp question, the other hand holding a clipboard. Bright burst background with radiating light lines in warm sunrise yellow and cream, little sparkles. Playful, heroic energy. The background fills the whole frame from the very top edge to the bottom with no horizontal line, no panel border and no blank strip. Keep the top third of the image calm and simple. Full-bleed single image, edge to edge, no split frames."
    },
    "items": [
-    {"t": "say", "who": "vera", "kind": "shout", "text": "10,000 lux... from how far away?", "x": 400, "y": 40, "w": 420, "size": 32},
-    {"t": "sfx", "text": "?!", "x": 100, "y": 600, "size": 100, "rot": -8}
+    {
+     "t": "say",
+     "who": "vera",
+     "kind": "shout",
+     "text": "10,000 lux... from how far away?",
+     "x": 640,
+     "y": 70,
+     "w": 320,
+     "size": 28
+    },
+    {
+     "t": "sfx",
+     "text": "?!",
+     "x": 90,
+     "y": 560,
+     "size": 100,
+     "rot": -8
+    }
    ]
   },
   {
@@ -50,12 +95,31 @@
    "full": true,
    "art": {
     "size": "1536x1024",
-    "cast": ["vera", "june"],
+    "cast": [
+     "vera",
+     "june"
+    ],
     "prompt": "Vera stands beside a kitchen table where a plain generic rectangular white light panel with no logo glows softly. Grandma June leans in with her nose almost touching the glowing panel, squinting comically, while Vera gestures with an open hand from the panel toward June's face as if measuring a distance. Warm kitchen, dark window. The camera is pulled back so the kitchen's own wall fills the top third naturally, calm and plain, no horizontal line or blank strip. Full-bleed single image, edge to edge, no split frames."
    },
    "items": [
-    {"t": "say", "who": "vera", "text": "Light spreads out. Lux at the lamp isn't lux at your face.", "x": 30, "y": 14, "w": 440, "size": 25},
-    {"t": "say", "who": "june", "text": "So I eat breakfast nose-first?", "x": 640, "y": 30, "w": 300, "size": 25}
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Light spreads out. Lux at the lamp isn't lux at your face.",
+     "x": 30,
+     "y": 14,
+     "w": 440,
+     "size": 25
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "So I eat breakfast nose-first?",
+     "x": 640,
+     "y": 30,
+     "w": 300,
+     "size": 25
+    }
    ]
   },
   {
@@ -63,8 +127,41 @@
    "h": 500,
    "bg": "board",
    "items": [
-    {"t": "card", "x": 40, "y": 40, "w": 640, "size": 23, "title": "A lab test of 24 light devices", "color": "#1B2A41", "rows": [["Devices tested", "24, from 12 makers", "#1B2A41"], ["10,000 lux at maker's distance", "7 light boxes", "#C9781B"], ["Met every criterion", "only 3", "#E63946"]]},
-    {"t": "text", "text": "Oldham, Oldham and Desan (Yale), Psychiatric Research and Clinical Practice, 2019.", "x": 360, "y": 380, "w": 640, "size": 19, "color": "#555"}
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "A lab test of 24 light devices",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Tested",
+       "24 devices, 12 makers",
+       "#1B2A41"
+      ],
+      [
+       "10,000 lux at maker's distance",
+       "7",
+       "#C9781B"
+      ],
+      [
+       "...and every clinical criterion",
+       "3 of those 7",
+       "#E63946"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Oldham, Oldham and Desan (Yale), Psychiatric Research and Clinical Practice, 2019.",
+     "x": 360,
+     "y": 380,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
    ]
   },
   {
@@ -72,11 +169,22 @@
    "full": true,
    "art": {
     "size": "1024x1024",
-    "cast": ["june"],
+    "cast": [
+     "june"
+    ],
     "prompt": "Comedic super-deformed chibi version of Grandma June in shock, eyes as huge white circles behind her glasses, mouth wide open, both hands on her cheeks, tiny body, her tea mug flying out of her hands, bright yellow background with radiating burst lines. Funny reaction panel. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space with no line or change of color."
    },
    "items": [
-    {"t": "say", "who": "june", "kind": "shout", "text": "Only SEVEN of 24?!", "x": 380, "y": 40, "w": 520, "size": 40}
+    {
+     "t": "say",
+     "who": "june",
+     "kind": "shout",
+     "text": "Only SEVEN of 24?!",
+     "x": 160,
+     "y": 470,
+     "w": 300,
+     "size": 34
+    }
    ]
   },
   {
@@ -84,8 +192,46 @@
    "h": 520,
    "bg": "board",
    "items": [
-    {"t": "card", "x": 40, "y": 40, "w": 640, "size": 23, "title": "Yale's bar for a light box", "color": "#1E8E5A", "rows": [["Straight on", "7,500+ lux at about 11 in", "#1E8E5A"], ["Head 5 in to the side", "5,000+ lux", "#1B2A41"], ["Comfort", "no glare", "#1B2A41"], ["Fair trial", "about 4 weeks", "#C9781B"]]},
-    {"t": "text", "text": "Yale Department of Psychiatry, How Should I Obtain a Light Box? (updated Feb 4, 2025).", "x": 360, "y": 420, "w": 640, "size": 19, "color": "#555"}
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Yale's bar for a light box",
+     "color": "#1E8E5A",
+     "rows": [
+      [
+       "Straight on",
+       "7,500+ lux at about 11 in",
+       "#1E8E5A"
+      ],
+      [
+       "Head 5 in to the side",
+       "5,000+ lux",
+       "#1B2A41"
+      ],
+      [
+       "Comfort",
+       "no glare",
+       "#1B2A41"
+      ],
+      [
+       "Fair trial",
+       "about 4 weeks",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Yale Department of Psychiatry, How Should I Obtain a Light Box? (updated Feb 4, 2025).",
+     "x": 360,
+     "y": 420,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
    ]
   },
   {
@@ -93,11 +239,21 @@
    "full": true,
    "art": {
     "size": "1536x1024",
-    "cast": ["vera"],
+    "cast": [
+     "vera"
+    ],
     "prompt": "Vera stands in a bright tidy living room presenting with a raised open hand three plain generic glowing light panels of different sizes standing in a row on a long table: one large rectangular panel, one medium panel on a desk-lamp arm, one very small square panel. All plain white, no logos, no buttons with text. Calm morning light. The room's wall fills the top third calmly with no line or band. Full-bleed single image, edge to edge, no split frames."
    },
    "items": [
-    {"t": "say", "who": "vera", "text": "Pick one measured at a distance you can sit at.", "x": 30, "y": 14, "w": 420, "size": 25}
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Pick one measured at a distance you can sit at.",
+     "x": 30,
+     "y": 14,
+     "w": 420,
+     "size": 25
+    }
    ]
   },
   {
@@ -105,8 +261,41 @@
    "h": 500,
    "bg": "board",
    "items": [
-    {"t": "card", "x": 40, "y": 40, "w": 640, "size": 22, "title": "Measured by Yale psychiatry", "color": "#1B2A41", "rows": [["Carex Day-Light Classic Plus", "10,000 lux at 13 in", "#1E8E5A"], ["Carex Day-Light Sky", "11,000 lux at 12 in", "#1E8E5A"], ["BOXelite", "7,000 lux at about 16 in", "#C9781B"]]},
-    {"t": "text", "text": "Yale Department of Psychiatry's light-box page (updated Feb 4, 2025). More in the guide below.", "x": 360, "y": 380, "w": 640, "size": 19, "color": "#555"}
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 22,
+     "title": "Measured by Yale psychiatry",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Carex Day-Light Classic Plus",
+       "10,000 lux at 13 in",
+       "#1E8E5A"
+      ],
+      [
+       "Carex Day-Light Sky",
+       "11,000 lux at 12 in",
+       "#1E8E5A"
+      ],
+      [
+       "BOXelite",
+       "7,000 lux at about 16 in",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Yale Department of Psychiatry's light-box page (updated Feb 4, 2025). More in the guide below.",
+     "x": 360,
+     "y": 380,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
    ]
   },
   {
@@ -114,13 +303,31 @@
    "full": true,
    "art": {
     "size": "1536x1024",
-    "cast": ["jo", "june"],
+    "cast": [
+     "jo",
+     "june"
+    ],
     "prompt": "Afternoon in Grandma June's living room, pale winter sun through the window. Grandma June sits in her armchair holding a plain cordless home telephone to her ear, calm and decisive, while Jo sits on the arm of the chair beside her with a plain closed laptop on her knees, nodding approvingly. Soft warm light. One continuous seamless scene: the room's wall and ceiling fill the top third calmly, no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
    },
    "items": [
-    {"t": "narr", "text": "That afternoon.", "x": 24, "y": 24, "w": 260},
-    {"t": "say", "who": "june", "text": "Step one: I'm asking my doctor.", "x": 620, "y": 24, "w": 320, "size": 25},
-    {"t": "say", "who": "jo", "text": "Mayo Clinic says the same. Especially with eye trouble.", "x": 620, "y": 520, "w": 340, "size": 23}
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Step one: I'm asking my doctor.",
+     "x": 200,
+     "y": 14,
+     "w": 320,
+     "size": 25
+    },
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "Mayo Clinic says the same. Especially with eye trouble.",
+     "x": 640,
+     "y": 14,
+     "w": 320,
+     "size": 23
+    }
    ]
   },
   {
@@ -128,12 +335,31 @@
    "full": true,
    "art": {
     "size": "1536x1024",
-    "cast": ["june", "jo"],
+    "cast": [
+     "june",
+     "jo"
+    ],
     "prompt": "Grandma June sits in her armchair with a cheerful, determined face, one finger raised like a judge announcing a rule, while Jo laughs beside her holding a plain shopping bag. Warm afternoon light, cozy living room. The camera is pulled back so the room's own wall fills the top third, calm and plain, no horizontal line or blank strip. Full-bleed single image, edge to edge, no split frames."
    },
    "items": [
-    {"t": "say", "who": "june", "text": "And the box must say the distance. In writing!", "x": 30, "y": 14, "w": 420, "size": 25},
-    {"t": "say", "who": "jo", "text": "And a store with a long return window.", "x": 640, "y": 30, "w": 300, "size": 24}
+    {
+     "t": "say",
+     "who": "june",
+     "text": "And the box must say the distance. In writing!",
+     "x": 30,
+     "y": 14,
+     "w": 420,
+     "size": 25
+    },
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "And a store with a long return window.",
+     "x": 640,
+     "y": 30,
+     "w": 300,
+     "size": 24
+    }
    ]
   },
   {
@@ -141,12 +367,30 @@
    "full": true,
    "art": {
     "size": "1024x1024",
-    "cast": ["vera"],
+    "cast": [
+     "vera"
+    ],
     "prompt": "Vera, cheerful, sits at a breakfast table in early morning with a plain generic white light panel on the table angled down toward her from slightly above eye level and off to one side; she is reading a plain book with no title, not looking into the light, giving a thumbs-up with her free hand. Dark blue window behind, warm light. The kitchen wall fills the top third calmly with no line or band. Full-bleed single image, edge to edge, no split frames, no text, no logos."
    },
    "items": [
-    {"t": "say", "who": "vera", "text": "Mornings, at the box's distance. Light from above, eyes open, no staring.", "x": 400, "y": 30, "w": 440, "size": 24},
-    {"t": "narr", "text": "Mayo Clinic and Yale guidance. Not medical advice. Characters and scenes are fictional; no product was used or tested in this story.", "x": 24, "y": 540, "w": 600, "size": 20, "dark": true}
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Mornings, at the box's distance. Light from above, eyes open, no staring.",
+     "x": 400,
+     "y": 30,
+     "w": 440,
+     "size": 24
+    },
+    {
+     "t": "narr",
+     "text": "Mayo Clinic and Yale guidance. Not medical advice. Characters and scenes are fictional; no product was used or tested in this story.",
+     "x": 24,
+     "y": 540,
+     "w": 600,
+     "size": 20,
+     "dark": true
+    }
    ]
   }
  ]

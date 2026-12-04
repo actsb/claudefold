@@ -1,82 +1,235 @@
 [
   {
+    "type": "matrix",
+    "name": "distance",
+    "title": "What \"10,000 lux\" means, lamp by lamp",
+    "sub": "The maker's rated distance beside an independent measurement, where one exists",
+    "footer": "Maker ratings: carex.com and Verilux manuals, read Dec 4, 2026. Measurements: Yale Department of Psychiatry, How Should I Obtain a Light Box? (updated Feb 4, 2025) and Oldham, Oldham & Desan, Psychiatric Research and Clinical Practice 2019. Not measured = no independent test found. Prices: carex.com, Target and Verilux on Dec 4, 2026; NorthStar from a comparison site (early Nov 2026) and BOXelite from the CET reseller and a comparison site, so treat those two as rough.",
+    "columns": [
+      {
+        "head": "Lamp",
+        "w": 270
+      },
+      {
+        "head": "Maker says",
+        "w": 200
+      },
+      {
+        "head": "Measured",
+        "w": 230
+      },
+      {
+        "head": "Price, Dec 4",
+        "w": 150
+      }
+    ],
+    "rows": [
+      {
+        "verdict": "win",
+        "cells": [
+          "Carex Classic Plus",
+          "10,000 at 12–14 in",
+          "10,000 at 13 in (Yale)",
+          "$169.99"
+        ]
+      },
+      {
+        "verdict": "win",
+        "cells": [
+          "Carex Day-Light Sky",
+          "10,000 at 12–14 in",
+          "11,000 at 12 in (Yale)",
+          "$139.99"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "Carex Day-Light Elite",
+          "10,000 at 12–14 in",
+          "not measured",
+          "$189.99"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "NorthStar 10,000",
+          "10,000 at 24 in",
+          "9,010 at 24 in (2019)",
+          "about $354"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "BOXelite",
+          "10,000 up to 14 in",
+          "7,000 at ~16 in (Yale)",
+          "about $180–$240"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "Verilux HappyLight Luxe",
+          "10,000 at 6 in",
+          "not measured",
+          "$69.99"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "Verilux HappyLight Lucent",
+          "10,000 at 6 in",
+          "not measured",
+          "$39.99"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "matrix",
+    "name": "audit",
+    "title": "Does the listing say at what distance?",
+    "sub": "Our audit of 40 \"10,000 lux light therapy lamp\" listings, Dec 4, 2026",
+    "footer": "Target: 14 product pages read in full. Best Buy: 12 listings, category page plus search snippets. Walmart: 14 listings, titles and snippets (pages blocked). Best Buy and Walmart counts are lower bounds. Our count.",
+    "columns": [
+      {
+        "head": "Store",
+        "w": 220
+      },
+      {
+        "head": "Listings",
+        "w": 160
+      },
+      {
+        "head": "State a distance",
+        "w": 230
+      },
+      {
+        "head": "Distances",
+        "w": 240
+      }
+    ],
+    "rows": [
+      {
+        "verdict": "ok",
+        "cells": [
+          "Target",
+          "14",
+          "3",
+          "12, 18, 18 in"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "Best Buy",
+          "12",
+          "2",
+          "12, 18 in"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "Walmart",
+          "14",
+          "1",
+          "18 in"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "All three",
+          "40",
+          "6 (15%)",
+          "median 18 in"
+        ]
+      }
+    ]
+  },
+  {
     "type": "steps",
     "name": "howto",
-    "title": "The SAD lamp distance in five minutes",
-    "sub": "WRITE: what the steps get you",
-    "footer": "WRITE: source (the manual, the brand's page)",
+    "title": "Using a light box the way the clinics describe",
+    "sub": "Six habits; sitting at the box's stated distance is the one people skip",
+    "footer": "Mayo Clinic, NIMH (revised 2023), Cleveland Clinic (Dec 9, 2024), Yale Department of Psychiatry, and the Carex and Verilux manuals, read Dec 4, 2026. Not medical advice.",
     "items": [
       {
-        "head": "WRITE",
-        "body": "WRITE"
+        "head": "Clinician first",
+        "body": "Especially with bipolar disorder, eye disease or light-sensitizing drugs (Mayo, NIMH)."
       },
       {
-        "head": "WRITE",
-        "body": "WRITE"
+        "head": "Find the distance",
+        "body": "Use the distance printed for 10,000 lux; no distance, no deal."
       },
       {
-        "head": "WRITE",
-        "body": "WRITE"
+        "head": "First hour awake",
+        "body": "Mornings, 20 to 30 minutes (Mayo, Cleveland Clinic); NIMH says 30 to 45."
       },
       {
-        "head": "WRITE",
-        "body": "WRITE"
+        "head": "Above and aside",
+        "body": "Light from slightly above eye level, off to one side; eyes open, no staring."
       },
       {
-        "head": "WRITE",
-        "body": "WRITE"
+        "head": "Ease off if needed",
+        "body": "Headache or eyestrain: sit farther back or shorten the session."
       },
       {
-        "head": "WRITE",
-        "body": "WRITE"
+        "head": "Give it 4 weeks",
+        "body": "Yale: four weeks should show whether it works for you."
       }
     ]
   },
   {
     "type": "stores",
     "name": "stores",
-    "title": "Where to buy it, and why Amazon usually wins",
-    "sub": "WRITE: month, what was compared",
-    "footer": "Prices and policies as seen in the month of writing; the buttons show today's.",
+    "title": "Where we found each light box",
+    "sub": "What each store showed on Dec 4, 2026, and its return window",
+    "footer": "Prices from store pages and search results on Dec 4, 2026. Return windows from each store's policy page; holiday extensions apply to purchases made in November and December. The buttons show today's price.",
     "rows": [
       {
-        "store": "Amazon",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
+        "store": "Carex",
+        "price": "Classic Plus $169.99; Sky $139.99; Elite $189.99",
+        "ship": "Ships in 7–14 days",
+        "returns": "90 days, unused",
+        "note": "5-year warranty",
         "verdict": "win"
       },
       {
+        "store": "Amazon",
+        "price": "See today's price (button)",
+        "ship": "Free with Prime",
+        "returns": "Per Amazon's policy",
+        "note": "Check the model number and \"sold by\"",
+        "verdict": "ok"
+      },
+      {
         "store": "Walmart",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
+        "price": "Classic Plus $145.60 (was $199.99)",
+        "ship": "Per Walmart",
+        "returns": "90 days",
+        "note": "Sky listing: not returnable",
         "verdict": "ok"
       },
       {
         "store": "Target",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
+        "price": "Luxe $69.99; Lucent $39.99",
+        "ship": "Per Target",
+        "returns": "90 days",
+        "note": "No Carex lamps listed",
         "verdict": "ok"
       },
       {
-        "store": "Brand store",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
-        "verdict": "ok"
-      },
-      {
-        "store": "Temu / look-alikes",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
+        "store": "Best Buy",
+        "price": "Luxe $69.99; Lucent $39.99",
+        "ship": "Per Best Buy",
+        "returns": "15 days",
+        "note": "Too short for a 4-week trial",
         "verdict": "no"
       }
     ]

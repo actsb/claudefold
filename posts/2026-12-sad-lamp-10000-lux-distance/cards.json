@@ -1,32 +1,114 @@
 {
   "category": "generic",
-  "buy_title": "The exact SAD lamp distance to order, and what to check on the listing",
-  "buy_total": "The button shows today's price; as an Amazon Associate we earn from qualifying purchases, and it never changes what you pay.",
+  "buy_title": "A light box measured at a distance you can sit at: the one to order, and the others",
+  "buy_kicker": "Our first pick, and our last word",
+  "buy_total": "The buttons are paid links: as an Amazon Associate we earn from qualifying purchases, and it never changes what you pay. Prices in this guide come from Carex, Verilux, Walmart, Target and Best Buy on December 4, 2026 and move with sales; the buttons show today's price. Talk to your clinician before starting light therapy.",
   "cards": [
     {
-      "id": "sad-lamps-10000-lux",
+      "id": "carex-classic-plus",
       "category": "generic",
-      "name": "SAD lamps: 10,000 lux at what distance",
-      "short": "SAD lamp distance",
-      "badge": "WRITE: category · why it is the value pick",
-      "chip": "WRITE: three spec words",
+      "name": "Carex Day-Light Classic Plus Bright Light Therapy Lamp (DL93011)",
+      "short": "Carex Day-Light Classic Plus",
+      "badge": "Our top pick · Yale measured 10,000 lux at 13 inches",
+      "chip": "16 × 13 in screen · 10,000 lux at 12–14 in (maker) · 5-year warranty",
       "art": {
         "shape": "tile",
-        "label": "SAD lamp distance"
+        "label": "Carex Day-Light Classic Plus"
       },
-      "price": "WRITE: a price band, or a non-Amazon price with source and date (never an Amazon price)",
-      "buy_if": "WRITE: who it is for",
-      "skip_if": "WRITE: who should skip it and what to buy instead",
-      "owners": "WRITE: praise / complaints from owner reviews at non-Amazon retailers or forums, with source and date (never Amazon stars, counts or quotes)",
-      "cta": "https://www.amazon.com/s?k=SAD+light+therapy+lamp+10000+lux&tag=verdictpicks-20",
+      "price": "$169.99 at Carex on Dec 4, 2026; $145.60 at Walmart (was $199.99, search result, Dec 2026)",
+      "buy_if": "you want a big screen that was independently measured at a distance you can eat breakfast at: Yale's psychiatry department measured 10,000 lux at 13 inches (page updated Feb 4, 2025), and Carex rates it at 12 to 14 inches.",
+      "skip_if": "you have no room for a 16 × 13 inch panel on a stand, or you need to sit two feet away (the NorthStar 10,000 is rated at 24 inches, for about twice the price).",
+      "owners": "Walmart shoppers rate it 4.5 of 5 from about 188 ratings (search result, Dec 4, 2026); Walmart's review summary lists an adjustment arm that breaks easily as the main con. Carex gives a 5-year warranty on its Day-Light lamps.",
+      "cta": "https://www.amazon.com/s?k=Carex+Day-Light+Classic+Plus+light+therapy+lamp&tag=verdictpicks-20",
       "video": "",
       "video_title": "",
       "video_channel": "",
       "video_why": "",
       "buy": {
-        "tier": "The pick",
-        "pick": "WRITE: exact variant/size/colour",
-        "check": "WRITE: sold-by line, model number, what marks a counterfeit",
+        "tier": "Top pick",
+        "pick": "Carex Day-Light Classic Plus (DL93011), the large panel on an adjustable stand",
+        "check": "\"Classic Plus\" and DL93011 in the listing, sold by Carex or a major retailer; the older Day-Light Classic DL930 is discontinued",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "carex-sky",
+      "category": "generic",
+      "name": "Carex Day-Light Sky Bright Light Therapy Lamp (DL2000)",
+      "short": "Carex Day-Light Sky",
+      "badge": "Desk-lamp shape · Yale measured 11,000 lux at 12 inches",
+      "chip": "13.5 × 10 in panel · light from above · 10,000 lux at 12–14 in (maker)",
+      "art": {
+        "shape": "tile",
+        "label": "Carex Day-Light Sky"
+      },
+      "price": "$139.99 at Carex on Dec 4, 2026; Walmart's listing showed $255.48 and out of stock (search result, Dec 2026)",
+      "buy_if": "you want the light to come from above, like a desk lamp over your work: it is one of only seven devices that met every criterion in the 2019 Yale-led lab test, and Yale measured 11,000 lux at 12 inches.",
+      "skip_if": "you want to sit farther than about a foot away, or you would rather not pay more than Carex's own price: Walmart's listing was higher and marked not returnable.",
+      "owners": "We found no independent owner reviews outside the maker's store and Amazon. On carex.com, verified buyers mention years of trouble-free use (curated, undated). The 27-inch height and 8.2-pound weight are in the manual.",
+      "cta": "https://www.amazon.com/s?k=Carex+Day-Light+Sky+DL2000+light+therapy+lamp&tag=verdictpicks-20",
+      "video": "",
+      "video_title": "",
+      "video_channel": "",
+      "video_why": "",
+      "buy": {
+        "tier": "Desk-lamp shape",
+        "pick": "Carex Day-Light Sky (DL2000, Carex SKU CCFDL2000US)",
+        "check": "DL2000 or \"Day-Light Sky\" in the title, sold by Carex or a major retailer; check the return policy before you order",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "carex-elite",
+      "category": "generic",
+      "name": "Carex Day-Light Elite Light Therapy Lamp (CCFDL93023)",
+      "short": "Carex Day-Light Elite",
+      "badge": "Same maker, more features · rated 10,000 lux at 12–14 inches",
+      "chip": "15.75 × 13 in screen · built-in timer · 5-year warranty",
+      "art": {
+        "shape": "tile",
+        "label": "Carex Day-Light Elite"
+      },
+      "price": "$189.99 at Carex on Dec 4, 2026",
+      "buy_if": "you want the large Carex screen with a session timer (15 to 60 minutes) and four brightness levels; Wirecutter names it its top pick, according to search snippets of its guide.",
+      "skip_if": "you want a lamp that an independent lab has measured: the Elite is newer than Yale's list and the 2019 test, so its 12 to 14 inch rating is the maker's own. The Classic Plus costs $20 less at Carex.",
+      "owners": "We found no owner reviews for the Elite outside Amazon; the testimonials on Carex's page are labelled as Amazon reviews, so we do not use them.",
+      "cta": "https://www.amazon.com/s?k=Carex+Day-Light+Elite+light+therapy+lamp&tag=verdictpicks-20",
+      "video": "",
+      "video_title": "",
+      "video_channel": "",
+      "video_why": "",
+      "buy": {
+        "tier": "More features",
+        "pick": "Carex Day-Light Elite (CCFDL93023)",
+        "check": "\"Elite\" in the title, sold by Carex or a major retailer",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "verilux-happylight-luxe",
+      "category": "generic",
+      "name": "Verilux HappyLight Luxe LED Light Therapy Lamp (VT43)",
+      "short": "Verilux HappyLight Luxe",
+      "badge": "Small and cheap · rated 10,000 lux at 6 inches",
+      "chip": "53 sq in lens · four brightness levels · 3-year warranty",
+      "art": {
+        "shape": "tile",
+        "label": "Verilux HappyLight Luxe"
+      },
+      "price": "$69.99 at Target and Best Buy (Target page and Best Buy search result, Dec 4, 2026); sold out at Verilux",
+      "buy_if": "you will sit close, about 6 inches away, for a short session, or want a small lamp for a desk or a travel bag. Owners on Costco's site rate it 4.5 of 5 from 450+ ratings (reported by SlashGear, Dec 9, 2025).",
+      "skip_if": "you want 10,000 lux at a normal sitting distance: Verilux's manual rates it at 6 inches, and farther away you get less. Get the Carex Classic Plus instead.",
+      "owners": "Praise for brightness and size; complaints about headaches or dry eyes for some owners and a stand that comes off (Costco reviews via SlashGear, Dec 2025), and one Staples review of a unit that died after a season.",
+      "cta": "https://www.amazon.com/s?k=Verilux+HappyLight+Luxe+VT43&tag=verdictpicks-20",
+      "video": "",
+      "video_title": "",
+      "video_channel": "",
+      "video_why": "",
+      "buy": {
+        "tier": "Sit-close budget pick",
+        "pick": "Verilux HappyLight Luxe (VT43, white VT43WW3)",
+        "check": "VT43 in the listing and sold by Verilux or a major retailer: Verilux says sales by unauthorized marketplace sellers void the warranty",
         "label": "See today's price"
       }
     }

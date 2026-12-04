@@ -3846,9 +3846,125 @@
      "seen": "$56.59 (search result), Dec 2026"
     }
    ]
+  },
+  {
+   "key": "carex-day-light-classic-plus",
+   "category": "comfort",
+   "name": "Carex Day-Light Classic Plus light therapy lamp (DL93011)",
+   "guide": "sad-lamps-10000-lux",
+   "card": [
+    "posts/2026-12-sad-lamp-10000-lux-distance",
+    "carex-classic-plus"
+   ],
+   "model": "DL93011 (Carex SKU CCFDL93011), 16 x 13 in screen, 10,000 lux at 12-14 in (maker); Yale measured 10,000 lux at 13 in. The older Day-Light Classic DL930 is discontinued.",
+   "street": "Carex $169.99 (Dec 4, 2026); Walmart $145.60, was $199.99 (search result, Dec 2026); Kohl's listed, out of stock",
+   "good": "under $150",
+   "great": "$120 or less",
+   "verdict": "buy",
+   "why": "$145.60 at Walmart is 27% under its $199.99 'was' price and $24 under Carex (Dec 2026); prices did not dip reliably in January in what we found.",
+   "sources": "carex.com product page (fetched Dec 4, 2026); walmart.com and kohls.com search results, Dec 2026",
+   "checked": "2026-12-04",
+   "stores": [
+    {
+     "name": "Carex",
+     "url": "https://carex.com/products/carex-day-light-classic-plus-light-therapy-sun-lamp",
+     "seen": "$169.99, Dec 4, 2026"
+    },
+    {
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/102185110",
+     "seen": "$145.60 (was $199.99, search result), Dec 2026"
+    }
+   ]
+  },
+  {
+   "key": "carex-day-light-sky",
+   "category": "comfort",
+   "name": "Carex Day-Light Sky light therapy lamp (DL2000)",
+   "guide": "sad-lamps-10000-lux",
+   "card": [
+    "posts/2026-12-sad-lamp-10000-lux-distance",
+    "carex-sky"
+   ],
+   "model": "DL2000 (Carex SKU CCFDL2000US), 13.5 x 10 in panel on a desk-lamp stand; Yale measured 11,000 lux at 12 in; met every criterion in the 2019 Yale-led test (X6).",
+   "street": "Carex $139.99 (Dec 4, 2026); Walmart $255.48, out of stock and marked not returnable (search result, Dec 2026)",
+   "good": "under $140",
+   "great": "$115 or less",
+   "verdict": "ok",
+   "why": "Carex's own $139.99 is the lowest price we found (Dec 4, 2026); avoid the higher, non-returnable Walmart listing.",
+   "sources": "carex.com (fetched Dec 4, 2026); walmart.com search result, Dec 2026",
+   "checked": "2026-12-04",
+   "stores": [
+    {
+     "name": "Carex",
+     "url": "https://www.carex.com/item/CCFDL2000US/Day-Light-Sky/",
+     "seen": "$139.99, Dec 4, 2026"
+    }
+   ]
+  },
+  {
+   "key": "carex-day-light-elite",
+   "category": "comfort",
+   "name": "Carex Day-Light Elite light therapy lamp (CCFDL93023)",
+   "guide": "sad-lamps-10000-lux",
+   "card": [
+    "posts/2026-12-sad-lamp-10000-lux-distance",
+    "carex-elite"
+   ],
+   "model": "CCFDL93023, 15.75 x 13 in screen, 10,000 lux at 12-14 in (maker; no independent measurement found), timer 15-60 min.",
+   "street": "Carex $189.99 (Dec 4, 2026)",
+   "good": "under $170",
+   "great": "$150 or less",
+   "verdict": "ok",
+   "why": "Only Carex's list price was found (Dec 4, 2026); it costs $20 more than the measured Classic Plus at Carex.",
+   "sources": "carex.com product page, fetched Dec 4, 2026",
+   "checked": "2026-12-04",
+   "stores": [
+    {
+     "name": "Carex",
+     "url": "https://carex.com/products/carex-day-light-elite-light-therapy-lamp",
+     "seen": "$189.99, Dec 4, 2026"
+    }
+   ]
+  },
+  {
+   "key": "verilux-happylight-luxe",
+   "category": "comfort",
+   "name": "Verilux HappyLight Luxe light therapy lamp (VT43)",
+   "guide": "sad-lamps-10000-lux",
+   "card": [
+    "posts/2026-12-sad-lamp-10000-lux-distance",
+    "verilux-happylight-luxe"
+   ],
+   "model": "VT43 (white VT43WW3), 53 sq in lens, 10,000 lux at 6 in per the Verilux manual; no independent measurement found. The Lucent (VT22, $39.99) has the same 6-inch rating.",
+   "street": "Target $69.99 (Dec 4, 2026); Best Buy and Staples $69.99 (search results, Dec 2026); Kohl's $79.99; Verilux $69.99, sold out",
+   "good": "under $60",
+   "great": "$50 or less",
+   "verdict": "ok",
+   "why": "$69.99 is the same at every store we checked (Dec 2026), so there is no reason to wait for a sale that has not appeared; buy where returns last 90 days.",
+   "sources": "target.com (fetched Dec 4, 2026); bestbuy.com, staples.com, kohls.com search results; verilux.com, Dec 2026",
+   "checked": "2026-12-04",
+   "stores": [
+    {
+     "name": "Verilux",
+     "url": "https://www.verilux.com/products/happylight-luxe",
+     "seen": "$69.99, sold out, Dec 4, 2026"
+    },
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/verilux-happylight-luxe-led-light-therapy-lamp/-/A-91648449",
+     "seen": "$69.99, Dec 4, 2026"
+    },
+    {
+     "name": "Best Buy",
+     "url": "https://www.bestbuy.com/site/verilux-happylight-luxe-led-light-therapy-lamp-53-sq-in-lens-size-bright-white/6460236.p?skuId=6460236",
+     "seen": "$69.99 (search result), Dec 2026"
+    }
+   ]
   }
  ],
  "changelog": [
+  "Dec 4, 2026: four light therapy lamps added for the 10,000-lux SAD lamp guide. Carex Day-Light Classic Plus $145.60 at Walmart ($169.99 Carex): buy. Carex Day-Light Sky $139.99 at Carex: ok. Carex Day-Light Elite $189.99 at Carex: ok. Verilux HappyLight Luxe $69.99 at Target, the same everywhere: ok. No CPSC recall for Carex, Verilux or Northern Light Technologies lamps.",
   "Dec 3, 2026: Owala FreeSip 24 oz re-checked for the improve day: $23.99 at Target (Owala back to $29.99 after its Nov 22–30 sale), verdict stays buy. Added Stanley Quencher H2.0 40 oz ($45 Target, $50 Stanley: wait) and YETI Rambler 26 oz Straw Bottle ($40 YETI, $32 some colours at Dick's: ok). No CPSC recall for any of them.",
   "Dec 2, 2026: five humidifiers added for the distilled-water running-cost guide. Honeywell HEV320B $49.95 at Honeywell (out of stock that day): buy. Vornado Evap40 $149.99 list everywhere: ok. Levoit Classic 300S $60 at Walmart: buy. Levoit LV600HH $99.99 at Levoit and Best Buy: wait. Vicks V750 $38.66 at Walmart: buy. No CPSC recall found for any of them.",
   "Dec 1, 2026: AirTag 2 4-pack re-checked ($89.99 at Target, up from $79.99 on Nov 28; verdict now ok, wait for $80 unless you need it this month); Chipolo Pop added ($89 for four at Target).",

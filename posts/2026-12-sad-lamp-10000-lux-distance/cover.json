@@ -1,26 +1,26 @@
 {
-  "hero": "sad-lamps-10000-lux",
-  "title_size": 66,
+  "hero": "carex-classic-plus",
+  "title_size": 62,
   "title": [
-    "SAD lamp distance:",
-    "WRITE: line two",
-    "WRITE: line three"
+    "\"10,000 lux\" SAD lamps:",
+    "only 7 of 24 hit it at",
+    "the maker's distance"
   ],
   "subtitle": [
-    "WRITE: one sentence of what the guide answers,",
-    "wrapped at about fifty characters per line,",
-    "three lines at most."
+    "Yale's lab measurements, our audit of 40 store",
+    "listings, and which light boxes reach 10,000 lux",
+    "at a distance you can actually sit at."
   ],
-  "footer": "Product of the day · SAD lamps: 10,000 lux at what distance · Verdict Picks",
-  "alt": "SAD lamps: 10,000 lux at what distance: is it worth it, how to use it, and why Amazon is the place to buy it (Verdict Picks)",
+  "footer": "Comparison · 10,000 lux SAD lamps 2026 · Verdict Picks",
+  "alt": "10,000 lux SAD lamps 2026: in a 24-device lab test only 7 reached 10,000 lux at the maker's own distance; Yale measured the Carex Day-Light Classic Plus at 10,000 lux at 13 inches (Verdict Picks)",
   "pin": [
-    "WRITE: bullet one",
-    "WRITE: bullet two",
-    "WRITE: bullet three"
+    "7 of 24 hit 10,000 lux at the stated distance",
+    "Only 6 of 40 store listings say the distance",
+    "Yale and journal data, Dec 2026"
   ],
   "url": "https://acts39.blogspot.com/2026/12/10-000-lux-sad-lamps-2026.html",
   "style": "bright",
   "products": [
-    "sad-lamps-10000-lux"
+    "carex-classic-plus"
   ]
 }

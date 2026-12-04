@@ -2,13 +2,13 @@
   "strips": [
     {
       "id": "in-real-life",
-      "card": "sad-lamps-10000-lux",
-      "title": "A day with the SAD lamp distance — in real life",
+      "card": "carex-classic-plus",
+      "title": "The first four weeks with a light box: in real life",
       "panels": [
         {
           "glyph": "clock",
-          "head": "WRITE",
-          "text": "WRITE",
+          "head": "Before you buy",
+          "text": "Ask your clinician first, especially with bipolar disorder or eye disease (Mayo Clinic, NIMH).",
           "host": {
             "pose": "present"
           }
@@ -16,18 +16,18 @@
         {
           "glyph": "check",
           "product": true,
-          "head": "WRITE",
-          "text": "WRITE"
+          "head": "Morning one",
+          "text": "Within an hour of waking: the box at its stated distance, slightly above and to the side. 20 to 30 minutes."
         },
         {
           "glyph": "warning",
-          "head": "WRITE",
-          "text": "WRITE"
+          "head": "Headache or jittery?",
+          "text": "Sit a little farther back or shorten the session; eyes open, but don't stare into it."
         },
         {
           "glyph": "sun",
-          "head": "WRITE",
-          "text": "WRITE",
+          "head": "Week four",
+          "text": "Yale says four weeks is enough to tell if it works. Buy where returns last that long.",
           "host": {
             "pose": "thumbsup"
           }

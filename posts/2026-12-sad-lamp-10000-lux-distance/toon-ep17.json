@@ -1,0 +1,112 @@
+{
+ "id": "ep17",
+ "title": "Ten Thousand Lux, From Where?",
+ "panels": 12,
+ "ai_art": true,
+ "series": "Verdict Picks Toon",
+ "slices": [
+  {
+   "file": "ep17-1.webp",
+   "w": 800,
+   "h": 1327,
+   "alt": "Comic, part 1 of 13: Verdict Picks Toon: Ten Thousand Lux, From Where? Caption: January. 7 a.m. Still dark outside. Grandma June: Wake me when it's spring."
+  },
+  {
+   "file": "ep17-2.webp",
+   "w": 800,
+   "h": 1180,
+   "alt": "Comic, part 2 of 13: Jo: Grandma, a light box! This little one says 10,000 lux."
+  },
+  {
+   "file": "ep17-3.webp",
+   "w": 800,
+   "h": 976,
+   "alt": "Comic, part 3 of 13: Vera: 10,000 lux... from how far away? (Sound: ?!)"
+  },
+  {
+   "file": "ep17-4.webp",
+   "w": 800,
+   "h": 717,
+   "alt": "Comic, part 4 of 13: Vera: Light spreads out. Lux at the lamp isn't lux at your face. Grandma June: So I eat breakfast nose-first?"
+  },
+  {
+   "file": "ep17-5.webp",
+   "w": 800,
+   "h": 850,
+   "alt": "Comic, part 5 of 13: Board, A lab test of 24 light devices: Tested 24 devices, 12 makers; 10,000 lux at maker's distance 7; ...and every clinical criterion 3 of those 7 Oldham, Oldham and Desan (Yale), Psychiatric Research and Clinical Practice, 2019."
+  },
+  {
+   "file": "ep17-6.webp",
+   "w": 800,
+   "h": 972,
+   "alt": "Comic, part 6 of 13: Grandma June: Only SEVEN of 24?!"
+  },
+  {
+   "file": "ep17-7.webp",
+   "w": 800,
+   "h": 700,
+   "alt": "Comic, part 7 of 13: Board, Yale's bar for a light box: Straight on 7,500+ lux at about 11 in; Head 5 in to the side 5,000+ lux; Comfort no glare; Fair trial about 4 weeks Yale Department of Psychiatry, How Should I Obtain a Light Box? (updated Feb 4, 2025)."
+  },
+  {
+   "file": "ep17-8.webp",
+   "w": 800,
+   "h": 717,
+   "alt": "Comic, part 8 of 13: Vera: Pick one measured at a distance you can sit at."
+  },
+  {
+   "file": "ep17-9.webp",
+   "w": 800,
+   "h": 880,
+   "alt": "Comic, part 9 of 13: Board, Measured by Yale psychiatry: Carex Day-Light Classic Plus 10,000 lux at 13 in; Carex Day-Light Sky 11,000 lux at 12 in; BOXelite 7,000 lux at about 16 in Yale Department of Psychiatry's light-box page (updated Feb 4, 2025). More in the guide below."
+  },
+  {
+   "file": "ep17-10.webp",
+   "w": 800,
+   "h": 937,
+   "alt": "Comic, part 10 of 13: Grandma June: Step one: I'm asking my doctor. Jo: Mayo Clinic says the same. Especially with eye trouble."
+  },
+  {
+   "file": "ep17-11.webp",
+   "w": 800,
+   "h": 737,
+   "alt": "Comic, part 11 of 13: Grandma June: And the box must say the distance. In writing! Jo: And a store with a long return window."
+  },
+  {
+   "file": "ep17-12.webp",
+   "w": 800,
+   "h": 940,
+   "alt": "Comic, part 12 of 13: Vera: Mornings, at the box's distance. Light from above, eyes open, no staring. Caption: Mayo Clinic and Yale guidance. Not medical advice. Characters and scenes are fictional; no product was used or tested in this story."
+  },
+  {
+   "file": "ep17-13.webp",
+   "w": 800,
+   "h": 486,
+   "alt": "Comic, part 13 of 13: Which light boxes were measured at a distance you can actually sit at, and who should talk to a doctor first, is below."
+  }
+ ],
+ "transcript": [
+  "Verdict Picks Toon: Ten Thousand Lux, From Where?",
+  "Caption: January. 7 a.m. Still dark outside.",
+  "Grandma June: Wake me when it's spring.",
+  "Jo: Grandma, a light box! This little one says 10,000 lux.",
+  "Vera: 10,000 lux... from how far away?",
+  "(Sound: ?!)",
+  "Vera: Light spreads out. Lux at the lamp isn't lux at your face.",
+  "Grandma June: So I eat breakfast nose-first?",
+  "Board, A lab test of 24 light devices: Tested 24 devices, 12 makers; 10,000 lux at maker's distance 7; ...and every clinical criterion 3 of those 7",
+  "Oldham, Oldham and Desan (Yale), Psychiatric Research and Clinical Practice, 2019.",
+  "Grandma June: Only SEVEN of 24?!",
+  "Board, Yale's bar for a light box: Straight on 7,500+ lux at about 11 in; Head 5 in to the side 5,000+ lux; Comfort no glare; Fair trial about 4 weeks",
+  "Yale Department of Psychiatry, How Should I Obtain a Light Box? (updated Feb 4, 2025).",
+  "Vera: Pick one measured at a distance you can sit at.",
+  "Board, Measured by Yale psychiatry: Carex Day-Light Classic Plus 10,000 lux at 13 in; Carex Day-Light Sky 11,000 lux at 12 in; BOXelite 7,000 lux at about 16 in",
+  "Yale Department of Psychiatry's light-box page (updated Feb 4, 2025). More in the guide below.",
+  "Grandma June: Step one: I'm asking my doctor.",
+  "Jo: Mayo Clinic says the same. Especially with eye trouble.",
+  "Grandma June: And the box must say the distance. In writing!",
+  "Jo: And a store with a long return window.",
+  "Vera: Mornings, at the box's distance. Light from above, eyes open, no staring.",
+  "Caption: Mayo Clinic and Yale guidance. Not medical advice. Characters and scenes are fictional; no product was used or tested in this story.",
+  "Which light boxes were measured at a distance you can actually sit at, and who should talk to a doctor first, is below."
+ ]
+}
