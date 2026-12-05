@@ -32,3 +32,6 @@ Blogger 편집기 → 각 글 → 오른쪽 "검색 설명"에 아래 문구를 
 - **쇼츠 자막 언어**: 지금 6개(en id vi pt es ko) / 11개로 복귀 / 2주간 영어·스페인어만 시험.
 - **핀터레스트**: 피드에서 핀이 실제로 만들어지고 있는지 Pinterest 계정에서 확인. 되고 있으면 겨울 글 10편용 새 핀 24개(전문가 초안 준비됨)를 만듭니다.
 - **레딧**: `daily/reddit-drafts-2026-12.md` (서브레딧 규칙에 맞게 다시 씀; 게시 당일 각 서브레딧 규칙 재확인).
+
+## 완료 기록
+- 2026-12-05: 네이버 서치어드바이저 등록. 테마 <head>에 소유확인 메타 태그 반영 확인(라이브: `<meta content='1be1773aefda7b956ec727c46dfdf1fad519716e' name='naver-site-verification'/>`), 사이트맵(sitemap.xml, sitemap-pages.xml)과 RSS(rss.xml) 제출. 테마 저장을 막던 AdSense1·AdSense2 가젯의 깨진 widget-settings 블록 삭제(가젯은 이미 꺼져 있었음, 자동 광고 코드는 그대로). 12월 12일 비교 때 네이버 수집 현황도 확인.
