@@ -31,7 +31,7 @@ def pending(ids, only):
     out = []
     for name, s in ids.get("seasons", {}).items():
         if todo(s) and (ROOT / "shorts" / f"{name}.mp4").exists(): out.append(name)
-    eps = sorted((k for k, v in ids.items() if k.startswith("ep") and isinstance(v, dict) and todo(v)
+    eps = sorted((k for k, v in ids.items() if k.startswith("ep") and isinstance(v, dict) and todo(v) and not v.get("hold")
                   and (ROOT / "shorts" / f"{k}.mp4").exists()), key=lambda k: int(k[2:]))
     out += eps
     return [x for x in out if not only or x in only]
