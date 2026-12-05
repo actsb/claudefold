@@ -474,6 +474,17 @@ def scheduled(entry):
     t = entry.get("publish_at")
     return bool(t) and datetime.datetime.fromisoformat(t.replace("Z", "+00:00")) > datetime.datetime.now(datetime.timezone.utc)
 
+FAVORITES = ('<p id="vp-favorites" style="margin:1.4em 0 0;text-align:center;">'
+             '<a href="https://www.google.com/preferences/favorites?q=acts39.blogspot.com" rel="noopener" target="_blank" '
+             'style="display:inline-block;text-decoration:none;font-weight:700;font-size:15px;padding:10px 16px;border-radius:9px;background:#fff;color:#1B2A41;border:2px solid #1B2A41;">'
+             'Add Verdict Picks to your Google favorites</a></p>')
+def favorites_line(html):
+    """Google Favorites (2026-12-01; research/search-ai-visibility-2026-12.md, action 6): one plain deeplink at the end of
+    every post, added at publish time so no post needs a rebuild. Wording must say "favorites"; no Google logo."""
+    if 'id="vp-favorites"' in html: return html
+    i = html.rfind("</div>")
+    return html[:i] + FAVORITES + html[i:] if i >= 0 else html + FAVORITES
+
 def top_short(key, html):
     """Put the post's Verdict Picks Toon Short (YouTube, Prof H Lab) first in the post, with its VideoObject JSON-LD,
     a Watch-on-YouTube link and a subscribe link. Entries live in shorts/youtube-ids.json; one with "id": null (built,
@@ -568,7 +579,7 @@ posts_by_url = {p["url"]: p for p in live.get("items", []) if p.get("url")}
 for key, P in POSTS.items():
     if ONLY and key != ONLY:
         continue
-    content = top_short(key, inline_images(strip_comments((pathlib.Path(P["dir"]) / "post.html").read_text(encoding="utf-8"))))
+    content = favorites_line(top_short(key, inline_images(strip_comments((pathlib.Path(P["dir"]) / "post.html").read_text(encoding="utf-8")))))
     if re.search(r"\bWRITE\b", content):
         print(f"post {key} skipped: {P['dir']}/post.html still has a WRITE marker"); continue
     # a live post is found by its URL first, so a changed title never creates a duplicate post
