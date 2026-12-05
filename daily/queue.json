@@ -1232,454 +1232,6 @@
    ]
   },
   {
-   "key": "spot-cleaner-vs",
-   "slug": "bissell-little-green-vs-hoover-cleanslate-vs-spotclean-pro",
-   "date": "2026-12-07",
-   "status": "queued",
-   "format": "roundup",
-   "model": "posts/2026-10-best-bidet-2026",
-   "name": "Bissell Little Green vs Hoover CleanSlate vs SpotClean Pro",
-   "short": "spot cleaner showdown",
-   "category": "generic",
-   "art": {
-    "shape": "tile",
-    "label": "spot cleaner showdown"
-   },
-   "search": "Hoover CleanSlate",
-   "title": "Bissell Little Green vs Hoover CleanSlate vs SpotClean Pro 2026: Which Spot Cleaner for Pet Accidents?",
-   "slug_title": "Little Green vs CleanSlate vs SpotClean Pro 2026",
-   "labels": [
-    "Cleaning",
-    "Carpet Cleaners",
-    "Pets",
-    "Comparison",
-    "Buying Guide",
-    "Amazon Finds"
-   ],
-   "hook": "r/CleaningTips: couch and carpet stains are top topics; builds on our Little Green review; floor care is cheapest on Black Friday (Adobe)",
-   "picks": "Little Green, Hoover CleanSlate, SpotClean Pro (and the Little Green Pet Pro variant): tank size, suction, hose tools, formula cost per ounce, parts, warranty, owner complaints from Target/Walmart/Best Buy reviews. Stores: Target, Walmart, Kohl's, bissell.com, hoover.com",
-   "cluster": "cleaning",
-   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
-  },
-  {
-   "key": "dog-food-price-per-pound",
-   "slug": "dog-food-price-per-pound-chewy-walmart-target-costco",
-   "date": "2026-12-09",
-   "status": "queued",
-   "format": "roundup",
-   "model": "posts/2026-10-best-bidet-2026",
-   "name": "Dog food price per pound across stores",
-   "short": "dog food price per pound",
-   "category": "generic",
-   "art": {
-    "shape": "tile",
-    "label": "dog food price per pound"
-   },
-   "search": "Purina Pro Plan large breed",
-   "title": "Chewy vs Walmart vs Target vs Costco 2026: Dog Food Price per Pound (Purina Pro Plan, Blue Buffalo, Kirkland)",
-   "slug_title": "Dog Food Price per Pound 2026",
-   "labels": [
-    "Pets",
-    "Dog Food",
-    "Price Check",
-    "Comparison",
-    "Save Money",
-    "Amazon Finds"
-   ],
-   "hook": "pet products +93% in Cyber Week (Adobe); current results are undated affiliate pages; a monthly refresh gives readers a reason to come back",
-   "picks": "Purina Pro Plan (one formula), Blue Buffalo Life Protection (one formula), Kirkland Signature (Costco): bag sizes, price per pound at Chewy (with and without Autoship), Walmart, Target, Costco, Petco, each dated; Amazon gets a link only, never a price",
-   "cluster": "pets",
-   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
-  },
-  {
-   "key": "litter-box-3-year-cost",
-   "slug": "litter-robot-4-vs-petkit-puramax-2-cost",
-   "date": "2026-12-11",
-   "status": "queued",
-   "format": "roundup",
-   "model": "posts/2026-10-best-bidet-2026",
-   "name": "Litter-Robot 4 vs PETKIT PuraMax 2 vs Pura X 3-year cost",
-   "short": "litter box 3-year cost",
-   "category": "generic",
-   "art": {
-    "shape": "tile",
-    "label": "litter box 3-year cost"
-   },
-   "search": "PETKIT PuraMax 2",
-   "title": "Litter-Robot 4 vs PETKIT PuraMax 2 vs Pura X 2026: The Real 3-Year Cost (Liners, Filters, Litter)",
-   "slug_title": "Litter-Robot 4 vs PuraMax 2 vs Pura X 2026",
-   "labels": [
-    "Pets",
-    "Cats",
-    "Litter Boxes",
-    "Comparison",
-    "Running Cost",
-    "Amazon Finds"
-   ],
-   "hook": "the 'worth it' query is crowded but nobody totals liners, filters, litter and warranty over 3 years; we have the Whisker press photo; links our pet products guide",
-   "picks": "LR4, PuraMax 2, Pura X: price at maker stores and Chewy/Petco/Best Buy (dated), consumables per month, litter type, app and sensor complaints from non-Amazon reviews, warranty, a 3-year total table",
-   "cluster": "pets",
-   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
-  },
-  {
-   "key": "enzyme-cleaner-vs",
-   "slug": "natures-miracle-vs-rocco-roxie-vs-angry-orange",
-   "date": "2026-12-14",
-   "status": "queued",
-   "format": "roundup",
-   "model": "posts/2026-10-best-bidet-2026",
-   "name": "Nature's Miracle vs Rocco & Roxie vs Angry Orange",
-   "short": "pet stain cleaners",
-   "category": "generic",
-   "art": {
-    "shape": "tile",
-    "label": "pet stain cleaners"
-   },
-   "search": "enzyme cleaner pet urine",
-   "title": "Nature's Miracle vs Rocco & Roxie vs Angry Orange 2026: Which Pet Stain Cleaner Is Worth It per Ounce?",
-   "slug_title": "Nature's Miracle vs Rocco & Roxie vs Angry Orange 2026",
-   "labels": [
-    "Pets",
-    "Cleaning",
-    "Comparison",
-    "Under $25",
-    "Buying Guide",
-    "Amazon Finds"
-   ],
-   "hook": "r/CleaningTips: smell and odor are the top topic, pet urine close behind; unit-price math and published ingredients nobody lines up",
-   "picks": "the three plus one store brand: enzyme vs citrus vs oxidizer, published ingredients (SDS / CA SB 258 disclosures), cost per ounce at Chewy, Petco, Walmart, Target, Home Depot, how to use on carpet vs mattress, what fails",
-   "cluster": "pets",
-   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
-  },
-  {
-   "key": "car-battery-costco-walmart",
-   "slug": "car-battery-costco-vs-walmart-vs-sams-club",
-   "date": "2026-12-16",
-   "status": "queued",
-   "format": "roundup",
-   "model": "posts/2026-10-best-bidet-2026",
-   "name": "Car batteries at Costco vs Walmart vs Sam's Club",
-   "short": "car battery prices",
-   "category": "generic",
-   "art": {
-    "shape": "tile",
-    "label": "car battery prices"
-   },
-   "search": "car battery tester",
-   "title": "Costco vs Walmart vs Sam's Club Car Batteries 2026: Price and Warranty Compared (Interstate, EverStart, Duralast)",
-   "slug_title": "Costco vs Walmart Car Battery 2026",
-   "labels": [
-    "Car",
-    "Car Batteries",
-    "Comparison",
-    "Save Money",
-    "Winter",
-    "Amazon Finds"
-   ],
-   "hook": "winter battery failures; r/Frugal store-choice threads (Costco/Sam's 436-845 comments); complements our jump starter and winter car kit posts",
-   "picks": "Interstate (Costco), EverStart (Walmart), Duralast (AutoZone), Sam's Club (Energizer/Duracell): group sizes, CCA, free-replacement period, install and core charge, dated prices; products to link on Amazon: a battery tester and a jump starter (no battery prices from Amazon)",
-   "cluster": "car",
-   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
-  },
-  {
-   "key": "store-brand-vs-name-brand",
-   "slug": "store-brand-vs-name-brand-cleaning",
-   "date": "2026-12-18",
-   "status": "queued",
-   "format": "roundup",
-   "model": "posts/2026-10-best-bidet-2026",
-   "name": "Store brand vs name brand cleaning products",
-   "short": "store brand vs name brand",
-   "category": "generic",
-   "art": {
-    "shape": "tile",
-    "label": "store brand vs name brand"
-   },
-   "search": "Cascade Platinum",
-   "title": "Kirkland vs Cascade, Up&Up vs Clorox Wipes, Great Value vs Dawn 2026: Is the Store Brand the Same?",
-   "slug_title": "Store Brand vs Name Brand Cleaning 2026",
-   "labels": [
-    "Cleaning",
-    "Save Money",
-    "Comparison",
-    "Household",
-    "Buying Guide",
-    "Amazon Finds"
-   ],
-   "hook": "r/Frugal's most-commented buying thread is store brand vs name brand (1,422 comments); ingredient lists are public (CA SB 258); a non-Amazon comparison by nature",
-   "picks": "dishwasher pods, disinfecting wipes, dish soap: ingredient lists side by side (published SDS/disclosures), independent test results where they exist, cost per load/wipe at Costco, Sam's, Walmart, Target (dated); the name brands get Amazon links",
-   "cluster": "cleaning",
-   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
-  },
-  {
-   "key": "bidet-attachment-vs-seat",
-   "slug": "bidet-attachment-vs-bidet-seat",
-   "date": "2026-12-21",
-   "status": "queued",
-   "format": "roundup",
-   "model": "posts/2026-10-best-bidet-2026",
-   "name": "Bidet attachment vs bidet seat",
-   "short": "bidet attachment vs seat",
-   "category": "generic",
-   "art": {
-    "shape": "flat",
-    "body": "#F2F2F2",
-    "accent": "#3A7BD5"
-   },
-   "search": "bidet attachment vs bidet seat",
-   "title": "Bidet Attachment vs Bidet Seat 2026: Which One Fits Your Toilet and Budget?",
-   "slug_title": "Bidet Attachment vs Bidet Seat 2026",
-   "labels": [
-    "Bathroom",
-    "Bidets",
-    "Comparison",
-    "Buying Guide",
-    "Amazon Finds"
-   ],
-   "hook": "the question every first-time buyer asks; links our best bidet guide",
-   "picks": "one attachment (LUXE NEO 185), one manual seat (KOHLER PureWash M300), one electric seat (TOTO Washlet S2 or SmartBidet SB-1000): fit (round vs elongated), outlet, install, warm water, cost over five years",
-   "cluster": "bathroom",
-   "source": "daily/strategy-2026-10.md section 11 (October 17 retarget)"
-  },
-  {
-   "key": "robot-mop-types",
-   "slug": "roller-mop-vs-spinning-mop-pads-robot-vacuum",
-   "date": "2026-12-23",
-   "status": "queued",
-   "format": "roundup",
-   "model": "posts/2026-10-best-bidet-2026",
-   "name": "Roller mop vs spinning mop pads",
-   "short": "robot mop types",
-   "category": "generic",
-   "art": {
-    "shape": "tile",
-    "label": "robot mop types"
-   },
-   "search": "robot vacuum roller mop",
-   "title": "Roller Mop vs Spinning Mop Pads 2026: Which Robot Vacuum Mop Works on Your Floors?",
-   "slug_title": "Roller Mop vs Spinning Mop 2026",
-   "labels": [
-    "Robot Vacuums",
-    "Cleaning",
-    "Comparison",
-    "Buying Guide",
-    "Floors",
-    "Amazon Finds"
-   ],
-   "hook": "r/RobotVacuums roller-vs-spin threads; we have press photos for Narwal Flow 2, Roborock Saros and Dreame X50; links our robot vacuum guide",
-   "picks": "how each mop type works, which floors and grout lines it suits, water and pad maintenance, consumables cost per year, 3-4 models by type (Narwal Flow 2, Roborock Qrevo Curv 2 or Saros, Ecovacs T90 Pro Omni, Dreame X50) with Price Check lines; we did not test, say so. Stores: Best Buy, Costco, Target, Walmart, maker stores",
-   "cluster": "cleaning",
-   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
-  },
-  {
-   "key": "dog-gps-tracker-cost",
-   "slug": "fi-vs-tractive-vs-halo-vs-airtag-dog-cost",
-   "date": "2026-12-25",
-   "status": "queued",
-   "format": "roundup",
-   "model": "posts/2026-10-best-bidet-2026",
-   "name": "Fi vs Tractive vs Halo vs AirTag on a dog",
-   "short": "dog GPS tracker cost",
-   "category": "generic",
-   "art": {
-    "shape": "tile",
-    "label": "dog GPS tracker cost"
-   },
-   "search": "Tractive GPS dog tracker",
-   "title": "Fi vs Tractive vs Halo vs AirTag on a Dog 2026: What a GPS Tracker Really Costs per Month",
-   "slug_title": "Fi vs Tractive vs Halo vs AirTag 2026",
-   "labels": [
-    "Pets",
-    "Dogs",
-    "GPS Trackers",
-    "Running Cost",
-    "Comparison",
-    "Amazon Finds"
-   ],
-   "hook": "subscription prices change and are public; tech + pets crossover; links our AirTag 2 review",
-   "picks": "Fi Series 3+, Tractive, Halo Collar 4, AirTag 2 in a collar holder: device price at maker stores and Chewy/Best Buy (dated), monthly plans, 2-year total, range and battery, escape alerts, who needs what",
-   "cluster": "pets",
-   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
-  },
-  {
-   "key": "kettle-that-lasts",
-   "slug": "electric-kettle-that-lasts",
-   "date": "2026-12-28",
-   "status": "queued",
-   "format": "roundup",
-   "model": "posts/2026-10-best-bidet-2026",
-   "name": "Electric kettles that last",
-   "short": "kettles that last",
-   "category": "generic",
-   "art": {
-    "shape": "tile",
-    "label": "kettles that last"
-   },
-   "search": "electric kettle stainless steel",
-   "title": "Electric Kettles That Last 2026: What Fails First and Which Models Have Replaceable Parts",
-   "slug_title": "Electric Kettles That Last 2026",
-   "labels": [
-    "Kitchen",
-    "Kettles",
-    "Buy It for Life",
-    "Buying Guide",
-    "Gift Ideas",
-    "Amazon Finds"
-   ],
-   "hook": "r/BuyItForLife kettle threads (117 comments); the Zwilling kettle recall (May 14, 2026); warranty and parts tables nobody keeps",
-   "picks": "4-5 kettles (e.g. Cosori, Fellow Stagg EKG, Breville, a $25 Hamilton Beach): what fails first per owner reports at Target/Walmart/Best Buy (dated, counted), warranty, plastic contact, gooseneck vs regular, Price Check lines; check /p/recall-check.html first",
-   "cluster": "kitchen",
-   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
-  },
-  {
-   "key": "pillow-cost-per-year",
-   "slug": "when-to-replace-pillows-cost-per-year",
-   "date": "2026-12-30",
-   "status": "queued",
-   "format": "roundup",
-   "model": "posts/2026-10-best-bidet-2026",
-   "name": "When to replace pillows, cost per year",
-   "short": "pillow cost per year",
-   "category": "generic",
-   "art": {
-    "shape": "tile",
-    "label": "pillow cost per year"
-   },
-   "search": "Beckham Hotel Collection pillows",
-   "title": "When to Replace Your Pillows 2026: Beckham vs Costco vs Target Pillows, Cost per Year",
-   "slug_title": "When to Replace Pillows 2026",
-   "labels": [
-    "Sleep",
-    "Pillows",
-    "Running Cost",
-    "Comparison",
-    "Home Comfort",
-    "Amazon Finds"
-   ],
-   "hook": "r/BuyItForLife pillow threads (343 and 299 comments); builds on our Beckham pillows review; cost per year is a frame nobody uses",
-   "picks": "replacement signs (fold test, washing rules from makers), lifespan by fill type, Beckham, Costco (Hotel Grand/Sealy), Target (Threshold/Casaluna), a down option: price at each store (dated), expected years, cost per year",
-   "cluster": "comfort",
-   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
-  },
-  {
-   "key": "cleaning-reset",
-   "slug": "cleaning-reset",
-   "date": "2027-01-01",
-   "status": "queued",
-   "format": "roundup",
-   "model": "posts/2026-10-best-bidet-2026",
-   "name": "January cleaning reset: the tools that make a deep clean faster",
-   "short": "cleaning reset",
-   "category": "generic",
-   "art": {
-    "shape": "cylinder",
-    "body": "#1E8E5A",
-    "accent": "#F2F2F2"
-   },
-   "search": "deep cleaning tools",
-   "title": "January Cleaning Reset 2026: The Tools That Make a Deep Clean Faster",
-   "slug_title": "January Cleaning Reset",
-   "labels": [
-    "Home Cleaning",
-    "Buying Guide",
-    "Amazon Finds"
-   ],
-   "hook": "New Year deep clean; link the robot vacuum, O-Cedar and Bissell reviews; publish by Nov 20",
-   "picks": "a cordless stick vacuum, a steam mop or the O-Cedar (link), the Bissell Little Green (link), a grout brush set, microfiber cloths, a handheld vacuum; one winner per job",
-   "cluster": "cleaning",
-   "source": "daily/strategy-2026-10.md"
-  },
-  {
-   "key": "shower-filter-hard-water",
-   "slug": "do-shower-filters-work-hard-water",
-   "date": "2027-01-04",
-   "status": "queued",
-   "format": "roundup",
-   "model": "posts/2026-10-best-bidet-2026",
-   "name": "Do shower filters work on hard water",
-   "short": "shower filters",
-   "category": "generic",
-   "art": {
-    "shape": "tile",
-    "label": "shower filters"
-   },
-   "search": "shower filter vitamin C",
-   "title": "Do Shower Filters Work on Hard Water? 2026: Jolie vs Cheaper Filters, Cost per Month",
-   "slug_title": "Do Shower Filters Work 2026",
-   "labels": [
-    "Bathroom",
-    "Shower Filters",
-    "Comparison",
-    "Gift Ideas",
-    "Buying Guide",
-    "Amazon Finds"
-   ],
-   "hook": "SERP full of brand-run pages; a neutral page citing what KDF and vitamin C media remove (chlorine yes, calcium no) and utility water reports wins",
-   "picks": "Jolie and 2-3 cheaper filters: media type, what they remove per maker data and independent sources, cartridge cost per month, fit; how to read your utility's water report. Stores: Ulta, Target, Walmart, Kohl's, jolie.com",
-   "cluster": "bathroom",
-   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
-  },
-  {
-   "key": "shower-caulk-mold",
-   "slug": "mold-in-shower-caulk-remove-or-recaulk",
-   "date": "2027-01-06",
-   "status": "queued",
-   "format": "roundup",
-   "model": "posts/2026-10-best-bidet-2026",
-   "name": "Mold in shower caulk: remove or recaulk",
-   "short": "shower caulk mold",
-   "category": "generic",
-   "art": {
-    "shape": "tile",
-    "label": "shower caulk mold"
-   },
-   "search": "mold resistant silicone caulk",
-   "title": "Mold in Shower Caulk 2026: When to Clean It, When to Recaulk, and What to Buy",
-   "slug_title": "Mold in Shower Caulk 2026",
-   "labels": [
-    "Bathroom",
-    "Cleaning",
-    "How To",
-    "Buying Guide",
-    "Under $25",
-    "Amazon Finds"
-   ],
-   "hook": "r/CleaningTips mold and mildew: 127 titles in 4 weeks; troubleshooting that ends in a purchase",
-   "picks": "why caulk turns black, the cleaning test (gel bleach vs mildew remover, label directions), when to recaulk, 100% silicone vs siliconized acrylic, the tools (remover, caulk, gun, tape); maker instructions and EPA/CDC mold guidance. Stores: Home Depot, Lowe's, Walmart, Target",
-   "cluster": "bathroom",
-   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
-  },
-  {
-   "key": "dehumidifier-that-lasts",
-   "slug": "dehumidifier-that-lasts",
-   "date": "2027-01-08",
-   "status": "queued",
-   "format": "roundup",
-   "model": "posts/2026-10-best-bidet-2026",
-   "name": "Dehumidifiers that last",
-   "short": "dehumidifiers that last",
-   "category": "generic",
-   "art": {
-    "shape": "tile",
-    "label": "dehumidifiers that last"
-   },
-   "search": "ENERGY STAR dehumidifier",
-   "title": "Why Dehumidifiers Fail After Two Years 2026: The Models Owners Keep, With ENERGY STAR Data",
-   "slug_title": "Dehumidifiers That Last 2026",
-   "labels": [
-    "Home",
-    "Dehumidifiers",
-    "Buy It for Life",
-    "Running Cost",
-    "Buying Guide",
-    "Amazon Finds"
-   ],
-   "hook": "r/BuyItForLife dehumidifier threads (245 and 110 comments); the ENERGY STAR certified dehumidifier dataset is public",
-   "picks": "what fails (compressor, fan, sensor, coils) per owner reports at Home Depot/Lowe's/Walmart (dated, counted), warranty terms, ENERGY STAR capacity and efficiency, running cost per season, 3-4 models",
-   "cluster": "home",
-   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
-  },
-  {
    "key": "cozy-gifts",
    "slug": "cozy-gifts",
    "date": "2026-11-04",
@@ -2020,6 +1572,1054 @@
    "beats": "Echo/Stihl gas / EGO 56V",
    "source": "research/daily-candidates-2026-09-27.md",
    "note": "parked 2026-10-05: lawn and garden, outside the blog's clusters; revisit for leaf season 2027 if a yard cluster is added"
+  },
+  {
+   "key": "spot-cleaner-vs",
+   "slug": "bissell-little-green-vs-hoover-cleanslate-vs-spotclean-pro",
+   "date": "2026-12-07",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Bissell Little Green vs Hoover CleanSlate vs SpotClean Pro",
+   "short": "spot cleaner showdown",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "spot cleaner showdown"
+   },
+   "search": "Hoover CleanSlate",
+   "title": "Bissell Little Green vs Hoover CleanSlate vs SpotClean Pro 2026: Which Spot Cleaner for Pet Accidents?",
+   "slug_title": "Little Green vs CleanSlate vs SpotClean Pro 2026",
+   "labels": [
+    "Cleaning",
+    "Carpet Cleaners",
+    "Pets",
+    "Comparison",
+    "Buying Guide",
+    "Amazon Finds"
+   ],
+   "hook": "r/CleaningTips: couch and carpet stains are top topics; builds on our Little Green review; floor care is cheapest on Black Friday (Adobe)",
+   "picks": "Little Green, Hoover CleanSlate, SpotClean Pro (and the Little Green Pet Pro variant): tank size, suction, hose tools, formula cost per ounce, parts, warranty, owner complaints from Target/Walmart/Best Buy reviews. Stores: Target, Walmart, Kohl's, bissell.com, hoover.com",
+   "cluster": "cleaning",
+   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
+  },
+  {
+   "key": "power-bank-recalls-flying",
+   "slug": "power-bank-recalls-airline-rules-2026",
+   "date": "2026-12-09",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Power bank recalls and airline rules 2026",
+   "short": "power bank safety",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "power bank safety"
+   },
+   "search": "Anker Nano power bank",
+   "title": "Is Your Power Bank Recalled or Banned on Your Flight? 2026 CPSC Recalls, Airline Limits and the Safer Picks",
+   "slug_title": "Power Bank Recalls and Airline Rules 2026",
+   "labels": [
+    "Tech",
+    "Power Banks",
+    "Recalls",
+    "Travel",
+    "Safety",
+    "Amazon Finds"
+   ],
+   "hook": "Anker Nano power bank on NBC Select reader best-seller lists for both 2026 Prime events (Jun 26 and Oct 7, 2026); 2026 CPSC power bank recalls: Casely reannounced (about 429,200 units, one death, Apr 2026), NEWDERY (Sep 2026), HAIARA sold on Amazon (Oct 29, 2026); Southwest one-power-bank limit since Apr 20, 2026; holiday travel and gift unboxing",
+   "picks": "Recall table first: every 2026 CPSC power bank recall (brand, model, units, date code, remedy) from cpsc.gov plus Health Canada; airline rules table, dated (Southwest, Delta, United, American; FAA/PHMSA 100 Wh and 160 Wh lines; the ICAO 2026 change), how to work out Wh from mAh x V with the math; 4-5 picks with UL 2056 listing and each brand's recall history (Anker Nano, Anker MagGo, INIU, Belkin, Baseus); stores: Best Buy, Target, Walmart, anker.com. Link the power stations hub and Recall Check. No Amazon prices.",
+   "cluster": "tech",
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+  },
+  {
+   "key": "dog-food-price-per-pound",
+   "slug": "dog-food-price-per-pound-chewy-walmart-target-costco",
+   "date": "2026-12-09",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Dog food price per pound across stores",
+   "short": "dog food price per pound",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "dog food price per pound"
+   },
+   "search": "Purina Pro Plan large breed",
+   "title": "Chewy vs Walmart vs Target vs Costco 2026: Dog Food Price per Pound (Purina Pro Plan, Blue Buffalo, Kirkland)",
+   "slug_title": "Dog Food Price per Pound 2026",
+   "labels": [
+    "Pets",
+    "Dog Food",
+    "Price Check",
+    "Comparison",
+    "Save Money",
+    "Amazon Finds"
+   ],
+   "hook": "pet products +93% in Cyber Week (Adobe); current results are undated affiliate pages; a monthly refresh gives readers a reason to come back",
+   "picks": "Purina Pro Plan (one formula), Blue Buffalo Life Protection (one formula), Kirkland Signature (Costco): bag sizes, price per pound at Chewy (with and without Autoship), Walmart, Target, Costco, Petco, each dated; Amazon gets a link only, never a price",
+   "cluster": "pets",
+   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
+  },
+  {
+   "key": "winter-wiper-blades",
+   "slug": "winter-wiper-blades-how-long-they-last",
+   "date": "2026-12-14",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Winter wiper blades: beam vs winter vs silicone",
+   "short": "winter wiper blades",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "winter wiper blades"
+   },
+   "search": "winter wiper blades",
+   "title": "Beam vs Winter vs Silicone Wiper Blades 2026: What Fails First and the Real Cost per Year (Bosch, Rain-X, Michelin, PIAA)",
+   "slug_title": "Winter Wiper Blades 2026",
+   "labels": [
+    "Car",
+    "Wiper Blades",
+    "Winter",
+    "Running Cost",
+    "Comparison",
+    "Amazon Finds"
+   ],
+   "hook": "Consumer Reports no longer tests wipers (category archived; its 2008-09 tests said replace about every six months), so 'how long do wiper blades last' has no current authority; Automotive pays 4.5%; snow season Dec-Feb",
+   "picks": "Bosch Icon, Rain-X Latitude, Michelin Stealth or Winter, PIAA Si-Tech silicone, a Walmart or AutoZone house brand: blade type, refill availability, what fails first (edge tearing, frame icing, connector breaking) from dated AutoZone, Advance, O'Reilly and Walmart owner reviews with counts, warranty, cost per year at 6- vs 12-month replacement with dated store prices; how to find your size; link winter car kit, jump starter and car battery posts.",
+   "cluster": "car",
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+  },
+  {
+   "key": "car-battery-costco-walmart",
+   "slug": "car-battery-costco-vs-walmart-vs-sams-club",
+   "date": "2026-12-16",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Car batteries at Costco vs Walmart vs Sam's Club",
+   "short": "car battery prices",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "car battery prices"
+   },
+   "search": "car battery tester",
+   "title": "Costco vs Walmart vs Sam's Club Car Batteries 2026: Price and Warranty Compared (Interstate, EverStart, Duralast)",
+   "slug_title": "Costco vs Walmart Car Battery 2026",
+   "labels": [
+    "Car",
+    "Car Batteries",
+    "Comparison",
+    "Save Money",
+    "Winter",
+    "Amazon Finds"
+   ],
+   "hook": "winter battery failures; r/Frugal store-choice threads (Costco/Sam's 436-845 comments); complements our jump starter and winter car kit posts",
+   "picks": "Interstate (Costco), EverStart (Walmart), Duralast (AutoZone), Sam's Club (Energizer/Duracell): group sizes, CCA, free-replacement period, install and core charge, dated prices; products to link on Amazon: a battery tester and a jump starter (no battery prices from Amazon)",
+   "cluster": "car",
+   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
+  },
+  {
+   "key": "air-fryer-recalls-2026",
+   "slug": "air-fryer-recalls-2026",
+   "date": "2026-12-18",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Air fryer recalls and safer picks",
+   "short": "air fryer recalls",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "air fryer recalls"
+   },
+   "search": "Ninja air fryer",
+   "title": "Is My Air Fryer Recalled? 2026 Check: Gourmia's 175,951-Unit Recall, the Cosori List, and the Models With a Clean Record",
+   "slug_title": "Air Fryer Recalls 2026",
+   "labels": [
+    "Kitchen",
+    "Air Fryers",
+    "Recalls",
+    "Safety",
+    "Buying Guide",
+    "Amazon Finds"
+   ],
+   "hook": "CPSC Gourmia GTF7530 recall Nov 5, 2026 (175,951 units, 40 burn incidents, sold at Target); Cosori 2M-unit recall (Feb 2023) still searched; Cuisinart ClearView air fryer on NBC Select's Cyber Monday 2026 reader list (Nov 30, 2026); Circana forecasts air fryer dollar sales +15.6% in 2026; gift unboxing week",
+   "picks": "All CPSC air fryer and air fryer oven recalls 2021-2026 (brand, model, units, hazard, remedy, where the model number is printed) as a table, with Health Canada cross-check; then 4-5 picks with no recall in CPSC data at the time of writing (Ninja AF101/AF161, Cuisinart ClearView, Instant Vortex Plus ClearCook, Cosori after its recall) with basket coating (PTFE vs ceramic), watts and running cost per use at the EIA rate; dated owner complaints from Target, Best Buy and Walmart; link Instant Pot and meat thermometer posts and Recall Check.",
+   "cluster": "kitchen",
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+  },
+  {
+   "key": "litter-box-3-year-cost",
+   "slug": "litter-robot-4-vs-petkit-puramax-2-cost",
+   "date": "2026-12-11",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Litter-Robot 4 vs PETKIT PuraMax 2 vs Pura X 3-year cost",
+   "short": "litter box 3-year cost",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "litter box 3-year cost"
+   },
+   "search": "PETKIT PuraMax 2",
+   "title": "Litter-Robot 4 vs PETKIT PuraMax 2 vs Pura X 2026: The Real 3-Year Cost (Liners, Filters, Litter)",
+   "slug_title": "Litter-Robot 4 vs PuraMax 2 vs Pura X 2026",
+   "labels": [
+    "Pets",
+    "Cats",
+    "Litter Boxes",
+    "Comparison",
+    "Running Cost",
+    "Amazon Finds"
+   ],
+   "hook": "the 'worth it' query is crowded but nobody totals liners, filters, litter and warranty over 3 years; we have the Whisker press photo; links our pet products guide",
+   "picks": "LR4, PuraMax 2, Pura X: price at maker stores and Chewy/Petco/Best Buy (dated), consumables per month, litter type, app and sensor complaints from non-Amazon reviews, warranty, a 3-year total table",
+   "cluster": "pets",
+   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
+  },
+  {
+   "key": "coffee-pod-cost-per-cup",
+   "slug": "nespresso-vertuo-vs-keurig-cost-per-cup",
+   "date": "2026-12-23",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Nespresso Vertuo vs Keurig: cost per cup",
+   "short": "coffee pod cost",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "coffee pod cost"
+   },
+   "search": "Nespresso Vertuo Next",
+   "title": "Nespresso Vertuo vs Keurig 2026: The Real Cost per Cup and per Year (Brand Pods, Store Pods, Reusable Pods)",
+   "slug_title": "Nespresso vs Keurig Cost per Cup 2026",
+   "labels": [
+    "Kitchen",
+    "Coffee Makers",
+    "Running Cost",
+    "Comparison",
+    "Buying Guide",
+    "Amazon Finds"
+   ],
+   "hook": "Keurig K-Elite (Jun 26, 2026) and Nespresso Vertuo Next (Oct 7, 2026) were NBC Select Prime reader best-sellers; coffee is one of Amazon's largest Subscribe & Save categories (630M+ cups in a year, aboutamazon May 2023); new machines are unwrapped Christmas morning",
+   "picks": "Machines: Keurig K-Elite, K-Mini, K-Supreme; Nespresso Vertuo Next, Vertuo Pop+, Vertuo Plus. Cost per cup from dated non-Amazon pod prices (Target, Walmart, Costco Kirkland pods, nespresso.com and keurig.com subscriptions with their stated discounts), reusable pod math, descaling cost, machine price spread over 3 years, cup sizes, pod recycling programs; who should skip both (drip and French press math). No Amazon pod prices.",
+   "cluster": "kitchen",
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+  },
+  {
+   "key": "enzyme-cleaner-vs",
+   "slug": "natures-miracle-vs-rocco-roxie-vs-angry-orange",
+   "date": "2026-12-14",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Nature's Miracle vs Rocco & Roxie vs Angry Orange",
+   "short": "pet stain cleaners",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "pet stain cleaners"
+   },
+   "search": "enzyme cleaner pet urine",
+   "title": "Nature's Miracle vs Rocco & Roxie vs Angry Orange 2026: Which Pet Stain Cleaner Is Worth It per Ounce?",
+   "slug_title": "Nature's Miracle vs Rocco & Roxie vs Angry Orange 2026",
+   "labels": [
+    "Pets",
+    "Cleaning",
+    "Comparison",
+    "Under $25",
+    "Buying Guide",
+    "Amazon Finds"
+   ],
+   "hook": "r/CleaningTips: smell and odor are the top topic, pet urine close behind; unit-price math and published ingredients nobody lines up",
+   "picks": "the three plus one store brand: enzyme vs citrus vs oxidizer, published ingredients (SDS / CA SB 258 disclosures), cost per ounce at Chewy, Petco, Walmart, Target, Home Depot, how to use on carpet vs mattress, what fails",
+   "cluster": "pets",
+   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
+  },
+  {
+   "key": "walking-pad-safety",
+   "slug": "walking-pad-safety-2027",
+   "date": "2026-12-28",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Walking pads: safety warnings and what fails first",
+   "short": "walking pad safety",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "walking pad safety"
+   },
+   "search": "walking pad treadmill",
+   "title": "Walking Pads 2027: The CPSC Stop-Use Warning, Weight Limits, and What Fails First (Belt, Motor, Remote)",
+   "slug_title": "Walking Pad Safety 2027",
+   "labels": [
+    "Fitness",
+    "Walking Pads",
+    "Recalls",
+    "Safety",
+    "Buying Guide",
+    "Amazon Finds"
+   ],
+   "hook": "CPSC told owners to stop using four Sperax walking pad models (Pro, Q1, RM-01, RM-02) on Apr 16, 2026 after sudden speed changes and fires, with no recall; 'exercise more' tops 2026 resolution surveys; third-party trackers estimate top walking pads at about 10K units a month (ASINsight, Jul 2026); January is the peak",
+   "picks": "CPSC warning and walking pad or treadmill recalls 2025-2026 (Sperax; Johnson Health Tech Matrix/Vision, Jan 2026; Health Canada PowerG) as a table; UL 1647 or ETL listing check; specs that matter (continuous HP, max user weight, deck length, replacement belt availability); what fails first from dated Walmart, Target, Best Buy and Costco reviews and r/WalkingPad, counted; 4-5 models (WalkingPad C2/Z1, UREVO, Sunny Health, Egofit) with warranty; electricity cost per hour at the EIA rate. Not medical advice.",
+   "cluster": "fitness",
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+  },
+  {
+   "key": "adjustable-dumbbells-recall",
+   "slug": "bowflex-552-recall-vs-powerblock-vs-nuobell",
+   "date": "2026-12-30",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Adjustable dumbbells after the BowFlex recall",
+   "short": "adjustable dumbbells",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "adjustable dumbbells"
+   },
+   "search": "adjustable dumbbells",
+   "title": "BowFlex 552 Recall, PowerBlock or NUOBELL? 2027 Adjustable Dumbbells Compared on Safety, Warranty and Cost per Pound",
+   "slug_title": "Adjustable Dumbbells After the BowFlex Recall 2027",
+   "labels": [
+    "Fitness",
+    "Dumbbells",
+    "Recalls",
+    "Comparison",
+    "Buying Guide",
+    "Amazon Finds"
+   ],
+   "hook": "CPSC recall 25-311 (Jun 5, 2025): about 3.8M BowFlex SelectTech 552 and 1090 dumbbells, plates can dislodge, 111 injuries; replacements are the Results Series; owners and second-hand buyers keep asking 'is my 552 recalled'; January strength-training resolutions",
+   "picks": "Recall details (serial ranges, remedy, how to tell old units from the Results Series), used-market warning; BowFlex 552 Results Series, BowFlex 1090, PowerBlock Pro EXP and Elite, NUOBELL 50/80, Core Home Fitness, a spin-lock budget set: range, increments, footprint, warranty, cost per pound from dated non-Amazon prices (Dick's, Best Buy, Walmart, brand sites), what fails first per owner reports (selector dial, plates, trays), each brand's CPSC history.",
+   "cluster": "fitness",
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+  },
+  {
+   "key": "cleaning-reset",
+   "slug": "cleaning-reset",
+   "date": "2027-01-01",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "January cleaning reset: the tools that make a deep clean faster",
+   "short": "cleaning reset",
+   "category": "generic",
+   "art": {
+    "shape": "cylinder",
+    "body": "#1E8E5A",
+    "accent": "#F2F2F2"
+   },
+   "search": "deep cleaning tools",
+   "title": "January Cleaning Reset 2026: The Tools That Make a Deep Clean Faster",
+   "slug_title": "January Cleaning Reset",
+   "labels": [
+    "Home Cleaning",
+    "Buying Guide",
+    "Amazon Finds"
+   ],
+   "hook": "New Year deep clean; link the robot vacuum, O-Cedar and Bissell reviews; publish by Nov 20",
+   "picks": "a cordless stick vacuum, a steam mop or the O-Cedar (link), the Bissell Little Green (link), a grout brush set, microfiber cloths, a handheld vacuum; one winner per job",
+   "cluster": "cleaning",
+   "source": "daily/strategy-2026-10.md"
+  },
+  {
+   "key": "super-bowl-antenna",
+   "slug": "super-bowl-2027-antenna-abc-free",
+   "date": "2027-01-04",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Super Bowl LXI with an antenna",
+   "short": "Super Bowl antenna",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "Super Bowl antenna"
+   },
+   "search": "indoor TV antenna",
+   "title": "Super Bowl 2027 Is on ABC: Will an Indoor Antenna Get It at Your Address? FCC Signal Maps vs Streaming Cost",
+   "slug_title": "Super Bowl 2027 Antenna Guide",
+   "labels": [
+    "TVs",
+    "Antennas",
+    "Super Bowl",
+    "Running Cost",
+    "Comparison",
+    "Amazon Finds"
+   ],
+   "hook": "Super Bowl LXI is Sunday Feb 14, 2027 on ESPN with an ABC simulcast and a Disney+ stream (ESPN; NBC DFW, Aug 2026), so it is free over the air; TVs were up to 23% off on Cyber Monday 2026 (Adobe, Dec 2026) and many new TVs arrive without cable; first Super Bowl on Valentine's Day",
+   "picks": "How to read the FCC DTV Reception Map (signal strength, VHF vs UHF RF channel, distance), why 'up to 200 miles' box claims are not physics, indoor vs attic vs outdoor, amplified or not; 4-5 antennas (Channel Master FLATenna, Mohu Leaf, ClearStream Eclipse/2MAX, Antennas Direct, GE) with dated owner reports from Best Buy, Walmart and Home Depot; dated streaming cost table (ESPN Unlimited, YouTube TV, Hulu + Live TV, Sling, Disney+) for one game vs a year; link our TV and Fire TV posts.",
+   "cluster": "tech",
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+  },
+  {
+   "key": "label-maker-tape-cost",
+   "slug": "label-maker-tape-cost-per-foot",
+   "date": "2027-01-06",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Label makers: tape cost per foot",
+   "short": "label maker cost",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "label maker cost"
+   },
+   "search": "Brother P-touch label maker",
+   "title": "Brother P-touch vs DYMO vs Phomemo 2027: The Label Maker With the Cheapest Tape per Foot (and the Labels That Peel First)",
+   "slug_title": "Label Maker Tape Cost 2027",
+   "labels": [
+    "Home",
+    "Organization",
+    "Label Makers",
+    "Running Cost",
+    "Comparison",
+    "Amazon Finds"
+   ],
+   "hook": "January is NAPO's Get Organized (GO) Month and label makers are the starter purchase for pantry and closet resets; no source we found (Dec 5, 2026) gives tape cost per foot across brands, so the math is the gap",
+   "picks": "Brother PT-D210/PT-D410, DYMO LetraTag 100H and LabelManager 160, Phomemo D30/M110, NIIMBOT D11: cost per foot of genuine and compatible tape (dated Walmart, Staples, Office Depot and brand-store prices), laminated TZe vs thermal paper (fading, heat, freezer, dishwasher), app requirements and paid fonts, what fails first from dated Staples, Walmart and Best Buy reviews; who needs which (pantry jars, cables, freezer). Verify the Office Products commission rate.",
+   "cluster": "home",
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+  },
+  {
+   "key": "sunrise-alarm-subscription-cost",
+   "slug": "hatch-restore-3-vs-loftie-vs-philips-cost",
+   "date": "2027-01-08",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Sunrise alarm clocks: the Hatch+ subscription question",
+   "short": "sunrise alarm cost",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "sunrise alarm cost"
+   },
+   "search": "Hatch Restore 3",
+   "title": "Hatch Restore 3 vs Loftie vs Philips SmartSleep 2027: Is the Hatch+ Subscription Worth It? The 3-Year Cost Compared",
+   "slug_title": "Hatch Restore 3 vs Loftie 2027",
+   "labels": [
+    "Sleep",
+    "Sunrise Alarms",
+    "Running Cost",
+    "Comparison",
+    "Home Comfort",
+    "Amazon Finds"
+   ],
+   "hook": "Sleep is a top January resolution; Hatch+ costs $4.99 a month or $49.99 a year on top of the Restore 3 hardware (Wareable, 2026) and reviewers split on it (Tom's Guide, HGTV); no review gives the 3-year total",
+   "picks": "Hatch Restore 3, Loftie Clock, Philips SmartSleep HF3520/HF3650, JALL or HomeLabs budget sunrise lamps, Yogasleep Dohm: what works without a subscription (Hatch help center), 3-year cost, light output and sound, standby watts, what fails first from dated Target, Best Buy and Ulta reviews; link SAD lamp and pillow posts. Not medical advice.",
+   "cluster": "comfort",
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+  },
+  {
+   "key": "smart-ring-cost-per-year",
+   "slug": "oura-ring-5-vs-galaxy-ring-vs-whoop-cost",
+   "date": "2027-01-11",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Smart rings and Whoop: the real 3-year cost",
+   "short": "smart ring cost",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "smart ring cost"
+   },
+   "search": "Oura Ring",
+   "title": "Oura Ring 5 vs Galaxy Ring vs Whoop 2027: The Real 3-Year Cost With Memberships, Sizing Kits and Battery Life",
+   "slug_title": "Oura vs Galaxy Ring vs Whoop Cost 2027",
+   "labels": [
+    "Tech",
+    "Smart Rings",
+    "Wearables",
+    "Running Cost",
+    "Comparison",
+    "Amazon Finds"
+   ],
+   "hook": "Oura Ring 5 named among Adobe's Cyber Monday 2026 top sellers (Dec 2026) and on NBC Select reader lists (Oura Ring 4, Jun 26, 2026; Oura Ring 5, Nov 30, 2026); Oura membership $5.99/mo or $69.99/yr vs Whoop $239/yr vs Galaxy Ring none (2026 coverage); January fitness and sleep resolutions; Prof. H wearables and AI angle",
+   "picks": "Oura Ring 5 (and Ring 4 if still sold), Samsung Galaxy Ring, Whoop 5.0/MG, RingConn Gen 2, Ultrahuman Ring Air: hardware price at brand stores and Best Buy (dated), membership and what it locks, battery life, battery fade and replacement policy, warranty, phone compatibility, HSA/FSA claims checked; 1- and 3-year totals table. Verify the Amazon category commission.",
+   "cluster": "tech",
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+  },
+  {
+   "key": "thermal-curtains-vs-cellular-shades",
+   "slug": "thermal-curtains-vs-cellular-shades-heating-cost",
+   "date": "2027-01-13",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Thermal blackout curtains vs cellular shades",
+   "short": "curtains vs shades",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "curtains vs shades"
+   },
+   "search": "thermal blackout curtains",
+   "title": "Do Thermal Blackout Curtains Lower Your Heating Bill? 2027 DOE Numbers vs Cellular Shades, per Window per Winter",
+   "slug_title": "Thermal Curtains vs Cellular Shades 2027",
+   "labels": [
+    "Winter",
+    "Curtains",
+    "Running Cost",
+    "Home Comfort",
+    "Comparison",
+    "Amazon Finds"
+   ],
+   "hook": "DOE Energy Saver: drawn conventional draperies cut heat loss from a warm room by up to 10%, tightly installed cellular shades by about 40% (about 10% heating savings); NICETOWN blackout curtains were an NBC Select October Prime Day reader best-seller (Oct 7, 2026); January is the peak heating month",
+   "picks": "DOE, PNNL and ORNL numbers with the math per window (EIA gas and electricity prices), why fit and side seals matter, 'blackout' and 'thermal' have no standard, AERC ratings for shades; picks: NICETOWN thermal blackout, Sun Zero or Eclipse thermal, IKEA/Target/Walmart options, a cut-to-size cellular shade (Bali, Levolor, Home Depot) with dated non-Amazon prices; payback table; link heating cost and humidifier posts.",
+   "cluster": "comfort",
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+  },
+  {
+   "key": "floor-liners-vs",
+   "slug": "weathertech-vs-husky-liners-vs-tuxmat",
+   "date": "2027-01-15",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "WeatherTech vs Husky Liners vs TuxMat",
+   "short": "floor liners compared",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "floor liners compared"
+   },
+   "search": "Husky Liners WeatherBeater",
+   "title": "WeatherTech vs Husky Liners vs TuxMat 2027: Which Floor Liners Hold Winter Salt and Slush, and Which Crack First?",
+   "slug_title": "WeatherTech vs Husky vs TuxMat 2027",
+   "labels": [
+    "Car",
+    "Floor Mats",
+    "Winter",
+    "Comparison",
+    "Buying Guide",
+    "Amazon Finds"
+   ],
+   "hook": "Salt-and-slush season; the comparisons that rank today are written by the brands or their resellers (Husky Liners blog, 3W, RealTruck), so a neutral one is a gap; Automotive pays 4.5% on $100-$300 sets",
+   "picks": "WeatherTech FloorLiner and HP, Husky WeatherBeater and X-act Contour, TuxMat, 3W, a budget universal (Motor Trend, Armor All): coverage, lip height, cold-weather stiffness and cracking reports (dated owner reviews at AutoZone, Walmart, brand sites and r/cars, counted), warranty terms quoted, price per set at brand stores (dated), where made; how to check fit by year and trim.",
+   "cluster": "car",
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+  },
+  {
+   "key": "pillow-cost-per-year",
+   "slug": "when-to-replace-pillows-cost-per-year",
+   "date": "2026-12-30",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "When to replace pillows, cost per year",
+   "short": "pillow cost per year",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "pillow cost per year"
+   },
+   "search": "Beckham Hotel Collection pillows",
+   "title": "When to Replace Your Pillows 2026: Beckham vs Costco vs Target Pillows, Cost per Year",
+   "slug_title": "When to Replace Pillows 2026",
+   "labels": [
+    "Sleep",
+    "Pillows",
+    "Running Cost",
+    "Comparison",
+    "Home Comfort",
+    "Amazon Finds"
+   ],
+   "hook": "r/BuyItForLife pillow threads (343 and 299 comments); builds on our Beckham pillows review; cost per year is a frame nobody uses",
+   "picks": "replacement signs (fold test, washing rules from makers), lifespan by fill type, Beckham, Costco (Hotel Grand/Sealy), Target (Threshold/Casaluna), a down option: price at each store (dated), expected years, cost per year",
+   "cluster": "comfort",
+   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
+  },
+  {
+   "key": "fire-tv-stick-models",
+   "slug": "fire-tv-stick-hd-vs-4k-vs-4k-max-2027",
+   "date": "2027-01-20",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Fire TV Stick HD vs 4K vs 4K Max after Vega OS",
+   "short": "Fire TV Stick models",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "Fire TV Stick models"
+   },
+   "search": "Fire TV Stick 4K Max",
+   "title": "Fire TV Stick HD vs 4K vs 4K Max 2027: Which Ones Run Vega OS and Lose Sideloading or Dolby Decoding",
+   "slug_title": "Fire TV Stick Models 2027",
+   "labels": [
+    "Tech",
+    "Streaming",
+    "Fire TV",
+    "Comparison",
+    "Buying Guide",
+    "Amazon Finds"
+   ],
+   "hook": "Fire TV Stick HD was on NBC Select reader best-seller lists for both 2026 Prime events (Jun 26 and Oct 7, 2026); the 4K Select and the new 3rd-gen 4K run Linux-based Vega OS (no Android apps) while the 4K Max still runs Fire OS (AFTVnews, BGR, 2026); Super Bowl week streaming setups",
+   "picks": "Every current Fire TV Stick (HD, 4K Select, 4K 3rd gen, 4K Max 2nd gen) plus Roku Streaming Stick 4K, Google TV Streamer and Apple TV 4K as alternatives: OS, RAM, Wi-Fi, Dolby Vision and Atmos decode vs passthrough, app support, home-screen ads, how to tell the OS from the version number (AFTVnews), dated prices at Best Buy, Target and Walmart; link smart speaker, TV AI and antenna posts. Amazon devices commission 4% (verify).",
+   "cluster": "tech",
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+  },
+  {
+   "key": "shower-filter-hard-water",
+   "slug": "do-shower-filters-work-hard-water",
+   "date": "2027-01-04",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Do shower filters work on hard water",
+   "short": "shower filters",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "shower filters"
+   },
+   "search": "shower filter vitamin C",
+   "title": "Do Shower Filters Work on Hard Water? 2026: Jolie vs Cheaper Filters, Cost per Month",
+   "slug_title": "Do Shower Filters Work 2026",
+   "labels": [
+    "Bathroom",
+    "Shower Filters",
+    "Comparison",
+    "Gift Ideas",
+    "Buying Guide",
+    "Amazon Finds"
+   ],
+   "hook": "SERP full of brand-run pages; a neutral page citing what KDF and vitamin C media remove (chlorine yes, calcium no) and utility water reports wins",
+   "picks": "Jolie and 2-3 cheaper filters: media type, what they remove per maker data and independent sources, cartridge cost per month, fit; how to read your utility's water report. Stores: Ulta, Target, Walmart, Kohl's, jolie.com",
+   "cluster": "bathroom",
+   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
+  },
+  {
+   "key": "fire-safe-ratings",
+   "slug": "fire-safe-ratings-ul-350-vs-125-tax-documents",
+   "date": "2027-01-25",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Fire safes: what the ratings mean",
+   "short": "fire safe ratings",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "fire safe ratings"
+   },
+   "search": "SentrySafe fireproof safe",
+   "title": "Is a 'Fireproof' Safe Enough for Tax Papers and USB Drives? 2027 UL 350 vs UL 125 vs ETL Ratings Explained, 5 Safes Compared",
+   "slug_title": "Fire Safe Ratings 2027",
+   "labels": [
+    "Home",
+    "Safes",
+    "Safety",
+    "Comparison",
+    "Buying Guide",
+    "Amazon Finds"
+   ],
+   "hook": "IRS filing season opens late January (Jan 26 in 2026; the IRS urged taxpayers on Nov 16, 2026 to gather documents for 2027); UL Class 350 protects paper only, digital media needs Class 125, and SentrySafe uses ETL verification instead (SentrySafe, retailer pages); 'fireproof' claims are a checkable gap",
+   "picks": "UL 72 classes (350 and 125, 1/2 h vs 1 h, impact and explosion tests) vs ETL/Intertek verification vs 'fire resistant' marketing; check listings in UL Product iQ; picks: SentrySafe SFW082/SFW123, Honeywell 1104/2087, First Alert, Master Lock, a FireKing file cabinet, with ratings verified, water rating, dated Lowe's, Home Depot, Walmart and BJ's prices and owner reports (lock and keypad failures); what to store and what a bank box costs instead.",
+   "cluster": "home",
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+  },
+  {
+   "key": "espresso-machine-what-fails",
+   "slug": "breville-barista-express-what-fails-first",
+   "date": "2027-01-27",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Breville Barista Express: what fails first",
+   "short": "espresso upkeep",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "espresso upkeep"
+   },
+   "search": "Breville Barista Express",
+   "title": "Breville Barista Express vs Bambino Plus vs Express Impress 2027: What Fails First, and the Yearly Upkeep Cost",
+   "slug_title": "Breville Barista Express Upkeep 2027",
+   "labels": [
+    "Kitchen",
+    "Espresso Machines",
+    "Running Cost",
+    "Comparison",
+    "Buy It for Life",
+    "Amazon Finds"
+   ],
+   "hook": "Breville Barista Express named in Adobe's Cyber Monday 2026 top sellers (Dec 2026) and on NBC Select's Prime Day reader list (Jun 26, 2026); Circana forecasts espresso maker dollar sales +16.5% in 2026; new owners after Christmas ask about descaling, gaskets and grinder burrs",
+   "picks": "BES870XL, BES876 Impress, BES500 Bambino Plus (plus a grinder), BES878 Barista Pro: what fails first per owner reports (grinder burrs and jams, group-head gasket, steam wand, pump, gauge) from Breville, Williams Sonoma, Sur La Table and Best Buy reviews and r/espresso, dated and counted; parts availability and prices on breville.com; consumables per year (descaler, water filter, cleaning tablets, gasket) and bean cost per shot vs a cafe; warranty; link KitchenAid and coffee pod posts.",
+   "cluster": "kitchen",
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+  },
+  {
+   "key": "dehumidifier-that-lasts",
+   "slug": "dehumidifier-that-lasts",
+   "date": "2027-01-08",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Dehumidifiers that last",
+   "short": "dehumidifiers that last",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "dehumidifiers that last"
+   },
+   "search": "ENERGY STAR dehumidifier",
+   "title": "Why Dehumidifiers Fail After Two Years 2026: The Models Owners Keep, With ENERGY STAR Data",
+   "slug_title": "Dehumidifiers That Last 2026",
+   "labels": [
+    "Home",
+    "Dehumidifiers",
+    "Buy It for Life",
+    "Running Cost",
+    "Buying Guide",
+    "Amazon Finds"
+   ],
+   "hook": "r/BuyItForLife dehumidifier threads (245 and 110 comments); the ENERGY STAR certified dehumidifier dataset is public",
+   "picks": "what fails (compressor, fan, sensor, coils) per owner reports at Home Depot/Lowe's/Walmart (dated, counted), warranty terms, ENERGY STAR capacity and efficiency, running cost per season, 3-4 models",
+   "cluster": "home",
+   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
+  },
+  {
+   "key": "shark-navigator-models",
+   "slug": "shark-nv352-vs-nv356e-vs-nv360",
+   "date": "2027-02-01",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Shark Navigator NV352 vs NV356E vs NV360",
+   "short": "Shark Navigator models",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "Shark Navigator models"
+   },
+   "search": "Shark Navigator Lift-Away NV352",
+   "title": "Shark Navigator NV352 vs NV356E vs NV360 2027: What the Model Numbers Change (Cord, Dust Cup, Hose, Filters)",
+   "slug_title": "Shark NV352 vs NV356E vs NV360 2027",
+   "labels": [
+    "Cleaning",
+    "Vacuums",
+    "Comparison",
+    "Running Cost",
+    "Buying Guide",
+    "Amazon Finds"
+   ],
+   "hook": "Shark Navigator NV352 and NV356E were both NBC Select reader best-sellers in the Jun 26 and Oct 7, 2026 Prime events; the pages ranking for 'NV352 vs NV356E' are low-quality blogs that disagree on hose length and weight, so specs verified from Shark's manuals are the gap",
+   "picks": "NV352, NV356E, NV360, retailer variants (NV351, NV370) and a Rotator: specs from Shark manuals and spec sheets (cord, dust cup, hose, weight, sealed HEPA), retailer-exclusive model codes (Walmart, Target, Costco, Kohl's), filter cost per year (Shark kit vs generic), belt, brushroll and hose failures per dated owner reviews at Walmart, Target and Best Buy, 5-year warranty terms; who should buy a cordless instead (link the battery post) and our robot vacuum hub.",
+   "cluster": "cleaning",
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+  },
+  {
+   "key": "cordless-vacuum-battery-life",
+   "slug": "cordless-vacuum-battery-life-replacement-cost",
+   "date": "2027-02-03",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Cordless stick vacuum battery life",
+   "short": "stick vacuum batteries",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "stick vacuum batteries"
+   },
+   "search": "Dyson V8 cordless vacuum",
+   "title": "How Long Does a Cordless Vacuum Battery Last? 2027 Replacement Costs for Dyson V8, Shark, Levoit and Tineco Compared",
+   "slug_title": "Cordless Vacuum Battery Life 2027",
+   "labels": [
+    "Cleaning",
+    "Vacuums",
+    "Running Cost",
+    "Buy It for Life",
+    "Comparison",
+    "Amazon Finds"
+   ],
+   "hook": "Dyson V8 (Jun 26, 2026) and Levoit LVAC-200 (Oct 7, 2026) were NBC Select Prime reader best-sellers and Dyson V10 made Adobe's Cyber Monday 2026 list; Dyson will not state a battery lifespan (2-year guarantee only) and owners report about 2 years (Dyson Community); stick vacuums were a 2025 bright spot (IHA/Circana)",
+   "picks": "Dyson V8/V10/V12/V15, Shark Stratos/Wandvac/Pet Pro, Levoit LVAC-200/300, Tineco Pure One, Bissell CleanView: battery type (click-in vs screw-in), official and iFixit replacement prices (dated), battery warranty, rated runtime vs owner-reported runtime after 1-2 years (dated reports at Best Buy, Target and brand stores, counted), counterfeit battery warning and CPSC battery recalls; cost per year over 5 years; link Shark Navigator and robot vacuum posts.",
+   "cluster": "cleaning",
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+  },
+  {
+   "key": "roomba-after-irobot-sale",
+   "slug": "roomba-2027-after-irobot-sale",
+   "date": "2027-02-05",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Roomba after the iRobot sale",
+   "short": "Roomba in 2027",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "Roomba in 2027"
+   },
+   "search": "Roomba Combo",
+   "title": "Should You Still Buy a Roomba in 2027? App Support After the Picea Sale, and Roomba 105 vs 205 vs Plus 505 Compared",
+   "slug_title": "Roomba in 2027",
+   "labels": [
+    "Robot Vacuums",
+    "Cleaning",
+    "Smart Home",
+    "Comparison",
+    "Buying Guide",
+    "Amazon Finds"
+   ],
+   "hook": "iRobot was sold to Picea in Feb 2026 with a promise of no app disruption; a new Roomba Home app (v3.0.0, Jul 21, 2026) and Matter updates followed; Roomba models were NBC Select reader best-sellers in Oct and Cyber Monday 2026 (Oct 7 and Nov 30, 2026); Tom's Guide runs 'should you buy a Roomba in 2026'",
+   "picks": "Ownership timeline with dated sources, cloud and app dependence (what works offline, Matter/HomeKit model list), parts and consumables availability and cost per year (bags, filters, brushes), the 2025-26 lineup (Roomba 105 Vac, Combo 105, 205 DustCompactor, Plus 405/505, Max 705) vs Shark, Eufy and Roborock at similar prices (dated Best Buy, Target, Walmart prices); link our robot vacuum hub, no-camera and robot-mop posts. Prof. H robotics expertise applies.",
+   "cluster": "cleaning",
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+  },
+  {
+   "key": "laundry-detergent-cost-per-load",
+   "slug": "laundry-pods-vs-liquid-vs-sheets-cost-per-load",
+   "date": "2027-02-08",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Laundry pods vs liquid vs sheets: cost per load",
+   "short": "detergent cost per load",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "detergent cost per load"
+   },
+   "search": "Tide Pods",
+   "title": "Tide Pods vs Liquid vs Laundry Sheets 2027: Cost per Load at Costco, Walmart and Target, and Which Cleans Worse",
+   "slug_title": "Laundry Detergent Cost per Load 2027",
+   "labels": [
+    "Cleaning",
+    "Laundry",
+    "Running Cost",
+    "Save Money",
+    "Comparison",
+    "Amazon Finds"
+   ],
+   "hook": "Laundry detergent is the top US Subscribe & Save category (aboutamazon, May 2023); Tide Pods were an NBC Select reader best-seller in both 2026 Prime events; Consumer Reports found sheets clean noticeably worse at about the same cost per load and lists Kirkland Ultra Clean among its top five at 14 cents a load",
+   "picks": "Tide Pods, Tide liquid, Persil, Gain, Kirkland Ultra Clean, Arm & Hammer, Earth Breeze or Tru sheets, Tide powder: cost per load from dated Costco, Walmart and Target unit prices and the loads printed on the label (and how many pods a large load really needs), CR results summarized with date, HE dosing, pod child safety (CPSC, ASTM F3159), store brand vs name brand; link the store-brand post. Health & Household commission likely 1%, so the basket matters.",
+   "cluster": "cleaning",
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+  },
+  {
+   "key": "nonstick-pan-pfas-lifespan",
+   "slug": "nonstick-pan-lifespan-pfas-laws-2027",
+   "date": "2027-02-10",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Nonstick pans: lifespan and PFAS laws",
+   "short": "nonstick pan lifespan",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "nonstick pan lifespan"
+   },
+   "search": "ceramic nonstick pan",
+   "title": "How Long Does a Nonstick Pan Last? 2027 PFAS Laws by State, Ceramic vs PTFE, and the Pans Owners Replace First",
+   "slug_title": "Nonstick Pan Lifespan and PFAS 2027",
+   "labels": [
+    "Kitchen",
+    "Cookware",
+    "Safety",
+    "Buy It for Life",
+    "Comparison",
+    "Amazon Finds"
+   ],
+   "hook": "Minnesota (Jan 2025), Colorado and Maine (2026) ban intentionally added PFAS in cookware, with Vermont, Connecticut and New Jersey on later dates (law-firm trackers, 2026); Le Creuset Nonstick Pro was an NBC Select Prime Day reader best-seller (Jun 26, 2026); HexClad and Caraway questions are evergreen",
+   "picks": "PTFE vs ceramic (sol-gel) vs hybrid (HexClad, Made In, All-Clad HA1, Tramontina, Caraway, GreenPan, Le Creuset Nonstick Pro): what 'PFOA-free' and 'PFAS-free' mean, state law table with effective dates and official links, coating lifespan evidence (maker warranties, CR and ATK durability tests, dated owner reports at Target, Williams Sonoma and Costco), cost per year of use; what fails first (coating, rivets, warping on induction).",
+   "cluster": "kitchen",
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+  },
+  {
+   "key": "store-brand-vs-name-brand",
+   "slug": "store-brand-vs-name-brand-cleaning",
+   "date": "2026-12-18",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Store brand vs name brand cleaning products",
+   "short": "store brand vs name brand",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "store brand vs name brand"
+   },
+   "search": "Cascade Platinum",
+   "title": "Kirkland vs Cascade, Up&Up vs Clorox Wipes, Great Value vs Dawn 2026: Is the Store Brand the Same?",
+   "slug_title": "Store Brand vs Name Brand Cleaning 2026",
+   "labels": [
+    "Cleaning",
+    "Save Money",
+    "Comparison",
+    "Household",
+    "Buying Guide",
+    "Amazon Finds"
+   ],
+   "hook": "r/Frugal's most-commented buying thread is store brand vs name brand (1,422 comments); ingredient lists are public (CA SB 258); a non-Amazon comparison by nature",
+   "picks": "dishwasher pods, disinfecting wipes, dish soap: ingredient lists side by side (published SDS/disclosures), independent test results where they exist, cost per load/wipe at Costco, Sam's, Walmart, Target (dated); the name brands get Amazon links",
+   "cluster": "cleaning",
+   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
+  },
+  {
+   "key": "bidet-attachment-vs-seat",
+   "slug": "bidet-attachment-vs-bidet-seat",
+   "date": "2026-12-21",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Bidet attachment vs bidet seat",
+   "short": "bidet attachment vs seat",
+   "category": "generic",
+   "art": {
+    "shape": "flat",
+    "body": "#F2F2F2",
+    "accent": "#3A7BD5"
+   },
+   "search": "bidet attachment vs bidet seat",
+   "title": "Bidet Attachment vs Bidet Seat 2026: Which One Fits Your Toilet and Budget?",
+   "slug_title": "Bidet Attachment vs Bidet Seat 2026",
+   "labels": [
+    "Bathroom",
+    "Bidets",
+    "Comparison",
+    "Buying Guide",
+    "Amazon Finds"
+   ],
+   "hook": "the question every first-time buyer asks; links our best bidet guide",
+   "picks": "one attachment (LUXE NEO 185), one manual seat (KOHLER PureWash M300), one electric seat (TOTO Washlet S2 or SmartBidet SB-1000): fit (round vs elongated), outlet, install, warm water, cost over five years",
+   "cluster": "bathroom",
+   "source": "daily/strategy-2026-10.md section 11 (October 17 retarget)"
+  },
+  {
+   "key": "robot-mop-types",
+   "slug": "roller-mop-vs-spinning-mop-pads-robot-vacuum",
+   "date": "2026-12-23",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Roller mop vs spinning mop pads",
+   "short": "robot mop types",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "robot mop types"
+   },
+   "search": "robot vacuum roller mop",
+   "title": "Roller Mop vs Spinning Mop Pads 2026: Which Robot Vacuum Mop Works on Your Floors?",
+   "slug_title": "Roller Mop vs Spinning Mop 2026",
+   "labels": [
+    "Robot Vacuums",
+    "Cleaning",
+    "Comparison",
+    "Buying Guide",
+    "Floors",
+    "Amazon Finds"
+   ],
+   "hook": "r/RobotVacuums roller-vs-spin threads; we have press photos for Narwal Flow 2, Roborock Saros and Dreame X50; links our robot vacuum guide",
+   "picks": "how each mop type works, which floors and grout lines it suits, water and pad maintenance, consumables cost per year, 3-4 models by type (Narwal Flow 2, Roborock Qrevo Curv 2 or Saros, Ecovacs T90 Pro Omni, Dreame X50) with Price Check lines; we did not test, say so. Stores: Best Buy, Costco, Target, Walmart, maker stores",
+   "cluster": "cleaning",
+   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
+  },
+  {
+   "key": "dog-gps-tracker-cost",
+   "slug": "fi-vs-tractive-vs-halo-vs-airtag-dog-cost",
+   "date": "2026-12-25",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Fi vs Tractive vs Halo vs AirTag on a dog",
+   "short": "dog GPS tracker cost",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "dog GPS tracker cost"
+   },
+   "search": "Tractive GPS dog tracker",
+   "title": "Fi vs Tractive vs Halo vs AirTag on a Dog 2026: What a GPS Tracker Really Costs per Month",
+   "slug_title": "Fi vs Tractive vs Halo vs AirTag 2026",
+   "labels": [
+    "Pets",
+    "Dogs",
+    "GPS Trackers",
+    "Running Cost",
+    "Comparison",
+    "Amazon Finds"
+   ],
+   "hook": "subscription prices change and are public; tech + pets crossover; links our AirTag 2 review",
+   "picks": "Fi Series 3+, Tractive, Halo Collar 4, AirTag 2 in a collar holder: device price at maker stores and Chewy/Best Buy (dated), monthly plans, 2-year total, range and battery, escape alerts, who needs what",
+   "cluster": "pets",
+   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
+  },
+  {
+   "key": "kettle-that-lasts",
+   "slug": "electric-kettle-that-lasts",
+   "date": "2026-12-28",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Electric kettles that last",
+   "short": "kettles that last",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "kettles that last"
+   },
+   "search": "electric kettle stainless steel",
+   "title": "Electric Kettles That Last 2026: What Fails First and Which Models Have Replaceable Parts",
+   "slug_title": "Electric Kettles That Last 2026",
+   "labels": [
+    "Kitchen",
+    "Kettles",
+    "Buy It for Life",
+    "Buying Guide",
+    "Gift Ideas",
+    "Amazon Finds"
+   ],
+   "hook": "r/BuyItForLife kettle threads (117 comments); the Zwilling kettle recall (May 14, 2026); warranty and parts tables nobody keeps",
+   "picks": "4-5 kettles (e.g. Cosori, Fellow Stagg EKG, Breville, a $25 Hamilton Beach): what fails first per owner reports at Target/Walmart/Best Buy (dated, counted), warranty, plastic contact, gooseneck vs regular, Price Check lines; check /p/recall-check.html first",
+   "cluster": "kitchen",
+   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
+  },
+  {
+   "key": "shower-caulk-mold",
+   "slug": "mold-in-shower-caulk-remove-or-recaulk",
+   "date": "2027-01-06",
+   "status": "queued",
+   "format": "roundup",
+   "model": "posts/2026-10-best-bidet-2026",
+   "name": "Mold in shower caulk: remove or recaulk",
+   "short": "shower caulk mold",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "shower caulk mold"
+   },
+   "search": "mold resistant silicone caulk",
+   "title": "Mold in Shower Caulk 2026: When to Clean It, When to Recaulk, and What to Buy",
+   "slug_title": "Mold in Shower Caulk 2026",
+   "labels": [
+    "Bathroom",
+    "Cleaning",
+    "How To",
+    "Buying Guide",
+    "Under $25",
+    "Amazon Finds"
+   ],
+   "hook": "r/CleaningTips mold and mildew: 127 titles in 4 weeks; troubleshooting that ends in a purchase",
+   "picks": "why caulk turns black, the cleaning test (gel bleach vs mildew remover, label directions), when to recaulk, 100% silicone vs siliconized acrylic, the tools (remover, caulk, gun, tape); maker instructions and EPA/CDC mold guidance. Stores: Home Depot, Lowe's, Walmart, Target",
+   "cluster": "bathroom",
+   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
   }
  ]
 }
