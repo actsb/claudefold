@@ -18,6 +18,12 @@ YT_IFRAME = ('<iframe src="https://www.youtube.com/embed/{id}?rel=0" title="{tit
              'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" '
              'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>')
 
+def scheduled(entry):
+    """True while a scheduled private upload (scripts/youtube_schedule.py) is not public yet; the page keeps the mp4 until then."""
+    import datetime
+    t = entry.get("publish_at")
+    return bool(t) and datetime.datetime.fromisoformat(t.replace("Z", "+00:00")) > datetime.datetime.now(datetime.timezone.utc)
+
 def yt_ids():
     f = ROOT / "shorts" / "youtube-ids.json"
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
@@ -53,7 +59,7 @@ def main():
         url = post_url(d); first = f"{PAGES}{d}/images/toon/{spec['id']}-2.webp"
         vid = ROOT / "shorts" / f"{spec['id']}.mp4"
         out.append('<div style="display:flex;flex-wrap:wrap;gap:18px;border:1px solid #ddd;border-radius:14px;padding:16px;background:#fff;margin:0 0 1.2em;">')
-        if ids.get(spec["id"], {}).get("id"):
+        if ids.get(spec["id"], {}).get("id") and not scheduled(ids[spec["id"]]):
             out.append(YT_IFRAME.format(id=ids[spec["id"]]["id"], title=html.escape(f'Verdict Picks Toon Ep.{n}: {spec["title"]}', quote=True),
                                         style="flex:0 0 200px;width:200px;height:356px;border:0;border-radius:10px;background:#000;"))
         elif vid.exists():

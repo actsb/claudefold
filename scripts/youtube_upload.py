@@ -48,7 +48,7 @@ def check():
         print(f"  phone verification / long uploads: {st.get('longUploadsStatus')}  (allowed = verified; eligible = not verified yet)")
         print(f"  made for kids default: {st.get('madeForKids')}, privacy: {st.get('privacyStatus')}")
 
-def upload(meta_path, privacy="public", publish_at=None):
+def upload(meta_path, privacy="public", publish_at=None, on_uploaded=None):
     meta_path = ROOT / meta_path; m = json.loads(meta_path.read_text(encoding="utf-8")); sid = meta_path.name.split("-youtube")[0]
     log_f = ROOT / "shorts" / "uploads.json"; log = json.loads(log_f.read_text(encoding="utf-8")) if log_f.exists() else {}
     tok = token()
@@ -73,11 +73,13 @@ def upload(meta_path, privacy="public", publish_at=None):
         try: v = json.load(urllib.request.urlopen(req, timeout=3600))
         except urllib.error.HTTPError as e: sys.exit(f"upload failed: HTTP {e.code} {e.read().decode()[:400]}")
         vid = v["id"]; log[sid] = vid; log_f.write_text(json.dumps(log, indent=1) + "\n", encoding="utf-8")
+        if on_uploaded: on_uploaded(vid)   # record the ID before the captions, which can run out of daily quota
         print(f"{sid}: uploaded https://youtu.be/{vid} ({v['status'].get('uploadStatus')}, {v['status'].get('privacyStatus')})")
         if v["status"].get("privacyStatus") == "private" and privacy == "public" and not publish_at:
             print("  NOTE: YouTube kept it private: this OAuth client's project has not passed the YouTube API audit")
     import youtube_localize
     youtube_localize.main(vid, str(meta_path))   # subtitles, tags, localized metadata (idempotent) and the thumbnail
+    return vid
 
 if __name__ == "__main__":
     a = sys.argv[1:]

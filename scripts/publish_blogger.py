@@ -459,6 +459,13 @@ EMBED_WIDTH = {"pin.png": 440}   # px of the embedded JPEG (shown at 220 px wide
 EMBED_LIMIT = 700_000                               # chars of post HTML; above this keep the GitHub Pages URLs instead
 
 CHANNEL_SUB = "https://www.youtube.com/channel/UC_U8SBTCVsVrJc-yyBuv4-Q?sub_confirmation=1"   # Prof H Lab
+def scheduled(entry):
+    """True while a video uploaded private with a publish time (scripts/youtube_schedule.py) is not public yet:
+    an embed would show "Video unavailable", so posts and the Toon page wait until the time has passed."""
+    import datetime
+    t = entry.get("publish_at")
+    return bool(t) and datetime.datetime.fromisoformat(t.replace("Z", "+00:00")) > datetime.datetime.now(datetime.timezone.utc)
+
 def top_short(key, html):
     """Put the post's Verdict Picks Toon Short (YouTube, Prof H Lab) first in the post, with its VideoObject JSON-LD,
     a Watch-on-YouTube link and a subscribe link. Entries live in shorts/youtube-ids.json; one with "id": null (built,
@@ -467,7 +474,7 @@ def top_short(key, html):
     if not ids_f.exists() or 'id="vp-toon-short"' in html:
         return html
     ids = json.loads(ids_f.read_text(encoding="utf-8"))
-    ep = next((k for k, v in ids.items() if isinstance(v, dict) and v.get("post") == key and v.get("id")), None)
+    ep = next((k for k, v in ids.items() if isinstance(v, dict) and v.get("post") == key and v.get("id") and not scheduled(v)), None)
     m = re.match(r'\s*<div class="vp-post"[^>]*>', html)
     if not ep or not m:
         return html
