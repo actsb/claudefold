@@ -262,7 +262,8 @@ POSTS = {
     "jump-starter-sizes": {
         "dir": "posts/2026-10-noco-gb40-vs-gb50-vs-gooloo",
         "url": "https://acts39.blogspot.com/2026/10/noco-gb40-vs-gb50-2026.html",
-        "title": "NOCO GB40 vs GB50 vs GOOLOO 2026: Which Jump Starter Size Does Your Engine Need?",
+        "title": "NOCO GB40 vs GB50 vs GOOLOO (2026): Which Jump Starter for Your Engine Size, and When You Need a GB70",
+        "aliases": ["NOCO GB40 vs GB50 vs GOOLOO 2026: Which Jump Starter Size Does Your Engine Need?"],   # title before the model-number retitle (2026-12-05)
         "slug_title": "NOCO GB40 vs GB50 2026",
         "labels": ["Car", "Jump Starters", "Comparison", "Buying Guide", "Under $150", "Amazon Finds"],
     },
@@ -283,7 +284,8 @@ POSTS = {
     "smart-speakers-alexa-plus": {
         "dir": "posts/2026-11-smart-speakers-alexa-plus-cost-and-alternatives",
         "url": "https://acts39.blogspot.com/2026/11/echo-vs-homepod-vs-nest-vs-sonos-2026.html",
-        "title": "Echo vs HomePod vs Nest vs Sonos 2026: What Alexa+ Costs, What Each Speaker Records, and Which to Buy",
+        "title": "Alexa+ Costs $719.64 Over 3 Years Without Prime: Echo vs HomePod vs Nest vs Sonos Era 100 SL (No Mic)",
+        "aliases": ["Echo vs HomePod vs Nest vs Sonos 2026: What Alexa+ Costs, What Each Speaker Records, and Which to Buy"],   # title before the model-number retitle (2026-12-05)
         "slug_title": "Echo vs HomePod vs Nest vs Sonos 2026",
         "labels": ["Smart Speakers", "Alexa", "Privacy", "Smart Home", "Comparison", "Amazon Finds"],
     },
@@ -297,7 +299,8 @@ POSTS = {
     "doorbell-no-subscription": {
         "dir": "posts/2026-11-video-doorbells-without-a-subscription",
         "url": "https://acts39.blogspot.com/2026/11/video-doorbells-without-subscription.html",
-        "title": "Video Doorbells Without a Subscription 2026: Ring vs eufy vs Aqara vs Reolink, and the 3-Year Cost",
+        "title": "eufy E340 vs Aqara G410 vs Tapo D225 vs Reolink: No-Fee Doorbells vs Ring's $189.96 3-Year Cost",
+        "aliases": ["Video Doorbells Without a Subscription 2026: Ring vs eufy vs Aqara vs Reolink, and the 3-Year Cost"],   # title before the model-number retitle (2026-12-05)
         "slug_title": "Video Doorbells Without a Subscription 2026",
         "labels": ["Video Doorbells", "Smart Home", "Privacy", "Running Cost", "Comparison", "Amazon Finds"],
     },
@@ -332,7 +335,8 @@ POSTS = {
     "robot-vacuums-no-camera": {
         "dir": "posts/2026-11-robot-vacuums-without-a-camera",
         "url": "https://acts39.blogspot.com/2026/11/robot-vacuums-without-camera-2026.html",
-        "title": "Robot Vacuums Without a Camera 2026: LiDAR Models That Don't Film Your Home (and What You Give Up)",
+        "title": "Roborock Q10 S5+ vs Q7 M5+ vs Tapo RV30 Max Plus: Robot Vacuums Without a Camera (2026)",
+        "aliases": ["Robot Vacuums Without a Camera 2026: LiDAR Models That Don't Film Your Home (and What You Give Up)"],   # title before the model-number retitle (2026-12-05)
         "slug_title": "Robot Vacuums Without a Camera 2026",
         "labels": ["Robot Vacuums", "Privacy", "Smart Home", "Comparison", "Buying Guide", "Amazon Finds"],
     },
@@ -346,7 +350,8 @@ POSTS = {
     "kitchenaid-mixers": {
         "dir": "posts/2026-11-kitchenaid-classic-vs-artisan-vs-artisan-mini",
         "url": "https://acts39.blogspot.com/2026/11/kitchenaid-classic-vs-artisan-vs-mini.html",
-        "title": "KitchenAid Classic vs Artisan vs Artisan Mini 2026: Which Stand Mixer, and the Price to Wait For",
+        "title": "KitchenAid KSM96 vs KSM97 vs Artisan KSM150 vs Mini (2026): Model-Number Traps and Real Bowl Size",
+        "aliases": ["KitchenAid Classic vs Artisan vs Artisan Mini 2026: Which Stand Mixer, and the Price to Wait For"],   # title before the model-number retitle (2026-12-05)
         "slug_title": "KitchenAid Classic vs Artisan vs Mini 2026",
         "labels": ["Kitchen", "Stand Mixers", "Comparison", "Price Check", "Buying Guide", "Amazon Finds"],
     },
@@ -359,21 +364,24 @@ POSTS = {
     "ninja-creami-models": {
         "dir": "posts/2026-11-ninja-creami-vs-deluxe-vs-swirl",
         "url": "https://acts39.blogspot.com/2026/11/ninja-creami-vs-deluxe-vs-swirl-2026.html",
-        "title": "Ninja CREAMi vs CREAMi Deluxe vs Swirl 2026: Which One, and the Price Worth Paying",
+        "title": "Ninja CREAMi NC301 vs NC501 Deluxe vs NC701 Swirl (2026): The Pints Don't Fit Each Other",
+        "aliases": ["Ninja CREAMi vs CREAMi Deluxe vs Swirl 2026: Which One, and the Price Worth Paying"],   # title before the model-number retitle (2026-12-05)
         "slug_title": "Ninja CREAMi vs Deluxe vs Swirl 2026",
         "labels": ["Kitchen", "Ninja", "Comparison", "Price Check", "Gift Ideas", "Amazon Finds"],
     },
     "humidifier-distilled-water-cost": {
         "dir": "posts/2026-12-humidifier-distilled-water-monthly-cost",
         "url": "https://acts39.blogspot.com/2026/12/humidifier-distilled-water-cost-2026.html",
-        "title": "\"Use Distilled Water,\" Says the EPA: That's $26 to $130 a Month for One Popular 6-Liter Humidifier",
+        "title": "Humidifier Distilled Water Cost: $26 to $130 a Month vs Tap-Water Wick Models (2026 Math)",
+        "aliases": ["\"Use Distilled Water,\" Says the EPA: That's $26 to $130 a Month for One Popular 6-Liter Humidifier"],   # title before the model-number retitle (2026-12-05)
         "slug_title": "Humidifier Distilled Water Cost 2026",
         "labels": ["Winter", "Humidifiers", "Running Cost", "Home Comfort", "Buying Guide", "Amazon Finds"],
     },
     "sad-lamps-10000-lux": {
         "dir": "posts/2026-12-sad-lamp-10000-lux-distance",
         "url": "https://acts39.blogspot.com/2026/12/10000-lux-sad-lamps-2026.html",
-        "title": "\"10,000 Lux\" SAD Lamps: In a 24-Device Test, Only 7 Light Boxes Hit It at the Maker's Own Distance",
+        "title": "SAD Lamp 10,000 Lux Trap: Only 7 of 24 Hit It; the Carex Day-Light Classic Plus Does at 13 Inches (2026)",
+        "aliases": ["\"10,000 Lux\" SAD Lamps: In a 24-Device Test, Only 7 Light Boxes Hit It at the Maker's Own Distance"],   # title before the model-number retitle (2026-12-05)
         "slug_title": "10,000 Lux SAD Lamps 2026",
         "labels": ["Winter", "Light Therapy", "Health", "Comparison", "Buying Guide", "Amazon Finds"],
     },
