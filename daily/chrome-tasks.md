@@ -110,6 +110,8 @@ The cloud run had no `YOUTUBE_*` variables, so this Short waits for Studio.
 
 ## 15. YouTube Studio items for the scheduled uploads of 2026-12-05 (now; no API for these)
 The scheduler uploaded these private with a scheduled publish time; titles, 10 translations, tags, 6 subtitle tracks and thumbnails are already set. Do not upload them again.
+* **Season 2 long-form** https://youtu.be/LIigQEAgJ8s, publishes Dec 6, 2026 10:00 New York (11 subtitle tracks set).
+  * Playlist: Verdict Picks Toon. (It is the related video of ep8-ep13; no pinned comment needed.)
 * **ep4** https://youtu.be/rnDGqxQQ50g, "30,000 Pa?! The Biggest Number on the Robot Vacuum Box", publishes Dec 6, 2026 11:00 New York.
   * Playlist: Verdict Picks Toon. Related video: Season 1 https://youtu.be/VXqBhjOERLk (ep4 is not in a season yet).
   * Pinned comment (Prof H Lab): `Full review, the clearance check and three-year running costs: https://acts39.blogspot.com/2026/09/best-robot-vacuums-2026_0205504732.html`
