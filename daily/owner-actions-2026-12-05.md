@@ -17,7 +17,7 @@ Blogger 편집기 → 각 글 → 오른쪽 "검색 설명"에 아래 문구를 
 4. **AdSense** (하이브리드 배치, 2026-12-05):
    - 사이트 상태(준비 중/준비됨/주의 필요) 확인.
    - 자동 광고: 인페이지 켜기(빈도 중간), 앵커 하단만, 전면(Vignette) 켜기·낮은 빈도, 사이드 레일 끄기, 페이지 제외는 About·개인정보처리방침·Contact.
-   - 수동 광고: 광고 → 광고 단위 기준 → **인아티클** 단위 3개 생성(이름: VP after takeaways / VP after table / VP before more) → 각 `data-ad-slot` 숫자 3개를 알려 주세요. 이 숫자는 공개 값이라 채팅에 보내셔도 됩니다. 받으면 `brand/ads.json`에 넣고 켭니다. 위치는 핵심 요약 아래, 첫 비교표 아래, 관련 글 목록 위입니다. 아마존 버튼 바로 밑에는 넣지 않습니다.
+   - 수동 광고: 넣지 않음 (운영자 결정, 2026-12-05). 자동 광고만 운영.
    - 본인 광고 클릭 금지.
 5. **Bing Webmaster**: Search Console에서 사이트 가져오기 → API 키를 GitHub 저장소 Secrets에 `BING_WEBMASTER_API_KEY`로 저장 → bing-submit 워크플로를 mode `all`로 한 번 실행. 지금은 매일 "성공"으로 보이지만 제출된 주소가 0개입니다.
 6. **Search Console**: 설정에서 "생성형 AI 기능"에 사이트가 포함되어 있는지 확인. 로그인한 상태로 https://www.google.com/preferences/favorites?q=acts39.blogspot.com 을 열어 즐겨찾기 화면이 뜨는지 확인.
