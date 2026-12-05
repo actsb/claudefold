@@ -42,18 +42,26 @@ def main():
            'The characters and scenes are fictional; every number in a balloon comes from the guide, where its source is named.</p>',
            '<p style="font-size:15px;color:#555;">The art is generated with Google Gemini (AI) from our scripts; the story, the lettering and the facts are ours. '
            'Not sponsored by any brand. The guides contain Amazon links, which are paid links: as an Amazon Associate we earn from qualifying purchases.</p>']
-    if ids.get("season1", {}).get("id"):
-        sid = ids["season1"]["id"]
-        out += ['<h2 style="color:#1B2A41;font-size:1.5em;margin:1.2em 0 .4em;">Season 1 in one video</h2>',
-                YT_IFRAME.format(id=sid, title="Verdict Picks Toon, Season 1: Robot Vacuums, Space Heaters and Video Doorbells, Explained",
-                                 style="display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:10px;background:#000;"),
-                f'<p style="font-size:15px;color:#555;margin:.4em 0 0;">7 minutes 48 seconds: the three stories, then the facts behind each one. '
-                f'<a href="https://youtu.be/{sid}">Watch on YouTube</a> for subtitles in 11 languages.</p>']
-    elif (ROOT / "shorts" / "season1.mp4").exists():
-        out += ['<h2 style="color:#1B2A41;font-size:1.5em;margin:1.2em 0 .4em;">Season 1 in one video</h2>',
-                f'<video controls preload="none" playsinline poster="{PAGES}shorts/season1-thumb.jpg" style="width:100%;height:auto;border-radius:10px;background:#000;display:block;">'
-                f'<source src="{PAGES}shorts/season1.mp4" type="video/mp4">Your browser cannot play this video.</video>',
-                '<p style="font-size:15px;color:#555;margin:.4em 0 0;">Subtitles in 11 languages are on the YouTube version.</p>']
+    seasons = {"season1": ids.get("season1", {})}
+    seasons.update(ids.get("seasons", {}))
+    for name in sorted(seasons, key=lambda k: -int(k[6:])):      # newest season first
+        sv = seasons[name]; n = name[6:]
+        meta_f = ROOT / "shorts" / f"{name}-youtube.json"
+        meta = json.loads(meta_f.read_text(encoding="utf-8")) if meta_f.exists() else {}
+        vt = meta.get("metadata", {}).get("en", {}).get("title", f"Verdict Picks Toon, Season {n}")
+        secs = meta.get("seconds") or sv.get("seconds") or 0
+        eps_in = sv.get("episodes") or []
+        span = f"Episodes {eps_in[0][2:]} to {eps_in[-1][2:]}: " if eps_in else ""
+        length = f"{int(secs // 60)} minutes {int(secs % 60)} seconds" if secs else ""
+        head = f'<h2 style="color:#1B2A41;font-size:1.5em;margin:1.2em 0 .4em;">Season {n} in one video</h2>'
+        if sv.get("id") and not scheduled(sv):
+            out += [head, YT_IFRAME.format(id=sv["id"], title=html.escape(vt, quote=True),
+                                           style="display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:10px;background:#000;"),
+                    f'<p style="font-size:15px;color:#555;margin:.4em 0 0;">{span}{length}: the stories, then the facts behind each one. '
+                    f'<a href="https://youtu.be/{sv["id"]}">Watch on YouTube</a> for subtitles in 11 languages and chapters.</p>']
+        elif (ROOT / "shorts" / f"{name}.mp4").exists() and name == "season1":
+            out += [head, f'<video controls preload="none" playsinline poster="{PAGES}shorts/{name}-thumb.jpg" style="width:100%;height:auto;border-radius:10px;background:#000;display:block;">'
+                          f'<source src="{PAGES}shorts/{name}.mp4" type="video/mp4">Your browser cannot play this video.</video>']
     out.append('<h2 style="color:#1B2A41;font-size:1.5em;margin:1.4em 0 .4em;">Episodes</h2>')
     for n, spec, d, yt in eps:
         url = post_url(d); first = f"{PAGES}{d}/images/toon/{spec['id']}-2.webp"

@@ -118,3 +118,7 @@ The scheduler uploaded these private with a scheduled publish time; titles, 10 t
 * **ep8** https://youtu.be/VkU4TCJnXkc, "Grandma's Hand Warmer Was on the Recall List", publishes Dec 6, 2026 18:00 New York.
   * Playlist: Verdict Picks Toon. Related video: Season 2 https://youtu.be/LIigQEAgJ8s.
   * Pinned comment (Prof H Lab): `Full review, today's price and the safety check: https://acts39.blogspot.com/2026/11/rechargeable-hand-warmer-recalls-2026.html`
+
+
+## Pin the Prof H Lab comment (2026-12-05)
+YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. season1 (https://youtu.be/VXqBhjOERLk)
