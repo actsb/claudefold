@@ -117,6 +117,9 @@ Picks that belong together get their `<!--CARD:id-->` markers on consecutive lin
 
 **Product photos.** For each card, research agent 2 finds the maker's press/media-kit photo (section 3) and saves it to `brand/photos/<brand>-<model>.jpg` (reuse the file if the product already has one: `ls brand/photos`). Give the card `"photo": {"file": "brand/photos/…", "kind": "brand", "credit": "…", "source": "<press page>", "terms": "<terms page>", "uses": ["web"], "checked": "<date>"}` (add `"social"` only when the terms allow social or marketing use), then run `python3 scripts/product_photos.py posts/<dir>`. No allowed photo: keep `"art": {"shape": "tile"}` and note the brand in the report so the owner can ask for images (image plan, section 4). `"category"` stays `generic`; the drawn renderers in `scripts/product_cards.py` are no longer used for products.
 
+* **The 3-second verdict box (owner request, 2026-12-05).** Every new guide, and every post improved on an improve day, gets an entry in `brand/verdict-boxes.json` (top pick and why; three dated lines: the price line from a non-Amazon store, the running or 3-year cost if the post has one, and the model-number trap; the date prices were checked; the anchor of the comparison table). Every line repeats a fact already in the post with its source; never an Amazon price. Run `python3 scripts/verdict_box.py posts/<dir>` after the build and before `check_post.py`; the box sits above Key takeaways.
+* **Titles (owner request, 2026-12-05).** Lead with the exact model numbers or the dollar cost the post proves ("Ninja CREAMi NC301 vs NC501 Deluxe vs NC701 Swirl (2026): ..."), only numbers and model names that are in the post, no store prices, never "tested" (we compare published tests). When retitling a live post, keep its URL and add the old title to `aliases`.
+
 ## 5. Build, check, preview
 
 ```bash
