@@ -365,7 +365,7 @@ PILL_RE = re.compile(r'^\s*<span\b[^>]*border-radius:999px[^>]*>.*?</span>\s*', 
 
 # Ways to follow the blog. "email" stays empty until the newsletter list exists; the button is then added everywhere on rebuild.
 FOLLOW = {"email": "", "blogger": "https://www.blogger.com/follow.g?blogID=9072207571822466986",
-          "rss": "https://acts39.blogspot.com/feeds/posts/default", "youtube": "https://www.youtube.com/@ubuntu29", "page": "/p/follow-verdict-picks.html"}
+          "rss": "https://acts39.blogspot.com/feeds/posts/default", "youtube": "https://www.youtube.com/@profhlab", "page": "/p/follow-verdict-picks.html"}
 
 def follow_block():
     """The follow box that closes every post: email (when the list exists), Blogger's native follow, the feed, YouTube."""

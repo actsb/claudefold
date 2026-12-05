@@ -7,8 +7,8 @@
 Options: --start YYYY-MM-DD (first publish day, default tomorrow, New York time), --short 11:00,18:00 (the daily Short slots), --long 10:00 (New York time),
          --only ep15,ep16 (subset).
 
-Quota: a Short with its 6 subtitle tracks costs about 4,100 of the default 10,000 daily units (upload 1,600, each caption 400),
-a long-form with 11 tracks about 6,100, so a daily run uses --limit 2; an upload whose captions ran out of quota is recorded
+Quota: each subtitle track costs 400 of the default 10,000 daily units and uploads have their own 100-a-day allocation
+(Google quota page, read 2026-12-05): a Short with 6 tracks is about 2,500 units, a long-form with 11 about 4,500; a daily run uses --limit 2; an upload whose captions ran out of quota is recorded
 with "finished": false and the next run finishes it first, keeping its publish time.
 Order: a waiting season long-form first (it is the related video of its Shorts), then the Shorts by episode number.
 Each upload goes through scripts/youtube_upload.py (11-language titles, descriptions, tags, subtitles, thumbnail), and the

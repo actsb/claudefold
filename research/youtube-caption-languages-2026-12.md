@@ -1,7 +1,6 @@
 # Which 6 subtitle languages for the Shorts (2026-12-05)
 
-Owner decision: Shorts get 6 subtitle tracks instead of 11 so two Shorts fit in one day's YouTube API quota (each track
-costs 400 of 10,000 units; a Short with 6 tracks is about 4,100, with 11 about 6,100). Long-forms keep all 11 tracks, and
+Owner decision: Shorts get 6 subtitle tracks instead of 11. Correction (fact-check, 2026-12-05): each subtitle track costs 400 of the 10,000 daily units, but uploads now have their own 100-a-day allocation (Google quota page, read 2026-12-05), so a Short with 6 tracks is about 2,500 units and one with 11 about 4,500; two Shorts a day would fit either way. The language choice below rests on our own views by country. Long-forms keep all 11 tracks, and
 every video keeps titles and descriptions in all 11 languages (one cheap call).
 
 ## Our own data

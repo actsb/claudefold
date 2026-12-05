@@ -16,8 +16,8 @@ restricted, so the owner uploads in YouTube Studio (public, English title and de
 import json, os, pathlib, sys, urllib.request, urllib.parse, urllib.error, uuid
 
 API = "https://www.googleapis.com/youtube/v3"
-# Shorts get 6 subtitle tracks, long-forms all 11 (owner decision, 2026-12-05: each track costs 400 of the 10,000 daily
-# quota units, so 6 lets two Shorts go up a day). Chosen from Prof H Lab's own views by country (YouTube Analytics,
+# Shorts get 6 subtitle tracks, long-forms all 11 (owner decision, 2026-12-05; each track costs 400 of the 10,000 daily
+# quota units, uploads have their own 100-a-day allocation). Chosen from Prof H Lab's own views by country (YouTube Analytics,
 # 2026-11-24 to 12-04: Indonesia, US, Vietnam, Philippines, Brazil, Korea lead), plus Spanish for US buyers.
 # Titles and descriptions stay in all 11 languages (cheap). Analysis: research/youtube-caption-languages-2026-12.md
 SHORT_CAPTIONS = ["en", "id", "vi", "pt", "es", "ko"]

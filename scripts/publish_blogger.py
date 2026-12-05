@@ -284,7 +284,7 @@ POSTS = {
     "smart-speakers-alexa-plus": {
         "dir": "posts/2026-11-smart-speakers-alexa-plus-cost-and-alternatives",
         "url": "https://acts39.blogspot.com/2026/11/echo-vs-homepod-vs-nest-vs-sonos-2026.html",
-        "title": "Alexa+ Costs $719.64 Over 3 Years Without Prime: Echo vs HomePod vs Nest vs Sonos Era 100 SL (No Mic)",
+        "title": "Alexa+ Costs $719.64 Over 3 Years Without Prime: Echo vs HomePod mini 2 vs Google Home Speaker vs Sonos Era 100 SL (No Mic)",
         "aliases": ["Echo vs HomePod vs Nest vs Sonos 2026: What Alexa+ Costs, What Each Speaker Records, and Which to Buy"],   # title before the model-number retitle (2026-12-05)
         "slug_title": "Echo vs HomePod vs Nest vs Sonos 2026",
         "labels": ["Smart Speakers", "Alexa", "Privacy", "Smart Home", "Comparison", "Amazon Finds"],
@@ -350,7 +350,7 @@ POSTS = {
     "kitchenaid-mixers": {
         "dir": "posts/2026-11-kitchenaid-classic-vs-artisan-vs-artisan-mini",
         "url": "https://acts39.blogspot.com/2026/11/kitchenaid-classic-vs-artisan-vs-mini.html",
-        "title": "KitchenAid KSM96 vs KSM97 vs Artisan KSM150 vs Mini (2026): Model-Number Traps and Real Bowl Size",
+        "title": "KitchenAid Classic K45SS vs Artisan KSM150 vs Mini vs Bowl-Lift KSM55 (2026): Real Bowl Size and the KSM96/KSM97 Trap",
         "aliases": ["KitchenAid Classic vs Artisan vs Artisan Mini 2026: Which Stand Mixer, and the Price to Wait For"],   # title before the model-number retitle (2026-12-05)
         "slug_title": "KitchenAid Classic vs Artisan vs Mini 2026",
         "labels": ["Kitchen", "Stand Mixers", "Comparison", "Price Check", "Buying Guide", "Amazon Finds"],
@@ -364,7 +364,7 @@ POSTS = {
     "ninja-creami-models": {
         "dir": "posts/2026-11-ninja-creami-vs-deluxe-vs-swirl",
         "url": "https://acts39.blogspot.com/2026/11/ninja-creami-vs-deluxe-vs-swirl-2026.html",
-        "title": "Ninja CREAMi NC301 vs NC501 Deluxe vs NC701 Swirl (2026): The Pints Don't Fit Each Other",
+        "title": "Ninja CREAMi NC301 vs NC601 XL vs NC501 Deluxe vs NC701 Swirl (2026): The Pints Don't Fit Each Other",
         "aliases": ["Ninja CREAMi vs CREAMi Deluxe vs Swirl 2026: Which One, and the Price Worth Paying"],   # title before the model-number retitle (2026-12-05)
         "slug_title": "Ninja CREAMi vs Deluxe vs Swirl 2026",
         "labels": ["Kitchen", "Ninja", "Comparison", "Price Check", "Gift Ideas", "Amazon Finds"],
@@ -372,7 +372,7 @@ POSTS = {
     "humidifier-distilled-water-cost": {
         "dir": "posts/2026-12-humidifier-distilled-water-monthly-cost",
         "url": "https://acts39.blogspot.com/2026/12/humidifier-distilled-water-cost-2026.html",
-        "title": "Humidifier Distilled Water Cost: $26 to $130 a Month vs Tap-Water Wick Models (2026 Math)",
+        "title": "Humidifier Distilled Water Cost: $26 to $130 a Month for a 6-Liter Ultrasonic vs Tap-Water Wick Models (2026 Math)",
         "aliases": ["\"Use Distilled Water,\" Says the EPA: That's $26 to $130 a Month for One Popular 6-Liter Humidifier"],   # title before the model-number retitle (2026-12-05)
         "slug_title": "Humidifier Distilled Water Cost 2026",
         "labels": ["Winter", "Humidifiers", "Running Cost", "Home Comfort", "Buying Guide", "Amazon Finds"],
@@ -380,7 +380,7 @@ POSTS = {
     "sad-lamps-10000-lux": {
         "dir": "posts/2026-12-sad-lamp-10000-lux-distance",
         "url": "https://acts39.blogspot.com/2026/12/10000-lux-sad-lamps-2026.html",
-        "title": "SAD Lamp 10,000 Lux Trap: Only 7 of 24 Hit It; the Carex Day-Light Classic Plus Does at 13 Inches (2026)",
+        "title": "SAD Lamp 10,000 Lux Trap: Only 7 of 24 Reach It at the Maker's Distance; Yale Measured the Carex Classic Plus at 13 Inches",
         "aliases": ["\"10,000 Lux\" SAD Lamps: In a 24-Device Test, Only 7 Light Boxes Hit It at the Maker's Own Distance"],   # title before the model-number retitle (2026-12-05)
         "slug_title": "10,000 Lux SAD Lamps 2026",
         "labels": ["Winter", "Light Therapy", "Health", "Comparison", "Buying Guide", "Amazon Finds"],
