@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Upload the built-but-not-uploaded comic videos to Prof H Lab as PRIVATE with a scheduled publish time, one per day.
+"""Upload the built-but-not-uploaded comic videos to Prof H Lab as PRIVATE with a scheduled publish time, two Shorts a day.
 
   python3 scripts/youtube_schedule.py --plan                    # print the schedule, upload nothing
   python3 scripts/youtube_schedule.py --limit 1                 # upload the first one only (check in Studio that it says "Scheduled", not locked)
   python3 scripts/youtube_schedule.py                           # upload the rest
-Options: --start YYYY-MM-DD (first publish day, default tomorrow, New York time), --short 18:00, --long 10:00 (New York time),
+Options: --start YYYY-MM-DD (first publish day, default tomorrow, New York time), --short 11:00,18:00 (the daily Short slots), --long 10:00 (New York time),
          --only ep15,ep16 (subset).
 
-Quota: one upload with 11 subtitle tracks costs about 6,100 of the default 10,000 daily units (upload 1,600, each caption 400),
-so run it once a day with --limit 1 unless the project has more quota; an upload whose captions ran out of quota is recorded
+Quota: a Short with its 6 subtitle tracks costs about 4,100 of the default 10,000 daily units (upload 1,600, each caption 400),
+a long-form with 11 tracks about 6,100, so a daily run uses --limit 2; an upload whose captions ran out of quota is recorded
 with "finished": false and the next run finishes it first, keeping its publish time.
-Order: the Season 2 long-form first (it is the related video of ep8-ep13), then the Shorts by episode number, one a day.
+Order: a waiting season long-form first (it is the related video of its Shorts), then the Shorts by episode number.
 Each upload goes through scripts/youtube_upload.py (11-language titles, descriptions, tags, subtitles, thumbnail), and the
 video ID is recorded in shorts/youtube-ids.json with "publish_at". Posts and the Toon page show a scheduled video only after
 that time (publish_blogger.scheduled), so a private video is never embedded. Needs the YOUTUBE_* variables (youtube_upload.py).
@@ -36,28 +36,37 @@ def pending(ids, only):
     out += eps
     return [x for x in out if not only or x in only]
 
-def plan(ids, items, start, short, long_):
-    rows, day = [], start
+def plan(ids, items, start, shorts, long_):
+    """One publish time per item. Shorts take the free slots (times in `shorts`, New York) from `start` on, after the last
+    Short already scheduled; a long-form takes `long_` on the day of the next free Short slot."""
+    taken = sorted(datetime.datetime.fromisoformat(v["publish_at"].replace("Z", "+00:00")) for k, v in ids.items()
+                   if k.startswith("ep") and isinstance(v, dict) and v.get("publish_at"))
+    after = max([datetime.datetime.combine(start, datetime.time(0), NY)] + taken[-1:])
+    def slots():
+        d = after.astimezone(NY).date()
+        while True:
+            for hm in shorts:
+                t = datetime.datetime.combine(d, datetime.time(*map(int, hm.split(":"))), NY)
+                if t > after: yield t
+            d += datetime.timedelta(days=1)
+    free = slots(); nxt = next(free); rows = []
     for x in items:
         e = entry(ids, x)
         if e.get("id"):                     # uploaded on an earlier run, captions not finished: keep its time
-            t = datetime.datetime.fromisoformat(e["publish_at"].replace("Z", "+00:00")).astimezone(NY); rows.append((x, e["publish_at"], t)); continue
-        hm = long_ if x.startswith("season") else short
-        t = datetime.datetime.combine(day, datetime.time(*map(int, hm.split(":"))), NY)
+            t = datetime.datetime.fromisoformat(e["publish_at"].replace("Z", "+00:00")).astimezone(NY)
+        elif x.startswith("season"):
+            t = datetime.datetime.combine(nxt.date(), datetime.time(*map(int, long_.split(":"))), NY)
+        else:
+            t, nxt = nxt, next(free)
         rows.append((x, t.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), t))
-        if not x.startswith("season"): day += datetime.timedelta(days=1)   # the long-form shares its day with the first Short
     return rows
 
 def main(a):
     opt = lambda k, d: a[a.index(k) + 1] if k in a else d
     ids = json.loads(IDS.read_text(encoding="utf-8"))
-    # first free day: tomorrow, or the day after the last Short already scheduled, so a run on a later day continues the series
-    last = [datetime.datetime.fromisoformat(v["publish_at"].replace("Z", "+00:00")).astimezone(NY).date() for k, v in ids.items()
-            if k.startswith("ep") and isinstance(v, dict) and v.get("publish_at")]
-    free = max([datetime.datetime.now(NY).date() + datetime.timedelta(days=1)] + [d + datetime.timedelta(days=1) for d in last])
-    start = datetime.date.fromisoformat(opt("--start", free.isoformat()))
+    start = datetime.date.fromisoformat(opt("--start", (datetime.datetime.now(NY).date() + datetime.timedelta(days=1)).isoformat()))
     only = [x for x in opt("--only", "").split(",") if x]
-    rows = plan(ids, pending(ids, only), start, opt("--short", "18:00"), opt("--long", "10:00"))
+    rows = plan(ids, pending(ids, only), start, opt("--short", "11:00,18:00").split(","), opt("--long", "10:00"))
     for x, utc, t in rows: print(f"{x:8} publish {t:%Y-%m-%d %H:%M} New York ({utc})")
     if "--plan" in a or not rows: return
     import youtube_upload as U, youtube_localize as L

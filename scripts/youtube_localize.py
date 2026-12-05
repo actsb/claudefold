@@ -16,6 +16,12 @@ restricted, so the owner uploads in YouTube Studio (public, English title and de
 import json, os, pathlib, sys, urllib.request, urllib.parse, urllib.error, uuid
 
 API = "https://www.googleapis.com/youtube/v3"
+# Shorts get 6 subtitle tracks, long-forms all 11 (owner decision, 2026-12-05: each track costs 400 of the 10,000 daily
+# quota units, so 6 lets two Shorts go up a day). Chosen by the countries with the most YouTube users (Statista Apr 2026,
+# AIR Media-Tech 2026, Oberlo 2024): India (hi), United States (en, and 41 million Spanish speakers at home, Census ACS),
+# Indonesia (id), Brazil (pt), Mexico (es), Japan (ja). Titles and descriptions stay in all 11 languages (cheap).
+# Analysis: research/youtube-caption-languages-2026-12.md
+SHORT_CAPTIONS = ["en", "es", "pt", "hi", "id", "ja"]
 
 def token():
     cid = os.environ.get("YOUTUBE_CLIENT_ID") or os.environ.get("BLOGGER_CLIENT_ID"); sec = os.environ.get("YOUTUBE_CLIENT_SECRET") or os.environ.get("BLOGGER_CLIENT_SECRET")
@@ -49,7 +55,8 @@ def main(vid, meta_path, check=False):
     loc = {lang: {"title": x["title"][:100], "description": x["description"][:5000]} for lang, x in m["metadata"].items() if lang != "en"}
     call(tok, "PUT", f"{API}/videos?part=snippet,localizations", json.dumps({"id": vid, "snippet": {k: sn[k] for k in ("title", "description", "categoryId", "tags", "defaultLanguage") if k in sn}, "localizations": loc}).encode())
     print(f"localized title and description: {', '.join(sorted(loc))}")
-    for lang in m["languages"]:
+    langs = [l for l in m["languages"] if l in SHORT_CAPTIONS] if sid.startswith("ep") else m["languages"]
+    for lang in langs:
         if lang in have: continue
         srt = meta_path.parent / f"{sid}.{lang}.srt"
         b = uuid.uuid4().hex
