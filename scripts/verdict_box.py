@@ -25,10 +25,11 @@ def box(c, amazon, anchor):
             f'<span style="font-size:13px;color:#555;font-weight:600;">Prices checked {esc(c["checked"])}</span></div>'
             f'<p style="font-size:18px;line-height:1.5;font-weight:700;margin:0 0 12px;">🏆 Top pick: <span style="color:#1E8E5A;">{esc(c["pick"])}</span>: {esc(c["why"])}</p>'
             f'<ul style="margin:0 0 16px;padding-left:20px;font-size:16px;line-height:1.55;color:#333;">{lis}</ul>'
+            f'<p style="font-size:12.5px;color:#666;margin:0 0 10px;">Paid link: as an Amazon Associate, Verdict Picks earns from qualifying purchases. Not sponsored. The prices above are from other stores on the date shown; Amazon shows its own price.</p>'
             f'<div style="display:flex;flex-wrap:wrap;gap:10px;">'
-            f'<a href="{html.escape(amazon)}" target="_blank" rel="nofollow sponsored noopener" style="display:inline-block;background:#F59E0B;color:#1B2A41;font-size:16px;font-weight:800;text-decoration:none;padding:12px 20px;border-radius:6px;border:1px solid #D97706;">See today\'s price on Amazon →</a>'
+            f'<a href="{html.escape(amazon)}" target="_blank" rel="nofollow sponsored noopener" style="display:inline-block;background:#F59E0B;color:#1B2A41;font-size:16px;font-weight:800;text-decoration:none;padding:12px 20px;border-radius:6px;border:1px solid #D97706;">See today\'s price on Amazon (paid link) →</a>'
             f'<a href="#{anchor}" style="display:inline-block;background:#fff;color:#1B2A41;font-size:15px;font-weight:700;text-decoration:none;padding:11px 16px;border-radius:6px;border:1px solid #94A3B8;">Jump to the comparison ↓</a></div>'
-            f'<p style="font-size:12.5px;color:#666;margin:12px 0 0;">Not sponsored. As an Amazon Associate, Verdict Picks earns from qualifying purchases. Prices change: check today\'s price before you buy.</p></div>{B}\n')
+            f'</div>{B}\n')
 
 def apply(d):
     d = pathlib.Path(d); cfg = json.loads(CFG.read_text(encoding="utf-8")).get(d.name)
