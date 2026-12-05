@@ -140,7 +140,7 @@ faq = re.findall(r"<h3[^>]*>((?:(?!</h3>).){1,200}?)</h3>\s*<p>(.*?)</p>", qa, f
   * Reuse that sentence as Article `"description"`.
   * Require every line to end with "(source, date)" (spec, rule 4).
 
-**m2. Two verdicts with two names.** The "⚡ The 3-second verdict" box is followed ~16 KB later by an H2 "Vera's 10-second verdict" whose text appears twice in the DOM (bubble and caption). Its numbers can differ from the box (M6). Make Vera's block a non-heading figure (`<p>` with a caption) and have it repeat the box's numbers.
+**m2. Two verdicts with two names.** The "⚡ The 3-second verdict" box is followed ~18–20 KB of HTML later by an H2 "Vera's 10-second verdict" whose text appears twice in the DOM (bubble and caption). Its numbers can differ from the box (M6). Make Vera's block a non-heading figure (`<p>` with a caption) and have it repeat the box's numbers.
 
 **m3. Headings with no entity are weak chunk anchors.** Examples: "What is the catch?" (doorbell), "What do the experts say?" (humidifier, SAD lamp), "What do owners complain about?" (doorbell), and "Which videos show the difference best?" (CREAMi, humidifier). Retrievers chunk by heading, and a chunk titled "What is the catch?" has no subject. Use "What's the catch with a no-subscription doorbell?", "What do the EPA, RTINGS and Mayo Clinic say about humidifier water?" and so on.
 

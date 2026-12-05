@@ -299,7 +299,7 @@ POSTS = {
     "doorbell-no-subscription": {
         "dir": "posts/2026-11-video-doorbells-without-a-subscription",
         "url": "https://acts39.blogspot.com/2026/11/video-doorbells-without-subscription.html",
-        "title": "eufy E340 vs Aqara G410 vs Tapo D225 vs Reolink: No-Fee Doorbells vs Ring's $189.96 3-Year Cost",
+        "title": "eufy E340 vs Aqara G410 vs Tapo D225 vs Reolink (2026): No-Fee Video Doorbells vs Ring's Subscription, 3-Year Cost",
         "aliases": ["Video Doorbells Without a Subscription 2026: Ring vs eufy vs Aqara vs Reolink, and the 3-Year Cost"],   # title before the model-number retitle (2026-12-05)
         "slug_title": "Video Doorbells Without a Subscription 2026",
         "labels": ["Video Doorbells", "Smart Home", "Privacy", "Running Cost", "Comparison", "Amazon Finds"],

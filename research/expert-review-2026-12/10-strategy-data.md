@@ -15,7 +15,7 @@ Data limits: there is no GA4, no Search Console read access and no Associates da
 |---|---|---|
 | 1 | **BLOCKER** | The live Robot Vacuums hub recommends a vacuum the guide says can no longer be bought. Its short answer is the Roborock Saros 10R, but the guide dropped it on Nov 24 because it is no longer sold new in the US. |
 | 2 | **MAJOR** | All three of the most-read posts lead with a sale that ended Nov 30: smart glasses, robot vacuums and Pixel vs Galaxy. The improve rotation would not reach them for weeks. |
-| 3 | **MAJOR** | 23 of the 48 posts are missing from the improve rotation. These are every post published since about Oct 21, including all the November tech posts and the car and recall posts, so the "oldest first" rule never selects them. |
+| 3 | **MAJOR** | 22–23 of the 48 posts are missing from the improve rotation. These are nearly every post published since about Oct 21, including the November tech posts and the car and recall posts, so the "oldest first" rule never selects them. |
 | 4 | **MAJOR** | Every post's Follow button, and the Follow page, link YouTube `@ubuntu29`. That is a different channel ("UBunTu 노을", `UCqSAJV1MDv3l0lIebQbEL7Q`), not Prof H Lab (`UC_U8SBTCVsVrJc-yyBuv4-Q`). |
 | 5 | **MAJOR** | About a third of the queue order does not fit demand, competition or commission. The main problems: crowded SERPs (coffee pods, Fire TV), 1% categories (laundry, store brands), a templated "best tools" list (cleaning reset), wrong-season topics (dehumidifier in January), duplicates of live guides (robot mop types, bidet attachment vs seat), and the best gaps left near the end (Shark NV352 vs NV356E, floor liners, espresso). |
 | 6 | **MAJOR** | 10 queued titles say "2026" but are now scheduled for 2027, and nothing in the scaffolder updates the year. |
@@ -48,8 +48,12 @@ Data limits: there is no GA4, no Search Console read access and no Associates da
   * Add to README §2a: "An improve day first takes any post whose lead or verdict names a date that has passed, most-read first (Search Console clicks once available; until then, Blogger's Popular posts widget)."
 
 ### F3 MAJOR — 23 posts are outside the improve rotation
-* **Evidence:** `daily/improve-log.md` has 25 table rows, but `posts/` has 48 folders.
-* **Missing:** winter-car-kit, tire-inflator, noco-gb40-vs-gb50, meat-thermometer, instant-pot-models, kitchenaid, ninja-creami, kindle, smart-speakers, tvs, doorbells, pixel, heated-blanket-recalls, heating-cost, hand-warmer-recalls, robot-vacuums-no-camera, fake-deal, BF best sellers, BF vs CM, humidifier, sad-lamp, furhaven, instant-pot-models.
+* **Evidence:** `daily/improve-log.md` has 25 table rows, but `posts/` has 48 folders. I matched the URLs in the `POSTS` list of `scripts/publish_blogger.py` against the table. At least 21 posts have no row:
+  * Furhaven dog bed, Instant Pot models, meat thermometer, tire inflator, winter car kit, NOCO GB40 vs GB50
+  * TVs, Alexa+ speakers, doorbells, Kindle, Pixel vs Galaxy
+  * heated-blanket recalls, heating cost, hand-warmer recalls, humidifier, SAD lamp
+  * BF vs CM, fake-deal check, robot vacuums without a camera, KitchenAid, Ninja Creami
+* BF 2026 Best Sellers also has no row. That makes 22 or 23 of 48.
 * **Fix:**
   * Add a row for every published post. Set "Last improved" to its publish date and mark "Seasonal = yes" for the deal and gift posts.
   * Add a check to `scripts/daily_post.py` (or the publish step) that appends the row when a queue entry becomes `published`.
