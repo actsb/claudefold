@@ -66,6 +66,7 @@ https://affiliate-program.amazon.com → **Account Settings** → **Edit Your We
 
 ## 10. YouTube: Verdict Picks Toon ep8-ep13 Shorts and the Season 2 long-form (built 2026-11-30)
 Seven public uploads to Prof H Lab with 11-language titles, descriptions, tags, subtitles and thumbnails, then the playlist, the related video and the pinned comments. Everything (files, settings, comment text) is in `daily/youtube-upload-2026-11-30.md`. Report the seven video IDs.
+**Update 2026-12-05:** ep8 (VkU4TCJnXkc) and Season 2 (LIigQEAgJ8s) are already uploaded by the API scheduler; do not upload them in Studio. The scheduler uploads the rest two a day; only the Studio items in task 15 remain for them.
 
 ## 11. YouTube: Verdict Picks Toon ep14 Short (built 2026-12-01)
 The cloud run had no `YOUTUBE_*` variables, so this Short waits for Studio.
@@ -106,3 +107,12 @@ The cloud run had no `YOUTUBE_*` variables, so this Short waits for Studio.
 * **Related video:** the Season 2 long-form once it is uploaded (task 10); until then the Season 1 video https://youtu.be/VXqBhjOERLk.
 * **Pinned comment (Prof H Lab):** `Full review, today's price and what to ask your doctor first: https://acts39.blogspot.com/2026/12/10000-lux-sad-lamps-2026.html`
 * **Report** the video ID; it goes into `shorts/youtube-ids.json` under `ep17`, then the SAD lamp post and the Toon page are republished.
+
+## 15. YouTube Studio items for the scheduled uploads of 2026-12-05 (now; no API for these)
+The scheduler uploaded these private with a scheduled publish time; titles, 10 translations, tags, 6 subtitle tracks and thumbnails are already set. Do not upload them again.
+* **ep4** https://youtu.be/rnDGqxQQ50g, "30,000 Pa?! The Biggest Number on the Robot Vacuum Box", publishes Dec 6, 2026 11:00 New York.
+  * Playlist: Verdict Picks Toon. Related video: Season 1 https://youtu.be/VXqBhjOERLk (ep4 is not in a season yet).
+  * Pinned comment (Prof H Lab): `Full review, the clearance check and three-year running costs: https://acts39.blogspot.com/2026/09/best-robot-vacuums-2026_0205504732.html`
+* **ep8** https://youtu.be/VkU4TCJnXkc, "Grandma's Hand Warmer Was on the Recall List", publishes Dec 6, 2026 18:00 New York.
+  * Playlist: Verdict Picks Toon. Related video: Season 2 https://youtu.be/LIigQEAgJ8s.
+  * Pinned comment (Prof H Lab): `Full review, today's price and the safety check: https://acts39.blogspot.com/2026/11/rechargeable-hand-warmer-recalls-2026.html`
