@@ -18,7 +18,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 INDEX = ROOT / "brand" / "site-index.json"
 HUB = ROOT / "brand" / "pages" / "hub-best-sellers.html"
 GENERIC = {"amazon finds", "best sellers", "review", "product of the day", "buying guide", "gifts", "premium",
-           "for creators", "workflow guide", "small business"}
+           "for creators", "workflow guide", "small business",
+           "comparison", "price check", "gift ideas", "gift guide", "tech gifts", "black friday", "cyber monday", "deals", "hosting"}
 GENERIC_RE = re.compile(r"^under \$\d", re.I)
 ENDED = {"prime-days"}   # guides whose sale is over: not offered as a related guide (they stay live and in the hubs)
 
@@ -51,13 +52,14 @@ def build_index():
     text = (ROOT / "daily" / "search-descriptions.md").read_text(encoding="utf-8")
     live = {}
     for m in re.finditer(r"^## ([^\n]+)\n+(https://\S+)\n+```text\n(.+?)\n```", text, re.M | re.S):
-        live[m.group(1).strip()] = (m.group(2).strip(), m.group(3).strip())
+        live[m.group(2).strip()] = m.group(3).strip()       # keyed by URL: a retitle never drops a post (expert review 2026-12-05)
     cfg = json.loads((ROOT / "brand" / "seo-configs.json").read_text(encoding="utf-8"))
     blurbs = hub_cards() if HUB.exists() else {}
     out = []
     for key, P in reversed(list(publisher_posts().items())):        # publisher order is oldest first
-        if P["title"] in live:
-            url, desc = live[P["title"]]
+        url = P.get("url") or cfg.get(pathlib.Path(P["dir"]).name, {}).get("url", "")
+        if url in live:
+            desc = live[url]
             e = {"key": key, "title": P["title"], "url": url, "description": desc, "labels": P["labels"], "dir": P["dir"]}
             blurb = html.unescape(blurbs.get(key, ("", ""))[1])
             if blurb and "WRITE" not in blurb:

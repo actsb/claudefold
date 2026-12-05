@@ -10,7 +10,7 @@ Blogger uses this text for each post's `<meta name="description">` and its share
 
 Every description is 150 characters or fewer (Blogger's limit). Newest first; the daily Routine adds each new post at the top of the list.
 
-## "10,000 Lux" SAD Lamps: In a 24-Device Test, Only 7 Light Boxes Hit It at the Maker's Own Distance
+## 10,000 Lux SAD Lamps: Only 7 of 24 Reached It at the Maker's Distance (2019 Lab Test)
 
 https://acts39.blogspot.com/2026/12/10000-lux-sad-lamps-2026.html
 
@@ -26,7 +26,8 @@ https://acts39.blogspot.com/2026/09/owala-freesip-review-2026.html
 Owala FreeSip review: $23.99 at Target Dec 3 vs $29.99 at Owala. Which size fits a cup holder, what breaks first, and the weekly gasket fix for mold.
 ```
 
-## "Use Distilled Water," Says the EPA: That's $26 to $130 a Month for One Popular 6-Liter Humidifier
+## Humidifier Distilled Water Cost (2026): $26 to $130 a Month for a 6-Liter Ultrasonic
+
 https://acts39.blogspot.com/2026/12/humidifier-distilled-water-cost-2026.html
 ```text
 Distilled water in a humidifier: $26 to $130 a month for one ultrasonic, by our math with EPA and EIA data, and the wick type that runs on tap water.
@@ -40,7 +41,8 @@ https://acts39.blogspot.com/2026/09/apple-airtag-2-review-2026.html
 AirTag 2 4-pack review: 85 dB loud, $89.99 at Target Dec 1 vs $99 list. When to buy, 3-year cost, what fails first, and Android alternatives.
 ```
 
-## Ninja CREAMi vs CREAMi Deluxe vs Swirl 2026: Which One, and the Price Worth Paying
+## Ninja CREAMi NC301 vs NC601 XL vs NC701 Swirl (2026): The Pints Don't Fit
+
 https://acts39.blogspot.com/2026/11/ninja-creami-vs-deluxe-vs-swirl-2026.html
 ```text
 Ninja CREAMi 7-in-1 vs XL Deluxe vs Scoop & Swirl 2026: pint sizes, extra-pint prices, noise, model-number traps and the price worth paying.
@@ -52,7 +54,7 @@ https://acts39.blogspot.com/2026/11/black-friday-2026-best-sellers.html
 Black Friday 2026 best sellers: the 12 deals people are buying, from AirPods Pro 3 at $179.99 to Switch 2, with real store prices.
 ```
 
-## KitchenAid Classic vs Artisan vs Artisan Mini 2026: Which Stand Mixer, and the Price to Wait For
+## KitchenAid Classic K45SS vs Artisan KSM150 vs Mini (2026): Real Bowl Size
 
 https://acts39.blogspot.com/2026/11/kitchenaid-classic-vs-artisan-vs-mini.html
 
@@ -76,7 +78,8 @@ https://acts39.blogspot.com/2026/09/best-robot-vacuums-2026_0205504732.html
 Best robot vacuums of 2026, re-checked Nov 24: the Saros 10R is gone, so this week's pick is the Dreame X50 Ultra at $799.99. 14 robots compared.
 ```
 
-## Robot Vacuums Without a Camera 2026: LiDAR Models That Don't Film Your Home (and What You Give Up)
+## Robot Vacuums Without a Camera (2026): Roborock Q10 S5+ vs Q7 M5+ vs Tapo RV30 Max Plus
+
 https://acts39.blogspot.com/2026/11/robot-vacuums-without-camera-2026.html
 
 ```text
@@ -111,7 +114,8 @@ https://acts39.blogspot.com/2026/11/kindle-vs-paperwhite-vs-colorsoft-vs.html
 Kindle Paperwhite is $199.99, ads cost about $20 to remove, and Ask this Book has no off switch. Kindle vs Kobo: library books, 3-year cost, timing.
 ```
 
-## Video Doorbells Without a Subscription 2026: Ring vs eufy vs Aqara vs Reolink, and the 3-Year Cost
+## eufy E340 vs Ring 3-Year Cost: Video Doorbells Without a Subscription (2026)
+
 https://acts39.blogspot.com/2026/11/video-doorbells-without-subscription.html
 
 ```text
@@ -125,7 +129,8 @@ https://acts39.blogspot.com/2026/11/heated-mattress-pad-vs-electric-blanket.html
 A heated pad costs about 17¢ for an 8-hour night, a 1,500 W heater about $2.18 (EIA 18.16¢/kWh). 15-state table, recalls, and a pad to start with.
 ```
 
-## Echo vs HomePod vs Nest vs Sonos 2026: What Alexa+ Costs, What Each Speaker Records, and Which to Buy
+## Alexa+ Costs $719.64 Over 3 Years Without Prime: Echo vs HomePod mini 2 vs Sonos Era 100 SL
+
 https://acts39.blogspot.com/2026/11/echo-vs-homepod-vs-nest-vs-sonos-2026.html
 
 ```text
@@ -146,7 +151,8 @@ https://acts39.blogspot.com/2026/11/tvs-with-fewest-ai-features-2026.html
 Which 55-inch TV has the fewest AI features? Samsung, LG, TCL, Roku and Sony compared on assistants, ACR tracking and ads, with each menu path.
 ```
 
-## NOCO GB40 vs GB50 vs GOOLOO 2026: Which Jump Starter Size Does Your Engine Need?
+## NOCO GB40 vs GB50 vs GB70 vs GOOLOO (2026): Which Jump Starter Size for Your Engine
+
 https://acts39.blogspot.com/2026/10/noco-gb40-vs-gb50-2026.html
 
 ```text
