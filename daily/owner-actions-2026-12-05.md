@@ -1,0 +1,30 @@
+# 운영자님이 직접 하실 일 (2026-12-05, 전문가 10명 검토 결과)
+
+API로는 할 수 없는 일만 모았습니다. 위에서부터 급한 순서입니다.
+
+## 1. 지금 바로 (아마존 정책 위반이 공개 중)
+Blogger 편집기 → 각 글 → 오른쪽 "검색 설명"에 아래 문구를 붙여 넣고 업데이트. 지금 공개된 검색 설명에 아마존 별점·리뷰 수·가격이 들어 있습니다.
+- Levoit Core 300P (https://acts39.blogspot.com/2026/09/levoit-core-300p-review-2026.html): `Levoit Core 300-P review: who it suits, owner complaints, the six-step setup, the real filter cost, and where to buy it for under $100.`
+- AirTag 2 (https://acts39.blogspot.com/2026/09/apple-airtag-2-review-2026.html): `AirTag 2 4-pack review: 85 dB loud, $89.99 at Target Dec 1 vs $99 list. When to buy, 3-year cost, what fails first, and Android alternatives.`
+- Pet picks (https://acts39.blogspot.com/2026/09/best-pet-products-on-amazon-2026.html): `Our pet picks at three prices: ChomChom Roller, Neakasa P1 Pro grooming vacuum, Litter-Robot 4, with owner themes, returns and how to spot fakes.`
+- Owala FreeSip (https://acts39.blogspot.com/2026/09/owala-freesip-review-2026.html): `Owala FreeSip review: $23.99 at Target Dec 3 vs $29.99 at Owala. Which size fits a cup holder, what breaks first, and the weekly gasket fix for mold.`
+- 나머지 36편도 검색 설명이 비어 있습니다: `daily/search-descriptions.md`에 글마다 문구가 있습니다(오늘 제목을 바꾼 8편 포함).
+
+## 2. 이번 주
+1. **Blogger 설정 → 메타 태그 → 검색 설명(블로그 전체)**: "thousands of Amazon reviews" 문구를 지우고 `Verdict Picks compares published lab tests, CPSC recalls and real 3-year costs, and tells you which exact model to buy and the price worth paying.` 로 교체.
+2. **Blogger 프로필 표시 이름 "Ubuntu" → "Prof. H"**: 모든 글의 작성자 정보가 "Ubuntu"로 나옵니다. 테마의 publisher "Blogger"도 "Verdict Picks"로.
+3. **YouTube Studio**: 시즌 1 롱폼의 Prof H Lab 댓글 고정. 업로드되는 쇼츠의 "관련 동영상"을 시즌 2(LIigQEAgJ8s)로 지정, 재생목록 "Verdict Picks Toon"에 추가 (목록: `daily/chrome-tasks.md`).
+4. **AdSense**: 사이트 상태(준비 중/준비됨/주의 필요) 확인. 자동 광고는 앵커 하단만, 사이드 레일 끄기, 광고 빈도 중간 이하.
+5. **Bing Webmaster**: Search Console에서 사이트 가져오기 → API 키를 GitHub 저장소 Secrets에 `BING_WEBMASTER_API_KEY`로 저장 → bing-submit 워크플로를 mode `all`로 한 번 실행. 지금은 매일 "성공"으로 보이지만 제출된 주소가 0개입니다.
+6. **Search Console**: 설정에서 "생성형 AI 기능"에 사이트가 포함되어 있는지 확인. 로그인한 상태로 https://www.google.com/preferences/favorites?q=acts39.blogspot.com 을 열어 즐겨찾기 화면이 뜨는지 확인.
+
+## 3. 가입·결정 (선택)
+- **Kit(무료) 가입** 후 구독 양식(이중 확인)의 embed 주소를 알려 주세요. 발신 주소는 Gmail 대신 profhlab.com 하위 도메인으로 인증하면 스팸함에 덜 갑니다. 양식을 달기 전에 개인정보처리방침의 "이메일을 수집하지 않습니다" 문장을 바꿉니다(초안 준비됨).
+- **GA4** 측정 ID를 Blogger 설정에 입력: 재방문자 측정.
+- **아마존 추적 ID 추가**: 어소시에이트 → 추적 ID 관리에서 `verdictpicks-box-20`(요약 박스용) 같은 ID를 만들어 알려 주시면, 박스 클릭만 따로 셀 수 있습니다.
+- **글 검토 방식**: About 페이지는 이제 "AI 워크플로가 작성하고 자동 점검 후 발행"이라고 사실대로 씁니다. 발행 전에 직접 승인하고 싶으시면 알려 주세요(루틴이 "빌드"에서 멈추게 바꿉니다).
+- **독립 도메인**: 전략 전문가 추천은 `picks.profhlab.com`(이미 가진 도메인의 하위 주소, 추가 비용 없음). 12월 15일까지 결정하면 1월 초에 전환.
+- **유튜브 채널 정리**: 예전 AI 도구 쇼츠 11편, 롱폼 2편, 재생목록 4개를 일부 공개로 돌릴지.
+- **쇼츠 자막 언어**: 지금 6개(en id vi pt es ko) / 11개로 복귀 / 2주간 영어·스페인어만 시험.
+- **핀터레스트**: 피드에서 핀이 실제로 만들어지고 있는지 Pinterest 계정에서 확인. 되고 있으면 겨울 글 10편용 새 핀 24개(전문가 초안 준비됨)를 만듭니다.
+- **레딧**: `daily/reddit-drafts-2026-12.md` (서브레딧 규칙에 맞게 다시 씀; 게시 당일 각 서브레딧 규칙 재확인).
