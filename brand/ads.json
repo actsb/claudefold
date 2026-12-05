@@ -1,0 +1,6 @@
+{
+ "_about": "Manual AdSense units added to every post at publish time (scripts/publish_blogger.py ad_slots). Off until the owner creates the units in AdSense (Ads → By ad unit → In-article) and pastes each data-ad-slot number here, then sets enabled to true. The client ID is the public one already in the theme and ads.txt. Positions (owner request, 2026-12-05): after the Key takeaways block (never directly under the verdict box's Amazon button), after the first comparison table, and before the More guides list. Each unit is labelled Advertisement with 28 px space around it, so it is never mistaken for our content or a buy button (AdSense policy on accidental clicks).",
+ "enabled": false,
+ "client": "ca-pub-2877545320607107",
+ "slots": {"after_takeaways": "", "after_table": "", "before_more": ""}
+}

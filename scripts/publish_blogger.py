@@ -478,6 +478,33 @@ FAVORITES = ('<p id="vp-favorites" style="margin:1.4em 0 0;text-align:center;">'
              '<a href="https://www.google.com/preferences/favorites?q=acts39.blogspot.com" rel="noopener" target="_blank" '
              'style="display:inline-block;text-decoration:none;font-weight:700;font-size:15px;padding:10px 16px;border-radius:9px;background:#fff;color:#1B2A41;border:2px solid #1B2A41;">'
              'Add Verdict Picks to your Google favorites</a></p>')
+def ad_slots(html):
+    """Manual in-article AdSense units (brand/ads.json), inserted at publish time at three fixed places; does nothing
+    until the owner fills in the slot numbers and sets "enabled". Auto ads keep running from the theme either way."""
+    cfg_f = pathlib.Path(__file__).resolve().parent.parent / "brand" / "ads.json"
+    if not cfg_f.exists() or 'class="vp-ad"' in html: return html
+    cfg = json.loads(cfg_f.read_text(encoding="utf-8"))
+    if not cfg.get("enabled"): return html
+    def unit(slot):
+        return ('<div class="vp-ad" style="margin:28px 0;text-align:center;clear:both;">'
+                '<p style="margin:0 0 4px;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#888;">Advertisement</p>'
+                f'<ins class="adsbygoogle" style="display:block;text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" '
+                f'data-ad-client="{cfg["client"]}" data-ad-slot="{slot}"></ins>'
+                '<script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>')
+    sl = cfg.get("slots", {})
+    k = html.find('class="vp-key"')                                   # 1. after Key takeaways (+ its Korean summary)
+    if sl.get("after_takeaways") and k >= 0:
+        e = html.find("</details>", k)
+        e = e + len("</details>") if e >= 0 else html.find("</div>", html.find("</ul>", k)) + len("</div>")
+        html = html[:e] + unit(sl["after_takeaways"]) + html[e:]
+    if sl.get("after_table"):                                          # 2. after the first comparison table
+        t = html.find("</table></div>", html.find('class="vp-ad"') if 'class="vp-ad"' in html else 0)
+        if t >= 0: t += len("</table></div>"); html = html[:t] + unit(sl["after_table"]) + html[t:]
+    m = html.find('<div class="vp-related" id="more-guides"')            # 3. before More guides
+    if sl.get("before_more") and m >= 0:
+        html = html[:m] + unit(sl["before_more"]) + html[m:]
+    return html
+
 def favorites_line(html):
     """Google Favorites (2026-12-01; research/search-ai-visibility-2026-12.md, action 6): one plain deeplink at the end of
     every post, added at publish time so no post needs a rebuild. Wording must say "favorites"; no Google logo."""
@@ -579,7 +606,7 @@ posts_by_url = {p["url"]: p for p in live.get("items", []) if p.get("url")}
 for key, P in POSTS.items():
     if ONLY and key != ONLY:
         continue
-    content = favorites_line(top_short(key, inline_images(strip_comments((pathlib.Path(P["dir"]) / "post.html").read_text(encoding="utf-8")))))
+    content = ad_slots(favorites_line(top_short(key, inline_images(strip_comments((pathlib.Path(P["dir"]) / "post.html").read_text(encoding="utf-8"))))))
     if re.search(r"\bWRITE\b", content):
         print(f"post {key} skipped: {P['dir']}/post.html still has a WRITE marker"); continue
     # a live post is found by its URL first, so a changed title never creates a duplicate post

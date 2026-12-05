@@ -14,7 +14,11 @@ Blogger 편집기 → 각 글 → 오른쪽 "검색 설명"에 아래 문구를 
 1. **Blogger 설정 → 메타 태그 → 검색 설명(블로그 전체)**: "thousands of Amazon reviews" 문구를 지우고 `Verdict Picks compares published lab tests, CPSC recalls and real 3-year costs, and tells you which exact model to buy and the price worth paying.` 로 교체.
 2. **Blogger 프로필 표시 이름 "Ubuntu" → "Prof. H"**: 모든 글의 작성자 정보가 "Ubuntu"로 나옵니다. 테마의 publisher "Blogger"도 "Verdict Picks"로.
 3. **YouTube Studio**: 시즌 1 롱폼의 Prof H Lab 댓글 고정. 업로드되는 쇼츠의 "관련 동영상"을 시즌 2(LIigQEAgJ8s)로 지정, 재생목록 "Verdict Picks Toon"에 추가 (목록: `daily/chrome-tasks.md`).
-4. **AdSense**: 사이트 상태(준비 중/준비됨/주의 필요) 확인. 자동 광고는 앵커 하단만, 사이드 레일 끄기, 광고 빈도 중간 이하.
+4. **AdSense** (하이브리드 배치, 2026-12-05):
+   - 사이트 상태(준비 중/준비됨/주의 필요) 확인.
+   - 자동 광고: 인페이지 켜기(빈도 중간), 앵커 하단만, 전면(Vignette) 켜기·낮은 빈도, 사이드 레일 끄기, 페이지 제외는 About·개인정보처리방침·Contact.
+   - 수동 광고: 광고 → 광고 단위 기준 → **인아티클** 단위 3개 생성(이름: VP after takeaways / VP after table / VP before more) → 각 `data-ad-slot` 숫자 3개를 알려 주세요. 이 숫자는 공개 값이라 채팅에 보내셔도 됩니다. 받으면 `brand/ads.json`에 넣고 켭니다. 위치는 핵심 요약 아래, 첫 비교표 아래, 관련 글 목록 위입니다. 아마존 버튼 바로 밑에는 넣지 않습니다.
+   - 본인 광고 클릭 금지.
 5. **Bing Webmaster**: Search Console에서 사이트 가져오기 → API 키를 GitHub 저장소 Secrets에 `BING_WEBMASTER_API_KEY`로 저장 → bing-submit 워크플로를 mode `all`로 한 번 실행. 지금은 매일 "성공"으로 보이지만 제출된 주소가 0개입니다.
 6. **Search Console**: 설정에서 "생성형 AI 기능"에 사이트가 포함되어 있는지 확인. 로그인한 상태로 https://www.google.com/preferences/favorites?q=acts39.blogspot.com 을 열어 즐겨찾기 화면이 뜨는지 확인.
 
