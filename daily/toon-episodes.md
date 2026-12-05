@@ -7,7 +7,7 @@ Art: Google Gemini (gemini-2.5-flash-image) from our scripts, via `scripts/toon_
 | 1 | The Robot That Can't See You | posts/2026-11-robot-vacuums-without-a-camera | 14 | 2026-11-23 (redrawn 11-24) |
 | 2 | A Warm Room for Grandma June | posts/2026-10-dreo-space-heater | 13 | 2026-11-23 (redrawn 11-24) |
 | 3 | Who's at the Door, Grandma? | posts/2026-11-video-doorbells-without-a-subscription | 12 | 2026-11-23 (redrawn 11-24) |
-| 4 | The Biggest Number on the Box | posts/2026-09-best-robot-vacuums | 13 | 2026-11-24 (improve day) |
+| 4 | The Biggest Number on the Box | posts/2026-09-best-robot-vacuums | 13 | 2026-11-24 (improve day); Short 2026-12-05 |
 | 5 | Grandma June's Bath Book (Short first) | posts/2026-11-kindle-vs-paperwhite-vs-colorsoft-vs-kobo | 8 | Short 2026-11-25 |
 | 6 | Grandma June's Present (Short first) | posts/2026-09-noco-boost-plus-gb40-jump-starter | 9 | Short 2026-11-25 |
 | 7 | Grandma June's All-Day Stew (Short first) | posts/2026-10-instant-pot-duo-6-quart | 8 | Short 2026-11-25 |
