@@ -17,11 +17,10 @@ import json, os, pathlib, sys, urllib.request, urllib.parse, urllib.error, uuid
 
 API = "https://www.googleapis.com/youtube/v3"
 # Shorts get 6 subtitle tracks, long-forms all 11 (owner decision, 2026-12-05: each track costs 400 of the 10,000 daily
-# quota units, so 6 lets two Shorts go up a day). Chosen by the countries with the most YouTube users (Statista Apr 2026,
-# AIR Media-Tech 2026, Oberlo 2024): India (hi), United States (en, and 41 million Spanish speakers at home, Census ACS),
-# Indonesia (id), Brazil (pt), Mexico (es), Japan (ja). Titles and descriptions stay in all 11 languages (cheap).
-# Analysis: research/youtube-caption-languages-2026-12.md
-SHORT_CAPTIONS = ["en", "es", "pt", "hi", "id", "ja"]
+# quota units, so 6 lets two Shorts go up a day). Chosen from Prof H Lab's own views by country (YouTube Analytics,
+# 2026-11-24 to 12-04: Indonesia, US, Vietnam, Philippines, Brazil, Korea lead), plus Spanish for US buyers.
+# Titles and descriptions stay in all 11 languages (cheap). Analysis: research/youtube-caption-languages-2026-12.md
+SHORT_CAPTIONS = ["en", "id", "vi", "pt", "es", "ko"]
 
 def token():
     cid = os.environ.get("YOUTUBE_CLIENT_ID") or os.environ.get("BLOGGER_CLIENT_ID"); sec = os.environ.get("YOUTUBE_CLIENT_SECRET") or os.environ.get("BLOGGER_CLIENT_SECRET")

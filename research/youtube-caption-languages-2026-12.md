@@ -38,3 +38,25 @@ https://id.oberlo.com/statistics/which-country-watches-the-most-youtube ,
 https://en.wikipedia.org/wiki/Languages_of_the_United_States (Census ACS 2021) ,
 https://statista.com/statistics/1452909/distribution-of-amazoncom-website-traffic-worldwide ,
 https://en.wikipedia.org/wiki/Languages_used_on_the_Internet (Pew top-250 channels)
+
+## Revised the same day with our own data (YouTube Analytics enabled by the owner)
+Prof H Lab, 2026-11-24 to 2026-12-04 (1,183 views; YouTube reports countries only above its privacy threshold):
+
+| Country | Views | Minutes watched | Avg. view (s) | Subtitle language |
+|---|---|---|---|---|
+| Indonesia | 97 | 6 | 10 | id |
+| United States | 69 | 8 | 14 | en (es for Spanish-speaking buyers) |
+| Uzbekistan | 50 | 3 | 11 | (not in our 11 languages) |
+| Kazakhstan | 39 | 3 | 14 | (not in our 11 languages) |
+| Vietnam | 38 | 2 | 11 | vi |
+| Philippines | 34 | 2 | 9 | en |
+| South Korea | 32 (all time) | 10 | 25 | ko |
+| Brazil | 29 | 1 | 7 | pt |
+| India, Japan, Mexico | 0 | | | |
+
+Traffic: Shorts feed 1,077 views, YouTube search 53, channel page 32. Devices: mobile 1,034. Audience: 25-44, 59% women.
+
+**Final Shorts subtitles: `en, id, vi, pt, es, ko`.** Our top viewing countries (Indonesia, US, Vietnam, Philippines,
+Brazil, Korea, which also watches longest), plus Spanish for the US Amazon.com buyers. Hindi and Japanese are dropped:
+no views from India or Japan yet. Uzbekistan and Kazakhstan (89 views, mostly Russian-speaking) are noted; Russian is
+not in the pipeline and those viewers cannot buy through Amazon.com links. Re-check every month with the same query.

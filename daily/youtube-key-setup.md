@@ -56,7 +56,7 @@ YOUTUBE_REFRESH_TOKEN=5번의 Refresh token
 ## 7. 그다음 Claude가 하는 일
 1. `python3 scripts/youtube_upload.py --check`: 채널이 Prof H Lab인지, 전화 인증(긴 영상 허용) 상태 확인.
 2. `python3 scripts/youtube_schedule.py --limit 1`: 시즌 2 롱폼을 **비공개 + 예약**으로 올리고 11개 언어·자막·썸네일 설정. 운영자님이 Studio에서 "예약됨"인지 확인.
-3. 매일 루틴이 `python3 scripts/youtube_schedule.py --limit 2`로 하루 두 편씩 비공개 예약으로 올립니다(쇼츠 공개는 뉴욕 시간 오전 11시와 오후 6시, 롱폼은 오전 10시). 쇼츠 자막은 6개(en es pt hi id ja), 롱폼은 11개입니다(운영자 결정 2026-12-05). `--plan`으로 일정만 볼 수 있습니다.
+3. 매일 루틴이 `python3 scripts/youtube_schedule.py --limit 2`로 하루 두 편씩 비공개 예약으로 올립니다(쇼츠 공개는 뉴욕 시간 오전 11시와 오후 6시, 롱폼은 오전 10시). 쇼츠 자막은 6개(en id vi pt es ko), 롱폼은 11개입니다(운영자 결정 2026-12-05). `--plan`으로 일정만 볼 수 있습니다.
 4. 영상 ID를 `shorts/youtube-ids.json`에 `publish_at`과 함께 기록. 글과 Toon 페이지는 공개 시간이 지난 뒤에만 영상을 넣습니다(비공개 영상을 블로그에 박지 않음).
 5. Studio에서만 되는 것(재생목록, 관련 동영상, 고정 댓글)은 `daily/chrome-tasks.md`에 남깁니다.
 
