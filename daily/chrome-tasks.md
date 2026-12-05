@@ -62,7 +62,7 @@ The owner already has an AdSense account (publisher pub-2877545320607107, used b
 ## 9. Amazon Associates account check (view only; ask before any change)
 https://affiliate-program.amazon.com → **Account Settings** → **Edit Your Website and Mobile App List**: report whether `https://acts39.blogspot.com` and the full Pinterest profile URL are listed. Adding a missing one is a change: ask first. Also report the account's sign-up date (for the 180-day, three-sale deadline) if the home page shows it. Do not open the tax or payment pages; the owner does those.
 
-> **보류 (운영자 결정, 2026-12-05):** 아래 YouTube 업로드 10~14번(ep8~ep17, 시즌 2)은 Studio에서 올리지 마세요. 운영자님이 API 키를 발급한 뒤 Claude가 `scripts/youtube_schedule.py`로 비공개 예약 업로드합니다(`daily/youtube-key-setup.md`). Studio에서 따로 올리면 같은 영상이 두 번 올라갑니다. 재생목록·관련 동영상·고정 댓글만 업로드 뒤 Studio 할 일로 남습니다.
+> **보류 (운영자 결정, 2026-12-05):** 아래 YouTube 업로드 10~14번(ep8~ep17, 시즌 2)은 Studio에서 올리지 마세요. API 키가 2026-12-05에 저장되어 Claude가 `scripts/youtube_schedule.py`로 하루 한 편씩 비공개 예약 업로드합니다(시즌 2는 `LIigQEAgJ8s`로 업로드됨). Studio에서 따로 올리면 같은 영상이 두 번 올라갑니다. 재생목록·관련 동영상·고정 댓글만 업로드 뒤 Studio 할 일로 남습니다.
 
 ## 10. YouTube: Verdict Picks Toon ep8-ep13 Shorts and the Season 2 long-form (built 2026-11-30)
 Seven public uploads to Prof H Lab with 11-language titles, descriptions, tags, subtitles and thumbnails, then the playlist, the related video and the pinned comments. Everything (files, settings, comment text) is in `daily/youtube-upload-2026-11-30.md`. Report the seven video IDs.
