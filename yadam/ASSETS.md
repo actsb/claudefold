@@ -17,6 +17,8 @@ Updated 2026-11-21 after the cloud work folder was wiped by a container restart.
 2. Tiger kindness folktale Short (Vrew) — instruction sheet yadam/vrew/tk01_지시문.md (11-23)
 3. Secret royal inspector Park Mun-su 2-part Shorts (Vrew) — DONE on km: pwUkKgG4SDI, 2uEzs9TqiMo. Korean version for gsb: yadam/vrew/pm_ko_지시문.md (11-27)
 4. Over Arirang Pass best-scene Shorts (auto, pilot_short.py)
+5. Thousand-year centipede & scholar 2-part (Vrew, after 12-10 credit reset) — Korean (gsb) first, then English (km): yadam/vrew/jn_지시문.md
+Lesson 12-05: Korean folktale Shorts on gsb get 10-100x the views of the English versions (tiger ko 1,029 vs en 13; Park Mun-su p1 ko 1,759 vs en 97). Make Korean first.
 No jeoseung saja / afterlife-judge topics on our channel.
 Vrew output folder on the user's PC (D540win11): D:\Vrew반입\<job>\out (not Google Drive). Vrew jobs run in a session on the PC bridge environment "D540win11:D:\Claude_Work".
 
