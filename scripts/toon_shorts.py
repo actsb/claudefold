@@ -183,7 +183,7 @@ def main(d, out, translate=True):
     script = V.write_script(plan, f"YouTube Short (about 25 to 40 seconds) of the comic '{spec['title']}'. Retention rules from the channel data (2026-12-06): "
                            f"the first line starts in the middle of the problem (no scene-setting such as 'Saturday at the park' or 'Thanksgiving night' in the "
                            f"first three shots; a scene-setting panel gets no line or three words at most); every line is short enough to read as captions; "
-                           f"the last line lands back on the opening question so the loop replays naturally", d / "narration-short.json", yt.get("words", 90))
+                           f"the last line lands back on the opening question so the loop replays naturally", d / "narration-short.json", yt.get("words", 80))
     # time every shot to its voice lines
     voiced, dur = [], []
     for k, lines in enumerate(script):

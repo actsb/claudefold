@@ -13,9 +13,9 @@ import toon_shorts as TS
 ROOT = TS.ROOT; FF = TS.FF
 TTS_MODEL = "gemini-3.1-flash-tts-preview"   # follows delivery notes without reading them aloud (3.8-flash-tts read them)
 VOICES = {   # prebuilt Gemini voices and the delivery each character gets
-    "narrator": ("Puck", "a fast-talking, playful sitcom narrator with punchy comic timing"),
-    "vera": ("Kore", "a confident, witty TV host, crisp, upbeat and quick"),
-    "sam": ("Fenrir", "an excitable young man, quick and expressive, panics comically"),
+    "narrator": ("Puck", "a warm, playful sitcom narrator telling a funny story, lively but unhurried, with good comic timing"),
+    "vera": ("Kore", "a confident, witty TV host, crisp and upbeat, clear and easy to follow"),
+    "sam": ("Fenrir", "an excitable young man, expressive, panics comically but stays easy to understand"),
     "jo": ("Leda", "a warm, determined young woman, lively and natural"),
     "june": ("Sulafat", "a sweet, playful grandmother with a gentle laugh in her voice"),
 }
@@ -43,6 +43,14 @@ def write_script(shots, context, path, words, extra=""):
               f"HARD RULES: add no new facts; every number, price, date, model name and source must be one that appears in the shot texts, "
               f"written the same way; keep source names when a number is said (say 'says CNET'); no Amazon ratings or prices; do not say the characters "
               f"used or tested a product. The last shot ends by sending viewers to the full review on Verdict Picks (say 'Verdict Picks'; never 'link in the description': Shorts links are not clickable). "
+              f"STORY AND CONTENT (owner rules, 2026-12-06; daily/toon-episodes.md): it is a fun, warm story first, with a character who wants "
+              f"something, a funny problem and a happy turn, and the facts arrive inside the story, never as a list. The first shot (the first five "
+              f"seconds) says the single biggest, most surprising point as the hook: the big saving, the standout spec, how much owners love it, or the trap. "
+              f"Say at most one or two prices, the lowest ones in the shot texts with their source; say the others only as differences or value "
+              f"('$80 less', 'about half the price'), using a number only when it is in the shot texts. Spend the time on what buyers want to know: the "
+              f"standout specs and what they mean in daily life, why it is good value, and how owners rate it, naming where (Best Buy owners, Reddit, "
+              f"RTINGS), so the viewer feels why people love it; one short line for the most common complaint. Lines are spoken at a relaxed pace "
+              f"(about 2.5 words a second), so keep them short. "
               f"Return JSON: {{\"shots\": [[{{\"who\": str, \"text\": str}}, ...], ...]}} with exactly {len(shots)} entries in order.\n\n"
               + json.dumps([{"shot": i, "kind": x["kind"], "speakers": x["speakers"], "texts": x["text"]} for i, x in enumerate(shots)], ensure_ascii=False))
     for attempt in range(3):
@@ -59,19 +67,19 @@ def write_script(shots, context, path, words, extra=""):
 def synth(text, who):
     voice, style = VOICES.get(who, VOICES["narrator"])
     CACHE.mkdir(parents=True, exist_ok=True)
-    key = hashlib.sha1(f"v3|{TTS_MODEL}|{voice}|{style}|{text}".encode()).hexdigest()[:16]
+    key = hashlib.sha1(f"v4|{TTS_MODEL}|{voice}|{style}|{text}".encode()).hexdigest()[:16]
     f = CACHE / f"{key}.wav"
     if not f.exists():
-        r = _post(TTS_MODEL, {"contents": [{"parts": [{"text": f"Say this as {style}, fast and punchy: {text}"}]}],
+        r = _post(TTS_MODEL, {"contents": [{"parts": [{"text": f"Say this as {style}, at a relaxed conversational pace, only a little brisker than everyday speech, never rushed: {text}"}]}],
                               "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}})
         part = r["candidates"][0]["content"]["parts"][0]["inlineData"]; raw = base64.b64decode(part["data"])
         tmp = f.with_suffix(".in.wav")
         if raw[:4] == b"RIFF": tmp.write_bytes(raw)
         else:
             with wave.open(str(tmp), "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(raw)
-        # trim leading/trailing silence, a touch faster, 24 kHz mono
+        # trim leading/trailing silence, 24 kHz mono (no speed-up: owner rule 2026-12-06, at most 1.2x everyday speech)
         subprocess.run([FF, "-y", "-loglevel", "error", "-i", str(tmp), "-af",
-                        "silenceremove=start_periods=1:start_threshold=-40dB:stop_periods=-1:stop_duration=0.2:stop_threshold=-40dB,areverse,silenceremove=start_periods=1:start_threshold=-40dB,areverse,atempo=1.1",
+                        "silenceremove=start_periods=1:start_threshold=-40dB:stop_periods=-1:stop_duration=0.2:stop_threshold=-40dB,areverse,silenceremove=start_periods=1:start_threshold=-40dB,areverse",
                         "-ar", str(SR), "-ac", "1", str(f)], check=True)
         tmp.unlink()
         with wave.open(str(f)) as w: sec = w.getnframes() / w.getframerate()
@@ -80,8 +88,16 @@ def synth(text, who):
             f.unlink(); r = _post(TTS_MODEL, {"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}})
             raw = base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
             with wave.open(str(tmp), "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(raw)
-            subprocess.run([FF, "-y", "-loglevel", "error", "-i", str(tmp), "-af", "silenceremove=start_periods=1:start_threshold=-40dB:stop_periods=-1:stop_duration=0.2:stop_threshold=-40dB,areverse,silenceremove=start_periods=1:start_threshold=-40dB,areverse,atempo=1.1", "-ar", str(SR), "-ac", "1", str(f)], check=True)
+            subprocess.run([FF, "-y", "-loglevel", "error", "-i", str(tmp), "-af", "silenceremove=start_periods=1:start_threshold=-40dB:stop_periods=-1:stop_duration=0.2:stop_threshold=-40dB,areverse,silenceremove=start_periods=1:start_threshold=-40dB,areverse", "-ar", str(SR), "-ac", "1", str(f)], check=True)
             tmp.unlink()
+        # speed cap (owner rule 2026-12-06): at most 1.2x everyday speech (about 150 words a minute), so above 180 wpm
+        # the line is slowed to 165 wpm
+        with wave.open(str(f)) as w: sec = w.getnframes() / w.getframerate()
+        n = len(text.split()); wpm = n / sec * 60 if sec else 0
+        if n >= 4 and wpm > 180:
+            slow = f.with_suffix(".slow.wav")
+            subprocess.run([FF, "-y", "-loglevel", "error", "-i", str(f), "-af", f"atempo={165 / wpm:.3f}", "-ar", str(SR), "-ac", "1", str(slow)], check=True)
+            slow.replace(f)
     with wave.open(str(f)) as w: return f, w.getnframes() / w.getframerate()
 
 def mix(placed, total, music, out_wav):
