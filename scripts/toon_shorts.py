@@ -172,21 +172,24 @@ def main(d, out, translate=True):
     cover = ROOT / "shorts" / "thumbs" / f"{sid}-cover.jpg"
     # shots: the cover (or the title card), every panel, the end card
     shots = [("still", cover if cover.exists() else png / "b00.png", None)]
-    shots += [("panel", png / f"b{i:02d}.png", d / "toon-art" / f"{sid}-p{i:02d}.jpg") for i in range(1, len(blocks) - 1)]
+    # youtube.json "short_panels": the panel numbers (1-based) the Short uses, 7 to 9 picked from the comic (plan v2,
+    # daily/toon-episodes.md); without it every panel is used
+    pick = [i for i in range(1, len(blocks) - 1) if i in yt.get("short_panels", range(1, len(blocks) - 1))]
+    shots += [("panel", png / f"b{i:02d}.png", d / "toon-art" / f"{sid}-p{i:02d}.jpg") for i in pick]
     shots.append(("panel", png / f"b{len(blocks)-1:02d}.png", None))
     plan = ([{"kind": "hook over the cover", "text": [spec["title"], spec.get("subtitle", "")] + yt["thumb"]["lines"], "speakers": ["narrator"]}]
-            + [{"kind": "panel", "text": panel_lines(p), "speakers": panel_speakers(p)} for p in spec["panels"]]
-            + [{"kind": "end card", "text": [spec.get("end", ""), "The full review, today's price and the sources are on Verdict Picks. End with the owner's call to action (2026-12-05): 'See the full table and our pick on Verdict Picks: tap Prof H Lab, then the Verdict Picks link.' For a recall or safety story instead: 'Flip yours over and check the number on the bottom: the full recall list is in Recall Check on Verdict Picks; tap Prof H Lab to get there.' Never say the link is in the description (Shorts links are not clickable)."], "speakers": ["narrator", "vera"]}])
+            + [{"kind": "panel", "text": panel_lines(spec["panels"][i - 1]), "speakers": panel_speakers(spec["panels"][i - 1])} for i in pick]
+            + [{"kind": "end card", "text": [spec.get("end", ""), "The full review, today's price and the sources are on Verdict Picks. End with the owner's call to action (2026-12-05): 'See the full table and our pick on Verdict Picks: tap Prof H Lab, then the Verdict Picks link.' For a recall or safety story instead: 'Flip yours over and check the number on the bottom: the full recall list is in Recall Check on Verdict Picks; tap Prof H Lab to get there.' Never say the link is in the description (Shorts links are not clickable). Add one short share line for the person this story is about, e.g. 'Send this to whoever buys Grandma's gifts.' (plan v2: the Shorts had no shares)."], "speakers": ["narrator", "vera"]}])
     script = V.write_script(plan, f"YouTube Short (about 25 to 40 seconds) of the comic '{spec['title']}'. Retention rules from the channel data (2026-12-06): "
                            f"the first line starts in the middle of the problem (no scene-setting such as 'Saturday at the park' or 'Thanksgiving night' in the "
                            f"first three shots; a scene-setting panel gets no line or three words at most); every line is short enough to read as captions; "
-                           f"the last line lands back on the opening question so the loop replays naturally", d / "narration-short.json", yt.get("words", 160))
+                           f"the last line lands back on the opening question so the loop replays naturally", d / "narration-short.json", yt.get("words", 90))
     # time every shot to its voice lines
     voiced, dur = [], []
     for k, lines in enumerate(script):
         vs = [(l, *V.synth(l["text"], l["who"])) for l in lines]
         speech = sum(x[2] for x in vs) + 0.12 * max(0, len(vs) - 1)
-        board = 0 < k < len(script) - 1 and "art" not in spec["panels"][k - 1]
+        board = 0 < k < len(script) - 1 and "art" not in spec["panels"][pick[k - 1] - 1]
         dur.append(max(3.6 if board else 1.8, speech + 0.75)); voiced.append(vs)
     starts, x = [], 0.0
     for D in dur: starts.append(x); x += D - XF

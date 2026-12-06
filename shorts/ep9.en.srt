@@ -1,60 +1,60 @@
 1
-00:00:00,150 --> 00:00:01,668
+00:00:00,150 --> 00:00:01,693
 Jo's buying earbuds for Grandma.
 
 2
-00:00:02,168 --> 00:00:04,709
+00:00:02,193 --> 00:00:04,533
 Grandma, the fancy white ones are on sale!
 
 3
-00:00:05,109 --> 00:00:07,415
+00:00:04,933 --> 00:00:07,064
 But ads rarely say which phone they fit.
 
 4
-00:00:07,815 --> 00:00:09,835
+00:00:07,464 --> 00:00:09,773
 Mine is not an iPhone.
 
 5
-00:00:10,235 --> 00:00:11,595
+00:00:10,173 --> 00:00:11,556
 NOT AN IPHONE?!
 
 6
-00:00:11,995 --> 00:00:14,407
+00:00:11,956 --> 00:00:14,325
 On Android, AirPods lose Find My.
 
 7
-00:00:14,807 --> 00:00:17,805
+00:00:14,725 --> 00:00:17,384
 Match your phone first. iPhone means AirPods Pro 3.
 
 8
-00:00:18,205 --> 00:00:20,443
+00:00:17,975 --> 00:00:20,121
 Phone first, then compare price.
 
 9
-00:00:20,843 --> 00:00:24,079
+00:00:20,521 --> 00:00:23,583
 AirPods Pro 3 hit $149 at Walmart, says Macworld.
 
 10
-00:00:24,479 --> 00:00:26,006
+00:00:23,983 --> 00:00:26,261
 This one feels loose.
 
 11
-00:00:26,406 --> 00:00:28,175
+00:00:26,661 --> 00:00:28,584
 Keep the receipt if one stops charging.
 
 12
-00:00:28,575 --> 00:00:30,747
+00:00:28,984 --> 00:00:31,226
 Jo! The dishwasher stopped!
 
 13
-00:00:30,867 --> 00:00:32,836
+00:00:31,346 --> 00:00:32,891
 That's noise cancelling, Grandma!
 
 14
-00:00:33,236 --> 00:00:35,156
+00:00:33,291 --> 00:00:35,484
 Phone first, fit second, price third.
 
 15
-00:00:35,556 --> 00:00:37,227
+00:00:35,884 --> 00:00:37,646
 Get the full review on Verdict Picks!
 

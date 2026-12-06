@@ -1,60 +1,60 @@
 1
-00:00:00,150 --> 00:00:01,668
+00:00:00,150 --> 00:00:01,693
 Jo kauft In-Ears für Oma.
 
 2
-00:00:02,168 --> 00:00:04,709
+00:00:02,193 --> 00:00:04,533
 Oma, die schicken weißen sind im Sale!
 
 3
-00:00:05,109 --> 00:00:07,415
+00:00:04,933 --> 00:00:07,064
 Aber Werbung verrät selten, zu welchem Handy sie passen.
 
 4
-00:00:07,815 --> 00:00:09,835
+00:00:07,464 --> 00:00:09,773
 Meins ist aber gar kein iPhone.
 
 5
-00:00:10,235 --> 00:00:11,595
+00:00:10,173 --> 00:00:11,556
 KEIN iPHONE?!
 
 6
-00:00:11,995 --> 00:00:14,407
+00:00:11,956 --> 00:00:14,325
 Mit Android haben AirPods kein "Wo ist?" mehr.
 
 7
-00:00:14,807 --> 00:00:17,805
+00:00:14,725 --> 00:00:17,384
 Stimm sie erst aufs Handy ab. iPhone heißt AirPods Pro 3.
 
 8
-00:00:18,205 --> 00:00:20,443
+00:00:17,975 --> 00:00:20,121
 Erst das Handy, dann die Preise vergleichen.
 
 9
-00:00:20,843 --> 00:00:24,079
+00:00:20,521 --> 00:00:23,583
 Laut Macworld kosten AirPods Pro 3 bei Walmart nur $149.
 
 10
-00:00:24,479 --> 00:00:26,006
+00:00:23,983 --> 00:00:26,261
 Der hier sitzt irgendwie locker.
 
 11
-00:00:26,406 --> 00:00:28,175
+00:00:26,661 --> 00:00:28,584
 Heb den Bon auf, falls einer plötzlich nicht mehr lädt.
 
 12
-00:00:28,575 --> 00:00:30,747
+00:00:28,984 --> 00:00:31,226
 Jo! Die Spülmaschine hat aufgehört!
 
 13
-00:00:30,867 --> 00:00:32,836
+00:00:31,346 --> 00:00:32,891
 Das ist das Noise Cancelling, Oma!
 
 14
-00:00:33,236 --> 00:00:35,156
+00:00:33,291 --> 00:00:35,484
 Erstens Handy, zweitens Passform, drittens Preis.
 
 15
-00:00:35,556 --> 00:00:37,227
+00:00:35,884 --> 00:00:37,646
 Den kompletten Testbericht gibt's bei Verdict Picks!
 

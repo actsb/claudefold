@@ -1,56 +1,56 @@
 1
-00:00:00,150 --> 00:00:01,966
+00:00:00,150 --> 00:00:02,087
 Three mixers look exactly alike.
 
 2
-00:00:02,466 --> 00:00:06,074
+00:00:02,587 --> 00:00:05,801
 Twelve dozen cookies! My arm gave up!
 
 3
-00:00:06,474 --> 00:00:08,110
+00:00:06,201 --> 00:00:07,600
 I'm getting you a stand mixer.
 
 4
-00:00:08,510 --> 00:00:09,579
+00:00:08,000 --> 00:00:08,905
 The little one's cheap.
 
 5
-00:00:09,979 --> 00:00:11,293
+00:00:09,450 --> 00:00:10,659
 Not even close!
 
 6
-00:00:11,693 --> 00:00:18,477
+00:00:11,059 --> 00:00:18,938
 Classic 4.5 qt is $279.99 at target.com. Artisan Mini 3.5 qt is $329.99 at KitchenAid.com!
 
 7
-00:00:18,877 --> 00:00:21,005
+00:00:19,338 --> 00:00:22,084
 The small one costs more?!
 
 8
-00:00:21,405 --> 00:00:22,791
+00:00:22,484 --> 00:00:23,900
 Bowl numbers aren't what fits.
 
 9
-00:00:23,191 --> 00:00:26,442
+00:00:24,300 --> 00:00:27,379
 America's Test Kitchen says the Artisan 5 qt holds 3 qt.
 
 10
-00:00:26,842 --> 00:00:29,624
+00:00:27,779 --> 00:00:30,170
 Twelve dozen is two batches either way.
 
 11
-00:00:30,024 --> 00:00:33,654
+00:00:30,570 --> 00:00:34,187
 Target has a 5.5-quart bowl-lift for $299.99!
 
 12
-00:00:34,055 --> 00:00:37,844
+00:00:34,587 --> 00:00:38,603
 The Classic! It's $70 less than the Artisan.
 
 13
-00:00:38,244 --> 00:00:40,830
+00:00:39,003 --> 00:00:42,010
 KitchenAid's manual: yeast dough on speed 2.
 
 14
-00:00:41,230 --> 00:00:42,562
+00:00:42,410 --> 00:00:43,783
 Full review on Verdict Picks!
 

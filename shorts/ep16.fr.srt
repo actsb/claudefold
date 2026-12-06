@@ -1,56 +1,56 @@
 1
-00:00:00,150 --> 00:00:02,237
+00:00:00,150 --> 00:00:02,080
 L'eau de Sam a un goût de cave !
 
 2
-00:00:02,737 --> 00:00:04,197
+00:00:02,580 --> 00:00:04,204
 Pourquoi ça a un goût de cave ?!
 
 3
-00:00:04,597 --> 00:00:06,834
+00:00:04,604 --> 00:00:07,071
 Voici le joint en silicone que personne ne lave.
 
 4
-00:00:07,234 --> 00:00:10,075
+00:00:07,470 --> 00:00:10,025
 Je la rince tous les jours ! Arrête de me juger, Biscuit.
 
 5
-00:00:10,475 --> 00:00:12,157
+00:00:10,425 --> 00:00:11,917
 Attends, le joint s'enlève ?!
 
 6
-00:00:12,557 --> 00:00:14,540
+00:00:12,317 --> 00:00:14,331
 Tirez la languette. La moisissure vit là-dedans.
 
 7
-00:00:14,940 --> 00:00:17,046
+00:00:14,731 --> 00:00:16,907
 Owala conseille de laver le corps en acier à la main.
 
 8
-00:00:18,190 --> 00:00:19,478
+00:00:17,981 --> 00:00:19,467
 Deux minutes, une fois par semaine.
 
 9
-00:00:19,878 --> 00:00:23,605
+00:00:19,867 --> 00:00:23,652
 3 déc. 2026 : la FreeSip 24 oz est à 23.99$ chez Target.
 
 10
-00:00:24,005 --> 00:00:27,009
+00:00:24,052 --> 00:00:27,110
 Test de Food Network : seule la 24 oz rentre dans un porte-gobelet.
 
 11
-00:00:27,409 --> 00:00:29,592
+00:00:27,510 --> 00:00:29,381
 Owala dit pas de boissons chaudes.
 
 12
-00:00:29,992 --> 00:00:31,745
+00:00:29,781 --> 00:00:31,420
 Joint retiré, lavé, terminé.
 
 13
-00:00:32,145 --> 00:00:33,751
+00:00:31,820 --> 00:00:33,576
 À quand remonte la dernière fois que vous avez retiré le vôtre ?
 
 14
-00:00:34,151 --> 00:00:35,917
+00:00:33,976 --> 00:00:35,818
 Retrouvez le test complet sur Verdict Picks !
 

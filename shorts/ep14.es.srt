@@ -1,60 +1,60 @@
 1
-00:00:00,150 --> 00:00:01,485
+00:00:00,150 --> 00:00:01,358
 Jo tiene el teléfono equivocado.
 
 2
-00:00:01,985 --> 00:00:04,153
+00:00:01,858 --> 00:00:03,858
 Mis llaves estaban justo aquí.
 
 3
-00:00:04,553 --> 00:00:06,600
+00:00:04,258 --> 00:00:06,374
 La maleta de la abuela se tomó dos días de vacaciones.
 
 4
-00:00:07,000 --> 00:00:07,809
+00:00:06,774 --> 00:00:07,577
 ¡Vamos a rastrearlas!
 
 5
-00:00:07,929 --> 00:00:11,411
+00:00:07,697 --> 00:00:11,248
 Mi teléfono es un iPhone. El tuyo no.
 
 6
-00:00:11,811 --> 00:00:13,324
+00:00:11,648 --> 00:00:12,936
 ¿¡Los rastreadores eligen bando!?
 
 7
-00:00:13,724 --> 00:00:16,232
+00:00:13,336 --> 00:00:15,878
 Un AirTag 2 solo le habla a los iPhones.
 
 8
-00:00:16,632 --> 00:00:18,557
+00:00:16,278 --> 00:00:18,339
 Apple lo tiene en lista a $29.
 
 9
-00:00:19,882 --> 00:00:22,260
+00:00:19,528 --> 00:00:21,776
 Macworld midió 85 dB.
 
 10
-00:00:22,660 --> 00:00:27,842
+00:00:22,176 --> 00:00:26,522
 MacRumors dice que Best Buy tuvo el paquete de 4 de $99 a $69.99 el 30 de oct.
 
 11
-00:00:28,242 --> 00:00:29,489
+00:00:26,922 --> 00:00:28,216
 Aunque no tiene agujero para llavero.
 
 12
-00:00:29,889 --> 00:00:32,712
+00:00:28,616 --> 00:00:31,631
 Apple dice que algunas pilas de botón con recubrimiento amargo podrían no funcionar.
 
 13
-00:00:33,112 --> 00:00:34,245
+00:00:32,031 --> 00:00:33,439
 ¡Justo en el mapa!
 
 14
-00:00:34,645 --> 00:00:36,016
+00:00:33,839 --> 00:00:35,081
 ¿Qué teléfono llevas en el bolsillo?
 
 15
-00:00:36,416 --> 00:00:38,889
+00:00:35,481 --> 00:00:37,654
 ¡Mira la reseña completa en Verdict Picks!
 

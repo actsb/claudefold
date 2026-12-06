@@ -2,7 +2,7 @@
  "video": "ep10.mp4",
  "thumbnail": "ep10-thumb.jpg",
  "orientation": "1080x1920",
- "seconds": 43.1,
+ "seconds": 44.3,
  "default_language": "en",
  "made_for_kids": false,
  "category": "Howto & Style",
@@ -234,5 +234,6 @@
     "so sánh KitchenAid"
    ]
   }
- }
+ },
+ "layout": "v2"
 }

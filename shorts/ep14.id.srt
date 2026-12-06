@@ -1,60 +1,60 @@
 1
-00:00:00,150 --> 00:00:01,485
+00:00:00,150 --> 00:00:01,358
 Jo pakai HP yang salah.
 
 2
-00:00:01,985 --> 00:00:04,153
+00:00:01,858 --> 00:00:03,858
 Perasaan kunciku tadi di sini.
 
 3
-00:00:04,553 --> 00:00:06,600
+00:00:04,258 --> 00:00:06,374
 Koper nenek malah liburan duluan dua hari.
 
 4
-00:00:07,000 --> 00:00:07,809
+00:00:06,774 --> 00:00:07,577
 Ayo kita lacak!
 
 5
-00:00:07,929 --> 00:00:11,411
+00:00:07,697 --> 00:00:11,248
 HP-ku iPhone. HP-mu kan bukan.
 
 6
-00:00:11,811 --> 00:00:13,324
+00:00:11,648 --> 00:00:12,936
 Tracker kok milih-milih kubu?!
 
 7
-00:00:13,724 --> 00:00:16,232
+00:00:13,336 --> 00:00:15,878
 AirTag 2 cuma mau nyambung ke iPhone.
 
 8
-00:00:16,632 --> 00:00:18,557
+00:00:16,278 --> 00:00:18,339
 Harga resminya di Apple $29.
 
 9
-00:00:19,882 --> 00:00:22,260
+00:00:19,528 --> 00:00:21,776
 Macworld ngukur suaranya sampai 85 dB.
 
 10
-00:00:22,660 --> 00:00:27,842
+00:00:22,176 --> 00:00:26,522
 Kata MacRumors, 4-pack yang aslinya $99 pernah dijual $69.99 di Best Buy tanggal 30 Okt.
 
 11
-00:00:28,242 --> 00:00:29,489
+00:00:26,922 --> 00:00:28,216
 Sayangnya nggak ada lubang gantungan kunci.
 
 12
-00:00:29,889 --> 00:00:32,712
+00:00:28,616 --> 00:00:31,631
 Kata Apple, baterai koin berlapis pahit mungkin nggak bisa dipakai.
 
 13
-00:00:33,112 --> 00:00:34,245
+00:00:32,031 --> 00:00:33,439
 Langsung ketemu di peta!
 
 14
-00:00:34,645 --> 00:00:36,016
+00:00:33,839 --> 00:00:35,081
 Jadi, HP apa nih yang ada di kantongmu?
 
 15
-00:00:36,416 --> 00:00:38,889
+00:00:35,481 --> 00:00:37,654
 Cek review lengkapnya di Verdict Picks!
 

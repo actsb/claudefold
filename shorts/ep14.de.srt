@@ -1,60 +1,60 @@
 1
-00:00:00,150 --> 00:00:01,485
+00:00:00,150 --> 00:00:01,358
 Jo hat das falsche Handy.
 
 2
-00:00:01,985 --> 00:00:04,153
+00:00:01,858 --> 00:00:03,858
 Meine Schlüssel waren doch genau hier.
 
 3
-00:00:04,553 --> 00:00:06,600
+00:00:04,258 --> 00:00:06,374
 Omas Koffer hat zwei Tage Urlaub gemacht.
 
 4
-00:00:07,000 --> 00:00:07,809
+00:00:06,774 --> 00:00:07,577
 Lass sie uns orten!
 
 5
-00:00:07,929 --> 00:00:11,411
+00:00:07,697 --> 00:00:11,248
 Mein Handy ist ein iPhone. Deins nicht.
 
 6
-00:00:11,811 --> 00:00:13,324
+00:00:11,648 --> 00:00:12,936
 Tracker ergreifen Partei?!
 
 7
-00:00:13,724 --> 00:00:16,232
+00:00:13,336 --> 00:00:15,878
 Ein AirTag 2 spricht nur mit iPhones.
 
 8
-00:00:16,632 --> 00:00:18,557
+00:00:16,278 --> 00:00:18,339
 Apple bietet ihn für $29 an.
 
 9
-00:00:19,882 --> 00:00:22,260
+00:00:19,528 --> 00:00:21,776
 Macworld hat 85 dB gemessen.
 
 10
-00:00:22,660 --> 00:00:27,842
+00:00:22,176 --> 00:00:26,522
 Laut MacRumors hatte Best Buy das $99 4er-Pack am 30. Okt. für $69.99.
 
 11
-00:00:28,242 --> 00:00:29,489
+00:00:26,922 --> 00:00:28,216
 Allerdings ohne Loch für den Schlüsselring.
 
 12
-00:00:29,889 --> 00:00:32,712
+00:00:28,616 --> 00:00:31,631
 Laut Apple funktionieren einige bitter beschichtete Knopfzellen vielleicht nicht.
 
 13
-00:00:33,112 --> 00:00:34,245
+00:00:32,031 --> 00:00:33,439
 Direkt auf der Karte!
 
 14
-00:00:34,645 --> 00:00:36,016
+00:00:33,839 --> 00:00:35,081
 Welches Handy hast du in der Tasche?
 
 15
-00:00:36,416 --> 00:00:38,889
+00:00:35,481 --> 00:00:37,654
 Schau dir den ganzen Test auf Verdict Picks an!
 

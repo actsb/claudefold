@@ -1,56 +1,56 @@
 1
-00:00:00,150 --> 00:00:02,237
+00:00:00,150 --> 00:00:02,080
 Sams Wasser schmeckt nach Keller!
 
 2
-00:00:02,737 --> 00:00:04,197
+00:00:02,580 --> 00:00:04,204
 Warum schmeckt das nach Keller?!
 
 3
-00:00:04,597 --> 00:00:06,834
+00:00:04,604 --> 00:00:07,071
 Gestatten: der Silikonring, den niemand wäscht.
 
 4
-00:00:07,234 --> 00:00:10,075
+00:00:07,470 --> 00:00:10,025
 Ich spüle sie täglich! Guck nicht so, Biscuit.
 
 5
-00:00:10,475 --> 00:00:12,157
+00:00:10,425 --> 00:00:11,917
 Moment, man kann den Ring rausnehmen?!
 
 6
-00:00:12,557 --> 00:00:14,540
+00:00:12,317 --> 00:00:14,331
 Zieh an der Lasche. Da drin lebt Schimmel.
 
 7
-00:00:14,940 --> 00:00:17,046
+00:00:14,731 --> 00:00:16,907
 Owala rät, die Edelstahlflasche von Hand zu waschen.
 
 8
-00:00:18,190 --> 00:00:19,478
+00:00:17,981 --> 00:00:19,467
 Zwei Minuten, einmal die Woche.
 
 9
-00:00:19,878 --> 00:00:23,605
+00:00:19,867 --> 00:00:23,652
 3. Dez. 2026: 24 oz FreeSip kostet $23.99 bei Target.
 
 10
-00:00:24,005 --> 00:00:27,009
+00:00:24,052 --> 00:00:27,110
 Food Networks Test: Nur die 24-Unzen-Flasche passt in einen Getränkehalter.
 
 11
-00:00:27,409 --> 00:00:29,592
+00:00:27,510 --> 00:00:29,381
 Owala sagt: keine heißen Getränke.
 
 12
-00:00:29,992 --> 00:00:31,745
+00:00:29,781 --> 00:00:31,420
 Ring raus, gewaschen, fertig.
 
 13
-00:00:32,145 --> 00:00:33,751
+00:00:31,820 --> 00:00:33,576
 Wann hast du deinen zuletzt rausgezogen?
 
 14
-00:00:34,151 --> 00:00:35,917
+00:00:33,976 --> 00:00:35,818
 Den kompletten Testbericht gibt's bei Verdict Picks!
 

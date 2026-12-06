@@ -2,7 +2,7 @@
  "video": "ep9.mp4",
  "thumbnail": "ep9-thumb.jpg",
  "orientation": "1080x1920",
- "seconds": 37.7,
+ "seconds": 38.1,
  "default_language": "en",
  "made_for_kids": false,
  "category": "Howto & Style",
@@ -231,5 +231,6 @@
     "đánh giá tai nghe bluetooth"
    ]
   }
- }
+ },
+ "layout": "v2"
 }

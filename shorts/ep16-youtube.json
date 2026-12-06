@@ -2,7 +2,7 @@
  "video": "ep16.mp4",
  "thumbnail": "ep16-thumb.jpg",
  "orientation": "1080x1920",
- "seconds": 36.4,
+ "seconds": 36.3,
  "default_language": "en",
  "made_for_kids": false,
  "category": "Howto & Style",
@@ -236,5 +236,6 @@
     "mẹo vệ sinh"
    ]
   }
- }
+ },
+ "layout": "v2"
 }

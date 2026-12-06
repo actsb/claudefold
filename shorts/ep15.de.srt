@@ -1,56 +1,56 @@
 1
-00:00:00,150 --> 00:00:02,124
+00:00:00,150 --> 00:00:01,984
 Jo findet überall weißen Staub!
 
 2
-00:00:02,624 --> 00:00:04,984
+00:00:02,484 --> 00:00:04,515
 Die Luft fühlt sich herrlich an.
 
 3
-00:00:05,384 --> 00:00:06,830
+00:00:04,915 --> 00:00:06,514
 Warum schneit es auf deine Bücher?
 
 4
-00:00:07,230 --> 00:00:09,640
+00:00:06,914 --> 00:00:09,579
 Das ist dein Leitungswasser, das da rumfliegt!
 
 5
-00:00:10,040 --> 00:00:11,937
+00:00:09,979 --> 00:00:11,970
 Die EPA sagt, nimm destilliertes Wasser.
 
 6
-00:00:13,290 --> 00:00:15,113
+00:00:13,229 --> 00:00:15,328
 Wie viel kann Wasser schon kosten?
 
 7
-00:00:15,513 --> 00:00:21,432
+00:00:15,728 --> 00:00:21,627
 Bei Warmnebel rund um die Uhr schluckt ein Levoit LV600HH laut Levoit-Handbuch 3.17 Gallonen am Tag.
 
 8
-00:00:21,832 --> 00:00:24,810
+00:00:22,027 --> 00:00:24,309
 $130?!
 
 9
-00:00:25,210 --> 00:00:26,967
+00:00:24,709 --> 00:00:26,759
 Ein Gerät mit Docht belässt sie im Filter.
 
 10
-00:00:27,367 --> 00:00:29,645
+00:00:27,159 --> 00:00:29,482
 Die Mayo Clinic warnt bei Warmnebel vor Verbrennungsgefahr.
 
 11
-00:00:30,617 --> 00:00:32,382
+00:00:30,409 --> 00:00:32,304
 Zielt auf 30 bis 50 Prozent Luftfeuchtigkeit ab.
 
 12
-00:00:32,782 --> 00:00:35,937
+00:00:32,704 --> 00:00:35,824
 Für mich also einen mit Docht! Keine Kanister mehr schleppen.
 
 13
-00:00:36,337 --> 00:00:39,001
+00:00:36,224 --> 00:00:38,452
 Die EPA empfiehlt: Jeden dritten Tag reinigen.
 
 14
-00:00:39,401 --> 00:00:41,148
+00:00:38,852 --> 00:00:40,651
 Schau dir das volle Review auf Verdict Picks an.
 

@@ -2,7 +2,7 @@
  "video": "ep14.mp4",
  "thumbnail": "ep14-thumb.jpg",
  "orientation": "1080x1920",
- "seconds": 39.4,
+ "seconds": 38.2,
  "default_language": "en",
  "made_for_kids": false,
  "category": "Howto & Style",
@@ -238,5 +238,6 @@
     "móc khóa thông minh"
    ]
   }
- }
+ },
+ "layout": "v2"
 }

@@ -1,56 +1,56 @@
 1
-00:00:00,150 --> 00:00:01,484
+00:00:00,150 --> 00:00:01,820
 O Sam quer sorvete soft!
 
 2
-00:00:01,984 --> 00:00:03,923
+00:00:02,320 --> 00:00:04,280
 Sorvete soft. A hora que eu quiser.
 
 3
-00:00:04,323 --> 00:00:06,727
+00:00:04,680 --> 00:00:06,671
 Treze programas! A que tem mais ganha, né?
 
 4
-00:00:07,127 --> 00:00:08,569
+00:00:07,071 --> 00:00:08,231
 Conte os potes primeiro.
 
 5
-00:00:08,969 --> 00:00:11,155
+00:00:08,631 --> 00:00:10,705
 Famílias CREAMi diferentes usam potes diferentes.
 
 6
-00:00:12,219 --> 00:00:14,303
+00:00:11,881 --> 00:00:13,942
 E não dá pra trocar? Nem um pouquinho?
 
 7
-00:00:14,703 --> 00:00:16,718
+00:00:14,342 --> 00:00:16,390
 Potes Swirl extras custam MAIS?
 
 8
-00:00:17,118 --> 00:00:20,374
+00:00:16,790 --> 00:00:20,259
 $34.99 no target.com, 30 de nov. de 2026.
 
 9
-00:00:20,774 --> 00:00:25,407
+00:00:20,659 --> 00:00:25,286
 A 80 a 96 dB, o barulho é de liquidificador. Nada de lanche às 2 da manhã.
 
 10
-00:00:25,807 --> 00:00:29,138
+00:00:25,686 --> 00:00:29,059
 Congela por 24 horas. A sobremesa é um problema pra amanhã.
 
 11
-00:00:29,538 --> 00:00:33,746
+00:00:29,459 --> 00:00:33,584
 A 7-in-1 tá $199.99 na Target, 30 de nov. de 2026.
 
 12
-00:00:34,146 --> 00:00:36,239
+00:00:33,984 --> 00:00:36,017
 Potes mais baratos. Com isso eu posso conviver.
 
 13
-00:00:36,639 --> 00:00:39,832
+00:00:36,417 --> 00:00:39,843
 Ainda tá esfarelando? Um chorinho de leite e bata de novo.
 
 14
-00:00:40,232 --> 00:00:41,564
+00:00:40,243 --> 00:00:41,616
 Review completo no Verdict Picks!
 

@@ -2,7 +2,7 @@
  "video": "ep15.mp4",
  "thumbnail": "ep15-thumb.jpg",
  "orientation": "1080x1920",
- "seconds": 41.6,
+ "seconds": 41.2,
  "default_language": "en",
  "made_for_kids": false,
  "category": "Howto & Style",
@@ -212,5 +212,6 @@
     "Shorts"
    ]
   }
- }
+ },
+ "layout": "v2"
 }
