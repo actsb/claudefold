@@ -1,6 +1,6 @@
 {
  "music_seed": 49,
- "words": 100,
+ "words": 80,
  "title": "Grandma's New Earbuds Won't Work With Her Phone?! 🎧 | Verdict Picks Toon Ep.9 #Shorts",
  "description": "Jo grabs the fancy white earbuds on sale for Grandma June.\nThen June says her phone is not an iPhone.\n\nVerdict Picks Toon, Episode 9. Our full wireless earbuds guide (AirPods 5 & Pro 3 vs Sony, Bose, Galaxy Buds and Pixel Buds), with twelve pairs compared and Black Friday price lines:\nhttps://acts39.blogspot.com/2026/09/best-wireless-earbuds-2026.html\n\nFacts in this Short: on Android, AirPods work as plain Bluetooth earbuds, without instant pairing, Find My or most settings. Our guide's phone-and-budget table (November 2026): iPhone, AirPods Pro 3; Samsung Galaxy, Galaxy Buds4 Pro; Pixel or other Android, Sony WF-1000XM6; any phone under $100, Soundcore Liberty 4 NC. Black Friday week, list price vs. seen: AirPods Pro 3 $249 → $149 at Walmart (Macworld, Nov 25, 2026); Galaxy Buds4 Pro $249.99 → $179.99 at Samsung (Samsung.com, Nov 26, 2026); Sony WF-1000XM6 $329.99 → $250 at Best Buy (CNN Underscored, Nov 23, 2026). Fit is what happy owners mention first, and one bud that stops charging is the classic complaint.\n\nCharacters and scenes are fictional. Art and voices generated with Google Gemini (AI); story, lettering and facts by Verdict Picks. Not sponsored by any brand. Our guides contain affiliate links: as an Amazon Associate we earn from qualifying purchases.\n\n#Shorts #WirelessEarbuds #AirPods #BlackFriday #Webtoon",
  "band": "Full review & today's price: acts39.blogspot.com",
@@ -37,5 +37,24 @@
   "kabellose Kopfhörer",
   "fones de ouvido sem fio",
   "无线耳机"
- ]
+ ],
+ "hook": "AirPods Pro 3 are $100 off right now, but on an Android phone half the magic is gone.",
+ "short_facts": [
+  "According to Macworld, November 25, 2026, the AirPods Pro 3 are $149 at Walmart, costing $100 less than Apple's $249 list.",
+  "For other phones, CNN Underscored, Nov 23, 2026 shows the Sony WF-1000XM6 at just $250 at Best Buy and Sony.",
+  "Across Best Buy listings and ownersreview.com's tally of Reddit and forum owners, the number one praise is for the silence and noise cancelling.",
+  "According to those same Best Buy listings and ownersreview.com's tally of Reddit and forum owners, clear and balanced sound is the second most common praise.",
+  "However, Best Buy listings and ownersreview.com's tally of Reddit and forum owners reveal that fit and comfort is the most common gripe."
+ ],
+ "short_panels": [
+  1,
+  3,
+  4,
+  5,
+  7,
+  9,
+  11,
+  12
+ ],
+ "plan": "content rules 2026-12-06 (daily/toon-episodes.md)"
 }

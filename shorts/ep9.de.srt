@@ -1,60 +1,48 @@
 1
-00:00:00,150 --> 00:00:01,693
-Jo kauft In-Ears für Oma.
+00:00:00,150 --> 00:00:06,537
+Macworld sagt, die AirPods Pro 3 kosten bei Walmart $149, $100 weniger! Aber auf Android verfliegt die Magie.
 
 2
-00:00:02,193 --> 00:00:04,533
-Oma, die schicken weißen sind im Sale!
+00:00:07,037 --> 00:00:09,298
+Ich hab dir schicke Earbuds besorgt, Oma!
 
 3
-00:00:04,933 --> 00:00:07,064
-Aber Werbung verrät selten, zu welchem Handy sie passen.
+00:00:09,698 --> 00:00:12,385
+Wie schön! Braucht man dafür ein iPhone?
 
 4
-00:00:07,464 --> 00:00:09,773
-Meins ist aber gar kein iPhone.
+00:00:12,785 --> 00:00:13,913
+KEIN IPHONE?!
 
 5
-00:00:10,173 --> 00:00:11,556
-KEIN iPHONE?!
+00:00:14,313 --> 00:00:16,202
+Unter Android verschwinden deine ganzen Einstellungen.
 
 6
-00:00:11,956 --> 00:00:14,325
-Mit Android haben AirPods kein "Wo ist?" mehr.
+00:00:16,602 --> 00:00:18,112
+Immer passend zum Handy wählen.
 
 7
-00:00:14,725 --> 00:00:17,384
-Stimm sie erst aufs Handy ab. iPhone heißt AirPods Pro 3.
+00:00:18,512 --> 00:00:21,134
+Auf ownersreview.com ist die Passform der größte Kritikpunkt.
 
 8
-00:00:17,975 --> 00:00:20,121
-Erst das Handy, dann die Preise vergleichen.
+00:00:21,254 --> 00:00:23,014
+Die sitzen total locker!
 
 9
-00:00:20,521 --> 00:00:23,583
-Laut Macworld kosten AirPods Pro 3 bei Walmart nur $149.
+00:00:23,414 --> 00:00:24,551
+Die Spülmaschine ist aus!
 
 10
-00:00:23,983 --> 00:00:26,261
-Der hier sitzt irgendwie locker.
+00:00:24,671 --> 00:00:25,798
+Das ist das Noise Cancelling.
 
 11
-00:00:26,661 --> 00:00:28,584
-Heb den Bon auf, falls einer plötzlich nicht mehr lädt.
+00:00:26,198 --> 00:00:29,243
+Das Lob Nummer 1 in den Bewertungen bei Best Buy!
 
 12
-00:00:28,984 --> 00:00:31,226
-Jo! Die Spülmaschine hat aufgehört!
-
-13
-00:00:31,346 --> 00:00:32,891
-Das ist das Noise Cancelling, Oma!
-
-14
-00:00:33,291 --> 00:00:35,484
-Erstens Handy, zweitens Passform, drittens Preis.
-
-15
-00:00:35,884 --> 00:00:37,646
-Den kompletten Testbericht gibt's bei Verdict Picks!
+00:00:29,643 --> 00:00:33,024
+Schau in unseren Ratgeber auf Verdict Picks. Welches Handy hast du, Oma?
 

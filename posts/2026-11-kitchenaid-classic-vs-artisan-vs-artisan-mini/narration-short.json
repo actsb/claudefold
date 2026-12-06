@@ -2,85 +2,65 @@
  [
   {
    "who": "narrator",
-   "text": "Three mixers look exactly alike."
-  }
- ],
- [
-  {
-   "who": "june",
-   "text": "Twelve dozen cookies! My arm gave up!"
+   "text": "Wait, the smallest KitchenAid costs more?!"
   }
  ],
  [
   {
    "who": "jo",
-   "text": "I'm getting you a stand mixer."
+   "text": "Mixer shopping!"
   }
  ],
  [
   {
    "who": "jo",
-   "text": "The little one's cheap."
-  }
- ],
- [
-  {
-   "who": "vera",
-   "text": "Not even close!"
-  }
- ],
- [
-  {
-   "who": "narrator",
-   "text": "Classic 4.5 qt is $279.99 at target.com. Artisan Mini 3.5 qt is $329.99 at KitchenAid.com!"
+   "text": "They all look exactly alike."
   }
  ],
  [
   {
    "who": "june",
-   "text": "The small one costs more?!"
+   "text": "And the small one costs more?"
   }
  ],
  [
   {
    "who": "narrator",
-   "text": "Bowl numbers aren't what fits."
-  }
- ],
- [
-  {
-   "who": "narrator",
-   "text": "America's Test Kitchen says the Artisan 5 qt holds 3 qt."
+   "text": "Yep, but the Classic does the job."
   }
  ],
  [
   {
    "who": "june",
-   "text": "Twelve dozen is two batches either way."
-  }
- ],
- [
-  {
-   "who": "jo",
-   "text": "Target has a 5.5-quart bowl-lift for $299.99!"
-  }
- ],
- [
-  {
-   "who": "june",
-   "text": "The Classic! It's $70 less than the Artisan."
-  }
- ],
- [
-  {
-   "who": "vera",
-   "text": "KitchenAid's manual: yeast dough on speed 2."
+   "text": "Nine dozen cookies a batch!"
   }
  ],
  [
   {
    "who": "narrator",
-   "text": "Full review on Verdict Picks!"
+   "text": "Careful, Macy's and Best Buy owners say stiff bread dough makes the head bounce."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "But Walmart owners praise its value."
+  },
+  {
+   "who": "june",
+   "text": "It's $70 less than the Artisan!"
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "The Classic 4.5-quart is $279.99 at Target on November 27, 2026."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "Tap Prof H Lab for Verdict Picks. Because..."
   }
  ]
 ]

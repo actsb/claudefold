@@ -1,6 +1,6 @@
 {
  "music_seed": 50,
- "words": 100,
+ "words": 80,
  "title": "The SMALL Mixer Costs MORE? Grandma's 12 Dozen Cookies 🍪 | Verdict Picks Toon Ep.10 #Shorts",
  "description": "Grandma June bakes twelve dozen cookies for the whole street, and her arm gave up at six.\nJo wants to buy her a KitchenAid stand mixer on Black Friday. Three of them look exactly alike.\n\nVerdict Picks Toon, Episode 10. Our full KitchenAid Classic vs Artisan vs Artisan Mini guide, with usable bowl space, model-number traps and the price to wait for:\nhttps://acts39.blogspot.com/2026/11/kitchenaid-classic-vs-artisan-vs-mini.html\n\nFacts in this Short: prices seen November 19 to 27, 2026: the Classic 4.5-quart was $279.99 and the Artisan 5-quart $349.99 at Target (November 27), and the Artisan Mini 3.5-quart $329.99 on KitchenAid.com's sale (November 19, via The Dialed-In Home). America's Test Kitchen measured the usable bowl space at 3.25 quarts for the Classic, 3 for the Artisan and 1.9 for the Mini (The Best Stand Mixers of 2026, October 1, 2026). KitchenAid says the Classic and Artisan make up to 9 dozen cookies a batch and the Mini 5; for stiff bread dough every week it points to a bowl-lift (the 5.5-quart was $299.99 at Target on November 27). KitchenAid's manual: yeast dough on speed 2, never higher.\n\nCharacters and scenes are fictional. Art and voices generated with Google Gemini (AI); story, lettering and facts by Verdict Picks. Not sponsored by any brand. Our guides contain affiliate links: as an Amazon Associate we earn from qualifying purchases.\n\n#Shorts #KitchenAid #StandMixer #ChristmasBaking #Webtoon",
  "band": "Full review & today's price: acts39.blogspot.com",
@@ -35,5 +35,23 @@
   "Küchenmaschine KitchenAid",
   "batedeira KitchenAid",
   "厨师机"
- ]
+ ],
+ "hook": "The tiniest KitchenAid is not the cheapest. The Classic does the job for $70 less.",
+ "short_facts": [
+  "At Walmart, owners praise the Classic for being easy to use and good value.",
+  "The most common gripe at Walmart, Macy's and Best Buy is that stiff bread dough makes the head bounce and the motor get hot.",
+  "The Classic 4.5-quart is $279.99 at Target on November 27, 2026.",
+  "This model is $70 less than the Artisan."
+ ],
+ "short_panels": [
+  2,
+  3,
+  6,
+  7,
+  9,
+  10,
+  11,
+  12
+ ],
+ "plan": "content rules 2026-12-06 (daily/toon-episodes.md)"
 }

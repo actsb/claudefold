@@ -1,60 +1,48 @@
 1
-00:00:00,150 --> 00:00:01,693
-Jo está comprando audífonos para la abuela.
+00:00:00,150 --> 00:00:06,537
+Macworld dice que los AirPods Pro 3 están a $149 en Walmart, ¡$100 menos! Pero en Android, la magia desaparece.
 
 2
-00:00:02,193 --> 00:00:04,533
-¡Abuela, los blancos elegantes están en oferta!
+00:00:07,037 --> 00:00:09,298
+¡Te compré unos auriculares de lujo, abuela!
 
 3
-00:00:04,933 --> 00:00:07,064
-Pero los anuncios casi nunca dicen para qué teléfono sirven.
+00:00:09,698 --> 00:00:12,385
+¡Qué lindos! ¿Necesitan un iPhone?
 
 4
-00:00:07,464 --> 00:00:09,773
-El mío no es un iPhone.
+00:00:12,785 --> 00:00:13,913
+¡¿QUE NO ES UN IPHONE?!
 
 5
-00:00:10,173 --> 00:00:11,556
-¡¿NO ES UN IPHONE?!
+00:00:14,313 --> 00:00:16,202
+En Android, tus ajustes desaparecen.
 
 6
-00:00:11,956 --> 00:00:14,325
-En Android, los AirPods pierden Find My.
+00:00:16,602 --> 00:00:18,112
+Elige según tu teléfono primero.
 
 7
-00:00:14,725 --> 00:00:17,384
-Primero fíjate en tu teléfono. Si es iPhone, los AirPods Pro 3.
+00:00:18,512 --> 00:00:21,134
+En ownersreview.com, el ajuste es la queja principal.
 
 8
-00:00:17,975 --> 00:00:20,121
-Primero el teléfono, luego compara el precio.
+00:00:21,254 --> 00:00:23,014
+¡Los siento sueltos!
 
 9
-00:00:20,521 --> 00:00:23,583
-Los AirPods Pro 3 llegaron a $149 en Walmart, según Macworld.
+00:00:23,414 --> 00:00:24,551
+¡El lavavajillas se paró!
 
 10
-00:00:23,983 --> 00:00:26,261
-Este se siente flojo.
+00:00:24,671 --> 00:00:25,798
+Eso es cancelación de ruido.
 
 11
-00:00:26,661 --> 00:00:28,584
-Guarda el recibo por si uno deja de cargar.
+00:00:26,198 --> 00:00:29,243
+¡El halago número uno en las reseñas de Best Buy!
 
 12
-00:00:28,984 --> 00:00:31,226
-¡Jo! ¡El lavavajillas se detuvo!
-
-13
-00:00:31,346 --> 00:00:32,891
-¡Esa es la cancelación de ruido, abuela!
-
-14
-00:00:33,291 --> 00:00:35,484
-Primero el teléfono, luego el ajuste, y tercero el precio.
-
-15
-00:00:35,884 --> 00:00:37,646
-¡Mira la reseña completa en Verdict Picks!
+00:00:29,643 --> 00:00:33,024
+Mira nuestra guía en Verdict Picks. ¿Qué teléfono tienes, abuela?
 

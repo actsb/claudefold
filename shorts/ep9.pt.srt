@@ -1,60 +1,48 @@
 1
-00:00:00,150 --> 00:00:01,693
-A Jo está comprando fones para a vovó.
+00:00:00,150 --> 00:00:06,537
+A Macworld diz que os AirPods Pro 3 estão $149 no Walmart, $100 a menos! Mas no Android, a mágica some.
 
 2
-00:00:02,193 --> 00:00:04,533
-Vó, os brancos chiques estão em promoção!
+00:00:07,037 --> 00:00:09,298
+Comprei fones chiques pra senhora, Vó!
 
 3
-00:00:04,933 --> 00:00:07,064
-Mas os anúncios quase nunca dizem para qual celular servem.
+00:00:09,698 --> 00:00:12,385
+Que lindo! Eles precisam de um iPhone?
 
 4
-00:00:07,464 --> 00:00:09,773
-O meu não é um iPhone.
-
-5
-00:00:10,173 --> 00:00:11,556
+00:00:12,785 --> 00:00:13,913
 NÃO É UM IPHONE?!
 
+5
+00:00:14,313 --> 00:00:16,202
+No Android, as configurações somem.
+
 6
-00:00:11,956 --> 00:00:14,325
-No Android, os AirPods perdem o Find My.
+00:00:16,602 --> 00:00:18,112
+Combine com o celular primeiro.
 
 7
-00:00:14,725 --> 00:00:17,384
-Combine com seu celular primeiro. iPhone significa AirPods Pro 3.
+00:00:18,512 --> 00:00:21,134
+No ownersreview.com, o encaixe é a maior queixa.
 
 8
-00:00:17,975 --> 00:00:20,121
-Celular primeiro, depois compare o preço.
+00:00:21,254 --> 00:00:23,014
+Eles estão meio soltos!
 
 9
-00:00:20,521 --> 00:00:23,583
-Os AirPods Pro 3 chegaram a $149 no Walmart, diz a Macworld.
+00:00:23,414 --> 00:00:24,551
+A lava-louças parou!
 
 10
-00:00:23,983 --> 00:00:26,261
-Esse aqui tá meio solto.
+00:00:24,671 --> 00:00:25,798
+Isso é o cancelamento de ruído.
 
 11
-00:00:26,661 --> 00:00:28,584
-Guarde a nota fiscal se um deles parar de carregar.
+00:00:26,198 --> 00:00:29,243
+O elogio número um nas avaliações da Best Buy!
 
 12
-00:00:28,984 --> 00:00:31,226
-Jo! A lava-louças parou!
-
-13
-00:00:31,346 --> 00:00:32,891
-Isso é o cancelamento de ruído, vó!
-
-14
-00:00:33,291 --> 00:00:35,484
-Celular em primeiro, encaixe em segundo, preço em terceiro.
-
-15
-00:00:35,884 --> 00:00:37,646
-Veja o review completo no Verdict Picks!
+00:00:29,643 --> 00:00:33,024
+Veja nosso guia no Verdict Picks. Qual é o seu celular, Vó?
 

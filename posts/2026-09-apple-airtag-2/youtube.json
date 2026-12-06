@@ -1,6 +1,6 @@
 {
  "music_seed": 54,
- "words": 100,
+ "words": 80,
  "title": "Grandma's Tracker Won't Talk to My Phone?! 🔑 | Verdict Picks Toon Ep.14 #Shorts",
  "description": "Grandma June keeps losing her keys ten days before the holiday trip. Jo has a plan: trackers on everything. One problem: their phones don't match.\n\nVerdict Picks Toon, Episode 14. Our full Apple AirTag 2 review, with the December price table, the three-year cost and what fails first:\nhttps://acts39.blogspot.com/2026/09/apple-airtag-2-review-2026.html\n\nFacts in this Short: the AirTag 2 pairs only with an iPhone. The Chipolo Pop works with Apple Find My or Google Find Hub ($29 list, TechCrunch, April 2025); Samsung's Galaxy SmartTag3 is $29.99 (Samsung US newsroom, November 2026). Macworld measured the AirTag 2 at 85 dB against 66 dB for the original (February 4, 2026). The AirTag 2 4-pack lists at $99 at Apple; Best Buy had it at $69.99 (MacRumors, October 30, 2026), Target at $79.99 on November 28 and $89.99 on December 1, 2026. It uses a CR2032 coin cell, and Apple says some bitter-coated cells may not work.\n\nCharacters and scenes are fictional. Art and voices generated with Google Gemini (AI); story, lettering and facts by Verdict Picks. Not sponsored by any brand. Our guides contain affiliate links: as an Amazon Associate we earn from qualifying purchases.\n\n#Shorts #AirTag #AirTag2 #BluetoothTracker #Webtoon",
  "band": "Full review & today's price: acts39.blogspot.com",
@@ -37,5 +37,24 @@
   "Bluetooth-Tracker",
   "rastreador AirTag",
   "蓝牙追踪器"
- ]
+ ],
+ "hook": "The new AirTag 2 is way louder, 85 dB, but it only talks to iPhones.",
+ "short_facts": [
+  "At Target, the top owner praise themes are one-tap pairing with an iPhone and keys, bags and luggage found.",
+  "The most common gripe is delivery, as Target reviewers report boxes marked delivered and missing.",
+  "Macworld tests averaged 85 dB for the AirTag 2 against 66 dB for the original.",
+  "According to MacRumors, Best Buy's $69.99 on October 30 is the record low price.",
+  "On December 1, 2026, Target offered the four-pack at 9% off list, making it fine if you need them now."
+ ],
+ "short_panels": [
+  1,
+  3,
+  4,
+  5,
+  8,
+  9,
+  10,
+  12
+ ],
+ "plan": "content rules 2026-12-06 (daily/toon-episodes.md)"
 }

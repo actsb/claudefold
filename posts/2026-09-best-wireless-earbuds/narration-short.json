@@ -2,25 +2,19 @@
  [
   {
    "who": "narrator",
-   "text": "Jo's buying earbuds for Grandma."
+   "text": "Macworld says AirPods Pro 3 are $149 at Walmart, $100 less! But on Android, the magic vanishes."
   }
  ],
  [
   {
    "who": "jo",
-   "text": "Grandma, the fancy white ones are on sale!"
-  }
- ],
- [
-  {
-   "who": "narrator",
-   "text": "But ads rarely say which phone they fit."
+   "text": "I got you fancy earbuds, Grandma!"
   }
  ],
  [
   {
    "who": "june",
-   "text": "Mine is not an iPhone."
+   "text": "Lovely! Do they need an iPhone?"
   }
  ],
  [
@@ -32,59 +26,45 @@
  [
   {
    "who": "vera",
-   "text": "On Android, AirPods lose Find My."
+   "text": "On Android, your settings vanish."
   }
  ],
  [
   {
    "who": "narrator",
-   "text": "Match your phone first. iPhone means AirPods Pro 3."
-  }
- ],
- [
-  {
-   "who": "vera",
-   "text": "Phone first, then compare price."
+   "text": "Match the phone first."
   }
  ],
  [
   {
    "who": "narrator",
-   "text": "AirPods Pro 3 hit $149 at Walmart, says Macworld."
+   "text": "On ownersreview.com, fit is the top gripe."
+  },
+  {
+   "who": "june",
+   "text": "These feel loose!"
   }
  ],
  [
   {
    "who": "june",
-   "text": "This one feels loose."
-  }
- ],
- [
-  {
-   "who": "vera",
-   "text": "Keep the receipt if one stops charging."
-  }
- ],
- [
-  {
-   "who": "june",
-   "text": "Jo! The dishwasher stopped!"
+   "text": "The dishwasher stopped!"
   },
   {
    "who": "jo",
-   "text": "That's noise cancelling, Grandma!"
+   "text": "That's noise cancelling."
   }
  ],
  [
   {
    "who": "narrator",
-   "text": "Phone first, fit second, price third."
+   "text": "The number one praise across Best Buy listings!"
   }
  ],
  [
   {
    "who": "narrator",
-   "text": "Get the full review on Verdict Picks!"
+   "text": "See our guide on Verdict Picks. Which phone, Grandma?"
   }
  ]
 ]

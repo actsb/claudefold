@@ -1,6 +1,6 @@
 {
  "music_seed": 62,
- "words": 100,
+ "words": 80,
  "title": "Bissell Little Green 1400B or 3369? Same Name, Different Machine 🐶",
  "description": "Biscuit muddied the good couch, and Sam found two cleaners called \"Little Green\" at two prices. Read the model number, not the name.\n\nFull review, today's price, the cost per tank and what fails first:\nhttps://acts39.blogspot.com/2026/09/bissell-little-green-review-2026.html\n\nFacts in this Short: the Bissell Little Green 1400B was $84.99 at bissell.com on December 6, 2026 (was $129.99). Walmart's $74.62 Little Green (Bob Vila, November 28, 2026) is model 3369, not the 1400B; the Little Green Mini (4075 / 4064T) was $79.99 at Target on December 6, 2026. Bissell's 2020 1400-series user guide says hot tap water up to 140°F, never boiled or microwaved. In the 20 newest Target reviews (May to November 2026), 4 report weak suction, 2 a spray that stops and 2 leaks.\n\nCharacters and scenes are fictional. Art and voices generated with Google Gemini (AI); story, lettering and facts by Verdict Picks. Not sponsored by any brand. Our guides contain affiliate links: as an Amazon Associate we earn from qualifying purchases.\n\n#Shorts #Bissell #LittleGreen #CarpetCleaner #PetStains",
  "band": "Full review & today's price: acts39.blogspot.com",
@@ -38,5 +38,24 @@
   "Teppichreiniger",
   "limpadora de estofados",
   "地毯清洁机"
- ]
+ ],
+ "hook": "Owners say fresh pet accidents just vanish. But the cheaper Little Green is a different model!",
+ "short_facts": [
+  "In the 20 newest Target reviews read December 6, 2026, owners love that fresh pet accidents and spills come out.",
+  "Across Bissell and Target listings, owners also love the dirty water you can see, which is how most judge it.",
+  "The most common gripe is suction that weakens or quits, reported in 4 of 20 recent Target reviews.",
+  "The Bissell Little Green 1400B was $84.99 at Bissell on December 6, 2026, which is $45 under list price.",
+  "Beware the model-number trap, because Walmart's $74.62 Little Green spotted by Bob Vila on November 28, 2026, is the 3369, not the 1400B."
+ ],
+ "short_panels": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  9,
+  12
+ ],
+ "plan": "content rules 2026-12-06 (daily/toon-episodes.md)"
 }

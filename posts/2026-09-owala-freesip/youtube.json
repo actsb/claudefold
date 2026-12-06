@@ -1,15 +1,60 @@
 {
  "music_seed": 61,
- "words": 100,
+ "words": 80,
  "title": "My Water Tastes Like a BASEMENT?! The Ring Under the Lid 💧 | Verdict Picks Toon Ep.16 #Shorts",
  "description": "Sam's water bottle tastes like a basement, and his beagle Biscuit noticed first. The culprit: a silicone ring under the lid that nobody ever took out.\n\nVerdict Picks Toon, Episode 16. Our full Owala FreeSip review, with the December price table, what fails first and the weekly cleaning routine:\nhttps://acts39.blogspot.com/2026/09/owala-freesip-review-2026.html\n\nFacts in this Short: Owala's FAQ says the FreeSip's spout gasket should be removed by its pull tab and cleaned separately; the lid is top-rack dishwasher safe; Owala strongly recommends hand-washing the steel body; the stainless FreeSip is not for hot or carbonated drinks (owalalife.com, checked December 3, 2026). Owala's warranty excludes mold from improper cleaning. Food Network found only the 24 oz size fits a cup holder (February 2026). The 24 oz was $23.99 at Target and $29.99 at Owala on December 3, 2026.\n\nCharacters and scenes are fictional. Art and voices generated with Google Gemini (AI); story, lettering and facts by Verdict Picks. Not sponsored by any brand. Our guides contain affiliate links: as an Amazon Associate we earn from qualifying purchases.\n\n#Shorts #Owala #WaterBottle #CleaningTips #Webtoon",
  "band": "Full review & today's price: acts39.blogspot.com",
  "thumb": {
   "art": "Comic scene in a bright apartment kitchen. The top 40 percent of the image is only a plain pale kitchen wall with no objects. Below that: Sam (a man in his late 20s, warm brown skin, short dark curly hair, mustard-yellow hoodie, exactly as in his character sheet), seen from the waist up, his whole face visible, eyes huge in comic disgust, holds up a thin translucent silicone ring between two fingers at arm's length; in his other hand a plain matte-blue insulated steel water bottle with a dark flip-top lid, no logo. Beside him Biscuit the beagle puppy recoils with his ears flying back. Bright warm colors, funny. No logos.",
-  "cast": ["sam", "biscuit"],
-  "lines": ["MY WATER TASTES", "LIKE A BASEMENT?!"],
+  "cast": [
+   "sam",
+   "biscuit"
+  ],
+  "lines": [
+   "MY WATER TASTES",
+   "LIKE A BASEMENT?!"
+  ],
   "accent": "#7FD1A8",
   "badge": "EP.16"
  },
- "tags": ["Owala FreeSip", "Owala", "Owala FreeSip review", "how to clean Owala", "water bottle mold", "Owala vs Stanley", "Owala vs Yeti", "insulated water bottle", "water bottle cleaning", "webtoon", "buying guide", "물병 세척", "오왈라 물병", "水筒 洗い方", "limpiar botella de agua", "nettoyer gourde", "Trinkflasche reinigen", "garrafa térmica", "保温杯清洗"]
+ "tags": [
+  "Owala FreeSip",
+  "Owala",
+  "Owala FreeSip review",
+  "how to clean Owala",
+  "water bottle mold",
+  "Owala vs Stanley",
+  "Owala vs Yeti",
+  "insulated water bottle",
+  "water bottle cleaning",
+  "webtoon",
+  "buying guide",
+  "물병 세척",
+  "오왈라 물병",
+  "水筒 洗い方",
+  "limpiar botella de agua",
+  "nettoyer gourde",
+  "Trinkflasche reinigen",
+  "garrafa térmica",
+  "保温杯清洗"
+ ],
+ "hook": "The mold owners complain about lives in a silicone ring nobody takes out!",
+ "short_facts": [
+  "Target listings and expert reviews loved the sip-or-swig spout on the Owala FreeSip.",
+  "Target and Dick's reviews loved that ice is still there the next morning.",
+  "The most common gripe in Target reviews is the lid, specifically buttons, hinges and caps that came off.",
+  "The lowest price for the 24 oz size was $23.99 at Target on December 3, 2026.",
+  "Target's price on December 3, 2026 is $6 under Owala's list."
+ ],
+ "short_panels": [
+  1,
+  2,
+  4,
+  5,
+  8,
+  9,
+  10,
+  12
+ ],
+ "plan": "content rules 2026-12-06 (daily/toon-episodes.md)"
 }

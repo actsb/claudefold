@@ -1,60 +1,48 @@
 1
-00:00:00,150 --> 00:00:01,693
-Jo's buying earbuds for Grandma.
+00:00:00,150 --> 00:00:06,537
+Macworld says AirPods Pro 3 are $149 at Walmart, $100 less! But on Android, the magic vanishes.
 
 2
-00:00:02,193 --> 00:00:04,533
-Grandma, the fancy white ones are on sale!
+00:00:07,037 --> 00:00:09,298
+I got you fancy earbuds, Grandma!
 
 3
-00:00:04,933 --> 00:00:07,064
-But ads rarely say which phone they fit.
+00:00:09,698 --> 00:00:12,385
+Lovely! Do they need an iPhone?
 
 4
-00:00:07,464 --> 00:00:09,773
-Mine is not an iPhone.
-
-5
-00:00:10,173 --> 00:00:11,556
+00:00:12,785 --> 00:00:13,913
 NOT AN IPHONE?!
 
+5
+00:00:14,313 --> 00:00:16,202
+On Android, your settings vanish.
+
 6
-00:00:11,956 --> 00:00:14,325
-On Android, AirPods lose Find My.
+00:00:16,602 --> 00:00:18,112
+Match the phone first.
 
 7
-00:00:14,725 --> 00:00:17,384
-Match your phone first. iPhone means AirPods Pro 3.
+00:00:18,512 --> 00:00:21,134
+On ownersreview.com, fit is the top gripe.
 
 8
-00:00:17,975 --> 00:00:20,121
-Phone first, then compare price.
+00:00:21,254 --> 00:00:23,014
+These feel loose!
 
 9
-00:00:20,521 --> 00:00:23,583
-AirPods Pro 3 hit $149 at Walmart, says Macworld.
+00:00:23,414 --> 00:00:24,551
+The dishwasher stopped!
 
 10
-00:00:23,983 --> 00:00:26,261
-This one feels loose.
+00:00:24,671 --> 00:00:25,798
+That's noise cancelling.
 
 11
-00:00:26,661 --> 00:00:28,584
-Keep the receipt if one stops charging.
+00:00:26,198 --> 00:00:29,243
+The number one praise across Best Buy listings!
 
 12
-00:00:28,984 --> 00:00:31,226
-Jo! The dishwasher stopped!
-
-13
-00:00:31,346 --> 00:00:32,891
-That's noise cancelling, Grandma!
-
-14
-00:00:33,291 --> 00:00:35,484
-Phone first, fit second, price third.
-
-15
-00:00:35,884 --> 00:00:37,646
-Get the full review on Verdict Picks!
+00:00:29,643 --> 00:00:33,024
+See our guide on Verdict Picks. Which phone, Grandma?
 

@@ -20,6 +20,7 @@ VOICES = {   # prebuilt Gemini voices and the delivery each character gets
     "june": ("Sulafat", "a sweet, playful grandmother with a gentle laugh in her voice"),
 }
 CACHE = ROOT / "shorts" / "voice"
+RATE = 160   # words a minute: about 1.07x everyday English speech (150); the owner's ceiling is 1.2x (180)
 SR = 24000
 
 def _post(model, body):
@@ -29,18 +30,20 @@ def _post(model, body):
 
 def nums(s): return set(re.findall(r"\d[\d,.]*\d|\d", s.replace(",", "")))
 
-def write_script(shots, context, path, words, extra=""):
-    """shots: [{"kind": ..., "text": [...], "speakers": [...]}]. Returns one list of lines per shot."""
+def write_script(shots, context, path, words, extra="", facts=()):
+    """shots: [{"kind": ..., "text": [...], "speakers": [...]}]. Returns one list of lines per shot.
+    extra: more direction for the writer. facts: sourced sentences from the guide the voice-over may use anywhere (owner praise
+    with its source, the lowest price, differences such as "$80 less than X"); their numbers count as on-screen numbers."""
     path = pathlib.Path(path)
     if path.exists():
         s = json.loads(path.read_text(encoding="utf-8"))
         if len(s) == len(shots): return s
-    allowed = set().union(*[nums(" ".join(x["text"])) for x in shots])
-    prompt = (f"You write the voice-over for a {context}. Make it comic, dynamic and warm, like a great animated sitcom: punchy, playful, quick beats, "
+    allowed = set().union(*[nums(" ".join(x["text"])) for x in shots], *[nums(f) for f in facts])
+    prompt = (f"You write the voice-over for a {context}. Make it comic, dynamic and warm, like a great animated sitcom: playful, with good comic beats, "
               f"jokes from the situation, never mean. Total under {words} words. For each shot write 0 to 3 lines; each line has a speaker "
               f"(narrator, vera, sam, jo, june; use a character only if that character is in the shot's speakers) and the words to say. "
               f"Characters may say their balloon lines, tightened or punched up, but keep their meaning. The narrator links the scenes. "
-              f"HARD RULES: add no new facts; every number, price, date, model name and source must be one that appears in the shot texts, "
+              f"HARD RULES: add no new facts; every number, price, date, model name and source must be one that appears in the shot texts or the FACTS, "
               f"written the same way; keep source names when a number is said (say 'says CNET'); no Amazon ratings or prices; do not say the characters "
               f"used or tested a product. The last shot ends by sending viewers to the full review on Verdict Picks (say 'Verdict Picks'; never 'link in the description': Shorts links are not clickable). "
               f"STORY AND CONTENT (owner rules, 2026-12-06; daily/toon-episodes.md): it is a fun, warm story first, with a character who wants "
@@ -51,17 +54,19 @@ def write_script(shots, context, path, words, extra=""):
               f"standout specs and what they mean in daily life, why it is good value, and how owners rate it, naming where (Best Buy owners, Reddit, "
               f"RTINGS), so the viewer feels why people love it; one short line for the most common complaint. Lines are spoken at a relaxed pace "
               f"(about 2.5 words a second), so keep them short. "
-              f"Return JSON: {{\"shots\": [[{{\"who\": str, \"text\": str}}, ...], ...]}} with exactly {len(shots)} entries in order.\n\n"
+              + (f"FACTS you may use (sourced, from our guide; keep each source name): {json.dumps(list(facts), ensure_ascii=False)}. " if facts else "")
+              + (extra + " " if extra else "")
+              + f"Return JSON: {{\"shots\": [[{{\"who\": str, \"text\": str}}, ...], ...]}} with exactly {len(shots)} entries in order.\n\n"
               + json.dumps([{"shot": i, "kind": x["kind"], "speakers": x["speakers"], "texts": x["text"]} for i, x in enumerate(shots)], ensure_ascii=False))
     for attempt in range(3):
         r = _post("gemini-3.1-pro-preview", {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseMimeType": "application/json"}})
         txt = "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"] if not p.get("thought"))
         s = json.loads(re.sub(r"^```(json)?|```$", "", txt.strip(), flags=re.M))["shots"]
-        extra = [n for sh in s for l in sh for n in nums(l["text"]) if n not in allowed]
+        new = [n for sh in s for l in sh for n in nums(l["text"]) if n not in allowed]
         bad_who = [l["who"] for sh in s for l in sh if l["who"] not in VOICES]
-        if len(s) == len(shots) and not extra and not bad_who:
+        if len(s) == len(shots) and not new and not bad_who:
             path.write_text(json.dumps(s, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"); return s
-        print(f"  script retry {attempt + 1}: shots {len(s)}/{len(shots)}, new numbers {extra[:5]}, speakers {bad_who[:3]}")
+        print(f"  script retry {attempt + 1}: shots {len(s)}/{len(shots)}, new numbers {new[:5]}, speakers {bad_who[:3]}")
     raise SystemExit("could not write a narration script that keeps to the facts")
 
 def synth(text, who):
@@ -90,15 +95,17 @@ def synth(text, who):
             with wave.open(str(tmp), "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(raw)
             subprocess.run([FF, "-y", "-loglevel", "error", "-i", str(tmp), "-af", "silenceremove=start_periods=1:start_threshold=-40dB:stop_periods=-1:stop_duration=0.2:stop_threshold=-40dB,areverse,silenceremove=start_periods=1:start_threshold=-40dB,areverse", "-ar", str(SR), "-ac", "1", str(f)], check=True)
             tmp.unlink()
-        # speed cap (owner rule 2026-12-06): at most 1.2x everyday speech (about 150 words a minute), so above 180 wpm
-        # the line is slowed to 165 wpm
-        with wave.open(str(f)) as w: sec = w.getnframes() / w.getframerate()
-        n = len(text.split()); wpm = n / sec * 60 if sec else 0
-        if n >= 4 and wpm > 180:
-            slow = f.with_suffix(".slow.wav")
-            subprocess.run([FF, "-y", "-loglevel", "error", "-i", str(f), "-af", f"atempo={165 / wpm:.3f}", "-ar", str(SR), "-ac", "1", str(slow)], check=True)
-            slow.replace(f)
-    with wave.open(str(f)) as w: return f, w.getnframes() / w.getframerate()
+    # speaking rate (owner rule 2026-12-06): a little faster than everyday speech (about 150 words a minute) and never above
+    # 1.2x: every line of three words or more is set to RATE words a minute (TTS delivery varies from 100 to 180)
+    n = len(text.split())
+    with wave.open(str(f)) as w: sec = w.getnframes() / w.getframerate()
+    if n < 3 or not sec: return f, sec
+    k = max(0.8, min(1.6, RATE / (n / sec * 60)))
+    if abs(k - 1) < 0.04: return f, sec
+    g = f.with_name(f"{f.stem}-r{RATE}.wav")
+    if not g.exists():
+        subprocess.run([FF, "-y", "-loglevel", "error", "-i", str(f), "-af", f"atempo={k:.3f}", "-ar", str(SR), "-ac", "1", str(g)], check=True)
+    with wave.open(str(g)) as w: return g, w.getnframes() / w.getframerate()
 
 def mix(placed, total, music, out_wav):
     """placed: [(start seconds, wav path)]. Writes a stereo-ready mono WAV: narration over the music at 0.16."""
