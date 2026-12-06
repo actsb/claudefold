@@ -2,7 +2,7 @@
  "video": "ep13.mp4",
  "thumbnail": "ep13-thumb.jpg",
  "orientation": "1080x1920",
- "seconds": 42.1,
+ "seconds": 35.3,
  "default_language": "en",
  "made_for_kids": false,
  "category": "Howto & Style",
@@ -235,5 +235,6 @@
    ]
   }
  },
- "layout": "v2"
+ "layout": "v2",
+ "plan": "content rules 2026-12-06"
 }

@@ -1,0 +1,70 @@
+[
+ [
+  {
+   "who": "narrator",
+   "text": "Which phone is in your pocket? AirTag 2 hits 85 dB, says Macworld!"
+  }
+ ],
+ [
+  {
+   "who": "june",
+   "text": "Lost keys again."
+  }
+ ],
+ [
+  {
+   "who": "jo",
+   "text": "Let's track them!"
+  },
+  {
+   "who": "june",
+   "text": "I have an iPhone, you don't."
+  }
+ ],
+ [
+  {
+   "who": "jo",
+   "text": "Trackers pick a side?!"
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "AirTag 2 only talks to iPhones."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "MacRumors reports a Best Buy $69.99 record low."
+  }
+ ],
+ [
+  {
+   "who": "june",
+   "text": "Needs a holder, though."
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "Apple says avoid bitter-coated CR2032 batteries."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "Target owners praise one-tap pairing, but note missing deliveries."
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "See the full table and our pick on Verdict Picks."
+  },
+  {
+   "who": "narrator",
+   "text": "So..."
+  }
+ ]
+]

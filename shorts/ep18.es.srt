@@ -1,56 +1,40 @@
 1
-00:00:00,150 --> 00:00:03,105
-¡¿Patas llenas de barro y dos limpiadores con exactamente el mismo nombre?!
+00:00:00,150 --> 00:00:02,786
+...¡los dueños dicen que los accidentes de mascotas recién hechos simplemente desaparecen!
 
 2
-00:00:03,605 --> 00:00:05,630
-¡Biscuit! ¡¿El sofá BUENO?!
+00:00:03,286 --> 00:00:04,795
+¡Biscuit! ¿En el sillón bueno?
 
 3
-00:00:06,030 --> 00:00:07,534
-Y con una funda que no se puede quitar.
+00:00:05,195 --> 00:00:07,461
+Pero la funda no se quita.
 
 4
-00:00:07,934 --> 00:00:10,056
-¿Dos Little Green? ¿Por qué una es más barata?
+00:00:07,861 --> 00:00:10,493
+¿Dos Little Greens? ¿Por qué una es más barata?
 
 5
-00:00:10,456 --> 00:00:12,016
-Espera, ¡¿diferentes números de modelo?!
+00:00:10,893 --> 00:00:12,407
+Espera. ¡¿Números de modelo diferentes?!
 
 6
-00:00:12,416 --> 00:00:14,266
-La clásica es la 1400B.
+00:00:12,807 --> 00:00:14,688
+¡La clásica es la 1400B!
 
 7
-00:00:14,666 --> 00:00:16,822
-Está a $84.99 en Bissell el 6 de dic.
+00:00:15,088 --> 00:00:21,377
+Bob Vila dice que la Little Green de $74.62 en Walmart es la 3369. La 1400B costaba $84.99 en Bissell.
 
 8
-00:00:17,916 --> 00:00:19,579
-¡Aspira la tierra seca primero!
+00:00:21,777 --> 00:00:24,399
+¡¿Eso salió del cojín limpio?!
 
 9
-00:00:19,979 --> 00:00:24,035
-Y el manual de Bissell limita el agua caliente a 140°F.
+00:00:24,799 --> 00:00:28,924
+Las reseñas de Target aman ver el agua sucia, pero cuatro se quejan de que la succión falla.
 
 10
-00:00:24,435 --> 00:00:26,274
-¡¿Eso salió del cojín LIMPIO?!
-
-11
-00:00:26,674 --> 00:00:30,225
-4 de 20 reseñas en Target al 6 de dic. de 2026 reportan succión débil.
-
-12
-00:00:30,625 --> 00:00:32,968
-Siempre deja los depósitos abiertos para que se sequen al aire.
-
-13
-00:00:33,368 --> 00:00:34,699
-¿Qué esconde tu sofá?
-
-14
-00:00:35,099 --> 00:00:36,954
-¡Mira la reseña completa en Verdict Picks!
+00:00:29,324 --> 00:00:33,066
+Mira la reseña completa en Verdict Picks para saber por qué...
 

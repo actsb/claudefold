@@ -1,56 +1,44 @@
 1
-00:00:00,150 --> 00:00:02,087
-Trois robots ont l'air identiques.
+00:00:00,150 --> 00:00:02,660
+Attends, le plus petit KitchenAid coûte plus cher ?!
 
 2
-00:00:02,587 --> 00:00:05,801
-Douze douzaines de cookies ! Mon bras a déclaré forfait !
+00:00:03,160 --> 00:00:04,508
+Mission robot pâtissier !
 
 3
-00:00:06,201 --> 00:00:07,600
-Je vais t'offrir un robot pâtissier.
+00:00:04,908 --> 00:00:06,780
+Ils sont exactement pareils.
 
 4
-00:00:08,000 --> 00:00:08,905
-Le petit est bon marché.
+00:00:07,180 --> 00:00:09,434
+Et le petit coûte plus cher ?
 
 5
-00:00:09,450 --> 00:00:10,659
-Loin de là !
+00:00:09,834 --> 00:00:12,449
+Ouaip, mais le Classic fait largement l'affaire.
 
 6
-00:00:11,059 --> 00:00:18,938
-Le Classic 4.5 qt est à $279.99 sur target.com. L'Artisan Mini 3.5 qt est à $329.99 sur KitchenAid.com !
+00:00:12,849 --> 00:00:15,267
+Neuf douzaines de biscuits par fournée !
 
 7
-00:00:19,338 --> 00:00:22,084
-Le plus petit coûte plus cher ?!
+00:00:15,667 --> 00:00:20,925
+Attention, les clients Macy's et Best Buy disent que les pâtes à pain denses font sauter la tête.
 
 8
-00:00:22,484 --> 00:00:23,900
-Les capacités annoncées sont trompeuses.
+00:00:21,325 --> 00:00:23,577
+Mais les acheteurs Walmart vantent son rapport qualité-prix.
 
 9
-00:00:24,300 --> 00:00:27,379
-America's Test Kitchen dit que l'Artisan 5 qt contient 3 qt utiles.
+00:00:23,697 --> 00:00:26,616
+Il est à 70 $ de moins que l'Artisan !
 
 10
-00:00:27,779 --> 00:00:30,170
-Douze douzaines, c'est deux fournées dans tous les cas.
+00:00:27,016 --> 00:00:32,129
+Le Classic 4,5-quart est à 279,99 $ chez Target le 27 novembre 2026.
 
 11
-00:00:30,570 --> 00:00:34,187
-Target vend un 5.5-quart à bol relevable pour $299.99 !
-
-12
-00:00:34,587 --> 00:00:38,603
-Le Classic ! Il coûte $70 de moins que l'Artisan.
-
-13
-00:00:39,003 --> 00:00:42,010
-Manuel KitchenAid : pâte levée sur la vitesse 2.
-
-14
-00:00:42,410 --> 00:00:43,783
-Test complet sur Verdict Picks !
+00:00:32,529 --> 00:00:35,544
+Clique sur Prof H Lab pour Verdict Picks. Parce que...
 

@@ -1,56 +1,40 @@
 1
-00:00:00,150 --> 00:00:01,820
-Sam wants soft serve!
+00:00:00,150 --> 00:00:07,290
+Which pint fits? Target owners praise the ice cream parlor texture, but CREAMi pints do not fit each other!
 
 2
-00:00:02,320 --> 00:00:04,280
-Soft serve. Any time I want.
+00:00:07,790 --> 00:00:09,273
+I want soft serve.
 
 3
-00:00:04,680 --> 00:00:06,671
-Thirteen programs! Most wins, right?
+00:00:09,673 --> 00:00:11,172
+Most programs wins, right?
 
 4
-00:00:07,071 --> 00:00:08,231
-Count the pints first.
+00:00:11,572 --> 00:00:13,065
+Nope. Pints don't swap.
 
 5
-00:00:08,631 --> 00:00:10,705
-Different CREAMi families use different pints.
+00:00:13,465 --> 00:00:16,210
+Target reviews also gripe about blender-loud noise.
 
 6
-00:00:11,881 --> 00:00:13,942
-They don't swap? Not even a little?
+00:00:16,610 --> 00:00:18,866
+And pints freeze for twenty-four hours.
 
 7
-00:00:14,342 --> 00:00:16,390
-Extra Swirl pints cost MORE?
+00:00:19,266 --> 00:00:24,516
+On November 30, 2026, the 7-in-1 NC301 is $199.99 at Target.
 
 8
-00:00:16,790 --> 00:00:20,259
-$34.99 on target.com, Nov 30, 2026.
+00:00:24,916 --> 00:00:28,031
+That's $80 less than the Scoop & Swirl!
 
 9
-00:00:20,659 --> 00:00:25,286
-At 80 to 96 dB, it's blender-loud. Not a 2 a.m. snack.
+00:00:28,431 --> 00:00:31,061
+Powdery first spin? Add milk and re-spin.
 
 10
-00:00:25,686 --> 00:00:29,059
-Freezes 24 hours. Dessert is a tomorrow problem.
-
-11
-00:00:29,459 --> 00:00:33,584
-The 7-in-1 is $199.99 at Target, Nov 30, 2026.
-
-12
-00:00:33,984 --> 00:00:36,017
-Cheaper pints. I can live with that.
-
-13
-00:00:36,417 --> 00:00:39,843
-Still crumbly? A splash of milk, then spin again.
-
-14
-00:00:40,243 --> 00:00:41,616
-Full review on Verdict Picks!
+00:00:31,461 --> 00:00:34,841
+Tap Prof H Lab then Verdict Picks to discover...
 

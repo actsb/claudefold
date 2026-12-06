@@ -1,56 +1,44 @@
 1
-00:00:00,150 --> 00:00:02,087
-Tres batidoras se ven exactamente iguales.
+00:00:00,150 --> 00:00:02,660
+¡¿Espera, la KitchenAid más pequeña cuesta más?!
 
 2
-00:00:02,587 --> 00:00:05,801
-¡Doce docenas de galletas! ¡Mi brazo no da más!
+00:00:03,160 --> 00:00:04,508
+¡A comprar batidora!
 
 3
-00:00:06,201 --> 00:00:07,600
-Te voy a comprar una batidora de pie.
+00:00:04,908 --> 00:00:06,780
+Todas se ven exactamente iguales.
 
 4
-00:00:08,000 --> 00:00:08,905
-La pequeña es barata.
+00:00:07,180 --> 00:00:09,434
+¿Y la pequeña cuesta más?
 
 5
-00:00:09,450 --> 00:00:10,659
-¡Ni por asomo!
+00:00:09,834 --> 00:00:12,449
+Sí, pero la Classic hace bien el trabajo.
 
 6
-00:00:11,059 --> 00:00:18,938
-La Classic 4.5 qt está a $279.99 en target.com. ¡La Artisan Mini 3.5 qt a $329.99 en KitchenAid.com!
+00:00:12,849 --> 00:00:15,267
+¡Nueve docenas de galletas por tanda!
 
 7
-00:00:19,338 --> 00:00:22,084
-¡¿La pequeña cuesta más?!
+00:00:15,667 --> 00:00:20,925
+Cuidado, compradores de Macy's y Best Buy dicen que la masa densa de pan hace que el cabezal rebote.
 
 8
-00:00:22,484 --> 00:00:23,900
-La medida del tazón no es lo que realmente cabe.
+00:00:21,325 --> 00:00:23,577
+Pero en Walmart los clientes elogian su gran precio.
 
 9
-00:00:24,300 --> 00:00:27,379
-America's Test Kitchen dice que a la Artisan 5 qt le caben 3 qt.
+00:00:23,697 --> 00:00:26,616
+¡Cuesta $70 menos que la Artisan!
 
 10
-00:00:27,779 --> 00:00:30,170
-Doce docenas son dos tandas en cualquiera de las dos.
+00:00:27,016 --> 00:00:32,129
+La Classic de 4.5 cuartos está a $279.99 en Target el 27 de noviembre de 2026.
 
 11
-00:00:30,570 --> 00:00:34,187
-¡Target tiene una de tazón elevable de 5.5-quart por $299.99!
-
-12
-00:00:34,587 --> 00:00:38,603
-¡La Classic! Cuesta $70 menos que la Artisan.
-
-13
-00:00:39,003 --> 00:00:42,010
-Manual de KitchenAid: masa con levadura en velocidad 2.
-
-14
-00:00:42,410 --> 00:00:43,783
-¡Reseña completa en Verdict Picks!
+00:00:32,529 --> 00:00:35,544
+Toca Prof H Lab para Verdict Picks. Porque...
 

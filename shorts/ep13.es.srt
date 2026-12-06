@@ -1,56 +1,40 @@
 1
-00:00:00,150 --> 00:00:01,820
-¡Sam quiere helado suave!
+00:00:00,150 --> 00:00:07,290
+¿Qué tarrina encaja? Los usuarios de Target alaban su textura de heladería, ¡pero las tarrinas CREAMi no encajan entre sí!
 
 2
-00:00:02,320 --> 00:00:04,280
-Helado suave. Cuando se me antoje.
+00:00:07,790 --> 00:00:09,273
+Quiero helado suave.
 
 3
-00:00:04,680 --> 00:00:06,671
-¡Trece programas! El que tiene más gana, ¿verdad?
+00:00:09,673 --> 00:00:11,172
+El que tiene más programas gana, ¿no?
 
 4
-00:00:07,071 --> 00:00:08,231
-Cuenta las tarrinas primero.
+00:00:11,572 --> 00:00:13,065
+Nop. Las tarrinas no se pueden intercambiar.
 
 5
-00:00:08,631 --> 00:00:10,705
-Diferentes familias CREAMi usan diferentes tarrinas.
+00:00:13,465 --> 00:00:16,210
+Las reseñas de Target también se quejan de que hace un ruido de licuadora.
 
 6
-00:00:11,881 --> 00:00:13,942
-¿No se pueden intercambiar? ¿Ni un poquito?
+00:00:16,610 --> 00:00:18,866
+Y las tarrinas se congelan durante veinticuatro horas.
 
 7
-00:00:14,342 --> 00:00:16,390
-¿Las tarrinas extra Swirl cuestan MÁS?
+00:00:19,266 --> 00:00:24,516
+El 30 de noviembre de 2026, la 7-in-1 NC301 cuesta $199.99 en Target.
 
 8
-00:00:16,790 --> 00:00:20,259
-$34.99 en target.com, 30 de nov. de 2026.
+00:00:24,916 --> 00:00:28,031
+¡Eso es $80 menos que la Scoop & Swirl!
 
 9
-00:00:20,659 --> 00:00:25,286
-Con 80 a 96 dB, suena como licuadora. Olvídate del snack de las 2 a.m.
+00:00:28,431 --> 00:00:31,061
+¿El primer batido queda en polvo? Añade leche y vuelve a batir.
 
 10
-00:00:25,686 --> 00:00:29,059
-Se congela por 24 horas. El postre es un problema para mañana.
-
-11
-00:00:29,459 --> 00:00:33,584
-La 7-in-1 cuesta $199.99 en Target, 30 de nov. de 2026.
-
-12
-00:00:33,984 --> 00:00:36,017
-Tarrinas más baratas. Con eso sí puedo vivir.
-
-13
-00:00:36,417 --> 00:00:39,843
-¿Sigue arenoso? Un chorrito de leche y a batir otra vez.
-
-14
-00:00:40,243 --> 00:00:41,616
-¡Reseña completa en Verdict Picks!
+00:00:31,461 --> 00:00:34,841
+Toca Prof H Lab y luego Verdict Picks para descubrir...
 

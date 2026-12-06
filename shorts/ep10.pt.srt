@@ -1,56 +1,44 @@
 1
-00:00:00,150 --> 00:00:02,087
-Três batedeiras são iguaizinhas.
+00:00:00,150 --> 00:00:02,660
+Pera, a menor KitchenAid custa mais?!
 
 2
-00:00:02,587 --> 00:00:05,801
-Doze dúzias de biscoitos! Meu braço pediu arrego!
+00:00:03,160 --> 00:00:04,508
+Comprando batedeira!
 
 3
-00:00:06,201 --> 00:00:07,600
-Vou te comprar uma batedeira planetária.
+00:00:04,908 --> 00:00:06,780
+Elas são todas iguaizinhas.
 
 4
-00:00:08,000 --> 00:00:08,905
-A menorzinha é barata.
+00:00:07,180 --> 00:00:09,434
+E a pequena é mais cara?
 
 5
-00:00:09,450 --> 00:00:10,659
-Passou longe!
+00:00:09,834 --> 00:00:12,449
+Sim, mas a Classic dá conta do recado.
 
 6
-00:00:11,059 --> 00:00:18,938
-A Classic 4.5 qt tá $279.99 na target.com. A Artisan Mini 3.5 qt tá $329.99 no KitchenAid.com!
+00:00:12,849 --> 00:00:15,267
+Nove dúzias de biscoitos de uma vez!
 
 7
-00:00:19,338 --> 00:00:22,084
-A pequena custa mais?!
+00:00:15,667 --> 00:00:20,925
+Cuidado, clientes da Macy's e da Best Buy dizem que massa pesada de pão faz a cabeça dela pular.
 
 8
-00:00:22,484 --> 00:00:23,900
-O volume da tigela não diz quanto cabe de verdade.
+00:00:21,325 --> 00:00:23,577
+Mas os do Walmart elogiam o custo-benefício.
 
 9
-00:00:24,300 --> 00:00:27,379
-A America's Test Kitchen diz que a Artisan 5 qt comporta 3 qt.
+00:00:23,697 --> 00:00:26,616
+É $70 a menos que a Artisan!
 
 10
-00:00:27,779 --> 00:00:30,170
-Doze dúzias dão duas fornadas de qualquer jeito.
+00:00:27,016 --> 00:00:32,129
+A Classic 4.5-quart tá $279.99 na Target em 27 de novembro de 2026.
 
 11
-00:00:30,570 --> 00:00:34,187
-A Target tem uma bowl-lift de 5.5-quart por $299.99!
-
-12
-00:00:34,587 --> 00:00:38,603
-A Classic! É $70 mais barata que a Artisan.
-
-13
-00:00:39,003 --> 00:00:42,010
-Manual da KitchenAid: massa com fermento na velocidade 2.
-
-14
-00:00:42,410 --> 00:00:43,783
-Análise completa no Verdict Picks!
+00:00:32,529 --> 00:00:35,544
+Toque em Prof H Lab para Verdict Picks. Porque...
 

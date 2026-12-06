@@ -1,56 +1,40 @@
 1
-00:00:00,150 --> 00:00:01,820
-Sam veut de la glace italienne !
+00:00:00,150 --> 00:00:07,290
+Quel pot choisir ? Les clients Target adorent la texture façon glacier, mais les pots CREAMi ne sont pas interchangeables !
 
 2
-00:00:02,320 --> 00:00:04,280
-De la glace italienne. Quand je veux.
+00:00:07,790 --> 00:00:09,273
+Je veux de la glace à l'italienne.
 
 3
-00:00:04,680 --> 00:00:06,671
-Treize modes ! Le plus de modes gagne, non ?
+00:00:09,673 --> 00:00:11,172
+Le plus de programmes gagne, non ?
 
 4
-00:00:07,071 --> 00:00:08,231
-Compte les pots en premier.
+00:00:11,572 --> 00:00:13,065
+Raté. Les pots ne s'échangent pas.
 
 5
-00:00:08,631 --> 00:00:10,705
-Chaque famille CREAMi utilise des pots différents.
+00:00:13,465 --> 00:00:16,210
+Les avis Target râlent aussi contre le bruit digne d'un mixeur.
 
 6
-00:00:11,881 --> 00:00:13,942
-Ils ne sont pas interchangeables ? Même pas un peu ?
+00:00:16,610 --> 00:00:18,866
+Et les pots doivent congeler pendant vingt-quatre heures.
 
 7
-00:00:14,342 --> 00:00:16,390
-Les pots Swirl supplémentaires coûtent PLUS CHER ?
+00:00:19,266 --> 00:00:24,516
+Le 30 novembre 2026, le 7-in-1 NC301 est à $199.99 chez Target.
 
 8
-00:00:16,790 --> 00:00:20,259
-$34.99 sur target.com, 30 nov. 2026.
+00:00:24,916 --> 00:00:28,031
+C'est $80 de moins que le Scoop & Swirl !
 
 9
-00:00:20,659 --> 00:00:25,286
-À 80-96 dB, c'est bruyant comme un blender. Oublie le p'tit creux de 2h du mat.
+00:00:28,431 --> 00:00:31,061
+Premier mixage poudreux ? Ajoutez du lait et remixez.
 
 10
-00:00:25,686 --> 00:00:29,059
-24 heures de congélation. Le dessert, c'est un problème pour demain.
-
-11
-00:00:29,459 --> 00:00:33,584
-Le 7-in-1 est à $199.99 chez Target, 30 nov. 2026.
-
-12
-00:00:33,984 --> 00:00:36,017
-Des pots moins chers. Ça me va très bien.
-
-13
-00:00:36,417 --> 00:00:39,843
-Encore friable ? Un filet de lait, puis on remixe.
-
-14
-00:00:40,243 --> 00:00:41,616
-Test complet sur Verdict Picks !
+00:00:31,461 --> 00:00:34,841
+Appuyez sur Prof H Lab puis Verdict Picks pour découvrir...
 

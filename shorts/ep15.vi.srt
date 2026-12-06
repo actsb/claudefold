@@ -1,56 +1,40 @@
 1
-00:00:00,150 --> 00:00:01,984
-Jo phát hiện bụi trắng ở khắp mọi nơi!
+00:00:00,150 --> 00:00:04,279
+Chạy máy tạo ẩm chế độ sương ấm có thể ngốn $130 một tháng!
 
 2
-00:00:02,484 --> 00:00:04,515
-Không khí dễ chịu thật đấy.
+00:00:04,779 --> 00:00:07,039
+Bà ơi... sao sách của bà lại bị đóng tuyết thế này?
 
 3
-00:00:04,915 --> 00:00:06,514
-Sao sách của bà lại có tuyết rơi thế này?
+00:00:07,439 --> 00:00:09,316
+Là nước máy bay ra đấy!
 
 4
-00:00:06,914 --> 00:00:09,579
-Là nước máy của bà đang bay lung tung đó!
+00:00:09,716 --> 00:00:12,726
+Bà sẽ mua nước cất. Nước thì tốn bao nhiêu tiền cơ chứ?
 
 5
-00:00:09,979 --> 00:00:11,970
-EPA bảo phải dùng nước cất cơ.
+00:00:13,126 --> 00:00:15,478
+Một trăm ba mươi đô la á?!
 
 6
-00:00:13,229 --> 00:00:15,328
-Tiền nước thì tốn bao nhiêu được chứ?
+00:00:15,878 --> 00:00:20,006
+Đánh giá của khách hàng trên Walmart rất thích các dòng máy dùng màng lọc vì không để lại bụi trắng.
 
 7
-00:00:15,728 --> 00:00:21,627
-Hướng dẫn của Levoit nói, bật sương ấm cả ngày, máy Levoit LV600HH "uống" hết 3.17 gallon mỗi ngày.
+00:00:20,406 --> 00:00:22,298
+Hãy duy trì ở mức 30 đến 50%.
 
 8
-00:00:22,027 --> 00:00:24,309
-MỘT TRĂM BA MƯƠI ĐÔ LA Á?!
+00:00:22,698 --> 00:00:24,583
+Bà chốt loại màng lọc nhé!
 
 9
-00:00:24,709 --> 00:00:26,759
-Loại dùng lõi thấm sẽ giữ cặn lại ở màng lọc.
+00:00:24,983 --> 00:00:28,373
+Nhưng phàn nàn phổ biến nhất trên Walmart là màng lọc hay bị đóng cặn.
 
 10
-00:00:27,159 --> 00:00:29,482
-Mayo Clinic lưu ý sương ấm có nguy cơ gây bỏng.
-
-11
-00:00:30,409 --> 00:00:32,304
-Hãy duy trì độ ẩm từ 30 đến 50 phần trăm.
-
-12
-00:00:32,704 --> 00:00:35,824
-Cháu chốt loại dùng lõi thấm! Khỏi phải vác bình nước.
-
-13
-00:00:36,224 --> 00:00:38,452
-EPA khuyên vệ sinh máy 3 ngày một lần.
-
-14
-00:00:38,852 --> 00:00:40,651
-Xem đánh giá chi tiết trên Verdict Picks nhé.
+00:00:28,773 --> 00:00:32,515
+Nhấn vào Prof H Lab của Verdict Picks để xem cách...
 

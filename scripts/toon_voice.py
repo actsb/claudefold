@@ -77,6 +77,9 @@ def synth(text, who):
     if not f.exists():
         r = _post(TTS_MODEL, {"contents": [{"parts": [{"text": f"Say this as {style}, at a relaxed conversational pace, only a little brisker than everyday speech, never rushed: {text}"}]}],
                               "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}})
+        if not r.get("candidates"):   # the delivery note sometimes blocks a line (e.g. "Aim for 30 to 50%."): say it plainly
+            r = _post(TTS_MODEL, {"contents": [{"parts": [{"text": text}]}],
+                                  "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}})
         part = r["candidates"][0]["content"]["parts"][0]["inlineData"]; raw = base64.b64decode(part["data"])
         tmp = f.with_suffix(".in.wav")
         if raw[:4] == b"RIFF": tmp.write_bytes(raw)

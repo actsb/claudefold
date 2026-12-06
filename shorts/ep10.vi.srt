@@ -1,56 +1,44 @@
 1
-00:00:00,150 --> 00:00:02,087
-Ba chiếc máy trộn trông giống hệt nhau.
+00:00:00,150 --> 00:00:02,660
+Khoan đã, máy KitchenAid nhỏ nhất lại đắt hơn?!
 
 2
-00:00:02,587 --> 00:00:05,801
-12 tá bánh quy! Cánh tay bà đình công rồi!
+00:00:03,160 --> 00:00:04,508
+Đi mua máy trộn thôi!
 
 3
-00:00:06,201 --> 00:00:07,600
-Cháu sẽ mua cho bà một chiếc máy trộn để bàn.
+00:00:04,908 --> 00:00:06,780
+Trông chúng giống hệt nhau.
 
 4
-00:00:08,000 --> 00:00:08,905
-Cái nhỏ kia chắc rẻ đấy.
+00:00:07,180 --> 00:00:09,434
+Mà cái nhỏ lại đắt hơn á?
 
 5
-00:00:09,450 --> 00:00:10,659
-Còn lâu nhé!
+00:00:09,834 --> 00:00:12,449
+Chuẩn, nhưng bản Classic là xài ngon rồi.
 
 6
-00:00:11,059 --> 00:00:18,938
-Classic 4.5 qt giá $279.99 ở target.com. Còn Artisan Mini 3.5 qt lại tận $329.99 trên KitchenAid.com!
+00:00:12,849 --> 00:00:15,267
+9 tá bánh quy mỗi mẻ luôn!
 
 7
-00:00:19,338 --> 00:00:22,084
-Máy nhỏ hơn lại đắt hơn á?!
+00:00:15,667 --> 00:00:20,925
+Cẩn thận nha, những người mua ở Macy's và Best Buy bảo nhào bột bánh mì đặc sẽ làm phần đầu máy bị giật nảy lên đấy.
 
 8
-00:00:22,484 --> 00:00:23,900
-Con số trên thố không phải dung tích thực chứa đâu.
+00:00:21,325 --> 00:00:23,577
+Nhưng khách mua ở Walmart lại khen nức nở vì giá hời.
 
 9
-00:00:24,300 --> 00:00:27,379
-America's Test Kitchen cho biết bản Artisan 5 qt chỉ chứa được 3 qt thôi.
+00:00:23,697 --> 00:00:26,616
+Nó rẻ hơn bản Artisan đến $70 lận!
 
 10
-00:00:27,779 --> 00:00:30,170
-12 tá thì máy nào cũng phải đánh làm hai mẻ cả.
+00:00:27,016 --> 00:00:32,129
+Bản Classic 4.5-quart có giá $279.99 tại Target vào ngày 27 tháng 11 năm 2026.
 
 11
-00:00:30,570 --> 00:00:34,187
-Target đang bán loại bowl-lift 5.5-quart với giá $299.99 kìa!
-
-12
-00:00:34,587 --> 00:00:38,603
-Chốt dòng Classic đi! Nó rẻ hơn Artisan tận $70.
-
-13
-00:00:39,003 --> 00:00:42,010
-Sách hướng dẫn KitchenAid ghi: bột có men chỉ nhào ở tốc độ 2.
-
-14
-00:00:42,410 --> 00:00:43,783
-Xem bài đánh giá chi tiết trên Verdict Picks nhé!
+00:00:32,529 --> 00:00:35,544
+Nhấn Prof H Lab để xem Verdict Picks. Vì...
 

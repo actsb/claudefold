@@ -1,56 +1,40 @@
 1
-00:00:00,150 --> 00:00:01,820
-Sam muốn ăn kem tươi!
+00:00:00,150 --> 00:00:07,290
+Hộp nào vừa đây? Khách mua ở Target khen chất kem y như ở tiệm, nhưng các hộp CREAMi lại không lắp vừa chéo cho nhau đâu!
 
 2
-00:00:02,320 --> 00:00:04,280
-Kem tươi. Bất cứ lúc nào mình muốn.
+00:00:07,790 --> 00:00:09,273
+Tớ muốn ăn kem mềm cơ.
 
 3
-00:00:04,680 --> 00:00:06,671
-Mười ba chế độ! Nhiều nhất là thắng, đúng không?
+00:00:09,673 --> 00:00:11,172
+Cứ nhiều chế độ nhất là thắng, đúng không?
 
 4
-00:00:07,071 --> 00:00:08,231
-Hãy đếm số cốc trước đã.
+00:00:11,572 --> 00:00:13,065
+Không hề. Các hộp đựng không dùng chung được.
 
 5
-00:00:08,631 --> 00:00:10,705
-Mỗi dòng máy CREAMi lại xài một loại cốc khác nhau.
+00:00:13,465 --> 00:00:16,210
+Đánh giá trên Target cũng phàn nàn là máy kêu ồn như cái máy xay sinh tố vậy.
 
 6
-00:00:11,881 --> 00:00:13,942
-Không dùng chung được á? Dù chỉ một chút?
+00:00:16,610 --> 00:00:18,866
+Và hộp kem phải được đông cứng suốt 24 tiếng.
 
 7
-00:00:14,342 --> 00:00:16,390
-Mua thêm cốc Swirl còn ĐẮT HƠN á?
+00:00:19,266 --> 00:00:24,516
+Vào ngày 30 tháng 11 năm 2026, mẫu 7-in-1 NC301 có giá $199.99 tại Target.
 
 8
-00:00:16,790 --> 00:00:20,259
-$34.99 trên target.com, ngày 30 tháng 11 năm 2026.
+00:00:24,916 --> 00:00:28,031
+Rẻ hơn tới $80 so với mẫu Scoop & Swirl đấy!
 
 9
-00:00:20,659 --> 00:00:25,286
-Ồn tới 80 đến 96 dB, vang như máy xay sinh tố. Xin đừng ăn vặt lúc 2 giờ sáng.
+00:00:28,431 --> 00:00:31,061
+Lần xoay đầu kem bị vụn bột? Thêm chút sữa rồi xoay lại nhé.
 
 10
-00:00:25,686 --> 00:00:29,059
-Đông đá suốt 24 giờ. Muốn ăn tráng miệng thì để mai tính nhé.
-
-11
-00:00:29,459 --> 00:00:33,584
-Dòng 7-in-1 có giá $199.99 tại Target, ngày 30 tháng 11 năm 2026.
-
-12
-00:00:33,984 --> 00:00:36,017
-Cốc rẻ hơn. Nghe hợp lý đấy.
-
-13
-00:00:36,417 --> 00:00:39,843
-Vẫn bị tơi xốp? Thêm chút sữa rồi xoay thêm lần nữa.
-
-14
-00:00:40,243 --> 00:00:41,616
-Đánh giá chi tiết trên Verdict Picks nha!
+00:00:31,461 --> 00:00:34,841
+Nhấn vào Prof H Lab rồi chọn Verdict Picks để khám phá...
 

@@ -1,56 +1,32 @@
 1
-00:00:00,150 --> 00:00:02,328
-¡Sam quiere grabar a Biscuit sin usar las manos!
+00:00:00,150 --> 00:00:07,660
+¿Qué tipo de gafas inteligentes? ¡Las Ray-Ban Meta Gen 2 están a $284 en Best Buy, $165 menos que las Gen 3!
 
 2
-00:00:02,828 --> 00:00:05,065
-¡En cada salto, sigo desbloqueando el celular!
+00:00:08,160 --> 00:00:10,041
+¡Y yo aún desbloqueando mi teléfono!
 
 3
-00:00:05,465 --> 00:00:07,012
-Buscó gafas inteligentes.
+00:00:11,891 --> 00:00:13,397
+¡¿Hay tres tipos?!
 
 4
-00:00:07,412 --> 00:00:09,833
-¿Esto reproduce películas? ¡¿Cuáles sirven para grabar a un beagle?!
+00:00:13,797 --> 00:00:16,058
+Las gafas con cámara toman fotos. Sin pantalla.
 
 5
-00:00:10,233 --> 00:00:11,631
-¡¿HAY TRES TIPOS?!
+00:00:16,458 --> 00:00:17,970
+Perfectas para los vídeos de Biscuit.
 
 6
-00:00:12,031 --> 00:00:16,008
-Las gafas con cámara toman fotos. ¡Las gafas XR son pantallas de cine!
+00:00:18,370 --> 00:00:23,257
+Los usuarios en Best Buy elogian el vídeo y la comodidad, pero advierten de problemas con el estuche de carga.
 
 7
-00:00:16,408 --> 00:00:19,771
-Como las Ray-Ban Meta Gen 2, $379 de lista.
+00:00:23,657 --> 00:00:24,767
+¡Grabé el salto!
 
 8
-00:00:20,171 --> 00:00:22,404
-Así que para videos de Biscuit, gafas con cámara.
-
-9
-00:00:22,804 --> 00:00:25,903
-Rebajadas a $284, dice vr.org el 28 de nov.
-
-10
-00:00:26,303 --> 00:00:27,761
-No estoy grabando. Me las voy a quitar.
-
-11
-00:00:28,161 --> 00:00:30,904
-Meta estima la batería de las Gen 2 en hasta 8 horas.
-
-12
-00:00:31,304 --> 00:00:32,732
-¡Grabé el salto! ¡Con ambas manos libres!
-
-13
-00:00:33,132 --> 00:00:35,022
-Primero el tipo, luego las reglas.
-
-14
-00:00:35,422 --> 00:00:37,226
-¡Lee la reseña completa en Verdict Picks!
+00:00:26,617 --> 00:00:34,335
+Mira la tabla completa y nuestra recomendación en Verdict Picks: toca Prof H Lab, luego el enlace de Verdict Picks, para preguntar...
 

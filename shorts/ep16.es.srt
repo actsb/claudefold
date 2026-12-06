@@ -1,56 +1,36 @@
 1
-00:00:00,150 --> 00:00:02,080
-¡El agua de Sam sabe a sótano!
+00:00:00,150 --> 00:00:06,529
+¡¿Sabe a sótano?! ¡El moho del que se quejan los dueños vive en un anillo de silicona que nadie quita!
 
 2
-00:00:02,580 --> 00:00:04,204
-¡¿Por qué sabe a sótano?!
+00:00:07,029 --> 00:00:09,560
+¿Por qué sabe a sótano?
 
 3
-00:00:04,604 --> 00:00:07,071
-Conoce el anillo de silicona que nadie lava.
+00:00:11,410 --> 00:00:13,269
+Espera. ¡¿El anillo se quita?!
 
 4
-00:00:07,470 --> 00:00:10,025
-¡Lo enjuago a diario! Deja de juzgar, Biscuit.
+00:00:13,669 --> 00:00:15,517
+Tira de la lengüeta para lavarlo.
 
 5
-00:00:10,425 --> 00:00:11,917
-Espera, ¡¿el anillo se saca?!
+00:00:15,917 --> 00:00:19,126
+El 3 de diciembre de 2026, la de 24 oz en Target costaba $23.99.
 
 6
-00:00:12,317 --> 00:00:14,331
-Tira de la pestaña. El moho vive ahí dentro.
+00:00:19,526 --> 00:00:23,275
+Las reseñas en Target y Dick's amaron que el hielo siga ahí.
 
 7
-00:00:14,731 --> 00:00:16,907
-Owala aconseja lavar a mano el cuerpo de acero.
+00:00:23,675 --> 00:00:25,564
+Owala dice que cero bebidas calientes.
 
 8
-00:00:17,981 --> 00:00:19,467
-Dos minutos, una vez a la semana.
+00:00:25,964 --> 00:00:28,607
+Las reseñas en Target se quejan de que las tapas se caen.
 
 9
-00:00:19,867 --> 00:00:23,652
-3 de dic. de 2026: la FreeSip de 24 oz está a $23.99 en Target.
-
-10
-00:00:24,052 --> 00:00:27,110
-Prueba de Food Network: solo la de 24 oz cabe en un portavasos.
-
-11
-00:00:27,510 --> 00:00:29,381
-Owala dice que nada de bebidas calientes.
-
-12
-00:00:29,781 --> 00:00:31,420
-Anillo fuera, lavado y listo.
-
-13
-00:00:31,820 --> 00:00:33,576
-¿Cuándo fue la última vez que sacaste el tuyo?
-
-14
-00:00:33,976 --> 00:00:35,818
-¡Encuentra la reseña completa en Verdict Picks!
+00:00:29,007 --> 00:00:32,387
+¡Avisa a tu compañero de cuarto! Chequea Verdict Picks si tu agua...
 

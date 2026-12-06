@@ -1,60 +1,48 @@
 1
-00:00:00,150 --> 00:00:01,358
-Jo dùng "sai" điện thoại rồi.
+00:00:00,150 --> 00:00:05,034
+Bạn xài điện thoại gì? Macworld bảo AirTag 2 kêu to tới 85 dB lận đó!
 
 2
-00:00:01,858 --> 00:00:03,858
-Chìa khóa của bà mới ở ngay đây mà.
+00:00:05,534 --> 00:00:07,353
+Lại mất chìa khóa nữa rồi.
 
 3
-00:00:04,258 --> 00:00:06,374
-Vali của Bà đi nghỉ mát luôn hai ngày chưa về.
+00:00:07,753 --> 00:00:08,882
+Gắn định vị cho chúng thôi!
 
 4
-00:00:06,774 --> 00:00:07,577
-Gắn máy định vị vào thôi!
+00:00:09,002 --> 00:00:11,979
+Cháu xài iPhone, còn bà thì không.
 
 5
-00:00:07,697 --> 00:00:11,248
-Điện thoại của bà là iPhone. Của cháu thì không.
+00:00:12,379 --> 00:00:13,879
+Định vị mà cũng kén chọn phe phái sao?!
 
 6
-00:00:11,648 --> 00:00:12,936
-Đồ định vị mà cũng phân biệt phe phái sao?!
+00:00:14,279 --> 00:00:16,540
+AirTag 2 chỉ 'nói chuyện' với iPhone thôi.
 
 7
-00:00:13,336 --> 00:00:15,878
-Một chiếc AirTag 2 chỉ nói chuyện với iPhone thôi.
+00:00:16,940 --> 00:00:20,163
+MacRumors báo tin Best Buy có giá giảm sập sàn kỷ lục còn $69.99 kìa.
 
 8
-00:00:16,278 --> 00:00:18,339
-Apple niêm yết nó ở mức $29.
+00:00:20,563 --> 00:00:22,065
+Cơ mà phải mua thêm cái móc treo.
 
 9
-00:00:19,528 --> 00:00:21,776
-Macworld đo được âm lượng tới 85 dB.
+00:00:22,465 --> 00:00:25,235
+Apple dặn là tránh xài pin CR2032 có phủ lớp đắng nha.
 
 10
-00:00:22,176 --> 00:00:26,522
-MacRumors cho biết lốc 4 cái giá $99 được Best Buy bán có $69.99 vào ngày 30 tháng 10.
+00:00:25,635 --> 00:00:29,014
+Khách mua ở Target khen nức nở vụ chạm là kết nối, nhưng lại cằn nhằn vụ giao thiếu hàng.
 
 11
-00:00:26,922 --> 00:00:28,216
-Có điều không có lỗ xỏ móc khóa.
+00:00:29,414 --> 00:00:33,147
+Xem bảng so sánh chi tiết và lựa chọn của chúng mình trên Verdict Picks nha.
 
 12
-00:00:28,616 --> 00:00:31,631
-Apple khuyến cáo một số loại pin đồng xu phủ đắng có thể không dùng được.
-
-13
-00:00:32,031 --> 00:00:33,439
-Nằm ngay trên bản đồ luôn!
-
-14
-00:00:33,839 --> 00:00:35,081
-Điện thoại trong túi bạn là loại nào?
-
-15
-00:00:35,481 --> 00:00:37,654
-Xem trọn bộ bài đánh giá trên Verdict Picks nhé!
+00:00:33,267 --> 00:00:34,013
+Vậy thì...
 
