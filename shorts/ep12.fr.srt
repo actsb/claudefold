@@ -1,56 +1,56 @@
 1
-00:00:00,150 --> 00:00:02,175
+00:00:00,150 --> 00:00:02,328
 Sam veut filmer Biscuit les mains libres !
 
 2
-00:00:02,675 --> 00:00:04,967
+00:00:02,828 --> 00:00:05,065
 À chaque saut, je suis encore en train de déverrouiller mon téléphone !
 
 3
-00:00:05,367 --> 00:00:06,889
+00:00:05,465 --> 00:00:07,012
 Il a cherché lunettes connectées.
 
 4
-00:00:07,289 --> 00:00:09,928
+00:00:07,412 --> 00:00:09,833
 Celles-ci passent des films ? Lesquelles filment un Beagle ?!
 
 5
-00:00:10,328 --> 00:00:11,644
+00:00:10,233 --> 00:00:11,631
 IL Y EN A TROIS TYPES ?!
 
 6
-00:00:12,044 --> 00:00:16,209
+00:00:12,031 --> 00:00:16,008
 Les lunettes-caméras prennent des photos. Les lunettes XR sont un écran de cinéma !
 
 7
-00:00:16,609 --> 00:00:19,715
+00:00:16,408 --> 00:00:19,771
 Comme les Ray-Ban Meta Gen 2, $379 prix public.
 
 8
-00:00:20,115 --> 00:00:22,614
+00:00:20,171 --> 00:00:22,404
 Donc pour les vidéos de Biscuit, des lunettes-caméras.
 
 9
-00:00:23,014 --> 00:00:25,974
+00:00:22,804 --> 00:00:25,903
 Tombées à $284, dit vr.org le 28 nov.
 
 10
-00:00:26,374 --> 00:00:27,972
+00:00:26,303 --> 00:00:27,761
 Ça n'enregistre pas. Je vais les enlever.
 
 11
-00:00:28,372 --> 00:00:31,187
+00:00:28,161 --> 00:00:30,904
 Meta annonce jusqu'à 8 heures pour les Gen 2.
 
 12
-00:00:31,587 --> 00:00:33,140
+00:00:31,304 --> 00:00:32,732
 J'ai eu le saut ! Les deux mains libres !
 
 13
-00:00:33,540 --> 00:00:35,397
+00:00:33,132 --> 00:00:35,022
 Le type d'abord, les règles ensuite.
 
 14
-00:00:35,797 --> 00:00:37,647
+00:00:35,422 --> 00:00:37,226
 Lisez le test complet sur Verdict Picks !
 

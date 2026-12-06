@@ -5,8 +5,11 @@ subtitles, plus subtitle files and titles/descriptions in 11 languages (translat
   python3 scripts/toon_shorts.py posts/<dir> OUT_DIR [--no-translate]
 
 Writes OUT_DIR/<id>.mp4, <id>.<lang>.srt for every language and <id>-youtube.json (title and description per language,
-plus the upload settings). Every panel is the lettered comic panel (the same facts as the guide), centred over a blurred
-copy of its art with a slow push-in, crossfaded to the next. Music is synthesised by scripts/make_music.py (no samples).
+plus the upload settings). Layout v2 (2026-12-06, from the channel's retention data: viewers left between 4 and 12 s while
+the panel filled a third of the screen and the lines were small bubble text): every story panel is its clean art at the
+full 1080 width (tall art fills the screen) with a stronger push-in, the spoken line is burned in as big captions of three or
+four words, no title band on top; a fact card (a panel without art) is its lettered panel at the full width. SHORTS_LAYOUT=v1
+gives the old layout. Music is synthesised by scripts/make_music.py (no samples).
 Needs FFMPEG (scripts/bootstrap.sh) and Playwright (scripts/render_png.mjs).
 """
 import json, os, pathlib, re, subprocess, sys, urllib.request, urllib.error, html
@@ -86,6 +89,55 @@ def panel_clip(png, art, D, band, out):
     run(FF, "-y", "-loop", "1", "-t", f"{D:.3f}", "-i", src, "-loop", "1", "-t", f"{D:.3f}", "-i", png, "-loop", "1", "-t", f"{D:.3f}", "-i", band,
         "-filter_complex", flt, "-map", "[v]", "-r", FPS, "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", out)
 
+LAYOUT = os.environ.get("SHORTS_LAYOUT", "v2")
+
+def panel_clip_v2(png, art, D, out):
+    """Clean art at the full width over its blurred copy (tall art fills the frame), push-in 9%; a card panel (no art)
+    is the lettered panel at the full width. The upper part stays clear of the Shorts title and the lower 30% is left for
+    the captions and the Shorts controls."""
+    src = art if art is not None and art.exists() else png
+    w, h = [int(v) for v in subprocess.run(["identify", "-format", "%w %h", str(src)], capture_output=True, text=True).stdout.split()]
+    if src is png:
+        fw = VW; fh = round(fw * h / w)
+        if fh > 1300: fh = 1300; fw = round(fh * w / h)
+        y = f"(H-h)/2-170"
+    elif h / w >= 1.3:                                   # tall art: fill the frame
+        fh = VH; fw = round(fh * w / h)
+        if fw < VW: fw = VW; fh = round(fw * h / w)
+        y = "(H-h)/2"
+    else:                                                # square or wide art: full width, a little above the middle
+        fw = round(VW * 1.06); fh = round(fw * h / w); y = f"(H-h)/2-200"
+    flt = (f"[0:v]scale={VW}:{VH}:force_original_aspect_ratio=increase,crop={VW}:{VH},gblur=sigma=30,eq=brightness=-0.28:saturation=1.15[bg];"
+           f"[1:v]scale={fw}:{fh},format=rgba,scale=w='trunc({fw}*(1+0.09*t/{D:.3f})/2)*2':h=-2:eval=frame[fg];"
+           f"[bg][fg]overlay=x='(W-w)/2':y='{y}':eval=frame,fps={FPS},format=yuv420p[v]")
+    run(FF, "-y", "-loop", "1", "-t", f"{D:.3f}", "-i", src, "-loop", "1", "-t", f"{D:.3f}", "-i", src,
+        "-filter_complex", flt, "-map", "[v]", "-r", FPS, "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", out)
+
+def captions_ass(cues, whos, path, skip_until=0.0):
+    """Big burned-in captions: each spoken line in chunks of up to four words (22 characters), timed by length.
+    Narrator white, characters yellow. Lines spoken before skip_until (the hook over the cover, whose words are on it) are left out."""
+    def ts(t): t = max(0, t); return f"{int(t//3600)}:{int(t//60%60):02d}:{t%60:05.2f}"
+    head = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\n"
+            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, "
+            "ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
+            "Style: N,Inter Display,84,&H00FFFFFF,&H00FFFFFF,&H00101010,&H90000000,-1,0,0,0,100,100,0,0,1,7,3,2,70,140,560,1\n"
+            "Style: C,Inter Display,84,&H003FD2FF,&H003FD2FF,&H00101010,&H90000000,-1,0,0,0,100,100,0,0,1,7,3,2,70,140,560,1\n\n"
+            "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
+    ev = []
+    for (a, b, text), who in zip(cues, whos):
+        if b <= skip_until: continue
+        words = text.split(); chunks, cur = [], []
+        for wd in words:
+            if cur and (len(cur) >= 4 or len(" ".join(cur + [wd])) > 22): chunks.append(cur); cur = []
+            cur.append(wd)
+        if cur: chunks.append(cur)
+        total = sum(len(" ".join(c)) + 2 for c in chunks); t = a
+        for c in chunks:
+            d = (b - a) * (len(" ".join(c)) + 2) / total
+            ev.append(f"Dialogue: 0,{ts(t)},{ts(t + d)},{'N' if who == 'narrator' else 'C'},,0,0,0,,{{\\fad(40,0)}}" + " ".join(c).upper().replace("{", "(").replace("}", ")"))
+            t += d
+    path.write_text(head + "\n".join(ev) + "\n", encoding="utf-8")
+
 def localize(sid, out, title, description, tags, lines, kind):
     """Title, description, tags and the spoken subtitle lines in the 11 languages (cached per input)."""
     import hashlib
@@ -125,7 +177,10 @@ def main(d, out, translate=True):
     plan = ([{"kind": "hook over the cover", "text": [spec["title"], spec.get("subtitle", "")] + yt["thumb"]["lines"], "speakers": ["narrator"]}]
             + [{"kind": "panel", "text": panel_lines(p), "speakers": panel_speakers(p)} for p in spec["panels"]]
             + [{"kind": "end card", "text": [spec.get("end", ""), "The full review, today's price and the sources are on Verdict Picks. End with the owner's call to action (2026-12-05): 'See the full table and our pick on Verdict Picks: tap Prof H Lab, then the Verdict Picks link.' For a recall or safety story instead: 'Flip yours over and check the number on the bottom: the full recall list is in Recall Check on Verdict Picks; tap Prof H Lab to get there.' Never say the link is in the description (Shorts links are not clickable)."], "speakers": ["narrator", "vera"]}])
-    script = V.write_script(plan, f"YouTube Short (about 60 to 75 seconds) of the comic '{spec['title']}'", d / "narration-short.json", yt.get("words", 160))
+    script = V.write_script(plan, f"YouTube Short (about 25 to 40 seconds) of the comic '{spec['title']}'. Retention rules from the channel data (2026-12-06): "
+                           f"the first line starts in the middle of the problem (no scene-setting such as 'Saturday at the park' or 'Thanksgiving night' in the "
+                           f"first three shots; a scene-setting panel gets no line or three words at most); every line is short enough to read as captions; "
+                           f"the last line lands back on the opening question so the loop replays naturally", d / "narration-short.json", yt.get("words", 160))
     # time every shot to its voice lines
     voiced, dur = [], []
     for k, lines in enumerate(script):
@@ -139,11 +194,14 @@ def main(d, out, translate=True):
     clips = []
     for k, ((kind, p, art), D) in enumerate(zip(shots, dur)):
         c = work / f"c{k:02d}.mp4"
-        still(p, D, c) if kind == "still" else panel_clip(p, art, D, png / "band.png", c); clips.append(c)
-    placed, cues = [], []
+        if kind == "still": still(p, D, c)
+        elif LAYOUT == "v2": panel_clip_v2(p, art, D, c)
+        else: panel_clip(p, art, D, png / "band.png", c)
+        clips.append(c)
+    placed, cues, whos = [], [], []
     for k, vs in enumerate(voiced):
         t = starts[k] + (0.25 if k else 0.15)
-        for l, f, sec in vs: placed.append((t, f)); cues.append((t, t + sec, l["text"])); t += sec + 0.12
+        for l, f, sec in vs: placed.append((t, f)); cues.append((t, t + sec, l["text"])); whos.append(l["who"]); t += sec + 0.12
     music = work / "music.wav"; mixed = work / "mix.wav"
     subprocess.run([sys.executable, str(ROOT / "scripts" / "make_music.py"), str(music), str(int(total) + 2), str(yt.get("music_seed", 7))], check=True, stdout=subprocess.DEVNULL)
     V.mix(placed, total, music, mixed)
@@ -152,6 +210,10 @@ def main(d, out, translate=True):
     for i in range(1, len(clips)):
         off += dur[i - 1] - XF; chain.append(f"{last}[{i}:v]xfade=transition=fade:duration={XF}:offset={off:.3f}[x{i}]"); last = f"[x{i}]"
     mp4 = out / f"{sid}.mp4"
+    if LAYOUT == "v2":
+        captions_ass(cues, whos, work / "cap.ass", skip_until=dur[0] - XF)
+        chain.append(f"{last}subtitles={work / 'cap.ass'}[cap]"); last = "[cap]"
+    if not chain: chain.append(f"{last}null[only]"); last = "[only]"
     run(FF, "-y", *ins, "-i", mixed, "-filter_complex", ";".join(chain), "-map", last, "-map", f"{len(clips)}:a", "-t", f"{total:.2f}",
         "-c:v", "libx264", "-preset", "slow", "-crf", "21", "-maxrate", "8M", "-bufsize", "12M", "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", mp4)

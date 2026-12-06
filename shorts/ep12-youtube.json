@@ -2,7 +2,7 @@
  "video": "ep12.mp4",
  "thumbnail": "ep12-thumb.jpg",
  "orientation": "1080x1920",
- "seconds": 38.1,
+ "seconds": 37.7,
  "default_language": "en",
  "made_for_kids": false,
  "category": "Howto & Style",
@@ -237,5 +237,6 @@
     "webtoon"
    ]
   }
- }
+ },
+ "layout": "v2"
 }
