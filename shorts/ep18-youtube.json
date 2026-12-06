@@ -2,7 +2,7 @@
  "video": "ep18.mp4",
  "thumbnail": "ep18-thumb.jpg",
  "orientation": "1080x1920",
- "seconds": 38.2,
+ "seconds": 37.5,
  "default_language": "en",
  "made_for_kids": false,
  "category": "Howto & Style",
@@ -238,5 +238,6 @@
     "máy hút bụi giặt thảm"
    ]
   }
- }
+ },
+ "layout": "v2"
 }
