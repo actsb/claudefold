@@ -120,5 +120,14 @@ The scheduler uploaded these private with a scheduled publish time; titles, 10 t
   * Pinned comment (Prof H Lab): `Full review, today's price and the safety check: https://acts39.blogspot.com/2026/11/rechargeable-hand-warmer-recalls-2026.html`
 
 
+## 16. YouTube Studio items for the scheduled uploads of 2026-12-06 (no API for these)
+The scheduler uploaded these private with a scheduled publish time; titles, 10 translations, tags, 6 subtitle tracks and thumbnails are already set. Do not upload them again. (ep12-ep18, including ep17 in task 14 and the new ep18, will be uploaded by the scheduler two a day: do not upload them in Studio.)
+* **ep9** https://youtu.be/cT57xj7Co0o, "Buying AirPods for Grandma? Check Her Phone First", publishes Dec 7, 2026 11:00 New York.
+  * Playlist: Verdict Picks Toon. Related video: Season 2 https://youtu.be/LIigQEAgJ8s.
+  * Pinned comment (Prof H Lab): `Full review, today's price and which phone each pair suits: https://acts39.blogspot.com/2026/09/best-wireless-earbuds-2026.html`
+* **ep10** https://youtu.be/6t5WySVTpnM, "Smallest KitchenAid, Bigger Price? Check the Bowl", publishes Dec 7, 2026 18:00 New York.
+  * Playlist: Verdict Picks Toon. Related video: Season 2 https://youtu.be/LIigQEAgJ8s.
+  * Pinned comment (Prof H Lab): `Full comparison, today's price and the bowl-size check: https://acts39.blogspot.com/2026/11/kitchenaid-classic-vs-artisan-vs-mini.html`
+
 ## Pin the Prof H Lab comment (2026-12-05)
 YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. season1 (https://youtu.be/VXqBhjOERLk)
