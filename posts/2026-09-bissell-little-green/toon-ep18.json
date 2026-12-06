@@ -1,0 +1,108 @@
+{
+ "id": "ep18",
+ "title": "Biscuit and the Good Couch",
+ "panels": 12,
+ "ai_art": true,
+ "series": "Verdict Picks Toon",
+ "slices": [
+  {
+   "file": "ep18-1.webp",
+   "w": 800,
+   "h": 620,
+   "alt": "Comic, part 1 of 12: Verdict Picks Toon: Biscuit and the Good Couch"
+  },
+  {
+   "file": "ep18-2.webp",
+   "w": 800,
+   "h": 1362,
+   "alt": "Comic, part 2 of 12: Caption: Saturday, 9:10 a.m. Sam: Biscuit. The GOOD couch?"
+  },
+  {
+   "file": "ep18-3.webp",
+   "w": 800,
+   "h": 747,
+   "alt": "Comic, part 3 of 12: Caption: Fresh mud, and a cushion cover that doesn't come off."
+  },
+  {
+   "file": "ep18-4.webp",
+   "w": 800,
+   "h": 1572,
+   "alt": "Comic, part 4 of 12: Sam: Two 'Little Green' cleaners. Same name. Sam: Why is one so much cheaper?"
+  },
+  {
+   "file": "ep18-5.webp",
+   "w": 800,
+   "h": 1160,
+   "alt": "Comic, part 5 of 12: Sam: WAIT. DIFFERENT MODEL NUMBERS?!"
+  },
+  {
+   "file": "ep18-6.webp",
+   "w": 800,
+   "h": 1352,
+   "alt": "Comic, part 6 of 12: Vera: Read the model number, not the name. Vera: The classic Little Green is the 1400B."
+  },
+  {
+   "file": "ep18-7.webp",
+   "w": 800,
+   "h": 1297,
+   "alt": "Comic, part 7 of 12: Board, One name, three machines: 1400B (classic) $84.99 at Bissell, Dec 6; 3369 (Walmart's) $74.62, not the 1400B; 4075 / 4064T (Mini) $79.99 at Target, Dec 6 bissell.com, target.com Dec 6, 2026; Bob Vila Nov 28, 2026. Vera: Step one: vacuum the dry dirt first. Sam: Before the machine even comes out?"
+  },
+  {
+   "file": "ep18-8.webp",
+   "w": 800,
+   "h": 877,
+   "alt": "Comic, part 8 of 12: Vera: Hot tap water is fine. Never boiled or microwaved. Vera: Bissell's manual caps it at 140°F."
+  },
+  {
+   "file": "ep18-9.webp",
+   "w": 800,
+   "h": 877,
+   "alt": "Comic, part 9 of 12: Caption: Twenty minutes later. Sam: That came out of the CLEAN cushion?"
+  },
+  {
+   "file": "ep18-10.webp",
+   "w": 800,
+   "h": 800,
+   "alt": "Comic, part 10 of 12: Board, What owners report first: Weak suction 4 of 20 recent reviews; Spray stops 2 of 20: clean nozzle, prime pump; Leaks 2 of 20: re-seat the tanks Newest 20 Target reviews, read Dec 6, 2026; Bissell 1400 guide."
+  },
+  {
+   "file": "ep18-11.webp",
+   "w": 800,
+   "h": 1582,
+   "alt": "Comic, part 11 of 12: Caption: Evening. Vera: Rinse the hose, then let both tanks air-dry open. Sam: So nothing sits wet in there overnight."
+  },
+  {
+   "file": "ep18-12.webp",
+   "w": 800,
+   "h": 1173,
+   "alt": "Comic, part 12 of 12: Caption: Check the model number before the price. Verdict Picks compares the Bissell Little Green 1400B, the Mini and the Hoover CleanSlate below. Vera: What's your couch hiding? Which Little Green, what it costs to run, and what fails first: the 1400B, the Mini and the Hoover CleanSlate compared below."
+  }
+ ],
+ "transcript": [
+  "Verdict Picks Toon: Biscuit and the Good Couch",
+  "Caption: Saturday, 9:10 a.m.",
+  "Sam: Biscuit. The GOOD couch?",
+  "Caption: Fresh mud, and a cushion cover that doesn't come off.",
+  "Sam: Two 'Little Green' cleaners. Same name.",
+  "Sam: Why is one so much cheaper?",
+  "Sam: WAIT. DIFFERENT MODEL NUMBERS?!",
+  "Vera: Read the model number, not the name.",
+  "Vera: The classic Little Green is the 1400B.",
+  "Board, One name, three machines: 1400B (classic) $84.99 at Bissell, Dec 6; 3369 (Walmart's) $74.62, not the 1400B; 4075 / 4064T (Mini) $79.99 at Target, Dec 6",
+  "bissell.com, target.com Dec 6, 2026; Bob Vila Nov 28, 2026.",
+  "Vera: Step one: vacuum the dry dirt first.",
+  "Sam: Before the machine even comes out?",
+  "Vera: Hot tap water is fine. Never boiled or microwaved.",
+  "Vera: Bissell's manual caps it at 140°F.",
+  "Caption: Twenty minutes later.",
+  "Sam: That came out of the CLEAN cushion?",
+  "Board, What owners report first: Weak suction 4 of 20 recent reviews; Spray stops 2 of 20: clean nozzle, prime pump; Leaks 2 of 20: re-seat the tanks",
+  "Newest 20 Target reviews, read Dec 6, 2026; Bissell 1400 guide.",
+  "Caption: Evening.",
+  "Vera: Rinse the hose, then let both tanks air-dry open.",
+  "Sam: So nothing sits wet in there overnight.",
+  "Caption: Check the model number before the price. Verdict Picks compares the Bissell Little Green 1400B, the Mini and the Hoover CleanSlate below.",
+  "Vera: What's your couch hiding?",
+  "Which Little Green, what it costs to run, and what fails first: the 1400B, the Mini and the Hoover CleanSlate compared below."
+ ]
+}

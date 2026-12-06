@@ -259,22 +259,81 @@
     "little-green"
    ],
    "model": "1400B (corded classic); the Little Green Cordless and the Pet Pro are different machines.",
-   "street": "About $95–$130; Bissell $129.99 (Oct 29, 2026). (The Walmart $74.62 of Oct 7, 2026 was the 3369, a different model: corrected Nov 20, 2026.)",
+   "street": "$84.99 at Bissell (Dec 6, 2026; was $129.99); $94.99 at Bissell in Black Friday week (Bob Vila, Nov 24, 2026). Walmart's $74.62 Little Green is the 3369, a different model.",
    "good": "under $100",
    "great": "$85 or less",
-   "verdict": "ok",
-   "why": "Re-checked Nov 28, 2026: Bissell's and Walmart's pages blocked our check and Bissell's Black Friday page did not list the 1400B, so the latest price we could confirm is still $94.99 (was $129.99) at Bissell on Nov 20, 2026. Search listings showed lower undated figures we could not confirm. (Corrected Nov 20, 2026: the $74.62 Walmart deal was the Little Green 3369, not the 1400B.)",
-   "sources": "bissell.com, Nov 20, 2026; Bissell Black Friday page, Nov 28, 2026; Slickdeals, Oct 7, 2026 (Walmart 3369); Bissell list price",
-   "checked": "2026-11-28",
+   "verdict": "buy",
+   "why": "Re-checked Dec 6, 2026: Bissell kept its extended Cyber Week price of $84.99 (Fox News, Dec 2), at our great line and $10 under its own Black Friday-week price. No end date found.",
+   "sources": "bissell.com, Dec 6, 2026; Bob Vila, Nov 24 and Nov 28, 2026; Fox News, Dec 2, 2026",
+   "checked": "2026-12-06",
    "stores": [
     {
      "name": "BISSELL",
      "url": "https://www.bissell.com/en-us/product/little-green-portable-carpet-upholstery-cleaner-1400B.html",
-     "seen": "$129.99 list, Oct 2026"
+     "seen": "$84.99, Dec 6, 2026"
     },
     {
      "name": "Walmart",
      "url": "https://www.walmart.com/ip/Bissell-Multi-Purpose-Portable-Carpet-and-Upholstery-Cleaner-1400B-Green/436861322"
+    }
+   ]
+  },
+  {
+   "key": "bissell-little-green-mini",
+   "category": "cleaning",
+   "name": "Bissell Little Green Mini (4075 / 4064T)",
+   "guide": "bissell",
+   "card": [
+    "posts/2026-09-bissell-little-green",
+    "mini"
+   ],
+   "model": "Little Green Mini corded: 4075 at Bissell, 4064T/4064 at Target and Best Buy, 4095 at Walmart (the cordless Mini is the 4014).",
+   "street": "$79.99 at Target (Dec 6, 2026; reg $99.99); $79.99 at Bissell in Black Friday week (Bob Vila, Nov 24, 2026).",
+   "good": "under $85",
+   "great": "$75 or less",
+   "verdict": "ok",
+   "why": "$79.99 is $20 off list and matched the Black Friday price, but a $74.90 Walmart listing was seen; fine to buy now, great under $75.",
+   "sources": "target.com, Dec 6, 2026; Bob Vila, Nov 24, 2026",
+   "checked": "2026-12-06",
+   "stores": [
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/bissell-little-green-mini-corded-carpet-cleaner/-/A-94243193",
+     "seen": "$79.99, Dec 6, 2026"
+    },
+    {
+     "name": "Best Buy",
+     "url": "https://www.bestbuy.com/product/bissell-little-green-mini-portable-carpet-cleaner-tea/J7JZ6T5ZQG"
+    }
+   ]
+  },
+  {
+   "key": "hoover-cleanslate-fh14000",
+   "category": "cleaning",
+   "name": "Hoover CleanSlate (FH14000)",
+   "guide": "bissell",
+   "card": [
+    "posts/2026-09-bissell-little-green",
+    "cleanslate"
+   ],
+   "model": "FH14000 / FH14000V (sold as CleanSlate Pet at Hoover); the CleanSlate Plus FH14050 was sold out at Hoover on Dec 6, 2026.",
+   "street": "$99.99 at Hoover and Target (Dec 6, 2026; reg $129.99).",
+   "good": "under $110",
+   "great": "$90 or less",
+   "verdict": "ok",
+   "why": "$30 off list at both stores on Dec 6, 2026; no deeper price found at other stores.",
+   "sources": "hoover.com and target.com, Dec 6, 2026",
+   "checked": "2026-12-06",
+   "stores": [
+    {
+     "name": "Hoover",
+     "url": "https://hoover.com/products/cleanslate-pet",
+     "seen": "$99.99, Dec 6, 2026"
+    },
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/hoover-cleanslate-portable-carpet-and-upholstery-spot-cleaner-fh14000/-/A-83469097",
+     "seen": "$99.99, Dec 6, 2026"
     }
    ]
   },
@@ -3977,6 +4036,7 @@
   }
  ],
  "changelog": [
+  "Dec 6, 2026: Bissell Little Green 1400B re-checked for the improve day: $84.99 at Bissell (extended Cyber Week price), now buy (was ok). Added the Little Green Mini 4075/4064T ($79.99 at Target: ok) and the Hoover CleanSlate FH14000 ($99.99 at Hoover and Target: ok). No CPSC recall for any of them; Bissell's April 2026 recall is the Steam Shot steamers.",
   "Week of Dec 5: Fanttik X8 Apex $69.99 at Fanttik (was $89.99 Oct 26): now buy. Milwaukee M18 inflator 2848-20 $199 regular at Home Depot: wait for the free-tool kit offer. DeWalt DCC020IB: no current deal found, wait for $90–$109. AstroAI L7 $41.99 at Target: now wait (was ok). Hopkins SubZero 26 in: $14.49 at Zoro and $8.99 at Family Hardware vs $24.94 at Walmart, lines lowered. No CPSC recall found for any of them; Recall Check now lists 240 recalls, four new (HOMEAL and YiHe bed rails, Justforjoyful magnets, Yucenan Sonew hair dryers), none on a model we recommend.",
   "Dec 4, 2026: four light therapy lamps added for the 10,000-lux SAD lamp guide. Carex Day-Light Classic Plus $145.60 at Walmart ($169.99 Carex): buy. Carex Day-Light Sky $139.99 at Carex: ok. Carex Day-Light Elite $189.99 at Carex: ok. Verilux HappyLight Luxe $69.99 at Target, the same everywhere: ok. No CPSC recall for Carex, Verilux or Northern Light Technologies lamps.",
   "Dec 3, 2026: Owala FreeSip 24 oz re-checked for the improve day: $23.99 at Target (Owala back to $29.99 after its Nov 22–30 sale), verdict stays buy. Added Stanley Quencher H2.0 40 oz ($45 Target, $50 Stanley: wait) and YETI Rambler 26 oz Straw Bottle ($40 YETI, $32 some colours at Dick's: ok). No CPSC recall for any of them.",

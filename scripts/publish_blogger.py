@@ -72,8 +72,8 @@ POSTS = {
     "bissell": {
         "dir": "posts/2026-09-bissell-little-green",
         "url": "https://acts39.blogspot.com/2026/09/bissell-little-green-review-2026.html",
-        "title": "Bissell Little Green Review: Behind a Million Before-and-After Videos",
-        "aliases": ["Bissell Little Green: The $95 Machine Behind a Million Before-and-After Videos"],   # title it was first published under
+        "title": "Bissell Little Green 1400B Review: What Fails First, Cost per Tank, Mini vs Classic",
+        "aliases": ["Bissell Little Green: The $95 Machine Behind a Million Before-and-After Videos", "Bissell Little Green Review: Behind a Million Before-and-After Videos"],   # title it was first published under
         "slug_title": "Bissell Little Green Review 2026",
         "labels": ["Best Sellers", "Review", "Under $100", "Amazon Finds", "Carpet Cleaners", "For Pet Owners", "Home Cleaning", "Carpet", "Bissell", "Stain Removal"],
     },

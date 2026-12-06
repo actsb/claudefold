@@ -10,6 +10,14 @@ Blogger uses this text for each post's `<meta name="description">` and its share
 
 Every description is 150 characters or fewer (Blogger's limit). Newest first; the daily Routine adds each new post at the top of the list.
 
+## Bissell Little Green 1400B Review: What Fails First, Cost per Tank, Mini vs Classic
+
+https://acts39.blogspot.com/2026/09/bissell-little-green-review-2026.html
+
+```text
+Bissell Little Green 1400B review: what fails first, about $3 of formula per tank, 1400B vs 3369 vs Mini, and the December price verdict.
+```
+
 ## 10,000 Lux SAD Lamps: Only 7 of 24 Reached It at the Maker's Distance (2019 Lab Test)
 
 https://acts39.blogspot.com/2026/12/10000-lux-sad-lamps-2026.html
@@ -343,14 +351,6 @@ https://acts39.blogspot.com/2026/09/best-portable-power-stations-2026.html
 
 ```text
 Which portable power station to buy in 2026: Anker C1000 Gen 2, EcoFlow DELTA 3 Plus, Jackery 2000 v2 and more, sized by what you need to run.
-```
-
-## Bissell Little Green Review: Behind a Million Before-and-After Videos
-
-https://acts39.blogspot.com/2026/09/bissell-little-green-review-2026.html
-
-```text
-Bissell Little Green review: what the viral spot cleaner really cleans, its limits, Mini vs classic, and the Black Friday price to wait for.
 ```
 
 ## Best Smart Glasses of 2026: Ray-Ban Meta vs Meta Display, Rokid, Xreal, Even Realities

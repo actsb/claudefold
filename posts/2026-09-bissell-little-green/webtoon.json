@@ -4,7 +4,7 @@
  "episode": "Episode 18 · Bissell Little Green 1400B review",
  "ai_art": true,
  "title": "Biscuit and the Good Couch",
- "subtitle": "A muddy paw print, two cleaners with the same name, and the warm-water rule.",
+ "subtitle": "A muddy paw print, two cleaners with the same name, and the hot-water rule.",
  "end": "Which Little Green, what it costs to run, and what fails first: the 1400B, the Mini and the Hoover CleanSlate compared below.",
  "panels": [
   {
@@ -150,13 +150,29 @@
      "y": 40,
      "w": 640,
      "size": 23,
-     "title": "BOARD1",
+     "title": "One name, three machines",
      "color": "#1B2A41",
-     "rows": []
+     "rows": [
+      [
+       "1400B (classic)",
+       "$84.99 at Bissell, Dec 6",
+       "#1E8E5A"
+      ],
+      [
+       "3369 (Walmart's)",
+       "$74.62, not the 1400B",
+       "#C9781B"
+      ],
+      [
+       "4075 / 4064T (Mini)",
+       "$79.99 at Target, Dec 6",
+       "#1E8E5A"
+      ]
+     ]
     },
     {
      "t": "text",
-     "text": "BOARD1SRC",
+     "text": "bissell.com, target.com Dec 6, 2026; Bob Vila Nov 28, 2026.",
      "x": 360,
      "y": 330,
      "w": 640,
@@ -182,19 +198,19 @@
      "t": "say",
      "who": "vera",
      "text": "Step one: vacuum the dry dirt first.",
-     "x": 30,
+     "x": 590,
      "y": 14,
-     "w": 420,
-     "size": 24
+     "w": 380,
+     "size": 23
     },
     {
      "t": "say",
      "who": "sam",
      "text": "Before the machine even comes out?",
-     "x": 560,
+     "x": 20,
      "y": 14,
-     "w": 400,
-     "size": 24
+     "w": 380,
+     "size": 23
     }
    ]
   },
@@ -213,19 +229,19 @@
     {
      "t": "say",
      "who": "vera",
-     "text": "Warm water, not hot.",
-     "x": 40,
-     "y": 20,
-     "w": 360,
-     "size": 26
+     "text": "Hot tap water is fine. Never boiled or microwaved.",
+     "x": 20,
+     "y": 14,
+     "w": 390,
+     "size": 23
     },
     {
      "t": "say",
      "who": "vera",
-     "text": "Bissell warns hot water can warp the tank and cause leaks.",
-     "x": 40,
-     "y": 150,
-     "w": 460,
+     "text": "Bissell's manual caps it at 140°F.",
+     "x": 600,
+     "y": 14,
+     "w": 370,
      "size": 22
     }
    ]
@@ -272,13 +288,29 @@
      "y": 40,
      "w": 640,
      "size": 23,
-     "title": "BOARD2",
+     "title": "What owners report first",
      "color": "#1B2A41",
-     "rows": []
+     "rows": [
+      [
+       "Weak suction",
+       "4 of 20 recent reviews",
+       "#C9781B"
+      ],
+      [
+       "Spray stops",
+       "2 of 20: clean nozzle, prime pump",
+       "#C9781B"
+      ],
+      [
+       "Leaks",
+       "2 of 20: re-seat the tanks",
+       "#C9781B"
+      ]
+     ]
     },
     {
      "t": "text",
-     "text": "BOARD2SRC",
+     "text": "Newest 20 Target reviews, read Dec 6, 2026; Bissell 1400 guide.",
      "x": 360,
      "y": 330,
      "w": 640,
@@ -311,7 +343,7 @@
     {
      "t": "say",
      "who": "vera",
-     "text": "Rinse the hose, leave both tanks open overnight.",
+     "text": "Rinse the hose, then let both tanks air-dry open.",
      "x": 420,
      "y": 110,
      "w": 460,
@@ -320,7 +352,7 @@
     {
      "t": "say",
      "who": "sam",
-     "text": "So that's how it never smells.",
+     "text": "So nothing sits wet in there overnight.",
      "x": 80,
      "y": 330,
      "w": 380,

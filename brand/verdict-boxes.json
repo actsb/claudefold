@@ -155,5 +155,25 @@
   ],
   "checked": "October 30, 2026",
   "anchor": "picker"
+ },
+ "2026-09-bissell-little-green": {
+  "pick": "Bissell Little Green 1400B",
+  "why": "the best-value spot cleaner for pet accidents on a couch, car seat or stairs.",
+  "lines": [
+   [
+    "Price line",
+    "$84.99 at Bissell on December 6, 2026 (was $129.99), our great line."
+   ],
+   [
+    "Running cost",
+    "About $2.80–$3.25 of Bissell formula per tank: about $186 over three years at one tank a month."
+   ],
+   [
+    "Model-number trap",
+    "Walmart's $74.62 Little Green (Bob Vila, Nov 28, 2026) is the 3369, not the 1400B; the Mini is the 4075 or 4064T."
+   ]
+  ],
+  "checked": "December 6, 2026",
+  "anchor": "models"
  }
 }
