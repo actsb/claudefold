@@ -1,0 +1,363 @@
+{
+ "id": "ep18",
+ "series": "Verdict Picks Toon",
+ "episode": "Episode 18 · Bissell Little Green 1400B review",
+ "ai_art": true,
+ "title": "Biscuit and the Good Couch",
+ "subtitle": "A muddy paw print, two cleaners with the same name, and the warm-water rule.",
+ "end": "Which Little Green, what it costs to run, and what fails first: the 1400B, the Mini and the Hoover CleanSlate compared below.",
+ "panels": [
+  {
+   "gap": 120,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "prompt": "A cozy small living room on a gray Saturday morning. A light beige fabric sofa with a fresh trail of muddy paw prints across the middle cushion. Biscuit sits on the sofa looking guilty, ears down, one muddy paw raised; Sam stands in the doorway in his hoodie, holding a coffee mug, frozen mid-step with a dismayed face. Medium-wide shot; the upper third is a plain pale living-room wall. Full-bleed single image, edge to edge, no split frames, no bands. One continuous seamless scene from top to bottom: the camera is pulled back so the room's own wall and ceiling fill the top of the frame naturally, with no horizontal line, no pasted strip, no blank area and no change of color anywhere.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Saturday, 9:10 a.m.",
+     "x": 30,
+     "y": 30,
+     "w": 300,
+     "dark": true
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Biscuit. The GOOD couch?",
+     "x": 470,
+     "y": 140,
+     "w": 420
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Extreme close-up of a light beige fabric sofa cushion with three muddy dog paw prints and a small damp spot, soft window light, shallow depth of field. No people, no logos, no text. The upper part is soft blurred living-room background. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room (it continues upward without any line, band, frame or change of color)."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Fresh mud, and a cushion cover that doesn't come off.",
+     "x": 30,
+     "y": 24,
+     "w": 640
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "prompt": "Sam sits at a small kitchen table squinting at a plain laptop (no logo) with two nearly identical product thumbnails shown as abstract shapes on the blank screen, one hand scratching his head in confusion; Biscuit sits on the chair next to him with a paw on the table, head tilted. Cozy morning light; the same kitchen wall with a window continues up to the ceiling. Full-bleed single image, edge to edge, no split frames, no bands. One continuous seamless scene from top to bottom: the camera is pulled back so the room's own wall and ceiling fill the top of the frame naturally, with no horizontal line, no pasted strip, no blank area and no change of color anywhere.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Two 'Little Green' cleaners. Same name.",
+     "x": 420,
+     "y": 40,
+     "w": 460
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Why is one so much cheaper?",
+     "x": 470,
+     "y": 250,
+     "w": 420,
+     "size": 24
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "prompt": "Comedic super-deformed chibi version of Sam in shock, eyes as huge white circles, mouth wide open, holding up a tiny cardboard box with a blank white label like it is a monster, tiny body; a chibi beagle puppy beside him also shocked with ears straight up. The whole background, top to bottom, is one even bright yellow with radiating burst lines reaching every edge, with no lighter strip at the top. Funny reaction panel. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "kind": "shout",
+     "text": "WAIT. DIFFERENT MODEL NUMBERS?!",
+     "x": 380,
+     "y": 40,
+     "w": 580,
+     "size": 38
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "prompt": "Vera makes a confident entrance in Sam's bright living room, one hand raised presenting three glowing holographic icons floating in a row: a small cardboard box with a blank label, a water droplet, and a short coiled hose. Dynamic pose, sparkles of light. The top third is a plain bright wall. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "vera"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Read the model number, not the name.",
+     "x": 40,
+     "y": 40,
+     "w": 460
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "The classic Little Green is the 1400B.",
+     "x": 480,
+     "y": 210,
+     "w": 470,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 440,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "BOARD1",
+     "color": "#1B2A41",
+     "rows": []
+    },
+    {
+     "t": "text",
+     "text": "BOARD1SRC",
+     "x": 360,
+     "y": 330,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Sam vacuums the beige sofa cushion with a plain stick vacuum (no logo), concentrating; Vera stands beside him with a calm half-smile, one finger raised as if making a point; Biscuit sits on the rug watching. Bright living room; the upper part is calm empty wall space. Full-bleed single image, edge to edge, no split frames, no bands. One continuous seamless scene from top to bottom: the camera is pulled back so the room's own wall and ceiling fill the top of the frame naturally, with no horizontal line, no pasted strip, no blank area and no change of color anywhere.",
+    "cast": [
+     "sam",
+     "vera",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Step one: vacuum the dry dirt first.",
+     "x": 30,
+     "y": 14,
+     "w": 420,
+     "size": 24
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Before the machine even comes out?",
+     "x": 560,
+     "y": 14,
+     "w": 400,
+     "size": 24
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "At a kitchen sink, Sam fills a small clear plastic water tank under the tap, a little steam rising from the stream; Vera stands beside him holding up one hand in a friendly stop gesture, shaking her head with a smile. Bright kitchen; the upper part is calm empty wall space. No logos, no text. Full-bleed single image, edge to edge, no split frames, no bands. One continuous seamless scene from top to bottom: the camera is pulled back so the room's own wall and ceiling fill the top of the frame naturally, with no horizontal line, no pasted strip, no blank area and no change of color anywhere.",
+    "cast": [
+     "sam",
+     "vera"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Warm water, not hot.",
+     "x": 40,
+     "y": 20,
+     "w": 360,
+     "size": 26
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Bissell warns hot water can warp the tank and cause leaks.",
+     "x": 40,
+     "y": 150,
+     "w": 460,
+     "size": 22
+    }
+   ]
+  },
+  {
+   "gap": 520,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Later that morning: Sam kneels at the beige sofa slowly pulling a small handheld brush tool across the cushion; next to him on the floor stands a small plain gray-and-white portable spot cleaner with a short black hose and a small brush tool (no logo, no label, no green parts), and its clear dirty-water tank is visibly murky brown. Sam stares at the brown water, amazed; Biscuit peeks from behind the sofa arm with his ears up. Bright, funny. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Twenty minutes later.",
+     "x": 30,
+     "y": 24,
+     "w": 300,
+     "dark": true
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "That came out of the CLEAN cushion?",
+     "x": 560,
+     "y": 14,
+     "w": 400,
+     "size": 24
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 440,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "BOARD2",
+     "color": "#1B2A41",
+     "rows": []
+    },
+    {
+     "t": "text",
+     "text": "BOARD2SRC",
+     "x": 360,
+     "y": 330,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "prompt": "Evening in a small bright bathroom. Sam rinses a short black hose under the bathtub faucet; two small clear plastic tanks stand upside down and open on a towel to dry. Vera leans in the doorway with arms folded, approving smile. Biscuit sits on the bath mat. Warm evening light; the upper third is a plain tiled wall. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "sam",
+     "vera",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Evening.",
+     "x": 30,
+     "y": 30,
+     "w": 200,
+     "dark": true
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Rinse the hose, leave both tanks open overnight.",
+     "x": 420,
+     "y": 110,
+     "w": 460,
+     "size": 24
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "So that's how it never smells.",
+     "x": 80,
+     "y": 330,
+     "w": 380,
+     "size": 24
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Wide warm group shot in Sam's living room in the late afternoon: the beige sofa looks clean and fresh; Biscuit lies on a folded towel on the sofa, happy; Sam sits next to him with a relieved grin and a thumbs-up; Vera stands nearby giving a friendly wave to the viewer. A small potted plant and a window with soft winter light. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "sam",
+     "biscuit",
+     "vera"
+    ]
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Check the model number before the price. Verdict Picks compares the Bissell Little Green 1400B, the Mini and the Hoover CleanSlate below.",
+     "x": 30,
+     "y": 24,
+     "w": 760
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "What's your couch hiding?",
+     "x": 300,
+     "y": 150,
+     "w": 300,
+     "size": 24
+    }
+   ]
+  }
+ ]
+}
