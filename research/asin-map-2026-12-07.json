@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-07",
+ "post": "posts/2026-12-bissell-little-green-vs-hoover-cleanslate-vs-spotclean-pro",
+ "confirmed": {
+  "little-green": {"asin": "B0016HF5GK", "variant": "Bissell Little Green 1400B", "sources": ["search-result URL amazon.com/Bissell-Multi-Purpose-Portable-Upholstery-1400B/dp/B0016HF5GK", "Bob Vila best portable carpet cleaner (amazon.com/dp/B0016HF5GK)", "9to5Toys, Nov 23, 2026"]}
+ },
+ "unconfirmed_keep_search_link": {
+  "pet-pro": {"asin": "B0CW87SGMM", "variant": "Little Green Pet Pro 3909", "why": "one search-result URL; no reputable second source"},
+  "cleanslate": {"asin": "B09P9V1N7S", "variant": "Hoover CleanSlate FH14000V", "why": "one search-result URL; no reputable second source"},
+  "spotclean-pro": {"asin": "B008DBRFBK", "variant": "SpotClean Pro 3624", "why": "one search-result URL; no reputable second source"}
+ }
+}

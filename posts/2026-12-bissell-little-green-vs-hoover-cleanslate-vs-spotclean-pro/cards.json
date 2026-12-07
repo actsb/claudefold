@@ -1,32 +1,114 @@
 {
   "category": "generic",
-  "buy_title": "The exact spot cleaner showdown to order, and what to check on the listing",
-  "buy_total": "The button shows today's price; as an Amazon Associate we earn from qualifying purchases, and it never changes what you pay.",
+  "buy_title": "Pet accidents on carpet and couches: the spot cleaner to order, and the others",
+  "buy_total": "The buttons are paid links: as an Amazon Associate we earn from qualifying purchases, and it never changes what you pay. Prices in this guide come from Bissell, Hoover, Target, Home Depot, Walmart and P.C. Richard between December 6 and 7, 2026 and move with sales; the buttons show today's price.",
+  "buy_kicker": "Our first pick, and our last word",
   "cards": [
     {
-      "id": "spot-cleaner-vs",
+      "id": "pet-pro",
       "category": "generic",
-      "name": "Bissell Little Green vs Hoover CleanSlate vs SpotClean Pro",
-      "short": "spot cleaner showdown",
-      "badge": "WRITE: category · why it is the value pick",
-      "chip": "WRITE: three spec words",
+      "name": "Bissell Little Green Pet Pro (3909; 3908 at Target)",
+      "short": "Little Green Pet Pro 3909",
+      "badge": "Our top pick for pet accidents · bigger tank, self-cleaning tool",
+      "chip": "64 oz clean tank · 48 oz dirty tank · 5 ft hose · 15 ft cord",
       "art": {
         "shape": "tile",
-        "label": "spot cleaner showdown"
+        "label": "Little Green Pet Pro 3909"
       },
-      "price": "WRITE: a price band, or a non-Amazon price with source and date (never an Amazon price)",
-      "buy_if": "WRITE: who it is for",
-      "skip_if": "WRITE: who should skip it and what to buy instead",
-      "owners": "WRITE: praise / complaints from owner reviews at non-Amazon retailers or forums, with source and date (never Amazon stars, counts or quotes)",
-      "cta": "https://www.amazon.com/s?k=Hoover+CleanSlate&tag=verdictpicks-20",
-      "video": "",
-      "video_title": "",
-      "video_channel": "",
-      "video_why": "",
+      "price": "$139.99 at Target (3908) on Dec 7, 2026 (reg $179.99); $139.99 at Bissell and Home Depot for the 3909 (search results, Dec 2026)",
+      "buy_if": "you have a puppy, an older pet or a cat that misses the box: the 64 oz tank is a third bigger than the classic Little Green's 48 oz, and its Tough Stain Tool has a CLEANOUT mode that flushes hair and urine out of the tool and hose (Bissell user guide 3908/3909).",
+      "skip_if": "you clean one small spot a month: the classic Little Green 1400B does the same job for about $55 less. Want a 96 oz tank and a 22 ft cord for whole stairways? Look at the SpotClean Pro.",
+      "owners": "Target 4.39 of 5 from 239 ratings (Dec 7, 2026); 13 of the newest 20 reviews give 4 or 5 stars, and two say dog urine came out completely. Complaints: leaks (3 of 20) and a short hose or cord (2). Home Depot and Lowe's show 4.7 (search results, Dec 2026).",
+      "cta": "https://www.amazon.com/s?k=BISSELL+Little+Green+Pet+Pro+3909&tag=verdictpicks-20",
+      "video": "eZcbeTpaI6c",
+      "video_title": "BISSELL Little Green Pet Pro 3909 DETAILED REVIEW - Does it earn my seal of approval?!",
+      "video_channel": "Just A Dad Approved",
+      "video_why": "a long owner review of the exact 3909: the tank, the self-cleaning tool and the suction on real stains.",
       "buy": {
-        "tier": "The pick",
-        "pick": "WRITE: exact variant/size/colour",
-        "check": "WRITE: sold-by line, model number, what marks a counterfeit",
+        "tier": "Top pick",
+        "pick": "Little Green Pet Pro 3909 (Bissell, Home Depot, Lowe's) or 3908 (Target, Best Buy): one user guide covers both",
+        "check": "3909 or 3908 in the title. Not the 3909L (that is the Little Green Auto Pro), not the older 2891, not the Little Green Pro 3194.",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "little-green",
+      "category": "generic",
+      "name": "Bissell Little Green 1400B",
+      "short": "Little Green 1400B",
+      "badge": "Best value · the classic for small, fresh accidents",
+      "chip": "48 oz tank · 15 ft cord · 9.65 lb · 1-year warranty",
+      "art": {
+        "shape": "tile",
+        "label": "Bissell Little Green 1400B"
+      },
+      "price": "$84.99 at Bissell on Dec 6, 2026 (was $129.99); $94.99 at Bissell in Black Friday week (Bob Vila, Nov 24, 2026)",
+      "buy_if": "accidents are occasional and you want the cheapest proven machine: Bob Vila named it Best Spot Cleaner (Nov 23, 2026), Reviewed gave it Editors' Choice (Jun 12, 2026), and it costs about $55 less than the Pet Pro.",
+      "skip_if": "you clean often or have a big dog: the 48 oz tank and a 1-year warranty are the smallest here, and Reviewed found fabric stays damp for several hours.",
+      "owners": "Target's blue Little Green (likely the 3519 Select, a close variant): 4.28 of 5 from 1,489 ratings (Dec 7, 2026). In the newest 20, weak suction 3, spray stopping after 10 months to 2 years 2, leaks 2; two owners say urine and its smell came out after an enzyme pre-spray.",
+      "cta": "https://www.amazon.com/dp/B0016HF5GK?tag=verdictpicks-20",
+      "video": "pHWrhVtkYLA",
+      "video_title": "6 Years With Bissell Little Green: A Long-Term Review",
+      "video_channel": "Forbes",
+      "video_why": "six years with one machine: what wore out and what didn't.",
+      "buy": {
+        "tier": "Best value",
+        "pick": "Little Green 1400B (Bissell's model number; Walmart also sells close variants 1400M and 3369, Target and Kohl's the 3519 Select)",
+        "check": "1400B in the title. A cheaper Little Green is often a different model: check the tank (48 oz) and the tools in the box.",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "spotclean-pro",
+      "category": "generic",
+      "name": "Bissell SpotClean Pro 3624",
+      "short": "SpotClean Pro 3624",
+      "badge": "For big jobs · biggest tank, cheapest formula per tank",
+      "chip": "96 oz tank · 22 ft cord · 5.7 A · 13 lb · 2-year warranty",
+      "art": {
+        "shape": "tile",
+        "label": "Bissell SpotClean Pro 3624"
+      },
+      "price": "$164.79 list at Bissell (search result, Dec 2026); $144.97 at P.C. Richard (search result, undated); no 2026 holiday sale found",
+      "buy_if": "you clean whole stairways, a large rug or a car with several accidents at once: twice the classic's tank, a 22 ft cord, and its guide asks for only 2 oz of Bissell formula per tank, about 81 cents (our math, Bissell prices Dec 2026). Bob Vila calls it Best Professional (Oct 2024).",
+      "skip_if": "you live in an apartment or clean couches more than stairs: at about 13 lb it is the heaviest here, and big-box stock is thin (Target and Home Depot do not list it; Walmart showed it out of stock).",
+      "owners": "Walmart about 4.7 of 5 from about 2,700 ratings (search result, date unknown). The repeated complaint there is a hose that cracks at the handle; Slickdeals owners (Nov 2022) say to air-dry the hose or it starts to smell.",
+      "cta": "https://www.amazon.com/s?k=Bissell+SpotClean+Pro+3624&tag=verdictpicks-20",
+      "video": "OgU3CCU_c1Y",
+      "video_title": "REVIEW: Bissell  SPOT CLEAN PRO Carpet Cleaner - 6 Years later!",
+      "video_channel": "Sterling W",
+      "video_why": "an owner's six-year follow-up on the 3624.",
+      "buy": {
+        "tier": "For big jobs",
+        "pick": "SpotClean Pro 3624 (US model; 3624C is the Canadian one)",
+        "check": "3624 in the title; not the SpotClean ProHeat (2694) or the SpotClean Pet Pro 2458. It has no heater: fill it with hot tap water, 140°F max.",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "cleanslate",
+      "category": "generic",
+      "name": "Hoover CleanSlate Pet (FH14000V)",
+      "short": "Hoover CleanSlate FH14000V",
+      "badge": "Longest warranty for the price · but the weakest recent owner record",
+      "chip": "40 oz tank · 23 oz dirty tank · 4.5 ft hose · 2-year warranty",
+      "art": {
+        "shape": "tile",
+        "label": "Hoover CleanSlate FH14000V"
+      },
+      "price": "$99.99 at Hoover and Target on Dec 7, 2026 (reg $129.99); $94.97 at Walmart on Cyber Monday (Bob Vila, Nov 28–30, 2026)",
+      "buy_if": "you want a 2-year warranty at $100 and a Hose Rinse tool that flushes the hose after each job; CNN Underscored names it its best portable carpet cleaner.",
+      "skip_if": "you want the machine least likely to fail: in the newest 20 Target reviews (Jul–Dec 2026), 6 say the spray stopped and 4 say the hose broke or split, and Hoover's replacement hose showed out of stock on Dec 7, 2026.",
+      "owners": "Target 4.04 of 5 from 2,265 ratings (Dec 7, 2026), the lowest of the group; 10 of the newest 20 reviews give 1 or 2 stars. Praise when it works: suction and the wide 7-inch tool.",
+      "cta": "https://www.amazon.com/s?k=Hoover+CleanSlate+FH14000V&tag=verdictpicks-20",
+      "video": "_zG6NTQzNvQ",
+      "video_title": "The Hoover CLEANSLATE Is a Carpet Cleaning Beast",
+      "video_channel": "Aaron's Test Lab",
+      "video_why": "the hose rinse and the wide tool in use.",
+      "buy": {
+        "tier": "2-year warranty",
+        "pick": "Hoover CleanSlate FH14000V (\"CleanSlate Pet\" at Hoover; FH14000 at Target)",
+        "check": "FH14000 or FH14000V in the title; the CleanSlate Plus FH14050 and the Pro FH14020V are siblings with the same hose. Keep the receipt: the warranty needs proof of purchase.",
         "label": "See today's price"
       }
     }

@@ -2,13 +2,13 @@
   "strips": [
     {
       "id": "in-real-life",
-      "card": "spot-cleaner-vs",
-      "title": "A day with the spot cleaner showdown — in real life",
+      "card": "pet-pro",
+      "title": "A pet accident, start to finish: in real life",
       "panels": [
         {
           "glyph": "clock",
-          "head": "WRITE",
-          "text": "WRITE",
+          "head": "First minute",
+          "text": "Blot with thick paper towels and stand on them. No steam, no ammonia (Humane World for Animals).",
           "host": {
             "pose": "present"
           }
@@ -16,18 +16,18 @@
         {
           "glyph": "check",
           "product": true,
-          "head": "WRITE",
-          "text": "WRITE"
+          "head": "Then the machine",
+          "text": "Warm tap water, 140°F max, and the maker's formula to its line. Spray, then suck up."
         },
         {
           "glyph": "warning",
-          "head": "WRITE",
-          "text": "WRITE"
+          "head": "Smell still there?",
+          "text": "Enzyme cleaner on its own, by its directions; not through the machine, owners warn."
         },
         {
           "glyph": "sun",
-          "head": "WRITE",
-          "text": "WRITE",
+          "head": "Before bed",
+          "text": "Rinse the hose, empty both tanks, leave them open to dry.",
           "host": {
             "pose": "thumbsup"
           }

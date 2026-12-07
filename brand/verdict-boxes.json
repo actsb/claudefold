@@ -175,5 +175,25 @@
   ],
   "checked": "December 6, 2026",
   "anchor": "models"
+ },
+ "2026-12-bissell-little-green-vs-hoover-cleanslate-vs-spotclean-pro": {
+  "pick": "Bissell Little Green Pet Pro 3909 (3908 at Target)",
+  "why": "the 64 oz tank, the self-cleaning tool and the best recent owner record for frequent pet accidents.",
+  "lines": [
+   [
+    "Price line",
+    "$139.99 at Target (3908) on December 7, 2026 (reg $179.99); the classic Little Green 1400B was $84.99 at Bissell on December 6."
+   ],
+   [
+    "Running cost",
+    "Formula per full tank: about $0.81 in a SpotClean Pro, $3.25 in either Little Green, $13.12 in a CleanSlate filled with Hoover's premix (each user guide's dose)."
+   ],
+   [
+    "Model-number trap",
+    "The 3909L is the Little Green Auto Pro, not the Pet Pro; Target's blue Little Green is the Select, not the 1400B."
+   ]
+  ],
+  "checked": "December 7, 2026",
+  "anchor": "compare"
  }
 }

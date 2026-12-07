@@ -17,7 +17,27 @@
      "biscuit"
     ],
     "prompt": "Night, 2 a.m., a dark hallway lit only by a cool moonlight glow from a window and a warm nightlight. Sam, in a mustard-yellow hoodie and white socks, freezes mid-step with one sock foot on a wet dark patch on a light beige hallway runner rug, his face a comic grimace of horror, shoulders hunched. In the background, at the end of the hallway, Biscuit the beagle puppy peeks around a doorframe with guilty eyes. Funny, expressive. Vertical composition, the hallway ceiling fills the top third calmly. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
-   }
+   },
+   "items": [
+    {
+     "t": "sfx",
+     "text": "SQUISH",
+     "x": 120,
+     "y": 1300,
+     "size": 90,
+     "rot": -8
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Biscuit... AGAIN? It's 2 a.m.!",
+     "x": 420,
+     "y": 40,
+     "w": 520,
+     "size": 30,
+     "kind": "shout"
+    }
+   ]
   },
   {
    "gap": 220,
@@ -28,7 +48,17 @@
      "biscuit"
     ],
     "prompt": "Close-up of Biscuit the beagle puppy lying flat on a plaid dog bed, chin on paws, ears drooping, big guilty puppy eyes looking up, one eyebrow raised, adorable and funny. Soft warm nightlight glow. The scene fills the frame from the top edge with a calm plain wall at the top. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
-   }
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Accident number four this week.",
+     "x": 24,
+     "y": 24,
+     "w": 520,
+     "size": 22
+    }
+   ]
   },
   {
    "gap": 220,
@@ -39,7 +69,27 @@
      "sam"
     ],
     "prompt": "Morning in a bright small living room. Sam sits on the floor in front of a low coffee table with an open laptop (plain, no logo) and three plain unbranded cardboard boxes of three sizes lined up: small, medium and large, each with a blank white label. He scratches his head, confused, with a mug of coffee. A light beige rug, a staircase with carpeted steps visible in the background. Warm daylight. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
-   }
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "A small one, a bigger one, or the giant?",
+     "x": 20,
+     "y": 14,
+     "w": 330,
+     "size": 25
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "They all spray and suck. Which one?",
+     "x": 620,
+     "y": 14,
+     "w": 320,
+     "size": 25
+    }
+   ]
   },
   {
    "gap": 540,
@@ -50,42 +100,27 @@
      "vera"
     ],
     "prompt": "Dynamic impact panel: Vera leans in from the side with a confident smile, one hand raised like a stop sign, the other holding a clipboard. The entire background, from the very top edge of the image to the bottom edge, is one continuous radial burst of light lines in mint green and cream radiating from behind her, with little sparkles; the burst reaches all four edges. Playful, heroic energy. Absolutely no horizontal line, no frame, no border, no pale strip or band at the top. Full-bleed single image, edge to edge, no split frames, no text, no logos."
-   }
-  },
-  {
-   "gap": 160,
-   "h": 500,
-   "bg": "board",
-   "items": []
-  },
-  {
-   "gap": 200,
-   "full": true,
-   "art": {
-    "size": "1536x1024",
-    "cast": [
-     "vera",
-     "sam"
-    ],
-    "prompt": "Vera kneels on carpeted stairs in a bright home, demonstrating with a plain generic hand tool at the end of a long flexible gray hose that runs down to a plain generic compact boxy spot-cleaner machine (no logo, simple light-gray and navy-blue plastic body, clear water tank) on the floor below. Sam watches from the bottom step, impressed, eyebrows up. Warm daylight. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
-   }
-  },
-  {
-   "gap": 160,
-   "h": 500,
-   "bg": "board",
-   "items": []
-  },
-  {
-   "gap": 540,
-   "full": true,
-   "art": {
-    "size": "1024x1024",
-    "cast": [
-     "sam"
-    ],
-    "prompt": "Comedic super-deformed chibi version of Sam in shock, eyes as huge white circles, mouth wide open, both hands on his cheeks, tiny body, holding up a plain clear plastic tank full of murky brown water like a trophy he can't believe, bright yellow background with radiating burst lines. Funny reaction panel. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos. The upper part of the picture is calm empty space with no line or change of color."
-   }
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Blot first. No steam on pee!",
+     "x": 400,
+     "y": 40,
+     "w": 420,
+     "size": 34,
+     "kind": "shout"
+    },
+    {
+     "t": "sfx",
+     "text": "!!",
+     "x": 90,
+     "y": 600,
+     "size": 100,
+     "rot": -8
+    }
+   ]
   },
   {
    "gap": 200,
@@ -97,13 +132,223 @@
      "biscuit"
     ],
     "prompt": "Sam kneels on a light beige rug pressing a folded white towel firmly onto a damp spot with both hands, concentrating, tongue slightly out; Biscuit the beagle puppy sits beside him, head tilted, watching curiously. A plain unlabeled white spray bottle on the rug. Warm daylight living room. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
-   }
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Stand on the towels? Really?",
+     "x": 30,
+     "y": 14,
+     "w": 380,
+     "size": 25
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Really. Then a cool water rinse, and blot again.",
+     "x": 540,
+     "y": 14,
+     "w": 420,
+     "size": 25
+    }
+   ]
   },
   {
    "gap": 160,
-   "h": 470,
+   "h": 500,
    "bg": "board",
-   "items": []
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Before any machine",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Blot",
+       "thick paper towels, stand on them",
+       "#1E8E5A"
+      ],
+      [
+       "Rinse",
+       "clean cool water, blot dry",
+       "#1E8E5A"
+      ],
+      [
+       "Skip",
+       "steam and ammonia",
+       "#E63946"
+      ],
+      [
+       "Smell left?",
+       "an enzyme cleaner",
+       "#1B2A41"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Humane World for Animals; Ohio State University Indoor Pet Initiative.",
+     "x": 360,
+     "y": 400,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "vera",
+     "sam"
+    ],
+    "prompt": "Vera kneels on carpeted stairs in a bright home, demonstrating with a plain generic hand tool at the end of a long flexible gray hose that runs down to a plain generic compact boxy spot-cleaner machine (no logo, simple light-gray and navy-blue plastic body, clear water tank) on the floor below. Sam watches from the bottom step, impressed, eyebrows up. Warm daylight. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Now pick by the size of your messes.",
+     "x": 30,
+     "y": 14,
+     "w": 400,
+     "size": 25
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Stairs too. Biscuit loves stairs.",
+     "x": 600,
+     "y": 14,
+     "w": 340,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 520,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Tank size and the trade-off",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Little Green 1400B",
+       "48 oz · $84.99",
+       "#1E8E5A"
+      ],
+      [
+       "Little Green Pet Pro 3909",
+       "64 oz · $139.99",
+       "#1E8E5A"
+      ],
+      [
+       "SpotClean Pro 3624",
+       "96 oz · 22 ft cord",
+       "#1B2A41"
+      ],
+      [
+       "Hoover CleanSlate",
+       "40 oz · 2-year warranty",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Bissell and Hoover pages and guides; $84.99 Bissell Dec 6, $139.99 Target Dec 7, 2026.",
+     "x": 360,
+     "y": 420,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 540,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "sam"
+    ],
+    "prompt": "Comedic super-deformed chibi version of Sam in shock, eyes as huge white circles, mouth wide open, both hands on his cheeks, tiny body, holding up a plain clear plastic tank full of murky brown water like a trophy he can't believe, bright yellow background with radiating burst lines. Funny reaction panel. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos. The upper part of the picture is calm empty space with no line or change of color."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "THAT came out of my rug?!",
+     "x": 380,
+     "y": 40,
+     "w": 520,
+     "size": 36,
+     "kind": "shout"
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 500,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Newest 20 Target reviews each",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Pet Pro 3908",
+       "13 of 20 give 4-5 stars",
+       "#1E8E5A"
+      ],
+      [
+       "Little Green",
+       "2 say urine smell gone",
+       "#1E8E5A"
+      ],
+      [
+       "CleanSlate",
+       "6 spray stopped, 4 hose broke",
+       "#E63946"
+      ],
+      [
+       "What fails first",
+       "the spray, then the hose",
+       "#1B2A41"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Target reviews read Dec 7, 2026 (Jul to Dec for the CleanSlate).",
+     "x": 360,
+     "y": 400,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
   },
   {
    "gap": 600,
@@ -114,7 +359,26 @@
      "sam"
     ],
     "prompt": "Evening, a small laundry room. Sam rinses the clear plastic tanks of a plain generic spot-cleaner machine (no logo) in a utility sink; the two empty tanks then sit upside down and open on a towel to air-dry next to the coiled hose. Sam looks relaxed and satisfied. Warm lamp light. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
-   }
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Evening.",
+     "x": 24,
+     "y": 24,
+     "w": 200,
+     "size": 22
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Rinse the hose, tanks open to dry. Nothing sits wet.",
+     "x": 520,
+     "y": 24,
+     "w": 420,
+     "size": 25
+    }
+   ]
   },
   {
    "gap": 200,
@@ -126,7 +390,27 @@
      "biscuit"
     ],
     "prompt": "Night, cozy living room: Sam sits on a clean light beige rug with his back against the sofa, laughing, while Biscuit the beagle puppy sleeps curled up in his lap, belly up. Soft lamp light, warm and happy ending. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
-   }
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Pet Pro for us. Biscuit's a frequent flyer.",
+     "x": 30,
+     "y": 14,
+     "w": 420,
+     "size": 25
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Send this to anyone with a new puppy!",
+     "x": 600,
+     "y": 14,
+     "w": 330,
+     "size": 25
+    }
+   ]
   }
  ]
 }

@@ -1,82 +1,225 @@
 [
   {
+    "type": "matrix",
+    "name": "specs",
+    "title": "Four spot cleaners, side by side",
+    "sub": "Tank, cord, hose, warranty and the US price we saw, Dec 6–7, 2026",
+    "footer": "Specs from bissell.com and hoover.com product pages and the makers' user guides; SpotClean Pro warranty from its 3624 guide (Canada edition). Prices: Target and Hoover pages Dec 7, Bissell Dec 6; SpotClean Pro list from a Bissell search result. *Pet Pro: Best Buy lists 2 years, Bissell's Canadian guide 3; we could not confirm the US term.",
+    "columns": [
+      {
+        "head": "Model",
+        "w": 250
+      },
+      {
+        "head": "Clean tank",
+        "w": 120
+      },
+      {
+        "head": "Cord / hose",
+        "w": 140
+      },
+      {
+        "head": "Warranty",
+        "w": 130
+      },
+      {
+        "head": "Price seen",
+        "w": 160
+      }
+    ],
+    "rows": [
+      {
+        "verdict": "win",
+        "cells": [
+          "Little Green Pet Pro 3909",
+          "64 oz",
+          "15 ft / 5 ft",
+          "2–3 yr*",
+          "$139.99"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "Little Green 1400B",
+          "48 oz",
+          "15 ft / 4.5 ft",
+          "1 yr",
+          "$84.99"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "SpotClean Pro 3624",
+          "96 oz",
+          "22 ft / 5 ft",
+          "2 yr",
+          "$164.79 list"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "Hoover CleanSlate FH14000V",
+          "40 oz",
+          "15 ft / 4.5 ft",
+          "2 yr",
+          "$99.99"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "matrix",
+    "name": "cost",
+    "title": "What the formula costs",
+    "sub": "Maker's formula at the dose in each user guide; a puppy season is one full tank a week",
+    "footer": "Bissell PET PRO OXY 2034, $12.99 for 32 oz; Hoover Enzymatic Pet premix AH31712, $20.99 for 64 oz; Hoover Paws & Claws concentrate, $31.99 for 128 oz (bissell.com search results, hoover.com Dec 7, 2026). Doses: Bissell 1400 and 3908/3909 guides 8 oz, 3624 guide 2 oz; CleanSlate guide 1 oz of 2X concentrate per large tank, or premix straight. Our arithmetic. †The guide names Hoover 2X concentrate; we priced Paws & Claws, and Hoover's page does not say it is approved for the CleanSlate.",
+    "columns": [
+      {
+        "head": "Model and formula",
+        "w": 290
+      },
+      {
+        "head": "Per full tank",
+        "w": 150
+      },
+      {
+        "head": "52 tanks",
+        "w": 130
+      },
+      {
+        "head": "Per 100 oz sprayed",
+        "w": 200
+      }
+    ],
+    "rows": [
+      {
+        "verdict": "win",
+        "cells": [
+          "SpotClean Pro, 2 oz Bissell",
+          "$0.81",
+          "$42",
+          "$0.85"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "CleanSlate, 1 oz concentrate†",
+          "$0.25",
+          "$13",
+          "$0.62"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "Pet Pro, 8 oz Bissell",
+          "$3.25",
+          "$169",
+          "$5.08"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "Little Green, 8 oz Bissell",
+          "$3.25",
+          "$169",
+          "$6.77"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "CleanSlate, premix straight",
+          "$13.12",
+          "$682",
+          "$32.80"
+        ]
+      }
+    ]
+  },
+  {
     "type": "steps",
     "name": "howto",
-    "title": "The spot cleaner showdown in five minutes",
-    "sub": "WRITE: what the steps get you",
-    "footer": "WRITE: source (the manual, the brand's page)",
+    "title": "Clean a pet accident the way the experts say",
+    "sub": "Six steps; most people skip the blotting and the rinse",
+    "footer": "Humane World for Animals, How to remove pet stains and odors; Ohio State University Indoor Pet Initiative; Bissell and Hoover user guides, read Dec 7, 2026.",
     "items": [
       {
-        "head": "WRITE",
-        "body": "WRITE"
+        "head": "Blot first",
+        "body": "Thick paper towels, stand on them, repeat. Scoop solids before any machine."
       },
       {
-        "head": "WRITE",
-        "body": "WRITE"
+        "head": "No heat, no ammonia",
+        "body": "Steam can set urine odor; ammonia smells like urine to a pet (Humane World; Ohio State)."
       },
       {
-        "head": "WRITE",
-        "body": "WRITE"
+        "head": "Fill to the lines",
+        "body": "Warm tap water, 140°F max, and the formula dose in your model's guide. Never boiled."
       },
       {
-        "head": "WRITE",
-        "body": "WRITE"
+        "head": "Spray, then suck",
+        "body": "Spray a few inches past the stain, then slow dry passes until the water runs clear."
       },
       {
-        "head": "WRITE",
-        "body": "WRITE"
+        "head": "Enzyme if it smells",
+        "body": "An enzyme cleaner on its own, by its label. Owners warn against running it through the machine."
       },
       {
-        "head": "WRITE",
-        "body": "WRITE"
+        "head": "Rinse and dry",
+        "body": "Flush the hose with clean water, empty and rinse both tanks, let them air-dry open."
       }
     ]
   },
   {
     "type": "stores",
     "name": "stores",
-    "title": "Where to buy it, and why Amazon usually wins",
-    "sub": "WRITE: month, what was compared",
-    "footer": "Prices and policies as seen in the month of writing; the buttons show today's.",
+    "title": "Where we found each spot cleaner",
+    "sub": "What each store showed on Dec 6–7, 2026",
+    "footer": "Target and Hoover pages read Dec 7, 2026; Bissell's page Dec 6 (it blocked our reader on Dec 7); others from search results. The buttons show today's price.",
     "rows": [
       {
-        "store": "Amazon",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
+        "store": "Target",
+        "price": "Pet Pro 3908 $139.99; CleanSlate $99.99",
+        "ship": "Per Target",
+        "returns": "Holiday returns from Dec 26",
+        "note": "Its blue Little Green is the Select, not the 1400B",
         "verdict": "win"
       },
       {
+        "store": "Bissell",
+        "price": "1400B $84.99 (Dec 6); Pet Pro $139.99",
+        "ship": "Per Bissell",
+        "returns": "30 days",
+        "note": "Formula 10% off on auto-replenish",
+        "verdict": "ok"
+      },
+      {
+        "store": "Hoover",
+        "price": "CleanSlate FH14000V $99.99",
+        "ship": "Per Hoover",
+        "returns": "30 days",
+        "note": "Replacement hose out of stock Dec 7",
+        "verdict": "ok"
+      },
+      {
+        "store": "Amazon",
+        "price": "See today's price (button)",
+        "ship": "Free with Prime",
+        "returns": "Per Amazon's policy",
+        "note": "Check the model number and \"sold by\"",
+        "verdict": "ok"
+      },
+      {
         "store": "Walmart",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
-        "verdict": "ok"
-      },
-      {
-        "store": "Target",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
-        "verdict": "ok"
-      },
-      {
-        "store": "Brand store",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
-        "verdict": "ok"
-      },
-      {
-        "store": "Temu / look-alikes",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
+        "price": "CleanSlate $94.97 (Cyber Monday)",
+        "ship": "Per Walmart",
+        "returns": "Per Walmart",
+        "note": "SpotClean Pro out of stock",
         "verdict": "no"
       }
     ]

@@ -317,23 +317,23 @@
     "cleanslate"
    ],
    "model": "FH14000 / FH14000V (sold as CleanSlate Pet at Hoover); the CleanSlate Plus FH14050 was sold out at Hoover on Dec 6, 2026.",
-   "street": "$99.99 at Hoover and Target (Dec 6, 2026; reg $129.99).",
+   "street": "$99.99 at Hoover and Target (Dec 7, 2026; reg $129.99); $94.97 at Walmart on Cyber Monday (Bob Vila, Nov 28–30, 2026).",
    "good": "under $110",
    "great": "$90 or less",
    "verdict": "ok",
-   "why": "$30 off list at both stores on Dec 6, 2026; no deeper price found at other stores.",
-   "sources": "hoover.com and target.com, Dec 6, 2026",
-   "checked": "2026-12-06",
+   "why": "Re-checked Dec 7, 2026: still $99.99 at Hoover and Target, $5 above Walmart's Cyber Monday price. Note: in the newest 20 Target reviews, 6 report a spray that stopped and 4 a broken hose, and Hoover's spare hose was out of stock.",
+   "sources": "hoover.com and target.com, Dec 7, 2026; Bob Vila, Nov 2026",
+   "checked": "2026-12-07",
    "stores": [
     {
      "name": "Hoover",
      "url": "https://hoover.com/products/cleanslate-pet",
-     "seen": "$99.99, Dec 6, 2026"
+     "seen": "$99.99, Dec 7, 2026"
     },
     {
      "name": "Target",
      "url": "https://www.target.com/p/hoover-cleanslate-portable-carpet-and-upholstery-spot-cleaner-fh14000/-/A-83469097",
-     "seen": "$99.99, Dec 6, 2026"
+     "seen": "$99.99, Dec 7, 2026"
     }
    ]
   },
@@ -4033,9 +4033,80 @@
      "seen": "$69.99 (search result), Dec 2026"
     }
    ]
+  },
+  {
+   "key": "bissell-little-green-pet-pro-3909",
+   "category": "cleaning",
+   "name": "Bissell Little Green Pet Pro 3909 / 3908",
+   "guide": "spot-cleaner-vs",
+   "card": [
+    "posts/2026-12-bissell-little-green-vs-hoover-cleanslate-vs-spotclean-pro",
+    "pet-pro"
+   ],
+   "model": "3909 at Bissell, Home Depot and Lowe's; 3908 at Target and Best Buy (one user guide). Not the 3909L (Little Green Auto Pro) or the older 2891.",
+   "street": "$139.99 at Target (3908, Dec 7, 2026; reg $179.99); $139.99 at Bissell and Home Depot (3909, search results, Dec 2026); $149.99 at Best Buy (search result).",
+   "good": "under $145",
+   "great": "$120 or less",
+   "verdict": "ok",
+   "why": "$139.99 has held all season at Target, Home Depot and Bissell (22% off list); no deeper 2026 holiday price found at a store other than Amazon. Fine to buy now, great under $120.",
+   "sources": "target.com, Dec 7, 2026; bissell.com and homedepot.com search results, Dec 2026",
+   "checked": "2026-12-07",
+   "stores": [
+    {
+     "name": "BISSELL",
+     "url": "https://www.bissell.com/en-us/product/little-green-pet-pro-portable-carpet-cleaner-3909.html",
+     "seen": "$139.99, Dec 2026 (search result)"
+    },
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/bissell-little-green-pet-pro-portable-carpet-cleaner-3908/-/A-92409227",
+     "seen": "$139.99 (3908), Dec 7, 2026"
+    },
+    {
+     "name": "Home Depot",
+     "url": "https://www.homedepot.com/p/BISSELL-Little-Green-Pet-Pro-Portable-Carpet-Upholstery-Cleaner-3909/342300346",
+     "seen": "$139.99, Dec 2026 (search result)"
+    }
+   ]
+  },
+  {
+   "key": "bissell-spotclean-pro-3624",
+   "category": "cleaning",
+   "name": "Bissell SpotClean Pro 3624",
+   "guide": "spot-cleaner-vs",
+   "card": [
+    "posts/2026-12-bissell-little-green-vs-hoover-cleanslate-vs-spotclean-pro",
+    "spotclean-pro"
+   ],
+   "model": "3624 (US; 3624C is Canadian). Not the SpotClean ProHeat or the SpotClean Pet Pro 2458.",
+   "street": "$164.79 list at Bissell and Kohl's (search results, Dec 2026); $144.97 at P.C. Richard (search result, undated); Walmart out of stock.",
+   "good": "under $130",
+   "great": "$100 or less",
+   "verdict": "wait",
+   "why": "No 2026 holiday sale found; smaller retailers have listed it at about $100 before. Big-box stock is thin (not at Target or Home Depot).",
+   "sources": "bissell.com, kohls.com, pcrichard.com, walmart.com search results, Dec 7, 2026",
+   "checked": "2026-12-07",
+   "stores": [
+    {
+     "name": "BISSELL",
+     "url": "https://www.bissell.com/en-us/product/spotclean-pro%E2%84%A2-portable-carpet-cleaner-3624.html",
+     "seen": "$164.79, Dec 2026 (search result)"
+    },
+    {
+     "name": "Kohl's",
+     "url": "https://www.kohls.com/product/prd-1686050/bissell-spotclean-pro-portable-deep-cleaner.jsp",
+     "seen": "$164.79 (search result)"
+    },
+    {
+     "name": "P.C. Richard",
+     "url": "https://www.pcrichard.com/bissell-spotclean-pro-portable-carpet-cleaner/3624.html",
+     "seen": "$144.97 (search result)"
+    }
+   ]
   }
  ],
  "changelog": [
+  "Dec 7, 2026: spot cleaners for pet accidents. Added the Little Green Pet Pro 3909/3908 ($139.99 at Target: ok) and the SpotClean Pro 3624 ($164.79 list, no holiday sale: wait). Hoover CleanSlate FH14000 re-checked ($99.99 at Hoover and Target: ok). No CPSC recall for any Little Green, SpotClean or CleanSlate.",
   "Dec 6, 2026: Bissell Little Green 1400B re-checked for the improve day: $84.99 at Bissell (extended Cyber Week price), now buy (was ok). Added the Little Green Mini 4075/4064T ($79.99 at Target: ok) and the Hoover CleanSlate FH14000 ($99.99 at Hoover and Target: ok). No CPSC recall for any of them; Bissell's April 2026 recall is the Steam Shot steamers.",
   "Week of Dec 5: Fanttik X8 Apex $69.99 at Fanttik (was $89.99 Oct 26): now buy. Milwaukee M18 inflator 2848-20 $199 regular at Home Depot: wait for the free-tool kit offer. DeWalt DCC020IB: no current deal found, wait for $90–$109. AstroAI L7 $41.99 at Target: now wait (was ok). Hopkins SubZero 26 in: $14.49 at Zoro and $8.99 at Family Hardware vs $24.94 at Walmart, lines lowered. No CPSC recall found for any of them; Recall Check now lists 240 recalls, four new (HOMEAL and YiHe bed rails, Justforjoyful magnets, Yucenan Sonew hair dryers), none on a model we recommend.",
   "Dec 4, 2026: four light therapy lamps added for the 10,000-lux SAD lamp guide. Carex Day-Light Classic Plus $145.60 at Walmart ($169.99 Carex): buy. Carex Day-Light Sky $139.99 at Carex: ok. Carex Day-Light Elite $189.99 at Carex: ok. Verilux HappyLight Luxe $69.99 at Target, the same everywhere: ok. No CPSC recall for Carex, Verilux or Northern Light Technologies lamps.",
