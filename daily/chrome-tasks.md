@@ -129,5 +129,14 @@ The scheduler uploaded these private with a scheduled publish time; titles, 10 t
   * Playlist: Verdict Picks Toon. Related video: Season 2 https://youtu.be/LIigQEAgJ8s.
   * Pinned comment (Prof H Lab): `Full comparison, today's price and the bowl-size check: https://acts39.blogspot.com/2026/11/kitchenaid-classic-vs-artisan-vs-mini.html`
 
+## 17. YouTube Studio items for the scheduled uploads of 2026-12-07 (no API for these)
+The scheduler uploaded these private with a scheduled publish time; titles, 10 translations, tags and thumbnails are set (ep13's vi subtitle and thumbnail finish in the next run after the quota reset: do not upload it again).
+* **ep12** https://youtu.be/2Yn9TEoW_o0, "\"Smart Glasses\" Means 3 Different Things 🕶️ Ray-Ban Meta vs Xreal", publishes Dec 8, 2026 11:00 New York.
+  * Playlist: Verdict Picks Toon. Related video: Season 2 https://youtu.be/LIigQEAgJ8s.
+  * Pinned comment (Prof H Lab): `Full review, today's price and which kind of smart glasses fits you: https://acts39.blogspot.com/2026/09/best-smart-glasses-2026.html`
+* **ep13** https://youtu.be/t1Vaft_hZCc, "Ninja CREAMi: Most Programs ≠ Best Pick. Count the Pints 🍦", publishes Dec 8, 2026 18:00 New York.
+  * Playlist: Verdict Picks Toon. Related video: Season 2 https://youtu.be/LIigQEAgJ8s.
+  * Pinned comment (Prof H Lab): `Full comparison, today's price and the pint-size check: https://acts39.blogspot.com/2026/11/ninja-creami-vs-deluxe-vs-swirl-2026.html`
+
 ## Pin the Prof H Lab comment (2026-12-05)
 YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. season1 (https://youtu.be/VXqBhjOERLk)
