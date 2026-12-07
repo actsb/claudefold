@@ -12,7 +12,7 @@ Every description is 150 characters or fewer (Blogger's limit). Newest first; th
 
 ## Bissell Little Green vs Hoover CleanSlate vs SpotClean Pro 2026: Which Spot Cleaner for Pet Accidents?
 
-https://acts39.blogspot.com/2026/12/little-green-vs-cleanslate-vs-spotclean-pro-2026.html
+https://acts39.blogspot.com/2026/12/little-green-vs-cleanslate-vs-spotclean.html
 
 ```text
 Little Green vs Pet Pro vs CleanSlate vs SpotClean Pro for pet accidents: tank sizes, formula cost per tank (81¢ to $13) and what fails first.

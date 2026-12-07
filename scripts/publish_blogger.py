@@ -387,6 +387,7 @@ POSTS = {
     },
     "spot-cleaner-vs": {
         "dir": "posts/2026-12-bissell-little-green-vs-hoover-cleanslate-vs-spotclean-pro",
+        "url": "https://acts39.blogspot.com/2026/12/little-green-vs-cleanslate-vs-spotclean.html",
         "title": "Bissell Little Green vs Hoover CleanSlate vs SpotClean Pro 2026: Which Spot Cleaner for Pet Accidents?",
         "slug_title": "Little Green vs CleanSlate vs SpotClean Pro 2026",
         "labels": ["Cleaning", "Carpet Cleaners", "Pets", "Comparison", "Buying Guide", "Amazon Finds"],
