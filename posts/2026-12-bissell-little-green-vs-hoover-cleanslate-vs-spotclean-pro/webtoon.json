@@ -1,0 +1,132 @@
+{
+ "id": "ep19",
+ "series": "Verdict Picks Toon",
+ "episode": "Episode 19 · Spot cleaners for pet accidents",
+ "ai_art": true,
+ "title": "The 2 A.M. Puddle",
+ "subtitle": "Biscuit's fourth accident this week, three spot cleaners on Sam's screen, and the one thing to do before any of them.",
+ "end": "Which spot cleaner fits your mess, what each one costs to run, and what fails first, is below.",
+ "panels": [
+  {
+   "gap": 120,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Night, 2 a.m., a dark hallway lit only by a cool moonlight glow from a window and a warm nightlight. Sam, in a mustard-yellow hoodie and white socks, freezes mid-step with one sock foot on a wet dark patch on a light beige hallway runner rug, his face a comic grimace of horror, shoulders hunched. In the background, at the end of the hallway, Biscuit the beagle puppy peeks around a doorframe with guilty eyes. Funny, expressive. Vertical composition, the hallway ceiling fills the top third calmly. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
+   }
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "biscuit"
+    ],
+    "prompt": "Close-up of Biscuit the beagle puppy lying flat on a plaid dog bed, chin on paws, ears drooping, big guilty puppy eyes looking up, one eyebrow raised, adorable and funny. Soft warm nightlight glow. The scene fills the frame from the top edge with a calm plain wall at the top. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
+   }
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam"
+    ],
+    "prompt": "Morning in a bright small living room. Sam sits on the floor in front of a low coffee table with an open laptop (plain, no logo) and three plain unbranded cardboard boxes of three sizes lined up: small, medium and large, each with a blank white label. He scratches his head, confused, with a mug of coffee. A light beige rug, a staircase with carpeted steps visible in the background. Warm daylight. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
+   }
+  },
+  {
+   "gap": 540,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "vera"
+    ],
+    "prompt": "Dynamic impact panel: Vera leans in from the side with a confident smile, one hand raised like a stop sign, the other holding a clipboard. Bright burst background with radiating light lines in mint green and cream, little sparkles. Playful, heroic energy. The background fills the whole frame from the very top edge to the bottom with no horizontal line, no panel border and no blank strip. Keep the top third of the image calm and simple. Full-bleed single image, edge to edge, no split frames, no text, no logos."
+   }
+  },
+  {
+   "gap": 160,
+   "h": 500,
+   "bg": "board",
+   "items": []
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "vera",
+     "sam"
+    ],
+    "prompt": "Vera kneels on carpeted stairs in a bright home, demonstrating with a plain generic hand tool at the end of a long flexible gray hose that runs down to a plain generic compact upright spot-cleaner machine (no logo, simple green-and-white plastic body) on the floor below. Sam watches from the bottom step, impressed, eyebrows up. Warm daylight. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
+   }
+  },
+  {
+   "gap": 160,
+   "h": 500,
+   "bg": "board",
+   "items": []
+  },
+  {
+   "gap": 540,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "sam"
+    ],
+    "prompt": "Comedic super-deformed chibi version of Sam in shock, eyes as huge white circles, mouth wide open, both hands on his cheeks, tiny body, holding up a plain clear plastic tank full of murky brown water like a trophy he can't believe, bright yellow background with radiating burst lines. Funny reaction panel. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos. The upper part of the picture is calm empty space with no line or change of color."
+   }
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Sam kneels on a light beige rug pressing a folded white towel firmly onto a damp spot with both hands, concentrating, tongue slightly out; Biscuit the beagle puppy sits beside him, head tilted, watching curiously. A plain unlabeled white spray bottle on the rug. Warm daylight living room. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
+   }
+  },
+  {
+   "gap": 160,
+   "h": 470,
+   "bg": "board",
+   "items": []
+  },
+  {
+   "gap": 600,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam"
+    ],
+    "prompt": "Evening, a small laundry room. Sam rinses the clear plastic tanks of a plain generic spot-cleaner machine (no logo) in a utility sink; the two empty tanks then sit upside down and open on a towel to air-dry next to the coiled hose. Sam looks relaxed and satisfied. Warm lamp light. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
+   }
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Night, cozy living room: Sam sits on a clean light beige rug with his back against the sofa, laughing, while Biscuit the beagle puppy sleeps curled up in his lap, belly up. Soft lamp light, warm and happy ending. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
+   }
+  }
+ ]
+}

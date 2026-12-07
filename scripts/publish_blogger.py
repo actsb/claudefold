@@ -385,6 +385,12 @@ POSTS = {
         "slug_title": "10,000 Lux SAD Lamps 2026",
         "labels": ["Winter", "Light Therapy", "Health", "Comparison", "Buying Guide", "Amazon Finds"],
     },
+    "spot-cleaner-vs": {
+        "dir": "posts/2026-12-bissell-little-green-vs-hoover-cleanslate-vs-spotclean-pro",
+        "title": "Bissell Little Green vs Hoover CleanSlate vs SpotClean Pro 2026: Which Spot Cleaner for Pet Accidents?",
+        "slug_title": "Little Green vs CleanSlate vs SpotClean Pro 2026",
+        "labels": ["Cleaning", "Carpet Cleaners", "Pets", "Comparison", "Buying Guide", "Amazon Finds"],
+    },
 }
 PAGES = [
     ("About Verdict Picks", "brand/pages/about.html"),
