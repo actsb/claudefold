@@ -76,26 +76,30 @@
   "publish_at": "2026-12-06T23:00:00Z"
  },
  "ep9": {
-  "id": "cT57xj7Co0o",
+  "id": "GEEk9U4Z7QQ",
   "post": "earbuds",
   "title": "Grandma's New Earbuds Won't Work With Her Phone?!",
   "caption": "Verdict Picks Toon, Episode 9: Grandma's New Earbuds Won't Work With Her Phone?!, in 38 seconds.",
   "seconds": 37.7,
   "built": "2026-11-30",
-  "url": "https://youtube.com/shorts/cT57xj7Co0o",
+  "url": "https://youtube.com/shorts/GEEk9U4Z7QQ",
   "uploaded": "2026-12-07",
-  "publish_at": "2026-12-07T16:00:00Z"
+  "publish_at": "2026-12-07T16:00:00Z",
+  "replaced": "cT57xj7Co0o",
+  "plan": "content rules 2026-12-06"
  },
  "ep10": {
-  "id": "6t5WySVTpnM",
+  "id": "6Kfjjnqk-ME",
   "post": "kitchenaid-mixers",
   "title": "The SMALL Mixer Costs MORE? Grandma's 12 Dozen Cookies",
   "caption": "Verdict Picks Toon, Episode 10: The SMALL Mixer Costs MORE? Grandma's 12 Dozen Cookies, in 43 seconds.",
   "seconds": 43.1,
   "built": "2026-11-30",
-  "url": "https://youtube.com/shorts/6t5WySVTpnM",
+  "url": "https://youtube.com/shorts/6Kfjjnqk-ME",
   "uploaded": "2026-12-07",
-  "publish_at": "2026-12-07T23:00:00Z"
+  "publish_at": "2026-12-07T23:00:00Z",
+  "replaced": "6t5WySVTpnM",
+  "plan": "content rules 2026-12-06"
  },
  "ep11": {
   "id": null,
@@ -112,8 +116,7 @@
   "title": "Which Smart Glasses Film a Beagle? There Are THREE Kinds",
   "caption": "Verdict Picks Toon, Episode 12: Which Smart Glasses Film a Beagle? There Are THREE Kinds, in 38 seconds.",
   "seconds": 38.1,
-  "built": "2026-11-30",
-  "hold": "2026-12-07: the quota goes to replacing ep9 and ep10 with the v2 layout first (scripts/youtube_replace.py); the replacement run removes this hold"
+  "built": "2026-11-30"
  },
  "ep13": {
   "id": null,
@@ -121,8 +124,7 @@
   "title": "Most Programs Wins? Count the Pints First",
   "caption": "Verdict Picks Toon, Episode 13: Most Programs Wins? Count the Pints First, in 42 seconds.",
   "seconds": 42.1,
-  "built": "2026-11-30",
-  "hold": "2026-12-07: the quota goes to replacing ep9 and ep10 with the v2 layout first (scripts/youtube_replace.py); the replacement run removes this hold"
+  "built": "2026-11-30"
  },
  "ep14": {
   "id": null,
@@ -130,8 +132,7 @@
   "title": "Grandma's Tracker Won't Talk to My Phone?!",
   "caption": "Verdict Picks Toon, Episode 14: Grandma's Tracker Won't Talk to My Phone?!, in 39 seconds.",
   "seconds": 39.4,
-  "built": "2026-12-01",
-  "hold": "2026-12-07: the quota goes to replacing ep9 and ep10 with the v2 layout first (scripts/youtube_replace.py); the replacement run removes this hold"
+  "built": "2026-12-01"
  },
  "ep15": {
   "id": null,
@@ -139,8 +140,7 @@
   "title": "$130 a Month for Humidifier WATER? Grandma's Snowy Bookshelf",
   "caption": "Verdict Picks Toon, Episode 15: $130 a Month for Humidifier WATER? Grandma's Snowy Bookshelf, in 42 seconds.",
   "seconds": 41.6,
-  "built": "2026-12-02",
-  "hold": "2026-12-07: the quota goes to replacing ep9 and ep10 with the v2 layout first (scripts/youtube_replace.py); the replacement run removes this hold"
+  "built": "2026-12-02"
  },
  "seasons": {
   "season1": {
@@ -176,8 +176,7 @@
   "title": "My Water Tastes Like a BASEMENT?! The Ring Under the Lid",
   "caption": "Verdict Picks Toon, Episode 16: My Water Tastes Like a BASEMENT?! The Ring Under the Lid, in 36 seconds.",
   "seconds": 36.4,
-  "built": "2026-12-03",
-  "hold": "2026-12-07: the quota goes to replacing ep9 and ep10 with the v2 layout first (scripts/youtube_replace.py); the replacement run removes this hold"
+  "built": "2026-12-03"
  },
  "ep17": {
   "id": null,
@@ -185,8 +184,7 @@
   "title": "10,000 Lux... From HOW Far? Grandma's Light Box Question",
   "caption": "Verdict Picks Toon, Episode 17: 10,000 Lux... From HOW Far? Grandma's Light Box Question, in 43 seconds.",
   "seconds": 43.0,
-  "built": "2026-12-04",
-  "hold": "2026-12-07: the quota goes to replacing ep9 and ep10 with the v2 layout first (scripts/youtube_replace.py); the replacement run removes this hold"
+  "built": "2026-12-04"
  },
  "ep4": {
   "id": "rnDGqxQQ50g",
@@ -205,7 +203,6 @@
   "title": "Bissell Little Green 1400B or 3369? Same Name, Different Machine",
   "caption": "Verdict Picks Toon, Episode 18: Biscuit and the Good Couch, in 38 seconds.",
   "seconds": 38.2,
-  "built": "2026-12-06",
-  "hold": "2026-12-07: the quota goes to replacing ep9 and ep10 with the v2 layout first (scripts/youtube_replace.py); the replacement run removes this hold"
+  "built": "2026-12-06"
  }
 }
