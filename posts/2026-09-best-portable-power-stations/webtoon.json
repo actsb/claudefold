@@ -1,0 +1,413 @@
+{
+ "id": "ep20",
+ "series": "Verdict Picks Toon",
+ "episode": "Episode 20 · Portable power stations for a winter outage",
+ "ai_art": true,
+ "title": "Grandma June's Ice-Storm Night",
+ "subtitle": "An ice storm is coming, Jo wants to fire up Grandpa's old gas generator in the garage, and Vera has a quieter idea.",
+ "end": "How much power you really get, what each station costs per usable watt-hour, and what fails first: all ten picks compared below.",
+ "panels": [
+  {
+   "gap": 120,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "prompt": "Cozy small kitchen on a December evening, sleet streaking the dark window. Grandma June stands by a plain white refrigerator (no logo) with one hand on its door, looking worried at the window; Jo beside her holds a plain smartphone with a blank screen, frowning. Warm lamp light. Medium-wide shot; the kitchen wall and ceiling fill the top third calmly. Full-bleed single image, edge to edge, no split frames, no bands. One continuous seamless scene from top to bottom with no horizontal line, no pasted strip, no blank area and no change of color anywhere.",
+    "cast": [
+     "june",
+     "jo"
+    ]
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "December. Ice storm tonight.",
+     "x": 30,
+     "y": 30,
+     "w": 340,
+     "dark": true
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "If the power goes, my fridge goes with it.",
+     "x": 440,
+     "y": 130,
+     "w": 460
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "A cluttered one-car garage at night lit by a single bulb. Jo, excited and determined, pulls a dusty tarp off a plain generic red portable gas generator with no logo or text, a plain red gas can beside it; the garage door is closed. Grandma June peeks in from the house doorway, uneasy. The upper part is calm dark garage wall. Full-bleed single image, edge to edge, no split frames, no bands; the wall continues upward without any line or change of color.",
+    "cast": [
+     "jo",
+     "june"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "Grandpa's old generator! I'll run it right here.",
+     "x": 40,
+     "y": 30,
+     "w": 470
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "prompt": "Dynamic impact panel, square: Vera seen from the waist up, leaning in with a serious but kind face, one palm raised toward the viewer like a stop sign, a clipboard in her other hand. Behind her, one single uninterrupted radial burst of mint-green and cream light lines spreading from the center all the way out to every edge of the frame, including the very top edge; the burst pattern is identical at the top and the bottom. There are no lines, borders, frames, gutters or strips anywhere. Full-bleed single image.",
+    "cast": [
+     "vera"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "kind": "shout",
+     "text": "Not in the garage!",
+     "x": 600,
+     "y": 40,
+     "w": 400,
+     "size": 36
+    },
+    {
+     "t": "sfx",
+     "text": "!!",
+     "x": 90,
+     "y": 600,
+     "size": 100,
+     "rot": -8
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 470,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Gas generators and carbon monoxide",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Deaths a year",
+       "nearly 100 in the US",
+       "#C9781B"
+      ],
+      [
+       "Where to run one",
+       "outdoors only",
+       "#1B2A41"
+      ],
+      [
+       "Distance",
+       "20+ ft from the house",
+       "#1B2A41"
+      ],
+      [
+       "Indoors, garage",
+       "never",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "CPSC, Jan 19, 2024; Ready.gov, updated Jun 4, 2026.",
+     "x": 360,
+     "y": 380,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "prompt": "Vera stands in Grandma June's warm living room presenting a plain generic gray battery box with a carry handle and a few blank outlets (no logo, no text, no screen digits) sitting on the rug; three glowing holographic icons float beside her raised hand: a small refrigerator, a lamp and a phone. Grandma June sits in her armchair, curious, leaning forward. The upper third is a plain calm wall. Full-bleed single image, edge to edge, no split frames, no bands; one continuous seamless scene.",
+    "cast": [
+     "vera",
+     "june"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "A battery power station runs indoors. No engine, no fumes.",
+     "x": 40,
+     "y": 40,
+     "w": 500
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "So a very big phone charger for my fridge?",
+     "x": 470,
+     "y": 250,
+     "w": 430,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 500,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Anker SOLIX C1000 Gen 2: what 1 kWh does",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "On the box",
+       "1,024 Wh",
+       "#1B2A41"
+      ],
+      [
+       "Measured usable",
+       "890 Wh (87%)",
+       "#1E8E5A"
+      ],
+      [
+       "Full-size fridge",
+       "about 7 to 10 hours",
+       "#1E8E5A"
+      ],
+      [
+       "Wall recharge",
+       "49 min, UltraFast mode",
+       "#1E8E5A"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Anker spec; OutdoorGearLab, Jul 23, 2026; fridge sizing from our guide.",
+     "x": 360,
+     "y": 410,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 540,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "prompt": "Comedic super-deformed chibi version of Grandma June (exactly as in her character sheet) in shock, eyes as huge white circles behind her glasses, mouth wide open, both hands on her cheeks, holding a tiny blank price tag, tiny body. The whole background, top to bottom, is one even bright yellow with radiating burst lines reaching every edge, with no lighter strip at the top. Funny reaction panel. Full-bleed single image, edge to edge, no split frames, no bands.",
+    "cast": [
+     "june"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "june",
+     "kind": "shout",
+     "text": "SEVEN HUNDRED NINETY-NINE DOLLARS?!",
+     "x": 360,
+     "y": 40,
+     "w": 600,
+     "size": 30
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Vera, calm and smiling, holds up a clipboard and points to it with a pen; Jo stands beside her nodding, arms crossed, relieved. Grandma June in the armchair raises an eyebrow, amused. Warm living room, snow on the dark window; the upper part is calm empty wall. Full-bleed single image, edge to edge, no split frames, no bands; the wall continues upward without any line or change of color.",
+    "cast": [
+     "vera",
+     "jo",
+     "june"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "That's the list price. Anker sold it for $470 on Black Friday.",
+     "x": 40,
+     "y": 30,
+     "w": 520
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "No storm coming? Wait for under $500.",
+     "x": 330,
+     "y": 330,
+     "w": 420,
+     "size": 24
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 470,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "What reviewers keep saying",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Loved",
+       "recharges in under an hour",
+       "#1E8E5A"
+      ],
+      [
+       "Loved",
+       "lots of power for one carry",
+       "#1E8E5A"
+      ],
+      [
+       "Loved",
+       "Best Buy pick at OutdoorGearLab",
+       "#1E8E5A"
+      ],
+      [
+       "Gripe",
+       "loud fans on fast charge",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "OutdoorGearLab, Jul 2026; Best Buy reviews; GearJunkie, May 2026.",
+     "x": 360,
+     "y": 380,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 600,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Night, the whole street outside the window is dark and icy. Inside, one warm lamp glows, plugged by a cord into a plain generic gray battery box (no logo, no text) on the floor; Grandma June knits calmly in her armchair, Jo sleeps curled on the sofa under a blanket. The plain white refrigerator is visible through the kitchen doorway. Peaceful, cozy, quiet. The upper part is calm dark wall. Full-bleed single image, edge to edge, no split frames, no bands.",
+    "cast": [
+     "june",
+     "jo"
+    ]
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "2 a.m. The whole street is dark.",
+     "x": 30,
+     "y": 30,
+     "w": 420,
+     "dark": true
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Quieter than Grandpa's snoring.",
+     "x": 520,
+     "y": 120,
+     "w": 400
+    }
+   ]
+  },
+  {
+   "gap": 600,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "prompt": "Next morning, bright winter sun through the window. Vera, cheerful, gives a thumbs-up beside the plain gray battery box sitting on a living-room side table next to a wall outlet, its cord plugged in; Jo carries a mug of coffee to Grandma June. The calm wall fills the top third. Full-bleed single image, edge to edge, no split frames, no bands.",
+    "cast": [
+     "vera",
+     "jo",
+     "june"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Recharge it inside. It won't charge below 32°F.",
+     "x": 40,
+     "y": 30,
+     "w": 470
+    },
+    {
+     "t": "narr",
+     "text": "Charges at 32–104°F (Anker). A full charge: about 22 cents (EIA, Sept 2026; our math).",
+     "x": 300,
+     "y": 560,
+     "w": 400
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Grandma June, Jo and Vera laugh together in the bright kitchen; June holds open the plain white refrigerator door showing it is full of food, Jo points at the dusty generator under its tarp through the garage doorway with a sheepish grin. Warm, happy ending. The upper part is calm kitchen wall. Full-bleed single image, edge to edge, no split frames, no bands.",
+    "cast": [
+     "june",
+     "jo",
+     "vera"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "And Grandpa's generator stays outside. Twenty feet out.",
+     "x": 40,
+     "y": 30,
+     "w": 520
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Send this to whoever owns a generator.",
+     "x": 520,
+     "y": 330,
+     "w": 420,
+     "size": 24
+    }
+   ]
+  }
+ ]
+}

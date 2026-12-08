@@ -997,18 +997,18 @@
     "c1000"
    ],
    "model": "C1000 Gen 2 (the first C1000 charges more slowly).",
-   "street": "List $799 at Anker's store (Nov 21, 2026); $530 announced on Anker's Early Black Friday page (9to5Toys, Nov 10, 2026)",
-   "good": "under $500",
-   "great": "$430 or less",
+   "street": "List $799 at Anker; ships in 3–7 weeks (Dec 8, 2026); $470 at Anker in Black Friday week (9to5Toys, Nov 20, 2026)",
+   "good": "$499 or less",
+   "great": "$449 or less",
    "verdict": "wait",
-   "why": "Anker announced $530 for its Early Black Friday sale and sold it for $379 last Black Friday (9to5Toys, Nov 28, 2025), so $799 today is no price to pay.",
-   "sources": "ankersolix.com and us.eufy.com, Nov 21, 2026; 9to5Toys, Nov 10, 2026 and Nov 28, 2025",
-   "checked": "2026-11-21",
+   "why": "Black Friday is over and Anker quoted 3–7 weeks to ship on Dec 8, 2026; it sold for $470 in Black Friday week, so $799 is no price to pay unless a storm is coming.",
+   "sources": "ankersolix.com, Dec 8, 2026; 9to5Toys, Nov 20, 2026",
+   "checked": "2026-12-08",
    "stores": [
     {
      "name": "Anker",
      "url": "https://www.ankersolix.com/products/c1000-gen2",
-     "seen": "$799 list, Nov 21, 2026"
+     "seen": "$799 list, ships in 3–7 weeks, Dec 8, 2026"
     }
    ]
   },
@@ -1022,13 +1022,13 @@
     "2000v2"
    ],
    "model": "Explorer 2000 v2 (2,042 Wh); the 2000 Plus is a different, heavier unit.",
-   "street": "List $1,499; $999 at Jackery's store, no discount (Nov 21, 2026)",
-   "good": "under $750",
-   "great": "$650 or less",
+   "street": "List $1,499; $999 at Jackery (Nov 21, 2026); $899 in Jackery's Halloween sale to Nov 3, 2026; Dec 8 price did not load",
+   "good": "$799 or less",
+   "great": "$699 or less",
    "verdict": "wait",
-   "why": "No 2026 Black Friday price announced yet; last Black Friday it reached $699 (Popular Science, Nov 28, 2025), so wait for the sale on Nov 27.",
-   "sources": "jackery.com, Nov 21, 2026; Popular Science, Nov 28, 2025; Slickdeals, Nov 14, 2025",
-   "checked": "2026-11-21",
+   "why": "No dated Black Friday or December price confirmed at Jackery; it was $899 to Nov 3, 2026, so wait for $799 or less unless a storm is coming.",
+   "sources": "jackery.com, Nov 21 and Dec 8, 2026; Jackery Halloween sale (to Nov 3, 2026)",
+   "checked": "2026-12-08",
    "stores": [
     {
      "name": "Jackery",
@@ -4103,9 +4103,65 @@
      "seen": "$144.97 (search result)"
     }
    ]
+  },
+  {
+   "key": "ecoflow-delta-3-plus",
+   "category": "tech",
+   "name": "EcoFlow DELTA 3 Plus",
+   "guide": "power-stations",
+   "card": [
+    "posts/2026-09-best-portable-power-stations",
+    "delta3plus"
+   ],
+   "model": "DELTA 3 Plus (1,024 Wh, expandable); the DELTA 3 (no Plus) and the new DELTA Gen4 (3–3.8 kWh) are different units.",
+   "street": "$719 at EcoFlow, pre-order (reg. $799, Dec 8, 2026); $599 at EcoFlow (Apr 30, 2026)",
+   "good": "$649 or less",
+   "great": "$599 or less",
+   "verdict": "wait",
+   "why": "On pre-order at $719 on Dec 8, 2026 after EcoFlow's Cyber Monday sale ended Dec 7; it was $599 at EcoFlow in April 2026.",
+   "sources": "us.ecoflow.com, Dec 8, 2026 and Apr 30, 2026",
+   "checked": "2026-12-08",
+   "stores": [
+    {
+     "name": "EcoFlow",
+     "url": "https://us.ecoflow.com/products/delta-3-plus-portable-power-station",
+     "seen": "$719, pre-order, Dec 8, 2026"
+    },
+    {
+     "name": "Best Buy",
+     "url": "https://www.bestbuy.com/site/ecoflow-delta-3-plus-1024-wh-capacity-silver/6609298.p",
+     "seen": "listed, Dec 2026"
+    }
+   ]
+  },
+  {
+   "key": "bluetti-elite-200-v2",
+   "category": "tech",
+   "name": "BLUETTI Elite 200 V2",
+   "guide": "power-stations",
+   "card": [
+    "posts/2026-09-best-portable-power-stations",
+    "elite200"
+   ],
+   "model": "Elite 200 V2 (2,073.6 Wh); the first Elite 200 and the AC200 series are different units.",
+   "street": "$949 at BLUETTI, ships early January (Dec 8, 2026); $899 at BLUETTI in Black Friday week (9to5Toys, Nov 19, 2026)",
+   "good": "$849 or less",
+   "great": "$749 or less",
+   "verdict": "ok",
+   "why": "About 47 cents per usable watt-hour at $949 (Dec 8, 2026), the lowest in our guide, but it shipped in early January and was $899 in Black Friday week.",
+   "sources": "bluettipower.com, Dec 8, 2026; 9to5Toys, Nov 19, 2026; The Gadgeteer (measured capacity)",
+   "checked": "2026-12-08",
+   "stores": [
+    {
+     "name": "BLUETTI",
+     "url": "https://www.bluettipower.com/products/elite-200-v2-portable-power-station",
+     "seen": "$949, ships early January, Dec 8, 2026"
+    }
+   ]
   }
  ],
  "changelog": [
+  "Dec 8, 2026: portable power stations improve day. Anker SOLIX C1000 Gen 2 re-checked ($799 list, 3–7 weeks to ship at Anker; $470 in Black Friday week: wait for $499 or less). Jackery Explorer 2000 v2 re-checked (wait for $799 or less). Added the EcoFlow DELTA 3 Plus ($719 pre-order at EcoFlow: wait) and the BLUETTI Elite 200 V2 ($949 at BLUETTI: ok). No CPSC recall on any of them.",
   "Dec 7, 2026: spot cleaners for pet accidents. Added the Little Green Pet Pro 3909/3908 ($139.99 at Target: ok) and the SpotClean Pro 3624 ($164.79 list, no holiday sale: wait). Hoover CleanSlate FH14000 re-checked ($99.99 at Hoover and Target: ok). No CPSC recall for any Little Green, SpotClean or CleanSlate.",
   "Dec 6, 2026: Bissell Little Green 1400B re-checked for the improve day: $84.99 at Bissell (extended Cyber Week price), now buy (was ok). Added the Little Green Mini 4075/4064T ($79.99 at Target: ok) and the Hoover CleanSlate FH14000 ($99.99 at Hoover and Target: ok). No CPSC recall for any of them; Bissell's April 2026 recall is the Steam Shot steamers.",
   "Week of Dec 5: Fanttik X8 Apex $69.99 at Fanttik (was $89.99 Oct 26): now buy. Milwaukee M18 inflator 2848-20 $199 regular at Home Depot: wait for the free-tool kit offer. DeWalt DCC020IB: no current deal found, wait for $90–$109. AstroAI L7 $41.99 at Target: now wait (was ok). Hopkins SubZero 26 in: $14.49 at Zoro and $8.99 at Family Hardware vs $24.94 at Walmart, lines lowered. No CPSC recall found for any of them; Recall Check now lists 240 recalls, four new (HOMEAL and YiHe bed rails, Justforjoyful magnets, Yucenan Sonew hair dryers), none on a model we recommend.",

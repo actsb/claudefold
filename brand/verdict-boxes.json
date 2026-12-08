@@ -195,5 +195,25 @@
   ],
   "checked": "December 7, 2026",
   "anchor": "compare"
+ },
+ "2026-09-best-portable-power-stations": {
+  "pick": "Anker SOLIX C1000 Gen 2",
+  "why": "the 1 kWh power station that runs a fridge, router and phones through a night and refills in 49 minutes.",
+  "lines": [
+   [
+    "Price line",
+    "$470 at Anker in Black Friday week (9to5Toys, Nov 20, 2026); our good line is $499 or less, so wait unless a storm is coming."
+   ],
+   [
+    "Running cost",
+    "About 22 cents per full charge at the September 2026 US average of 18.17 cents per kWh (EIA; our math)."
+   ],
+   [
+    "Capacity trap",
+    "1,024 Wh on the box, 890 Wh measured (OutdoorGearLab, July 2026): plan on about 87%."
+   ]
+  ],
+  "checked": "December 8, 2026",
+  "anchor": "measured"
  }
 }

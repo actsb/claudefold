@@ -1,0 +1,25 @@
+{
+ "music_seed": 64,
+ "words": 80,
+ "title": "Anker SOLIX C1000 Gen 2: Ice Storm Night Without a Gas Generator ⚡",
+ "description": "An ice storm is coming and Jo wants to run Grandpa's old gas generator in the garage. Vera has a quieter idea: a battery power station that runs indoors.\n\nFull guide, today's price, the cost per usable watt-hour and what fails first:\nhttps://acts39.blogspot.com/2026/09/best-portable-power-stations-2026.html\n\nFacts in this Short: CPSC says nearly 100 people in the US die each year from carbon monoxide from portable generators (January 19, 2024); run one outdoors only, at least 20 feet from the house (CPSC; Ready.gov, June 4, 2026). The Anker SOLIX C1000 Gen 2 is rated 1,024 Wh; OutdoorGearLab measured 890 Wh usable and a 49-minute wall recharge in UltraFast mode (July 23, 2026). A 1 kWh station runs a full-size fridge about 7 to 10 hours (our sizing). List price $799 at Anker; $470 at Anker in Black Friday week (9to5Toys, November 20, 2026). It charges only between 32 and 104°F (Anker). A full charge costs about 22 cents at the September 2026 US average of 18.17 cents per kWh (EIA; our math). The most common complaint: loud fans when fast charging.\n\nCharacters and scenes are fictional. Art and voices generated with Google Gemini (AI); story, lettering and facts by Verdict Picks. Not sponsored by any brand. Our guides contain affiliate links: as an Amazon Associate we earn from qualifying purchases.\n\n#Shorts #PowerStation #Anker #IceStorm #PowerOutage",
+ "band": "Full review & today's price: acts39.blogspot.com",
+ "thumb": {
+  "art": "Comic scene in a dim cozy living room during a winter power outage, snow and darkness outside the window. The top 40 percent of the image is only a plain dark living-room wall with no objects. Below that: Grandma June (about 80, short silver curly hair, lavender knit cardigan, reading glasses on a chain, exactly as in her character sheet), seen from the waist up, her whole face visible, eyes wide in happy surprise, sitting next to a warm glowing lamp plugged into a plain generic gray battery box with a handle on a side table; beside her Jo (auburn bob, round tortoiseshell glasses, teal cardigan) grins. Warm lamp light, funny. No logos, no text.",
+  "cast": ["june", "jo"],
+  "lines": ["NO GAS GENERATOR", "IN THE GARAGE!"],
+  "accent": "#7FD1A8",
+  "badge": "EP.20"
+ },
+ "tags": ["Anker SOLIX C1000 Gen 2", "portable power station", "power station for power outage", "ice storm power outage", "generator carbon monoxide", "battery backup for fridge", "EcoFlow DELTA 3 Plus", "Jackery Explorer 2000 v2", "BLUETTI Elite 200 V2", "home backup power", "webtoon", "buying guide", "파워스테이션", "정전 대비", "ポータブル電源", "estación de energía portátil", "station électrique portable", "Powerstation", "estação de energia portátil", "便携式电源"],
+ "hook": "Not in the garage! A gas generator kills nearly 100 Americans a year. A battery box runs indoors.",
+ "short_facts": [
+  "CPSC says nearly 100 people in the US die each year from carbon monoxide from portable generators, so run one outdoors only, at least 20 feet from the house.",
+  "The Anker SOLIX C1000 Gen 2 gave 890 usable watt-hours in OutdoorGearLab's July 2026 test, enough for a full-size fridge about 7 to 10 hours.",
+  "Testers praise the 49-minute wall recharge; the most common complaint is loud fans when fast charging.",
+  "The list price is $799, but Anker sold it for $470 in Black Friday week, so wait for under $500 unless a storm is coming.",
+  "It won't charge below 32°F, so recharge it indoors."
+ ],
+ "short_panels": [3, 2, 4, 5, 6, 8, 10, 11, 12],
+ "plan": "content rules 2026-12-06 (daily/toon-episodes.md)"
+}

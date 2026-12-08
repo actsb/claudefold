@@ -1,0 +1,107 @@
+{
+ "id": "ep20",
+ "title": "Grandma June's Ice-Storm Night",
+ "panels": 12,
+ "ai_art": true,
+ "series": "Verdict Picks Toon",
+ "slices": [
+  {
+   "file": "ep20-1.webp",
+   "w": 800,
+   "h": 620,
+   "alt": "Comic, part 1 of 12: Verdict Picks Toon: Grandma June's Ice-Storm Night"
+  },
+  {
+   "file": "ep20-2.webp",
+   "w": 800,
+   "h": 1362,
+   "alt": "Comic, part 2 of 12: Caption: December. Ice storm tonight. Grandma June: If the power goes, my fridge goes with it."
+  },
+  {
+   "file": "ep20-3.webp",
+   "w": 800,
+   "h": 927,
+   "alt": "Comic, part 3 of 12: Jo: Grandpa's old generator! I'll run it right here."
+  },
+  {
+   "file": "ep20-4.webp",
+   "w": 800,
+   "h": 1160,
+   "alt": "Comic, part 4 of 12: Vera: Not in the garage! (Sound: !!)"
+  },
+  {
+   "file": "ep20-5.webp",
+   "w": 800,
+   "h": 650,
+   "alt": "Comic, part 5 of 12: Board, Gas generators and carbon monoxide: Deaths a year nearly 100 in the US; Where to run one outdoors only; Distance 20+ ft from the house; Indoors, garage never CPSC, Jan 19, 2024; Ready.gov, updated Jun 4, 2026."
+  },
+  {
+   "file": "ep20-6.webp",
+   "w": 800,
+   "h": 1372,
+   "alt": "Comic, part 6 of 12: Vera: A battery power station runs indoors. No engine, no fumes. Grandma June: So a very big phone charger for my fridge?"
+  },
+  {
+   "file": "ep20-7.webp",
+   "w": 800,
+   "h": 850,
+   "alt": "Comic, part 7 of 12: Board, Anker SOLIX C1000 Gen 2: what 1 kWh does: On the box 1,024 Wh; Measured usable 890 Wh (87%); Full-size fridge about 7 to 10 hours; Wall recharge 49 min, UltraFast mode Anker spec; OutdoorGearLab, Jul 23, 2026; fridge sizing from our guide."
+  },
+  {
+   "file": "ep20-8.webp",
+   "w": 800,
+   "h": 1170,
+   "alt": "Comic, part 8 of 12: Grandma June: SEVEN HUNDRED NINETY-NINE DOLLARS?!"
+  },
+  {
+   "file": "ep20-9.webp",
+   "w": 800,
+   "h": 1567,
+   "alt": "Comic, part 9 of 12: Vera: That's the list price. Anker sold it for $470 on Black Friday. Vera: No storm coming? Wait for under $500. Board, What reviewers keep saying: Loved recharges in under an hour; Loved lots of power for one carry; Loved Best Buy pick at OutdoorGearLab; Gripe loud fans on fast charge OutdoorGearLab, Jul 2026; Best Buy reviews; GearJunkie, May 2026."
+  },
+  {
+   "file": "ep20-10.webp",
+   "w": 800,
+   "h": 1137,
+   "alt": "Comic, part 10 of 12: Caption: 2 a.m. The whole street is dark. Grandma June: Quieter than Grandpa's snoring."
+  },
+  {
+   "file": "ep20-11.webp",
+   "w": 800,
+   "h": 1200,
+   "alt": "Comic, part 11 of 12: Vera: Recharge it inside. It won't charge below 32°F. Caption: Charges at 32–104°F (Anker). A full charge: about 22 cents (EIA, Sept 2026; our math)."
+  },
+  {
+   "file": "ep20-12.webp",
+   "w": 800,
+   "h": 1163,
+   "alt": "Comic, part 12 of 12: Jo: And Grandpa's generator stays outside. Twenty feet out. Grandma June: Send this to whoever owns a generator. How much power you really get, what each station costs per usable watt-hour, and what fails first: all ten picks compared below."
+  }
+ ],
+ "transcript": [
+  "Verdict Picks Toon: Grandma June's Ice-Storm Night",
+  "Caption: December. Ice storm tonight.",
+  "Grandma June: If the power goes, my fridge goes with it.",
+  "Jo: Grandpa's old generator! I'll run it right here.",
+  "Vera: Not in the garage!",
+  "(Sound: !!)",
+  "Board, Gas generators and carbon monoxide: Deaths a year nearly 100 in the US; Where to run one outdoors only; Distance 20+ ft from the house; Indoors, garage never",
+  "CPSC, Jan 19, 2024; Ready.gov, updated Jun 4, 2026.",
+  "Vera: A battery power station runs indoors. No engine, no fumes.",
+  "Grandma June: So a very big phone charger for my fridge?",
+  "Board, Anker SOLIX C1000 Gen 2: what 1 kWh does: On the box 1,024 Wh; Measured usable 890 Wh (87%); Full-size fridge about 7 to 10 hours; Wall recharge 49 min, UltraFast mode",
+  "Anker spec; OutdoorGearLab, Jul 23, 2026; fridge sizing from our guide.",
+  "Grandma June: SEVEN HUNDRED NINETY-NINE DOLLARS?!",
+  "Vera: That's the list price. Anker sold it for $470 on Black Friday.",
+  "Vera: No storm coming? Wait for under $500.",
+  "Board, What reviewers keep saying: Loved recharges in under an hour; Loved lots of power for one carry; Loved Best Buy pick at OutdoorGearLab; Gripe loud fans on fast charge",
+  "OutdoorGearLab, Jul 2026; Best Buy reviews; GearJunkie, May 2026.",
+  "Caption: 2 a.m. The whole street is dark.",
+  "Grandma June: Quieter than Grandpa's snoring.",
+  "Vera: Recharge it inside. It won't charge below 32°F.",
+  "Caption: Charges at 32–104°F (Anker). A full charge: about 22 cents (EIA, Sept 2026; our math).",
+  "Jo: And Grandpa's generator stays outside. Twenty feet out.",
+  "Grandma June: Send this to whoever owns a generator.",
+  "How much power you really get, what each station costs per usable watt-hour, and what fails first: all ten picks compared below."
+ ]
+}
