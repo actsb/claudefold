@@ -358,7 +358,7 @@ Prime Big Deal Days 2026 (October 6–7): the price band that makes each of 12 d
 https://acts39.blogspot.com/2026/09/best-portable-power-stations-2026.html
 
 ```text
-Which portable power station to buy in 2026: Anker C1000 Gen 2, EcoFlow DELTA 3 Plus, Jackery 2000 v2 and more, sized by what you need to run.
+Anker SOLIX C1000 Gen 2 vs EcoFlow, Jackery, BLUETTI: measured watt-hours, cost per usable Wh, what fails first and a December buy-or-wait call.
 ```
 
 ## Best Smart Glasses of 2026: Ray-Ban Meta vs Meta Display, Rokid, Xreal, Even Realities

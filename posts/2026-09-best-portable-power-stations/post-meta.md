@@ -3,7 +3,7 @@
 * **Title:** Best Portable Power Stations of 2026: Anker SOLIX vs EcoFlow vs Jackery vs Bluetti
 * **Slug title (publish first, then rename):** Best Portable Power Stations 2026
 * **Labels:** Power Stations, Buying Guide, Home Backup, Under $500, Camping
-* **Search description (set in Blogger UI, ≤150 chars):** Which portable power station to buy in 2026: Anker C1000 Gen 2, EcoFlow DELTA 3 Plus, Jackery 2000 v2 and more, sized by what you need to run.
+* **Search description (set in Blogger UI, ≤150 chars):** Anker SOLIX C1000 Gen 2 vs EcoFlow, Jackery, BLUETTI: measured watt-hours, cost per usable Wh, what fails first and a December buy-or-wait call.
 * **Cover:** images/cover.png (hosted on GitHub raw; Blogger picks it as the thumbnail)
 * **Graphics:** class-ladder, sizing-chart, brand-table, complaint-themes, decision-flowchart (inline SVG)
 * **Videos:** A1Opwrs1ef4, mPB3PMX3QiE, LwrtxJUdBHo, qe2BonqDN7s, sdGnhzqPjDM, 9p18dKAk274, 3Ran5022zyg, f8eP5gM9dbM
@@ -14,3 +14,5 @@
 * **Updated September 13, 2026:** studio-style renders, hero-render cover, Vera verdict banner and four-panel strip; republished in place.
 
 *Title changed on September 14, 2026 (search brief: no exact prices, roughly 60–90 characters). First published as: Best Portable Power Stations of 2026: Anker SOLIX vs EcoFlow vs Jackery vs Bluetti — Sized for Outages, Camping, CPAP and Home Backup*
+
+* **Updated December 8, 2026 (improve day):** December buy-or-wait table, measured capacity and cost per usable Wh, what fails first, Toon ep20, new search description (changed in Blogger by the owner from daily/search-descriptions.md).

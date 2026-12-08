@@ -138,5 +138,11 @@ The scheduler uploaded these private with a scheduled publish time; titles, 10 t
   * Playlist: Verdict Picks Toon. Related video: Season 2 https://youtu.be/LIigQEAgJ8s.
   * Pinned comment (Prof H Lab): `Full comparison, today's price and the pint-size check: https://acts39.blogspot.com/2026/11/ninja-creami-vs-deluxe-vs-swirl-2026.html`
 
+## 18. YouTube Studio items for the scheduled upload of 2026-12-08 (no API for these)
+The scheduler uploaded this private with a scheduled publish time; title, 10 translations, tags, 6 subtitle tracks and thumbnail are set. Do not upload it again. (ep13's subtitles and thumbnail were finished by the same run.)
+* **ep14** https://youtu.be/ik_gU0cMJOA, "AirTag + Android Phone? Grandma's Key Tracker Problem 🔑", publishes Dec 9, 2026 11:00 New York.
+  * Playlist: Verdict Picks Toon. Related video: Season 2 https://youtu.be/LIigQEAgJ8s.
+  * Pinned comment (Prof H Lab): `Full review, today's price and which tracker fits your phone: https://acts39.blogspot.com/2026/09/apple-airtag-2-review-2026.html`
+
 ## Pin the Prof H Lab comment (2026-12-05)
 YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. season1 (https://youtu.be/VXqBhjOERLk)
