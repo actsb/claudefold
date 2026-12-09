@@ -144,5 +144,15 @@ The scheduler uploaded this private with a scheduled publish time; title, 10 tra
   * Playlist: Verdict Picks Toon. Related video: Season 2 https://youtu.be/LIigQEAgJ8s.
   * Pinned comment (Prof H Lab): `Full review, today's price and which tracker fits your phone: https://acts39.blogspot.com/2026/09/apple-airtag-2-review-2026.html`
 
+
+## 19. YouTube Studio items for the scheduled uploads of 2026-12-09 (no API for these)
+The scheduler uploaded these private with a scheduled publish time; titles, 10 translations, tags, 6 subtitle tracks and thumbnails are set. Do not upload them again.
+* **ep15** https://youtu.be/fDooYKKhqss, "Humidifier White Dust? It's Your Tap Water 💧", publishes Dec 10, 2026 11:00 New York.
+  * Playlist: Verdict Picks Toon. Related video: Season 2 https://youtu.be/LIigQEAgJ8s.
+  * Pinned comment (Prof H Lab): `Full guide, the monthly water cost and the white-dust fix: https://acts39.blogspot.com/2026/12/humidifier-distilled-water-cost-2026.html`
+* **ep16** https://youtu.be/uldH1SML-AM, "Owala Tastes Like a Basement? Pull This Ring 💧", publishes Dec 10, 2026 18:00 New York.
+  * Playlist: Verdict Picks Toon. Related video: Season 2 https://youtu.be/LIigQEAgJ8s.
+  * Pinned comment (Prof H Lab): `Full review, today's price and how to clean the lid: https://acts39.blogspot.com/2026/09/owala-freesip-review-2026.html`
+
 ## Pin the Prof H Lab comment (2026-12-05)
 YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. season1 (https://youtu.be/VXqBhjOERLk)
