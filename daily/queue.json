@@ -1609,7 +1609,7 @@
    "key": "power-bank-recalls-flying",
    "slug": "power-bank-recalls-airline-rules-2026",
    "date": "2026-12-09",
-   "status": "writing",
+   "status": "published",
    "format": "roundup",
    "model": "posts/2026-10-best-bidet-2026",
    "name": "Power bank recalls and airline rules 2026",
@@ -1634,7 +1634,7 @@
    "picks": "Recall table first: every 2026 CPSC power bank recall (brand, model, units, date code, remedy) from cpsc.gov plus Health Canada; airline rules table, dated (Southwest, Delta, United, American; FAA/PHMSA 100 Wh and 160 Wh lines; the ICAO 2026 change), how to work out Wh from mAh x V with the math; 4-5 picks with UL 2056 listing and each brand's recall history (Anker Nano, Anker MagGo, INIU, Belkin, Baseus); stores: Best Buy, Target, Walmart, anker.com. Link the power stations hub and Recall Check. No Amazon prices.",
    "cluster": "tech",
    "source": "research/amazon-us-best-sellers-2026-12.md (section 4)",
-   "url": "https://acts39.blogspot.com/2026/12/power-bank-recalls-and-airline-rules-2026.html",
+   "url": "https://acts39.blogspot.com/2026/12/power-bank-recalls-and-airline-rules.html",
    "dir": "posts/2026-12-power-bank-recalls-airline-rules-2026"
   },
   {

@@ -1,6 +1,6 @@
 # Promotion kit — Power bank recalls and airline rules 2026 (buying guide, December 9, 2026)
 
-Post: https://acts39.blogspot.com/2026/12/power-bank-recalls-and-airline-rules-2026.html
+Post: https://acts39.blogspot.com/2026/12/power-bank-recalls-and-airline-rules.html
 Cover: `posts/2026-12-power-bank-recalls-airline-rules-2026/images/cover.png` · Pin: `images/pin.png` · Share: `images/howto.png`, `images/stores.png`, `images/strips/in-real-life.png`
 
 Disclosure on every social post: "Amazon links in the guide are paid links."

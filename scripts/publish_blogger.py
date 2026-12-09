@@ -394,6 +394,7 @@ POSTS = {
     },
     "power-bank-recalls-flying": {
         "dir": "posts/2026-12-power-bank-recalls-airline-rules-2026",
+        "url": "https://acts39.blogspot.com/2026/12/power-bank-recalls-and-airline-rules.html",
         "title": "Is Your Power Bank Recalled or Banned on Your Flight? 2026 CPSC Recalls, Airline Limits and the Safer Picks",
         "slug_title": "Power Bank Recalls and Airline Rules 2026",
         "labels": ["Tech", "Power Banks", "Recalls", "Travel", "Safety", "Amazon Finds"],
