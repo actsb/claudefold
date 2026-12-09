@@ -10,6 +10,14 @@ Blogger uses this text for each post's `<meta name="description">` and its share
 
 Every description is 150 characters or fewer (Blogger's limit). Newest first; the daily Routine adds each new post at the top of the list.
 
+## Is Your Power Bank Recalled or Banned on Your Flight? 2026 CPSC Recalls, Airline Limits and the Safer Picks
+
+https://acts39.blogspot.com/2026/12/power-bank-recalls-and-airline-rules.html
+
+```text
+Is your power bank recalled or banned on your flight? 2025–26 CPSC recalls, Southwest's 1-bank and Delta's 2-bank limits, the Wh math and safer picks.
+```
+
 ## Bissell Little Green vs Hoover CleanSlate vs SpotClean Pro 2026: Which Spot Cleaner for Pet Accidents?
 
 https://acts39.blogspot.com/2026/12/little-green-vs-cleanslate-vs-spotclean.html
