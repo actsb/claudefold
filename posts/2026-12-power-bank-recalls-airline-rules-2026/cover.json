@@ -1,26 +1,26 @@
 {
-  "hero": "power-bank-recalls-flying",
-  "title_size": 66,
+  "hero": "anker-nano",
+  "title_size": 60,
   "title": [
-    "power bank safety:",
-    "WRITE: line two",
-    "WRITE: line three"
+    "Is your power bank",
+    "recalled or banned",
+    "on your flight?"
   ],
   "subtitle": [
-    "WRITE: one sentence of what the guide answers,",
-    "wrapped at about fifty characters per line,",
-    "three lines at most."
+    "Every 2025–26 CPSC recall to check, each",
+    "US airline's limit, the watt-hour math,",
+    "and five picks with no recall (Dec 2026)."
   ],
-  "footer": "Product of the day · Power bank recalls and airline rules 2026 · Verdict Picks",
-  "alt": "Power bank recalls and airline rules 2026: is it worth it, how to use it, and why Amazon is the place to buy it (Verdict Picks)",
+  "footer": "Safety check · Power bank recalls and airline rules 2026 · Verdict Picks",
+  "alt": "Is your power bank recalled or banned on your flight? The 2025-2026 CPSC power bank recalls, Southwest's one-bank limit, Delta and American's two-bank limit, the 100 Wh line and five safer picks (Verdict Picks, December 2026)",
   "pin": [
-    "WRITE: bullet one",
-    "WRITE: bullet two",
-    "WRITE: bullet three"
+    "Southwest: 1 bank; Delta, American: 2",
+    "10,000 mAh is about 37 Wh, under 100",
+    "Check model AND serial on cpsc.gov"
   ],
   "url": "https://acts39.blogspot.com/2026/12/power-bank-recalls-and-airline-rules-2026.html",
   "style": "bright",
   "products": [
-    "power-bank-recalls-flying"
+    "anker-nano"
   ]
 }

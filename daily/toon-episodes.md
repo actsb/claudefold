@@ -24,8 +24,9 @@ Art: Google Gemini (gemini-2.5-flash-image) from our scripts, via `scripts/toon_
 | 18 | Biscuit and the Good Couch | posts/2026-09-bissell-little-green | 12 | 2026-12-06 (improve day); Short 2026-12-06 |
 | 19 | The 2 A.M. Puddle | posts/2026-12-bissell-little-green-vs-hoover-cleanslate-vs-spotclean-pro | 12 | 2026-12-07; Short 2026-12-07 |
 | 20 | Grandma June's Ice-Storm Night | posts/2026-09-best-portable-power-stations | 12 | 2026-12-08 (improve day); Short 2026-12-08 |
+| 21 | Grandma June's Puffy Brick | posts/2026-12-power-bank-recalls-airline-rules-2026 | 13 | 2026-12-09; Short 2026-12-09 |
 
-Videos (shorts/): ep1.mp4, ep2.mp4, ep3.mp4, ep5.mp4, ep6.mp4, ep7.mp4, ep8.mp4 to ep13.mp4 (built 2026-11-30), ep14.mp4 (built 2026-12-01), ep15.mp4 (built 2026-12-02), ep16.mp4 (built 2026-12-03), ep17.mp4 (built 2026-12-04), ep18.mp4 (built 2026-12-06), ep19.mp4 (built 2026-12-07), ep20.mp4 (built 2026-12-08; YouTube IDs in shorts/youtube-ids.json) (YouTube Shorts, 1080x1920) season1.mp4 (episodes 1-3, 1920x1080, 4:13, chapters) and season2.mp4 (episodes 8-13, 1920x1080, 18:43, chapters, built 2026-11-30; upload request in daily/youtube-upload-2026-11-30.md), each with 11-language subtitles and metadata; Blogger page "Verdict Picks Toon" (brand/pages/toon.html, scripts/toon_page.py).
+Videos (shorts/): ep1.mp4, ep2.mp4, ep3.mp4, ep5.mp4, ep6.mp4, ep7.mp4, ep8.mp4 to ep13.mp4 (built 2026-11-30), ep14.mp4 (built 2026-12-01), ep15.mp4 (built 2026-12-02), ep16.mp4 (built 2026-12-03), ep17.mp4 (built 2026-12-04), ep18.mp4 (built 2026-12-06), ep19.mp4 (built 2026-12-07), ep20.mp4 (built 2026-12-08), ep21.mp4 (built 2026-12-09; YouTube IDs in shorts/youtube-ids.json) (YouTube Shorts, 1080x1920) season1.mp4 (episodes 1-3, 1920x1080, 4:13, chapters) and season2.mp4 (episodes 8-13, 1920x1080, 18:43, chapters, built 2026-11-30; upload request in daily/youtube-upload-2026-11-30.md), each with 11-language subtitles and metadata; Blogger page "Verdict Picks Toon" (brand/pages/toon.html, scripts/toon_page.py).
 
 ## 규칙 (운영자 지시, 2026-11-24)
 - 쇼츠는 세로(1080×1920), 롱폼은 가로(1920×1080)로 따로 만든다.

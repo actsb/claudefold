@@ -1,0 +1,121 @@
+{
+ "id": "ep21",
+ "title": "Grandma June's Puffy Brick",
+ "panels": 13,
+ "ai_art": true,
+ "series": "Verdict Picks Toon",
+ "slices": [
+  {
+   "file": "ep21-1.webp",
+   "w": 800,
+   "h": 620,
+   "alt": "Comic, part 1 of 14: Verdict Picks Toon: Grandma June's Puffy Brick"
+  },
+  {
+   "file": "ep21-2.webp",
+   "w": 800,
+   "h": 1362,
+   "alt": "Comic, part 2 of 14: Jo: Grandma, NOT in the checked bag! (Sound: GASP)"
+  },
+  {
+   "file": "ep21-3.webp",
+   "w": 800,
+   "h": 973,
+   "alt": "Comic, part 3 of 14: Grandma June: My trusty brick! Ten years and never a fuss."
+  },
+  {
+   "file": "ep21-4.webp",
+   "w": 800,
+   "h": 917,
+   "alt": "Comic, part 4 of 14: Jo: It's puffy. Batteries aren't supposed to be puffy. Grandma June: Maybe it ate well?"
+  },
+  {
+   "file": "ep21-5.webp",
+   "w": 800,
+   "h": 1150,
+   "alt": "Comic, part 5 of 14: Vera: Swollen? Don't charge it. Don't fly it. (Sound: !!)"
+  },
+  {
+   "file": "ep21-6.webp",
+   "w": 800,
+   "h": 690,
+   "alt": "Comic, part 6 of 14: Board, A swollen battery: stop using it: Stop smell, bulge, leak, heat or noise; Never in the household trash or recycling bin; Take it to a household hazardous waste site; Report fires at SaferProducts.gov CPSC recall notices; NFPA-based fire-safety tip sheet (Michigan Tech, 2026)."
+  },
+  {
+   "file": "ep21-7.webp",
+   "w": 800,
+   "h": 727,
+   "alt": "Comic, part 7 of 14: Jo: Next: is your new one on the recall list? Grandma June: Recalled? It's brand new!"
+  },
+  {
+   "file": "ep21-8.webp",
+   "w": 800,
+   "h": 710,
+   "alt": "Comic, part 8 of 14: Board, Power bank recalls, 2025-2026: Anker A1263 about 1.16 million (Jun 2025); Casely E33A about 429,200, reannounced Apr 2026; INIU BI-B41 about 210,000 (Dec 2025); HAIARA about 11,000 (Oct 2026) cpsc.gov recall notices. Check the model AND serial number on the label."
+  },
+  {
+   "file": "ep21-9.webp",
+   "w": 800,
+   "h": 727,
+   "alt": "Comic, part 9 of 14: Jo: Read the label: the model, then watt-hours. Grandma June: Watt-what?"
+  },
+  {
+   "file": "ep21-10.webp",
+   "w": 800,
+   "h": 870,
+   "alt": "Comic, part 10 of 14: Board, Watt-hours: mAh x 3.7 V / 1,000: 10,000 mAh about 37 Wh; 20,000 mAh about 74 Wh; 27,027 mAh 100 Wh, the line; Over 160 Wh not allowed on a plane FAA PackSafe (updated Aug 11, 2026); the 3.7 V rule used by AP and American Airlines. The printed Wh wins."
+  },
+  {
+   "file": "ep21-11.webp",
+   "w": 800,
+   "h": 1150,
+   "alt": "Comic, part 11 of 14: Grandma June: Only ONE power bank on Southwest?!"
+  },
+  {
+   "file": "ep21-12.webp",
+   "w": 800,
+   "h": 900,
+   "alt": "Comic, part 12 of 14: Board, Airline limits, Dec 2026: Southwest 1 per person, 100 Wh max (Apr 20, 2026); Delta, American 2 each, 100 Wh max (May 1, 2026); All of them carry-on only, never checked; Not allowed overhead bin or seat-power charging FAA PackSafe; Southwest, Delta and American baggage pages read Dec 9, 2026."
+  },
+  {
+   "file": "ep21-13.webp",
+   "w": 800,
+   "h": 937,
+   "alt": "Comic, part 13 of 14: Caption: Two days later. Grandma June: One bank, in my purse, out where they can see it."
+  },
+  {
+   "file": "ep21-14.webp",
+   "w": 800,
+   "h": 1124,
+   "alt": "Comic, part 14 of 14: Grandma June: Goodbye, brick. You were a good brick. Vera: Send this to anyone flying home this month! Every 2025-2026 power bank recall, each airline's limit and the safer picks are below."
+  }
+ ],
+ "transcript": [
+  "Verdict Picks Toon: Grandma June's Puffy Brick",
+  "Jo: Grandma, NOT in the checked bag!",
+  "(Sound: GASP)",
+  "Grandma June: My trusty brick! Ten years and never a fuss.",
+  "Jo: It's puffy. Batteries aren't supposed to be puffy.",
+  "Grandma June: Maybe it ate well?",
+  "Vera: Swollen? Don't charge it. Don't fly it.",
+  "(Sound: !!)",
+  "Board, A swollen battery: stop using it: Stop smell, bulge, leak, heat or noise; Never in the household trash or recycling bin; Take it to a household hazardous waste site; Report fires at SaferProducts.gov",
+  "CPSC recall notices; NFPA-based fire-safety tip sheet (Michigan Tech, 2026).",
+  "Jo: Next: is your new one on the recall list?",
+  "Grandma June: Recalled? It's brand new!",
+  "Board, Power bank recalls, 2025-2026: Anker A1263 about 1.16 million (Jun 2025); Casely E33A about 429,200, reannounced Apr 2026; INIU BI-B41 about 210,000 (Dec 2025); HAIARA about 11,000 (Oct 2026)",
+  "cpsc.gov recall notices. Check the model AND serial number on the label.",
+  "Jo: Read the label: the model, then watt-hours.",
+  "Grandma June: Watt-what?",
+  "Board, Watt-hours: mAh x 3.7 V / 1,000: 10,000 mAh about 37 Wh; 20,000 mAh about 74 Wh; 27,027 mAh 100 Wh, the line; Over 160 Wh not allowed on a plane",
+  "FAA PackSafe (updated Aug 11, 2026); the 3.7 V rule used by AP and American Airlines. The printed Wh wins.",
+  "Grandma June: Only ONE power bank on Southwest?!",
+  "Board, Airline limits, Dec 2026: Southwest 1 per person, 100 Wh max (Apr 20, 2026); Delta, American 2 each, 100 Wh max (May 1, 2026); All of them carry-on only, never checked; Not allowed overhead bin or seat-power charging",
+  "FAA PackSafe; Southwest, Delta and American baggage pages read Dec 9, 2026.",
+  "Caption: Two days later.",
+  "Grandma June: One bank, in my purse, out where they can see it.",
+  "Grandma June: Goodbye, brick. You were a good brick.",
+  "Vera: Send this to anyone flying home this month!",
+  "Every 2025-2026 power bank recall, each airline's limit and the safer picks are below."
+ ]
+}

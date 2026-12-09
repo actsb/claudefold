@@ -1,34 +1,143 @@
 {
-  "category": "generic",
-  "buy_title": "The exact power bank safety to order, and what to check on the listing",
-  "buy_total": "The button shows today's price; as an Amazon Associate we earn from qualifying purchases, and it never changes what you pay.",
-  "cards": [
-    {
-      "id": "power-bank-recalls-flying",
-      "category": "generic",
-      "name": "Power bank recalls and airline rules 2026",
-      "short": "power bank safety",
-      "badge": "WRITE: category · why it is the value pick",
-      "chip": "WRITE: three spec words",
-      "art": {
-        "shape": "tile",
-        "label": "power bank safety"
-      },
-      "price": "WRITE: a price band, or a non-Amazon price with source and date (never an Amazon price)",
-      "buy_if": "WRITE: who it is for",
-      "skip_if": "WRITE: who should skip it and what to buy instead",
-      "owners": "WRITE: praise / complaints from owner reviews at non-Amazon retailers or forums, with source and date (never Amazon stars, counts or quotes)",
-      "cta": "https://www.amazon.com/s?k=Anker+Nano+power+bank&tag=verdictpicks-20",
-      "video": "",
-      "video_title": "",
-      "video_channel": "",
-      "video_why": "",
-      "buy": {
-        "tier": "The pick",
-        "pick": "WRITE: exact variant/size/colour",
-        "check": "WRITE: sold-by line, model number, what marks a counterfeit",
-        "label": "See today's price"
-      }
-    }
-  ]
+ "category": "generic",
+ "buy_title": "Power banks that pass every US airline's rule, and are on no recall list",
+ "buy_total": "The buttons are paid links: as an Amazon Associate we earn from qualifying purchases, and it never changes what you pay. Prices in this guide come from Anker, UGREEN, INIU, Baseus and Best Buy on December 9, 2026 and move with sales; the buttons show today's price.",
+ "buy_kicker": "Our first pick, and our last word",
+ "cards": [
+  {
+   "id": "anker-nano",
+   "name": "Anker Nano Power Bank 30W, built-in USB-C cable (A1259)",
+   "short": "Anker Nano A1259",
+   "badge": "Our top pick to fly with · smallest, cable built in, no recall",
+   "chip": "10,000 mAh · about 36 Wh · 30 W · 7.6 oz",
+   "price": "$35.99 at Best Buy (search results, Dec 9, 2026); $49.99 at anker.com (Dec 9, 2026)",
+   "buy_if": "you want one power bank that meets every US airline's rule, Southwest's one-bank limit included: about 36 Wh is a third of the 100 Wh line, and the USB-C cable is part of the case, so there is nothing to forget at security.",
+   "skip_if": "you charge a laptop or travel for a week without outlets: the UGREEN Nexode 20,000 mAh (72 Wh) is still under 100 Wh. Want it to stick to an iPhone? The Anker MagGo A1654.",
+   "owners": "Walmart listings 4.6 to 4.7 and Best Buy 4.2 from 24 reviews (search results, Dec 9, 2026). Praise: the cable and the percentage display. Complaints: the built-in cable failing early (3 reviews seen) and heat on long charges (2). Android Central's reviewer used one for nearly two years without trouble.",
+   "cta": "https://www.amazon.com/s?k=Anker+Nano+Power+Bank+30W+built-in+USB-C+cable+A1259&tag=verdictpicks-20",
+   "video": "Wgi8EmYN9LM",
+   "video_title": "Fast Portable 30 Watt Charging: Anker Nano Power Bank with Built in USB C Cable Review",
+   "video_channel": "Adam Talks Tech",
+   "video_why": "a hands-on look at the A1259: the built-in cable, the display and how fast it charges a phone.",
+   "buy": {
+    "tier": "Top pick",
+    "pick": "Anker Nano Power Bank (10K, 30W, Built-In USB-C Cable), model A1259 (A1259H11 at Best Buy)",
+    "check": "A1259 on the listing and on the bottom of the case. Not the recalled A1257 (22.5W) or A1263 (PowerCore 10000). Anker boxes carry a code you can check at anker.com/verify.",
+    "label": "See today's price"
+   },
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "Anker Nano A1259"
+   }
+  },
+  {
+   "id": "ugreen-20k",
+   "name": "UGREEN Nexode Power Bank 20,000 mAh 130W (model 35524)",
+   "short": "UGREEN Nexode 20K 130W",
+   "badge": "The big one that still flies · 72 Wh, charges a laptop",
+   "chip": "20,000 mAh · 72 Wh · 100 W USB-C · 2-year warranty",
+   "price": "$57.99 at us.ugreen.com (Dec 9, 2026); $54.99 at Best Buy (search results, Dec 9, 2026)",
+   "buy_if": "you need to charge a laptop or two phones for days: 72 Wh is the most energy here, still under the 100 Wh line, and at $57.99 it is about 81 cents per watt-hour, the lowest of our picks.",
+   "skip_if": "you fly Southwest and also carry a MagSafe bank: Southwest allows one power bank per person. If you only charge a phone, the Anker Nano is half the weight.",
+   "owners": "Owners of UGREEN's 20,000 mAh banks at Best Buy and Walmart praise the speed and the display; the most common complaint is weight and bulk (search results, Dec 9, 2026). No CPSC recall for any UGREEN power bank.",
+   "cta": "https://www.amazon.com/s?k=UGREEN+Nexode+Power+Bank+20000mAh+130W&tag=verdictpicks-20",
+   "buy": {
+    "tier": "For laptops",
+    "pick": "UGREEN Nexode Power Bank 20000mAh 130W (model 35524), black",
+    "check": "72Wh printed on the case. Not the 45W PB536 or the 165W 25,000 mAh model (90 Wh): both are fine to fly, but they are different banks.",
+    "label": "See today's price"
+   },
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "UGREEN Nexode 20K 130W"
+   },
+   "video": "",
+   "video_title": "",
+   "video_channel": "",
+   "video_why": ""
+  },
+  {
+   "id": "anker-maggo",
+   "name": "Anker MagGo Power Bank 10K, Qi2 15W (A1654)",
+   "short": "Anker MagGo A1654",
+   "badge": "For iPhone, magnetic · Qi2 15 W with a display and stand",
+   "chip": "10,000 mAh · 38.5 Wh · Qi2 15 W · 8.8 oz",
+   "price": "$71.99 at Best Buy (search results, Dec 9, 2026); $89.99 at anker.com (Dec 9, 2026)",
+   "buy_if": "you have an iPhone 12 or newer and want to charge it without a cable: Qi2 15 W, a screen that shows the exact percentage, a fold-out stand, 38.5 Wh on the label.",
+   "skip_if": "you own an older Anker MagGo: check the bottom first, because the 7.5 W MagGo A1652 is under recall 25-466 (cpsc.gov). Android phone? The Anker Nano is cheaper and faster by cable.",
+   "owners": "Best Buy 4.7 from 366 reviews, Verizon 4.3 from 38 (search results, Dec 9, 2026). Praise: the display and the magnet. Complaints: heat while charging wirelessly (3+ reviews seen) and slipping off thick cases (3).",
+   "cta": "https://www.amazon.com/s?k=Anker+MagGo+Power+Bank+10K+Qi2+A1654&tag=verdictpicks-20",
+   "buy": {
+    "tier": "For iPhone",
+    "pick": "Anker MagGo Power Bank (10K), Qi2 Certified 15W, model A1654 (A1654H11 at Best Buy)",
+    "check": "A1654 and Qi2 on the listing. The older MagGo A1652 (7.5 W, same 'MagGo 10K' name) is recalled.",
+    "label": "See today's price"
+   },
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "Anker MagGo A1654"
+   },
+   "video": "",
+   "video_title": "",
+   "video_channel": "",
+   "video_why": ""
+  },
+  {
+   "id": "iniu-p50",
+   "name": "INIU Pocket Rocket P50 10,000 mAh 45W (P50-E1)",
+   "short": "INIU Pocket Rocket P50",
+   "badge": "The budget pick · smallest and lightest here",
+   "chip": "10,000 mAh · 45 W · 5.6 oz · 3-year warranty",
+   "price": "$34.99 at iniushop.com (Dec 9, 2026)",
+   "buy_if": "you want the smallest, lightest 10,000 mAh bank with a fast 45 W port and a 3-year warranty for the least money.",
+   "skip_if": "a brand's recall record matters to you: INIU recalled about 210,000 BI-B41 banks in December 2025 (cpsc.gov), and Trustpilot reviewers say its refunds were slow. The Anker Nano costs a little more at Best Buy.",
+   "owners": "Little independent owner data: INIU's own store shows 4.7 to 4.9 (brand-hosted). Reviewed.com and MobileSyrup (April 2026) praise the size; it is not wireless. Brand-level Trustpilot complaints: slow refund handling.",
+   "cta": "https://www.amazon.com/s?k=INIU+Pocket+Rocket+P50+power+bank+45W&tag=verdictpicks-20",
+   "buy": {
+    "tier": "Budget",
+    "pick": "INIU Pocket Rocket P50, model P50-E1, 10,000 mAh 45W",
+    "check": "P50 on the listing and the case. Not the recalled BI-B41 (serials 000G21, 000H21, 000I21, 000L21).",
+    "label": "See today's price"
+   },
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "INIU Pocket Rocket P50"
+   },
+   "video": "",
+   "video_title": "",
+   "video_channel": "",
+   "video_why": ""
+  },
+  {
+   "id": "baseus-am61",
+   "name": "Baseus PicoGo AM61 Qi2.2 10,000 mAh 45W",
+   "short": "Baseus PicoGo AM61",
+   "badge": "Faster magnetic charging · Qi2.2 25 W plus a built-in cable",
+   "chip": "10,000 mAh · about 37 Wh · Qi2.2 25 W · built-in USB-C",
+   "price": "$69.99 at baseus.com, $53.99 with the site's AM61 code (Dec 9, 2026)",
+   "buy_if": "you have an iPhone 16 or 17 and want the faster 25 W magnetic charging, plus a cable for a second device: Macworld measured 0 to 50% in 32 minutes against 45 at 15 W.",
+   "skip_if": "you want long owner track records: the AM61 is new and Baseus recalled two earlier banks (the BS-30KP365 in 2025 and the PPCXM06/PPCXW06 in 2024, cpsc.gov). Baseus lists a 7-day return window.",
+   "owners": "Too few owner reviews yet: Best Buy shows a handful for Baseus's PicoGo line, praising the size and holding charge, with one complaint about the cable end (search results, Dec 9, 2026).",
+   "cta": "https://www.amazon.com/s?k=Baseus+PicoGo+AM61+Qi2.2+power+bank&tag=verdictpicks-20",
+   "buy": {
+    "tier": "Qi2.2",
+    "pick": "Baseus PicoGo AM61, Qi2.2 25W magnetic, 10,000 mAh, built-in USB-C cable",
+    "check": "AM61 on the listing. Not the recalled BS-30KP365 or the PPCXM06/PPCXW06 magnetic banks.",
+    "label": "See today's price"
+   },
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "Baseus PicoGo AM61"
+   },
+   "video": "",
+   "video_title": "",
+   "video_channel": "",
+   "video_why": ""
+  }
+ ]
 }

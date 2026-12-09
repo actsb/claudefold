@@ -4158,9 +4158,165 @@
      "seen": "$949, ships early January, Dec 8, 2026"
     }
    ]
+  },
+  {
+   "key": "anker-nano-a1259",
+   "category": "tech",
+   "name": "Anker Nano Power Bank 30W, built-in cable (A1259)",
+   "guide": "power-bank-recalls-flying",
+   "card": [
+    "posts/2026-12-power-bank-recalls-airline-rules-2026",
+    "anker-nano"
+   ],
+   "model": "A1259 (A1259H11 at Best Buy). Not the recalled A1257 or A1263.",
+   "street": "$35.99 at Best Buy (search results, Dec 9, 2026); $49.99 at anker.com (Dec 9, 2026)",
+   "good": "$39 or less",
+   "great": "$32 or less",
+   "verdict": "buy",
+   "why": "$35.99 at Best Buy on Dec 9, 2026 is under our good line and about $1 per watt-hour; no recall on the A1259.",
+   "sources": "anker.com and Best Buy/Walmart search results, Dec 9, 2026",
+   "checked": "2026-12-09",
+   "stores": [
+    {
+     "name": "Anker",
+     "url": "https://www.anker.com/products/a1259-built-in-cable-power-bank-10000mah",
+     "seen": "$49.99, Dec 9, 2026"
+    },
+    {
+     "name": "Best Buy",
+     "url": "https://www.bestbuy.com/product/anker-nano-power-bank-10000mah-30w-w-built-in-usb-c-cable-black/JJ858RCWXJ",
+     "seen": "$35.99 in search results, Dec 9, 2026"
+    },
+    {
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/Anker-Nano-Power-Bank-10K-Portable-Charger-Built-in-USB-C-Cable-PD-30W-Max-Output-1-USB-C-1-USB-A-Compatible-iPhone-16-15-Series-MacBook-Galaxy-iPad/5274782036",
+     "seen": "$43.49 in search results, Dec 9, 2026"
+    }
+   ]
+  },
+  {
+   "key": "ugreen-nexode-20k-130w",
+   "category": "tech",
+   "name": "UGREEN Nexode Power Bank 20,000 mAh 130W (35524)",
+   "guide": "power-bank-recalls-flying",
+   "card": [
+    "posts/2026-12-power-bank-recalls-airline-rules-2026",
+    "ugreen-20k"
+   ],
+   "model": "Model 35524, 72 Wh. Not the 45W PB536 or the 25,000 mAh 165W.",
+   "street": "$57.99 at us.ugreen.com (Dec 9, 2026); $54.99 at Best Buy (search results, Dec 9, 2026)",
+   "good": "$55 or less",
+   "great": "$49 or less",
+   "verdict": "buy",
+   "why": "$54.99 at Best Buy matches UGREEN's Black Friday price; about 76 cents per watt-hour, the lowest in our guide.",
+   "sources": "us.ugreen.com and Best Buy search results, Dec 9, 2026",
+   "checked": "2026-12-09",
+   "stores": [
+    {
+     "name": "UGREEN",
+     "url": "https://us.ugreen.com/products/ugreen-nexode-power-bank-20000mah-130w",
+     "seen": "$57.99, Dec 9, 2026"
+    },
+    {
+     "name": "Best Buy",
+     "url": "https://www.bestbuy.com/site/ugreen-nexode-130w-20000mah-power-bank-3-port-portable-charger-for-laptops-tablets-cell-phones-black/6621269.p?skuId=6621269",
+     "seen": "$54.99 to $59.98 in search results, Dec 9, 2026"
+    }
+   ]
+  },
+  {
+   "key": "anker-maggo-a1654",
+   "category": "tech",
+   "name": "Anker MagGo Power Bank 10K, Qi2 15W (A1654)",
+   "guide": "power-bank-recalls-flying",
+   "card": [
+    "posts/2026-12-power-bank-recalls-airline-rules-2026",
+    "anker-maggo"
+   ],
+   "model": "A1654 (Qi2, display, stand). The older 7.5 W MagGo A1652 is recalled.",
+   "street": "$71.99 at Best Buy (search results, Dec 9, 2026); $89.99 at anker.com (Dec 9, 2026)",
+   "good": "$72 or less",
+   "great": "$65 or less",
+   "verdict": "ok",
+   "why": "$71.99 at Best Buy on Dec 9, 2026 is at our good line; it was reportedly $69.99 at Anker on Black Friday (unconfirmed).",
+   "sources": "anker.com and Best Buy/Walmart search results, Dec 9, 2026",
+   "checked": "2026-12-09",
+   "stores": [
+    {
+     "name": "Anker",
+     "url": "https://www.anker.com/products/a1654-maggo-10000mah-qi2-power-bank-magsafe-compatible",
+     "seen": "$89.99, Dec 9, 2026"
+    },
+    {
+     "name": "Best Buy",
+     "url": "https://www.bestbuy.com/product/anker-maggo-power-bank-qi2-certified-15w-10000mah-portable-charger-white/JJ858RJ7HG",
+     "seen": "$71.99 in search results, Dec 9, 2026"
+    },
+    {
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/Anker-MagGo-Power-Bank-Qi2-Certified-15W-Ultra-Fast-MagSafe-Compatible-Portable-Charger-10-000mAh-Battery-Pack-Smart-Display-Foldable-Stand-iPhone-15/5805055586",
+     "seen": "$89.99 in search results, Dec 9, 2026"
+    }
+   ]
+  },
+  {
+   "key": "iniu-p50",
+   "category": "tech",
+   "name": "INIU Pocket Rocket P50 10,000 mAh 45W (P50-E1)",
+   "guide": "power-bank-recalls-flying",
+   "card": [
+    "posts/2026-12-power-bank-recalls-airline-rules-2026",
+    "iniu-p50"
+   ],
+   "model": "P50-E1. Not the recalled BI-B41.",
+   "street": "$34.99 at iniushop.com (Dec 9, 2026)",
+   "good": "$32 or less",
+   "great": "$28 or less",
+   "verdict": "ok",
+   "why": "$34.99 at INIU on Dec 9, 2026, the only US store we confirmed; 3-year warranty, but INIU's refunds were slow, owners say.",
+   "sources": "iniushop.com, Dec 9, 2026",
+   "checked": "2026-12-09",
+   "stores": [
+    {
+     "name": "INIU",
+     "url": "https://iniushop.com/products/new-colorful-iniu-carry-p50-e1-power-bank-45w-smallest-10000mah",
+     "seen": "$34.99, Dec 9, 2026"
+    }
+   ]
+  },
+  {
+   "key": "baseus-picogo-am61",
+   "category": "tech",
+   "name": "Baseus PicoGo AM61 Qi2.2 10,000 mAh 45W",
+   "guide": "power-bank-recalls-flying",
+   "card": [
+    "posts/2026-12-power-bank-recalls-airline-rules-2026",
+    "baseus-am61"
+   ],
+   "model": "AM61. Not the recalled BS-30KP365 or PPCXM06/PPCXW06.",
+   "street": "$69.99 at baseus.com, $53.99 with the AM61 code (Dec 9, 2026)",
+   "good": "$55 or less",
+   "great": "$49 or less",
+   "verdict": "ok",
+   "why": "$53.99 with Baseus's code on Dec 9, 2026 meets our good line; Baseus lists only a 7-day return window.",
+   "sources": "baseus.com, Dec 9, 2026; Best Buy listing",
+   "checked": "2026-12-09",
+   "stores": [
+    {
+     "name": "Baseus",
+     "url": "https://www.baseus.com/products/picogo-am61-qi2-2-magnetic-power-bank-10000mah-45w",
+     "seen": "$69.99 ($53.99 with code AM61), Dec 9, 2026"
+    },
+    {
+     "name": "Best Buy",
+     "url": "https://www.bestbuy.com/product/baseus-picogo-qi2-2-certified-10000mah-magnetic-power-bank-45w-pd-fast-charge-with-built-in-usb-c-cable-black/J3GWGXK3TC/sku/12379079",
+     "seen": "listed (model AM61), price not shown, Dec 9, 2026"
+    }
+   ]
   }
  ],
  "changelog": [
+  "Dec 9, 2026: power bank recalls and airline rules. Added the Anker Nano A1259 ($35.99 at Best Buy: buy), UGREEN Nexode 20K 130W ($54.99 at Best Buy: buy), Anker MagGo A1654 ($71.99 at Best Buy: ok), INIU P50 ($34.99 at INIU: ok) and Baseus PicoGo AM61 ($53.99 with code at Baseus: ok). None is on a CPSC recall; Anker's A1257, A1263, A1647, A1652, A1681 and A1689 are.",
   "Dec 8, 2026: portable power stations improve day. Anker SOLIX C1000 Gen 2 re-checked ($799 list, 3–7 weeks to ship at Anker; $470 in Black Friday week: wait for $499 or less). Jackery Explorer 2000 v2 re-checked (wait for $799 or less). Added the EcoFlow DELTA 3 Plus ($719 pre-order at EcoFlow: wait) and the BLUETTI Elite 200 V2 ($949 at BLUETTI: ok). No CPSC recall on any of them.",
   "Dec 7, 2026: spot cleaners for pet accidents. Added the Little Green Pet Pro 3909/3908 ($139.99 at Target: ok) and the SpotClean Pro 3624 ($164.79 list, no holiday sale: wait). Hoover CleanSlate FH14000 re-checked ($99.99 at Hoover and Target: ok). No CPSC recall for any Little Green, SpotClean or CleanSlate.",
   "Dec 6, 2026: Bissell Little Green 1400B re-checked for the improve day: $84.99 at Bissell (extended Cyber Week price), now buy (was ok). Added the Little Green Mini 4075/4064T ($79.99 at Target: ok) and the Hoover CleanSlate FH14000 ($99.99 at Hoover and Target: ok). No CPSC recall for any of them; Bissell's April 2026 recall is the Steam Shot steamers.",

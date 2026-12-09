@@ -215,5 +215,25 @@
   ],
   "checked": "December 8, 2026",
   "anchor": "measured"
+ },
+ "2026-12-power-bank-recalls-airline-rules-2026": {
+  "pick": "Anker Nano Power Bank 30W (A1259)",
+  "why": "about 36 Wh with the USB-C cable built in, on none of Anker's recalls, and fine even as your only bank on Southwest.",
+  "lines": [
+   [
+    "Price line",
+    "$35.99 at Best Buy (search results, December 9, 2026); $49.99 at anker.com the same day."
+   ],
+   [
+    "Airline limit",
+    "Southwest allows one power bank since April 20, 2026; Delta and American two since May 1, 2026, 100 Wh each (airline pages, December 9, 2026)."
+   ],
+   [
+    "Model-number trap",
+    "The recalled Anker A1257, A1263 and MagGo A1652 look like the A1259 and MagGo A1654: read the number on the bottom (cpsc.gov)."
+   ]
+  ],
+  "checked": "December 9, 2026",
+  "anchor": "recalls"
  }
 }

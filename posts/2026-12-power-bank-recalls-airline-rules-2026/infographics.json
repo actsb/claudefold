@@ -1,84 +1,363 @@
 [
-  {
-    "type": "steps",
-    "name": "howto",
-    "title": "The power bank safety in five minutes",
-    "sub": "WRITE: what the steps get you",
-    "footer": "WRITE: source (the manual, the brand's page)",
-    "items": [
-      {
-        "head": "WRITE",
-        "body": "WRITE"
-      },
-      {
-        "head": "WRITE",
-        "body": "WRITE"
-      },
-      {
-        "head": "WRITE",
-        "body": "WRITE"
-      },
-      {
-        "head": "WRITE",
-        "body": "WRITE"
-      },
-      {
-        "head": "WRITE",
-        "body": "WRITE"
-      },
-      {
-        "head": "WRITE",
-        "body": "WRITE"
-      }
+ {
+  "type": "matrix",
+  "name": "recalls",
+  "title": "Power bank recalls to check, 2025–2026",
+  "sub": "US recalls from cpsc.gov: model, units, date and the remedy",
+  "footer": "cpsc.gov recall notices 25-338, 25-466, 25-248, 26-090, 26-135, 26-418 and the Sep and Oct 2026 notices, read Dec 9, 2026. Units are US units. Check the serial number on each notice: not every unit of a model is affected. *Belkin's 83,500 includes its MMA008 charging stand.",
+  "columns": [
+   {
+    "head": "Brand and model",
+    "w": 290
+   },
+   {
+    "head": "US units",
+    "w": 130
+   },
+   {
+    "head": "Recalled",
+    "w": 150
+   },
+   {
+    "head": "Remedy",
+    "w": 200
+   }
+  ],
+  "rows": [
+   {
+    "verdict": "no",
+    "cells": [
+     "Anker PowerCore 10000 A1263",
+     "1,158,000",
+     "Jun 12, 2025",
+     "Replacement"
     ]
-  },
-  {
-    "type": "stores",
-    "name": "stores",
-    "title": "Where to buy it, and why Amazon usually wins",
-    "sub": "WRITE: month, what was compared",
-    "footer": "Prices and policies as seen in the month of writing; the buttons show today's.",
-    "rows": [
-      {
-        "store": "Amazon",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
-        "verdict": "win"
-      },
-      {
-        "store": "Walmart",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
-        "verdict": "ok"
-      },
-      {
-        "store": "Target",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
-        "verdict": "ok"
-      },
-      {
-        "store": "Brand store",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
-        "verdict": "ok"
-      },
-      {
-        "store": "Temu / look-alikes",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
-        "verdict": "no"
-      }
+   },
+   {
+    "verdict": "no",
+    "cells": [
+     "Anker A1257, A1647, A1652, Zolo A1681, A1689",
+     "481,000",
+     "Sep 18, 2025",
+     "Refund or gift card"
     ]
-  }
+   },
+   {
+    "verdict": "no",
+    "cells": [
+     "Casely Power Pods E33A",
+     "429,200",
+     "Apr 16, 2026 (again)",
+     "Replacement"
+    ]
+   },
+   {
+    "verdict": "no",
+    "cells": [
+     "INIU BI-B41",
+     "210,000",
+     "Dec 5, 2025",
+     "Refund"
+    ]
+   },
+   {
+    "verdict": "no",
+    "cells": [
+     "Belkin BPB002, PB0003",
+     "83,500*",
+     "Nov 13, 2025",
+     "Refund or credit"
+    ]
+   },
+   {
+    "verdict": "no",
+    "cells": [
+     "Baseus BS-30KP365",
+     "55,380",
+     "May 1, 2025",
+     "Replacement"
+    ]
+   },
+   {
+    "verdict": "no",
+    "cells": [
+     "ESR HaloLock 2G505, 2G505B, 2G512B, 2G520",
+     "43,500",
+     "Aug 2025, expanded",
+     "Refund"
+    ]
+   },
+   {
+    "verdict": "no",
+    "cells": [
+     "XO Poppy Power Trip (TJX, Marshalls)",
+     "32,400",
+     "Sep 3, 2026",
+     "Gift card"
+    ]
+   },
+   {
+    "verdict": "no",
+    "cells": [
+     "NEWDERY ZHX-PB22",
+     "21,380",
+     "Sep 24, 2026",
+     "Refund"
+    ]
+   },
+   {
+    "verdict": "no",
+    "cells": [
+     "HAIARA W5 PRO",
+     "11,000",
+     "Oct 29, 2026",
+     "Stop using"
+    ]
+   }
+  ]
+ },
+ {
+  "type": "matrix",
+  "name": "airlines",
+  "title": "What each US airline allows, December 2026",
+  "sub": "How many power banks, the watt-hour cap, and where they go",
+  "footer": "FAA PackSafe (updated Aug 11, 2026); southwest.com, delta.com, aa.com, united.com and jetblue.com baggage pages read Dec 9, 2026. *Delta's and United's Wh rules are summarised from their pages; check before you fly.",
+  "columns": [
+   {
+    "head": "Airline",
+    "w": 170
+   },
+   {
+    "head": "How many",
+    "w": 170
+   },
+   {
+    "head": "Wh cap",
+    "w": 150
+   },
+   {
+    "head": "Rules on board",
+    "w": 280
+   }
+  ],
+  "rows": [
+   {
+    "verdict": "ok",
+    "cells": [
+     "FAA baseline",
+     "No limit ≤100 Wh",
+     "100 Wh; 2 up to 160",
+     "Carry-on only"
+    ]
+   },
+   {
+    "verdict": "no",
+    "cells": [
+     "Southwest",
+     "1 (Apr 20, 2026)",
+     "100 Wh",
+     "Visible when in use"
+    ]
+   },
+   {
+    "verdict": "ok",
+    "cells": [
+     "Delta",
+     "2 (May 1, 2026)",
+     "100 Wh*",
+     "No bins, no recharging"
+    ]
+   },
+   {
+    "verdict": "ok",
+    "cells": [
+     "American",
+     "2 (May 1, 2026)",
+     "100 Wh",
+     "No bins, no seat power"
+    ]
+   },
+   {
+    "verdict": "ok",
+    "cells": [
+     "United",
+     "2",
+     "100 Wh; 2 up to 160*",
+     "No bins, no seat power"
+    ]
+   },
+   {
+    "verdict": "ok",
+    "cells": [
+     "JetBlue",
+     "2",
+     "not stated",
+     "Don't charge devices"
+    ]
+   }
+  ]
+ },
+ {
+  "type": "matrix",
+  "name": "picks",
+  "title": "Five power banks with no recall, side by side",
+  "sub": "Watt-hours, output, the lowest price we saw outside Amazon and cost per Wh, Dec 9, 2026",
+  "footer": "Specs from anker.com, us.ugreen.com, iniushop.com and baseus.com. Prices: maker stores read Dec 9, 2026; Best Buy from search results the same day. *Estimated from 10,000 mAh x 3.6–3.7 V; read the label. Cost per Wh is our arithmetic.",
+  "columns": [
+   {
+    "head": "Model",
+    "w": 260
+   },
+   {
+    "head": "Wh",
+    "w": 90
+   },
+   {
+    "head": "Max out",
+    "w": 140
+   },
+   {
+    "head": "Lowest seen",
+    "w": 150
+   },
+   {
+    "head": "$ per Wh",
+    "w": 110
+   }
+  ],
+  "rows": [
+   {
+    "verdict": "win",
+    "cells": [
+     "Anker Nano A1259",
+     "36*",
+     "30 W",
+     "$35.99 BB",
+     "$1.00"
+    ]
+   },
+   {
+    "verdict": "win",
+    "cells": [
+     "UGREEN Nexode 20K 130W",
+     "72",
+     "100 W",
+     "$54.99 BB",
+     "$0.76"
+    ]
+   },
+   {
+    "verdict": "ok",
+    "cells": [
+     "Anker MagGo A1654",
+     "38.5",
+     "Qi2 15 W",
+     "$71.99 BB",
+     "$1.87"
+    ]
+   },
+   {
+    "verdict": "ok",
+    "cells": [
+     "INIU P50",
+     "37*",
+     "45 W",
+     "$34.99 INIU",
+     "$0.95"
+    ]
+   },
+   {
+    "verdict": "ok",
+    "cells": [
+     "Baseus PicoGo AM61",
+     "37*",
+     "Qi2.2 25 W",
+     "$53.99 code",
+     "$1.46"
+    ]
+   }
+  ]
+ },
+ {
+  "type": "steps",
+  "name": "howto",
+  "title": "Check your power bank in five minutes",
+  "sub": "Six steps before a flight or a gift",
+  "footer": "CPSC recall notices; FAA PackSafe (Aug 11, 2026); NFPA-based tip sheet (Michigan Tech, 2026); Anker counterfeit check at anker.com/verify.",
+  "items": [
+   {
+    "head": "Read the bottom",
+    "body": "Brand, model number, serial and the Wh rating. No Wh printed? Some airlines refuse it."
+   },
+   {
+    "head": "Search the recall",
+    "body": "Model on our Recall Check or cpsc.gov; then the serial on the notice."
+   },
+   {
+    "head": "Look and feel",
+    "body": "Swollen, hot, leaking, smelly or cracked: stop using it, today."
+   },
+   {
+    "head": "Do the Wh math",
+    "body": "mAh x 3.7 ÷ 1,000. 10,000 mAh is about 37 Wh; the line is 100."
+   },
+   {
+    "head": "Count your banks",
+    "body": "Southwest allows one; Delta, American and United two."
+   },
+   {
+    "head": "Dispose of it right",
+    "body": "Never in the trash or recycling bin: a household hazardous waste site."
+   }
+  ]
+ },
+ {
+  "type": "stores",
+  "name": "stores",
+  "title": "Where we found each pick",
+  "sub": "What each store showed on Dec 9, 2026",
+  "footer": "Maker stores read Dec 9, 2026; Best Buy and Walmart prices from search results the same day (their pages blocked our reader). The buttons show today's price.",
+  "rows": [
+   {
+    "store": "Best Buy",
+    "price": "Nano $35.99; MagGo $71.99; UGREEN $54.99",
+    "ship": "Per Best Buy",
+    "returns": "Per Best Buy",
+    "note": "Lowest we saw for three picks",
+    "verdict": "win"
+   },
+   {
+    "store": "Anker",
+    "price": "Nano $49.99; MagGo $89.99",
+    "ship": "Per Anker",
+    "returns": "Per Anker",
+    "note": "Check codes at anker.com/verify",
+    "verdict": "ok"
+   },
+   {
+    "store": "UGREEN",
+    "price": "Nexode 20K 130W $57.99",
+    "ship": "Per UGREEN",
+    "returns": "Per UGREEN",
+    "note": "2-year warranty",
+    "verdict": "ok"
+   },
+   {
+    "store": "INIU",
+    "price": "P50 $34.99",
+    "ship": "Per INIU",
+    "returns": "Per INIU",
+    "note": "Only US store we confirmed",
+    "verdict": "ok"
+   },
+   {
+    "store": "Baseus",
+    "price": "AM61 $69.99, $53.99 with code",
+    "ship": "Per Baseus",
+    "returns": "7 days",
+    "note": "Short return window",
+    "verdict": "ok"
+   }
+  ]
+ }
 ]

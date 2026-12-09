@@ -2,13 +2,13 @@
   "strips": [
     {
       "id": "in-real-life",
-      "card": "power-bank-recalls-flying",
-      "title": "A day with the power bank safety — in real life",
+      "card": "anker-nano",
+      "title": "A power bank on a holiday flight: in real life",
       "panels": [
         {
           "glyph": "clock",
-          "head": "WRITE",
-          "text": "WRITE",
+          "head": "Night before",
+          "text": "Read the bottom: model, serial, Wh. Look it up on cpsc.gov. Puffy? It stays home.",
           "host": {
             "pose": "present"
           }
@@ -16,18 +16,18 @@
         {
           "glyph": "check",
           "product": true,
-          "head": "WRITE",
-          "text": "WRITE"
+          "head": "Packing",
+          "text": "Power bank in the carry-on or your pocket. Never in a checked bag, never in the overhead bin."
         },
         {
           "glyph": "warning",
-          "head": "WRITE",
-          "text": "WRITE"
+          "head": "Gate check",
+          "text": "Bag taken at the gate? Take the power bank out first and keep it with you (FAA)."
         },
         {
           "glyph": "sun",
-          "head": "WRITE",
-          "text": "WRITE",
+          "head": "In the air",
+          "text": "Use it where you can see it. No charging it from seat power; on Korean airlines, no use at all.",
           "host": {
             "pose": "thumbsup"
           }
