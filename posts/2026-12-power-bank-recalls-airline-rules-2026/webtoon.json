@@ -1,0 +1,466 @@
+{
+ "id": "ep21",
+ "series": "Verdict Picks Toon",
+ "episode": "Episode 21 · Power bank recalls and airline rules",
+ "ai_art": true,
+ "title": "Grandma June's Puffy Brick",
+ "subtitle": "The night before a holiday flight, Grandma packs her ten-year-old power bank in the checked suitcase. Jo has questions.",
+ "end": "Every 2025-2026 power bank recall, each airline's limit and the safer picks are below.",
+ "panels": [
+  {
+   "gap": 120,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "cast": [
+     "jo",
+     "june"
+    ],
+    "prompt": "Night before a holiday flight, a cozy bedroom with an open hard-shell suitcase on the bed. Grandma June, smiling innocently, is tucking a chunky old plain grey battery brick (no logo, slightly puffed up and bulging in the middle) between folded sweaters in the suitcase. Jo bursts in at the doorway, eyes wide in comic horror, one arm outstretched. Funny, expressive. Vertical composition, the bedroom ceiling and plain wall fill the top third calmly. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "Grandma, NOT in the checked bag!",
+     "x": 420,
+     "y": 40,
+     "w": 520,
+     "size": 30,
+     "kind": "shout"
+    },
+    {
+     "t": "sfx",
+     "text": "GASP",
+     "x": 90,
+     "y": 1280,
+     "size": 90,
+     "rot": -8
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "june"
+    ],
+    "prompt": "Close-up of Grandma June holding up a chunky old plain grey battery brick (no logo) proudly with both hands like a treasure; the brick is visibly puffy and rounded in the middle. She beams. Soft warm lamp light, plain wall above. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "june",
+     "text": "My trusty brick! Ten years and never a fuss.",
+     "x": 24,
+     "y": 24,
+     "w": 520,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "jo",
+     "june"
+    ],
+    "prompt": "Jo sits on the edge of the bed holding the plain grey battery brick up to the lamp, squinting at its swollen, rounded side through her round tortoiseshell glasses, worried; Grandma June leans in curiously beside her. Warm bedroom light. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "It's puffy. Batteries aren't supposed to be puffy.",
+     "x": 20,
+     "y": 14,
+     "w": 360,
+     "size": 25
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Maybe it ate well?",
+     "x": 640,
+     "y": 14,
+     "w": 300,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 540,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "vera"
+    ],
+    "prompt": "Dynamic impact panel: Vera leans in from the side with a serious but kind expression, one hand raised like a stop sign, the other holding a clipboard. The entire background, from the very top edge of the image to the bottom edge, is one continuous radial burst of light lines in coral orange and cream radiating from behind her, with little sparkles; the burst reaches all four edges. Absolutely no horizontal line, no frame, no border, no pale strip or band at the top. Full-bleed single image, edge to edge, no split frames, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Swollen? Don't charge it. Don't fly it.",
+     "x": 380,
+     "y": 40,
+     "w": 440,
+     "size": 34,
+     "kind": "shout"
+    },
+    {
+     "t": "sfx",
+     "text": "!!",
+     "x": 90,
+     "y": 600,
+     "size": 100,
+     "rot": -8
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 500,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "A swollen battery: stop using it",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Stop",
+       "smell, bulge, leak, heat or noise",
+       "#E63946"
+      ],
+      [
+       "Never",
+       "in the household trash or recycling bin",
+       "#E63946"
+      ],
+      [
+       "Take it",
+       "to a household hazardous waste site",
+       "#1E8E5A"
+      ],
+      [
+       "Report",
+       "fires at SaferProducts.gov",
+       "#1B2A41"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "CPSC recall notices; NFPA-based fire-safety tip sheet (Michigan Tech, 2026).",
+     "x": 360,
+     "y": 400,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "jo",
+     "june"
+    ],
+    "prompt": "Kitchen table at night: Jo types on a plain silver laptop (no logo), Grandma June beside her in her lavender cardigan with a mug of tea, peering at the screen over her reading glasses. A small plain new power bank (generic matte black rectangle, no logo) sits on the table in a paper box. Warm pendant light. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "Next: is your new one on the recall list?",
+     "x": 20,
+     "y": 14,
+     "w": 380,
+     "size": 25
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Recalled? It's brand new!",
+     "x": 640,
+     "y": 14,
+     "w": 300,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 520,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Power bank recalls, 2025-2026",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Anker A1263",
+       "about 1.16 million (Jun 2025)",
+       "#E63946"
+      ],
+      [
+       "Casely E33A",
+       "about 429,200, reannounced Apr 2026",
+       "#E63946"
+      ],
+      [
+       "INIU BI-B41",
+       "about 210,000 (Dec 2025)",
+       "#E63946"
+      ],
+      [
+       "HAIARA",
+       "about 11,000 (Oct 2026)",
+       "#E63946"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "cpsc.gov recall notices. Check the model AND serial number on the label.",
+     "x": 360,
+     "y": 420,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "jo"
+    ],
+    "prompt": "Close-up of Jo's hands turning over a small plain matte black power bank (no logo, no readable text) to look at a tiny blank label on its bottom, a pencil and a notepad with scribbled lines (no readable numbers) beside it. Jo's face in the corner, concentrating. Warm light. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "Read the label: the model, then watt-hours.",
+     "x": 20,
+     "y": 14,
+     "w": 400,
+     "size": 25
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Watt-what?",
+     "x": 700,
+     "y": 14,
+     "w": 220,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 520,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Watt-hours: mAh x 3.7 V / 1,000",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "10,000 mAh",
+       "about 37 Wh",
+       "#1E8E5A"
+      ],
+      [
+       "20,000 mAh",
+       "about 74 Wh",
+       "#1E8E5A"
+      ],
+      [
+       "27,027 mAh",
+       "100 Wh, the line",
+       "#C9781B"
+      ],
+      [
+       "Over 160 Wh",
+       "not allowed on a plane",
+       "#E63946"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "FAA PackSafe (updated Aug 11, 2026); the 3.7 V rule used by AP and American Airlines. The printed Wh wins.",
+     "x": 360,
+     "y": 420,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 540,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "june"
+    ],
+    "prompt": "Comedic super-deformed chibi version of Grandma June in shock, eyes as huge white circles, mouth wide open, both hands on her cheeks, reading glasses flying off on their chain, bright lavender background with radiating burst lines. Funny reaction panel. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos. The upper part of the picture is calm empty space with no line or change of color."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Only ONE power bank on Southwest?!",
+     "x": 360,
+     "y": 40,
+     "w": 520,
+     "size": 34,
+     "kind": "shout"
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 520,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Airline limits, Dec 2026",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Southwest",
+       "1 per person, 100 Wh max (Apr 20, 2026)",
+       "#C9781B"
+      ],
+      [
+       "Delta, American",
+       "2 each, 100 Wh max (May 1, 2026)",
+       "#1B2A41"
+      ],
+      [
+       "All of them",
+       "carry-on only, never checked",
+       "#E63946"
+      ],
+      [
+       "Not allowed",
+       "overhead bin or seat-power charging",
+       "#E63946"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "FAA PackSafe; Southwest, Delta and American baggage pages read Dec 9, 2026.",
+     "x": 360,
+     "y": 420,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 600,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "jo",
+     "june"
+    ],
+    "prompt": "Morning at an airport gate area (generic, no airline logos, no readable signs): Grandma June sits with a small plain matte black power bank (no logo) out on her lap in plain view, charging a plain phone, smiling; Jo sits beside her with a coffee, relaxed. Big windows with soft winter morning light and a generic white airplane outside. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Two days later.",
+     "x": 24,
+     "y": 24,
+     "w": 260,
+     "size": 22
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "One bank, in my purse, out where they can see it.",
+     "x": 520,
+     "y": 24,
+     "w": 420,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "jo",
+     "june",
+     "vera"
+    ],
+    "prompt": "Cozy kitchen, Jo holds a small labelled cardboard box (blank label, no text) for battery recycling with the old puffy grey brick inside, grinning; Grandma June waves goodbye to the brick dramatically like a farewell; Vera stands beside them giving a thumbs-up. Warm, funny, happy ending. One continuous seamless scene: the room's own wall and ceiling fill the top third of the frame, calm and simple, with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Goodbye, brick. You were a good brick.",
+     "x": 30,
+     "y": 14,
+     "w": 400,
+     "size": 25
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Send this to anyone flying home this month!",
+     "x": 600,
+     "y": 14,
+     "w": 340,
+     "size": 25
+    }
+   ]
+  }
+ ]
+}
