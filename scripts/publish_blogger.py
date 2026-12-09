@@ -392,6 +392,12 @@ POSTS = {
         "slug_title": "Little Green vs CleanSlate vs SpotClean Pro 2026",
         "labels": ["Cleaning", "Carpet Cleaners", "Pets", "Comparison", "Buying Guide", "Amazon Finds"],
     },
+    "power-bank-recalls-flying": {
+        "dir": "posts/2026-12-power-bank-recalls-airline-rules-2026",
+        "title": "Is Your Power Bank Recalled or Banned on Your Flight? 2026 CPSC Recalls, Airline Limits and the Safer Picks",
+        "slug_title": "Power Bank Recalls and Airline Rules 2026",
+        "labels": ["Tech", "Power Banks", "Recalls", "Travel", "Safety", "Amazon Finds"],
+    },
 }
 PAGES = [
     ("About Verdict Picks", "brand/pages/about.html"),
