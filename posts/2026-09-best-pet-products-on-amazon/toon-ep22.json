@@ -1,0 +1,112 @@
+{
+ "id": "ep22",
+ "title": "Ten Minutes, One Furry Couch",
+ "panels": 12,
+ "ai_art": true,
+ "series": "Verdict Picks Toon",
+ "slices": [
+  {
+   "file": "ep22-1.webp",
+   "w": 800,
+   "h": 620,
+   "alt": "Comic, part 1 of 13: Verdict Picks Toon: Ten Minutes, One Furry Couch"
+  },
+  {
+   "file": "ep22-2.webp",
+   "w": 800,
+   "h": 1362,
+   "alt": "Comic, part 2 of 13: Sam: Guests in TEN minutes! (Sound: RRRIP)"
+  },
+  {
+   "file": "ep22-3.webp",
+   "w": 800,
+   "h": 1180,
+   "alt": "Comic, part 3 of 13: Sam: My third refill this week. He makes more fur than I can peel."
+  },
+  {
+   "file": "ep22-4.webp",
+   "w": 800,
+   "h": 1150,
+   "alt": "Comic, part 4 of 13: Vera: Stop feeding the sticky roller! (Sound: !!)"
+  },
+  {
+   "file": "ep22-5.webp",
+   "w": 800,
+   "h": 710,
+   "alt": "Comic, part 5 of 13: Board, Couch fur: a roller with no refills: ChomChom Roller $19.99 at PetSmart (code SAVE20); Refills, batteries none; 100-sheet sticky roller $6.29 at Target; Pays for itself after about 4 sticky rolls PetSmart and Target, Dec 10, 2026; our math ($24.99 regular / $6.29). Chewy: 4.4 of 5 from 149 ratings."
+  },
+  {
+   "file": "ep22-6.webp",
+   "w": 800,
+   "h": 917,
+   "alt": "Comic, part 6 of 13: Vera: Short strokes, back and forth, on taut fabric. Sam: It's eating the fur!"
+  },
+  {
+   "file": "ep22-7.webp",
+   "w": 800,
+   "h": 1180,
+   "alt": "Comic, part 7 of 13: Sam: Biscuit, NOOO!"
+  },
+  {
+   "file": "ep22-8.webp",
+   "w": 800,
+   "h": 727,
+   "alt": "Comic, part 8 of 13: Vera: Catch the fur before it lands. Sam: A vacuum... on the dog?"
+  },
+  {
+   "file": "ep22-9.webp",
+   "w": 800,
+   "h": 710,
+   "alt": "Comic, part 9 of 13: Board, Fur at the source: a grooming vacuum: Neakasa P2 Pro $79.99 at Neakasa; Hair cup 2 L (the P1 Pro: 1 L); Owners' top gripe the P1 Pro's small cup; Rule dry fur only: wet hair clogs the hose neakasa.com, Dec 10, 2026 (the P1 Pro showed sold out that day); Neakasa grooming FAQ."
+  },
+  {
+   "file": "ep22-10.webp",
+   "w": 800,
+   "h": 727,
+   "alt": "Comic, part 10 of 13: Jo: Quick question: is a $699 robot litter box worth it?"
+  },
+  {
+   "file": "ep22-11.webp",
+   "w": 800,
+   "h": 940,
+   "alt": "Comic, part 11 of 13: Board, Litter-Robot 4, December 2026: Price $699 at Whisker, no December cut; Newer Litter-Robot 5 $799; Automatic mode cats from 3 lb; Fails first dusty sensors: false \"drawer full\"; Fix wipe the sensors litter-robot.com and Whisker support, Dec 10, 2026. Whisker's own site: 4.5 of 5 from 14,120 reviews."
+  },
+  {
+   "file": "ep22-12.webp",
+   "w": 800,
+   "h": 937,
+   "alt": "Comic, part 12 of 13: Caption: Ten minutes later. Sam: Couch: clean. Dog: smug."
+  },
+  {
+   "file": "ep22-13.webp",
+   "w": 800,
+   "h": 1163,
+   "alt": "Comic, part 13 of 13: Vera: Send this to whoever's couch is half dog! Sam: Mine. It was mine. The roller, the grooming vacuum and the Litter-Robot 4 compared below: December prices, three-year costs and what fails first."
+  }
+ ],
+ "transcript": [
+  "Verdict Picks Toon: Ten Minutes, One Furry Couch",
+  "Sam: Guests in TEN minutes!",
+  "(Sound: RRRIP)",
+  "Sam: My third refill this week. He makes more fur than I can peel.",
+  "Vera: Stop feeding the sticky roller!",
+  "(Sound: !!)",
+  "Board, Couch fur: a roller with no refills: ChomChom Roller $19.99 at PetSmart (code SAVE20); Refills, batteries none; 100-sheet sticky roller $6.29 at Target; Pays for itself after about 4 sticky rolls",
+  "PetSmart and Target, Dec 10, 2026; our math ($24.99 regular / $6.29). Chewy: 4.4 of 5 from 149 ratings.",
+  "Vera: Short strokes, back and forth, on taut fabric.",
+  "Sam: It's eating the fur!",
+  "Sam: Biscuit, NOOO!",
+  "Vera: Catch the fur before it lands.",
+  "Sam: A vacuum... on the dog?",
+  "Board, Fur at the source: a grooming vacuum: Neakasa P2 Pro $79.99 at Neakasa; Hair cup 2 L (the P1 Pro: 1 L); Owners' top gripe the P1 Pro's small cup; Rule dry fur only: wet hair clogs the hose",
+  "neakasa.com, Dec 10, 2026 (the P1 Pro showed sold out that day); Neakasa grooming FAQ.",
+  "Jo: Quick question: is a $699 robot litter box worth it?",
+  "Board, Litter-Robot 4, December 2026: Price $699 at Whisker, no December cut; Newer Litter-Robot 5 $799; Automatic mode cats from 3 lb; Fails first dusty sensors: false \"drawer full\"; Fix wipe the sensors",
+  "litter-robot.com and Whisker support, Dec 10, 2026. Whisker's own site: 4.5 of 5 from 14,120 reviews.",
+  "Caption: Ten minutes later.",
+  "Sam: Couch: clean. Dog: smug.",
+  "Vera: Send this to whoever's couch is half dog!",
+  "Sam: Mine. It was mine.",
+  "The roller, the grooming vacuum and the Litter-Robot 4 compared below: December prices, three-year costs and what fails first."
+ ]
+}

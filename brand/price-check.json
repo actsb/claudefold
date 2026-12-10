@@ -708,21 +708,23 @@
     "chomchom"
    ],
    "model": "The original ChomChom Roller (look-alikes copy the shape, not the comb).",
-   "street": "$19.99 at PetSmart (Oct 2026); $23.99 at Walmart (Sept 2026)",
+   "street": "$19.99 at PetSmart with online code SAVE20, $24.99 regular (Dec 10, 2026); $24.99 at Chewy (search result, Dec 10, 2026)",
    "good": "under $20",
    "great": "about $16",
    "verdict": "buy",
-   "why": "20–50% off has been reported at past big sales (BuzzFeed, Nov 2024; Krazy Coupon Lady, Nov 2024); it is already near the usual low, so waiting saves a few dollars.",
-   "sources": "PetSmart, Oct 2026; Walmart, Sept 2026; BuzzFeed and The Krazy Coupon Lady, Nov 2024",
-   "checked": "2026-10-29",
+   "why": "On Dec 10, 2026 PetSmart's code put it at $19.99, inside our good line; we found no 2026 Black Friday deal outside Amazon, and it has no seasonal pattern. Buy when you need it.",
+   "sources": "PetSmart product page, Dec 10, 2026; Chewy search result, Dec 10, 2026",
+   "checked": "2026-12-10",
    "stores": [
     {
      "name": "PetSmart",
-     "url": "https://www.petsmart.com/cat/grooming-supplies/brushes-combs-and-blowdryers/angry-orange-chomchom-roller-pet-hair-remover-92837.html"
+     "url": "https://www.petsmart.com/cat/grooming-supplies/brushes-combs-and-blowdryers/chomchom-roller-pet-hair-remover-92837.html",
+     "seen": "$19.99 with code SAVE20, $24.99 regular, Dec 10, 2026"
     },
     {
      "name": "Chewy",
-     "url": "https://www.chewy.com/chomchom-roller-pet-hair-remover/dp/3998782"
+     "url": "https://www.chewy.com/chomchom-roller-pet-hair-remover/dp/163270",
+     "seen": "$24.99 (search result), Dec 10, 2026"
     }
    ]
   },
@@ -761,27 +763,32 @@
    ]
   },
   {
-   "key": "neakasa-p1-pro",
+   "key": "neakasa-p2-pro",
    "category": "pets",
-   "name": "Neakasa P1 Pro grooming vacuum kit",
+   "name": "Neakasa P2 Pro grooming vacuum kit",
    "guide": "pets",
    "card": [
     "posts/2026-09-best-pet-products-on-amazon",
-    "p1pro"
+    "p2pro"
    ],
-   "model": "Neakasa P1 Pro (5 tools, 1 L cup); the P2 Pro has a 2 L cup and costs more.",
-   "street": "$99.99 sale vs $129.99 regular at neakasa.com (search snippet, Oct 29, 2026); $83–$85 in Aug 2026 (9to5Toys, DealNews)",
-   "good": "under $90",
-   "great": "about $70",
-   "verdict": "wait",
-   "why": "The maker's own store shows $99.99 against $129.99, but Aug 2026 deals reached $83–$85 and the June 2025 low was $69.99; Black Friday (Nov 27) is the next chance.",
-   "sources": "neakasa.com, Oct 2026; 9to5Toys and DealNews, Aug 2026",
-   "checked": "2026-10-29",
+   "model": "Neakasa P2 Pro (2 L cup, 10,500 Pa); the P1 Pro has a 1 L cup.",
+   "street": "$79.99 at neakasa.com ($129.99 regular; search result, Dec 10, 2026); $84.99 at Best Buy and $84.98 at Chewy (search results, Dec 10, 2026)",
+   "good": "under $85",
+   "great": "about $75",
+   "verdict": "buy",
+   "why": "At $79.99 it sat at the level of Neakasa's Nov 19–30 Black Friday sale and cost $3 less than the sold-out P1 Pro, with twice the cup.",
+   "sources": "neakasa.com collection page (search result), Dec 10, 2026; Best Buy and Chewy search results, Dec 10, 2026",
+   "checked": "2026-12-10",
    "stores": [
     {
      "name": "Neakasa",
-     "url": "https://neakasa.com/products/neakasa-p1-pro-pet-grooming-vacuum-kits",
-     "seen": "$99.99 sale, $129.99 regular, Oct 2026"
+     "url": "https://neakasa.com/collections/pet-grooming",
+     "seen": "$79.99 (search result), Dec 10, 2026"
+    },
+    {
+     "name": "Chewy",
+     "url": "https://www.chewy.com/neakasa-p2-pro-5-in-1-dog-cat/dp/2191054",
+     "seen": "$84.98 (search result), Dec 10, 2026"
     }
    ]
   },
@@ -795,27 +802,28 @@
     "lr4"
    ],
    "model": "Litter-Robot 4 (the EVO is a cheaper, different machine).",
-   "street": "$699 direct at litter-robot.com and $699.99 at PetSmart (both Nov 14, 2026)",
+   "street": "$699 at litter-robot.com; $753 with the 3-year warranty (regular $828); $664 reconditioned; $699.99 at PetSmart with $50 back in points through Dec 27 (all Dec 10, 2026); Costco members' LitterHopper bundle with 3-year warranty $699.99 (Slickdeals, Dec 9, 2026)",
    "good": "$699 new",
-   "great": "$599 reconditioned, direct",
-   "verdict": "ok",
-   "why": "The price held at $699 all year, and Whisker's Black Friday and holiday offers (live Nov 14, 2026) leave the robot alone at $699: the $150 off is on the Starter and LitterHopper bundles ($813 and $862). Buy a bundle only if you want the extras. Reconditioned units cost less with a shorter warranty.",
-   "sources": "litter-robot.com product and holiday-offers pages, Nov 14, 2026; PetSmart, Nov 14, 2026; Costco, July 2026",
-   "checked": "2026-11-14",
+   "great": "$699.99 bundle with the 3-year warranty, or $664 reconditioned",
+   "verdict": "buy",
+   "why": "Whisker held the robot at $699 through Black Friday and December; the warranty bundle fell from $798 (Nov 12, 2026, 9to5Toys) to $753, and PetSmart adds $50 back through Dec 27. Waiting has not lowered the price this year.",
+   "sources": "litter-robot.com product and sale pages, Dec 10, 2026; PetSmart, Dec 10, 2026; 9to5Toys, Nov 12, 2026; Slickdeals, Dec 9, 2026",
+   "checked": "2026-12-10",
    "stores": [
     {
      "name": "Whisker (Litter-Robot)",
      "url": "https://www.litter-robot.com/litter-robot-4.html",
-     "seen": "$699, Nov 14, 2026"
+     "seen": "$699; $753 with 3-year warranty, Dec 10, 2026"
     },
     {
      "name": "PetSmart",
-     "url": "https://www.petsmart.com/cat/litter-and-waste-disposal/litter-boxes/litter-robot-4-automatic-self-cleaning-cat-litter-box-by-whisker-80271.html",
-     "seen": "$699.99, Nov 14, 2026"
+     "url": "https://www.petsmart.com/cat/litter-and-waste-disposal/litter-boxes/litter-robot-4-automatic-self-cleaning-cat-litter-box-by-whisker-5348052.html",
+     "seen": "$699.99 + $50 back in points, Dec 10, 2026"
     },
     {
      "name": "Chewy",
-     "url": "https://www.chewy.com/litter-robot-4-automatic-self/dp/617582"
+     "url": "https://www.chewy.com/whisker-litter-robot-4-automatic-self/dp/617582",
+     "seen": "$699.99 (search result), Dec 10, 2026"
     }
    ]
   },
@@ -4316,6 +4324,7 @@
   }
  ],
  "changelog": [
+  "Dec 10, 2026: pet products improve day. ChomChom Roller re-checked ($19.99 at PetSmart with code SAVE20: buy); Neakasa P1 Pro sold out at Neakasa at $82.99, so it leaves Price Check and the guide's Better pick is now the Neakasa P2 Pro ($79.99 at Neakasa, 2-liter cup: buy); Litter-Robot 4 re-checked ($699 at Whisker, $753 with the 3-year warranty, PetSmart $50 back through Dec 27: now buy). No CPSC recall on any of them.",
   "Dec 9, 2026: power bank recalls and airline rules. Added the Anker Nano A1259 ($35.99 at Best Buy: buy), UGREEN Nexode 20K 130W ($54.99 at Best Buy: buy), Anker MagGo A1654 ($71.99 at Best Buy: ok), INIU P50 ($34.99 at INIU: ok) and Baseus PicoGo AM61 ($53.99 with code at Baseus: ok). None is on a CPSC recall; Anker's A1257, A1263, A1647, A1652, A1681 and A1689 are.",
   "Dec 8, 2026: portable power stations improve day. Anker SOLIX C1000 Gen 2 re-checked ($799 list, 3–7 weeks to ship at Anker; $470 in Black Friday week: wait for $499 or less). Jackery Explorer 2000 v2 re-checked (wait for $799 or less). Added the EcoFlow DELTA 3 Plus ($719 pre-order at EcoFlow: wait) and the BLUETTI Elite 200 V2 ($949 at BLUETTI: ok). No CPSC recall on any of them.",
   "Dec 7, 2026: spot cleaners for pet accidents. Added the Little Green Pet Pro 3909/3908 ($139.99 at Target: ok) and the SpotClean Pro 3624 ($164.79 list, no holiday sale: wait). Hoover CleanSlate FH14000 re-checked ($99.99 at Hoover and Target: ok). No CPSC recall for any Little Green, SpotClean or CleanSlate.",

@@ -95,9 +95,9 @@ POSTS = {
     "pets": {
         "dir": "posts/2026-09-best-pet-products-on-amazon",
         "url": "https://acts39.blogspot.com/2026/09/best-pet-products-on-amazon-2026.html",
-        "title": "Best Pet Products on Amazon 2026: Pet Hair Roller, Grooming Vacuum, Robot Litter Box (Good, Better, Best)",
+        "title": "Best Pet Products on Amazon 2026: ChomChom, Neakasa P2 Pro, Litter-Robot 4",
         "slug_title": "Best Pet Products on Amazon 2026",
-        "aliases": ["The 3 Best Pet Products on Amazon in 2026: a $25 Roller, an $85 Grooming Vacuum and the $699 Robot Litter Box (Good · Better · Best)"],
+        "aliases": ["Best Pet Products on Amazon 2026: Pet Hair Roller, Grooming Vacuum, Robot Litter Box (Good, Better, Best)", "The 3 Best Pet Products on Amazon in 2026: a $25 Roller, an $85 Grooming Vacuum and the $699 Robot Litter Box (Good · Better · Best)"],
         "labels": ["Pets", "Pet Products", "Buying Guide", "Best Sellers", "For Pet Owners", "Cat Litter", "Robot Litter Box", "Pet Grooming", "Pet Hair Removal", "Cats", "Dogs", "Under $100", "Amazon Finds"],
     },
     "dogs": {

@@ -235,5 +235,25 @@
   ],
   "checked": "December 9, 2026",
   "anchor": "recalls"
+ },
+ "2026-09-best-pet-products-on-amazon": {
+  "pick": "ChomChom Roller, Neakasa P2 Pro and Litter-Robot 4 (one per problem)",
+  "why": "a $20 roller with no refills for the couch, an $80 grooming vacuum with a 2-liter cup for the dog, and the $699 robot litter box reviewers still prefer to its successor.",
+  "lines": [
+   [
+    "Price line",
+    "ChomChom $19.99 at PetSmart with code SAVE20; Neakasa P2 Pro $79.99 at Neakasa; Litter-Robot 4 $699 at Whisker (December 10, 2026)."
+   ],
+   [
+    "3-year cost",
+    "Litter-Robot 4 with one cat: about $988 before litter (filters $180, liners $109; our math from Whisker prices, December 10, 2026); the roller costs nothing after purchase."
+   ],
+   [
+    "Model-number trap",
+    "The Neakasa P1 Pro has a 1-liter cup and showed sold out at Neakasa on December 10, 2026; the P2 Pro has 2 liters and cost $3 less."
+   ]
+  ],
+  "checked": "December 10, 2026",
+  "anchor": "cost"
  }
 }

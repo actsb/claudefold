@@ -1,0 +1,422 @@
+{
+ "id": "ep22",
+ "series": "Verdict Picks Toon",
+ "episode": "Episode 22 · Pet hair, grooming and the robot litter box",
+ "ai_art": true,
+ "title": "Ten Minutes, One Furry Couch",
+ "subtitle": "Guests arrive in ten minutes, the couch is half beagle, and Sam is on his third sticky roller this week.",
+ "end": "The roller, the grooming vacuum and the Litter-Robot 4 compared below: December prices, three-year costs and what fails first.",
+ "panels": [
+  {
+   "gap": 120,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "prompt": "A cozy small living room in the late afternoon. A light gray fabric sofa covered in visible tan-and-white dog fur. Sam, panicked, kneels on the sofa frantically rubbing a plain white disposable sticky lint roller (no logo) over a cushion; Biscuit sits on the other end of the sofa looking innocent, a few loose hairs floating around him. A plain wall clock with no numbers. Medium-wide shot; the upper third is the room's plain pale wall and ceiling. Full-bleed single image, edge to edge, no split frames, no bands. One continuous seamless scene from top to bottom with no horizontal line, no pasted strip, no blank area and no change of color anywhere.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "kind": "shout",
+     "text": "Guests in TEN minutes!",
+     "x": 420,
+     "y": 40,
+     "w": 500,
+     "size": 32
+    },
+    {
+     "t": "sfx",
+     "text": "RRRIP",
+     "x": 150,
+     "y": 1080,
+     "size": 72,
+     "rot": -6
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "prompt": "Sam holds up a long dangling ribbon of used sticky lint sheets completely covered in dog fur, with a defeated face; beside him Biscuit shakes himself and a small cloud of fur puffs into the air. Warm indoor light. The upper part of the picture is the calm plain wall of the same room. Full-bleed single image, edge to edge, no split frames, no bands; the wall continues upward without any line or change of color.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "My third refill this week. He makes more fur than I can peel.",
+     "x": 24,
+     "y": 24,
+     "w": 560,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 540,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "prompt": "Dynamic impact panel, square: Vera seen from the waist up, leaning in with a playful but firm face, one palm raised toward the viewer like a stop sign, the other hand holding a plain unbranded orange reusable pet hair roller with a closed plastic chamber (no logo, no text). Behind her, one single uninterrupted radial burst of mint-green and cream light lines spreading from the center out to every edge of the frame, including the very top edge. No lines, borders, frames, gutters or strips anywhere. Full-bleed single image.",
+    "cast": [
+     "vera"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "kind": "shout",
+     "text": "Stop feeding the sticky roller!",
+     "x": 560,
+     "y": 40,
+     "w": 440,
+     "size": 34
+    },
+    {
+     "t": "sfx",
+     "text": "!!",
+     "x": 90,
+     "y": 620,
+     "size": 100,
+     "rot": -8
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 520,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Couch fur: a roller with no refills",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "ChomChom Roller",
+       "$19.99 at PetSmart (code SAVE20)",
+       "#1E8E5A"
+      ],
+      [
+       "Refills, batteries",
+       "none",
+       "#1E8E5A"
+      ],
+      [
+       "100-sheet sticky roller",
+       "$6.29 at Target",
+       "#C9781B"
+      ],
+      [
+       "Pays for itself",
+       "after about 4 sticky rolls",
+       "#1B2A41"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "PetSmart and Target, Dec 10, 2026; our math ($24.99 regular / $6.29). Chewy: 4.4 of 5 from 149 ratings.",
+     "x": 360,
+     "y": 420,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Vera stands beside the gray sofa showing Sam how to use a plain unbranded orange reusable pet hair roller: Sam, surprised and delighted, rocks it back and forth in short strokes over a taut cushion and a neat stripe of the cushion is suddenly clean; Biscuit watches from the floor with his head tilted. Bright, warm living room light. The upper part is the calm plain wall of the same room. Full-bleed single image, edge to edge, no split frames, no bands.",
+    "cast": [
+     "vera",
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Short strokes, back and forth, on taut fabric.",
+     "x": 10,
+     "y": 14,
+     "w": 270,
+     "size": 23
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "It's eating the fur!",
+     "x": 700,
+     "y": 14,
+     "w": 290,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 540,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "prompt": "Comedic super-deformed chibi version of Sam (warm brown skin, short dark curly hair, mustard-yellow hoodie, exactly as in his character sheet) in shock, eyes as huge white circles, mouth wide open, both hands on his cheeks, while a chibi beagle puppy shakes happily on the freshly cleaned sofa, a big cloud of fur exploding around him. The whole background, top to bottom, is one even bright yellow with radiating burst lines reaching every edge, with no lighter strip at the top. Funny reaction panel. Full-bleed single image, edge to edge, no split frames, no bands.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "kind": "shout",
+     "text": "Biscuit, NOOO!",
+     "x": 520,
+     "y": 40,
+     "w": 420,
+     "size": 36
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "In the same living room Vera kneels on a towel holding a plain unbranded grooming brush connected by a flexible hose to a small plain gray canister vacuum (no logo, no text, no screen) on the floor; Biscuit sits calmly in front of her; Sam crouches beside them, eyebrows raised in disbelief. Warm light. The upper part is the calm plain wall of the same room. Full-bleed single image, edge to edge, no split frames, no bands.",
+    "cast": [
+     "vera",
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Catch the fur before it lands.",
+     "x": 20,
+     "y": 14,
+     "w": 380,
+     "size": 25
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "A vacuum... on the dog?",
+     "x": 700,
+     "y": 14,
+     "w": 300,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 520,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Fur at the source: a grooming vacuum",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Neakasa P2 Pro",
+       "$79.99 at Neakasa",
+       "#1E8E5A"
+      ],
+      [
+       "Hair cup",
+       "2 L (the P1 Pro: 1 L)",
+       "#1B2A41"
+      ],
+      [
+       "Owners' top gripe",
+       "the P1 Pro's small cup",
+       "#C9781B"
+      ],
+      [
+       "Rule",
+       "dry fur only: wet hair clogs the hose",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "neakasa.com, Dec 10, 2026 (the P1 Pro showed sold out that day); Neakasa grooming FAQ.",
+     "x": 360,
+     "y": 420,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Biscuit lies blissed out on a towel with his eyes half closed while a plain unbranded grooming brush on a hose glides over his back; Sam, now smiling, holds the brush. In the open front doorway Jo arrives holding a plain pet carrier from which a fluffy gray tabby cat peeks out with a suspicious face. Warm evening light. The upper part is the calm plain wall of the same room. Full-bleed single image, edge to edge, no split frames, no bands.",
+    "cast": [
+     "sam",
+     "biscuit",
+     "jo"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "Quick question: is a $699 robot litter box worth it?",
+     "x": 560,
+     "y": 14,
+     "w": 440,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Litter-Robot 4, December 2026",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Price",
+       "$699 at Whisker, no December cut",
+       "#1B2A41"
+      ],
+      [
+       "Newer Litter-Robot 5",
+       "$799",
+       "#1B2A41"
+      ],
+      [
+       "Automatic mode",
+       "cats from 3 lb",
+       "#C9781B"
+      ],
+      [
+       "Fails first",
+       "dusty sensors: false \"drawer full\"",
+       "#E63946"
+      ],
+      [
+       "Fix",
+       "wipe the sensors",
+       "#1E8E5A"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "litter-robot.com and Whisker support, Dec 10, 2026. Whisker's own site: 4.5 of 5 from 14,120 reviews.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 600,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Ten minutes later in the same living room: the gray sofa is clean. Jo (fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee, exactly as in her character sheet) sits on the sofa relaxed holding a mug, a gray tabby cat curled on her lap. Sam (warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie, exactly as in his character sheet) stands proudly beside the sofa with hands on hips, grinning. Biscuit the beagle puppy sits on a folded towel at the end of the sofa looking very pleased with himself. Medium shot, faces clearly visible. Golden early-evening light. The upper part is the calm plain wall of the same room. Full-bleed single image, edge to edge, no split frames, no bands.",
+    "cast": [
+     "jo",
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Ten minutes later.",
+     "x": 24,
+     "y": 24,
+     "w": 280,
+     "size": 22
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Couch: clean. Dog: smug.",
+     "x": 640,
+     "y": 24,
+     "w": 340,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Cozy living room at dusk: Vera, smiling, waves goodbye at the door with her clipboard under one arm; Sam and Biscuit wave back from the clean sofa, Biscuit with one paw raised; a plain unbranded orange reusable hair roller rests on the side table. Warm lamp light. The upper part is the calm plain wall of the same room. Full-bleed single image, edge to edge, no split frames, no bands.",
+    "cast": [
+     "vera",
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Send this to whoever's couch is half dog!",
+     "x": 20,
+     "y": 14,
+     "w": 420,
+     "size": 25
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Mine. It was mine.",
+     "x": 720,
+     "y": 14,
+     "w": 280,
+     "size": 25
+    }
+   ]
+  }
+ ]
+}
