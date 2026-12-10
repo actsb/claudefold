@@ -12,8 +12,6 @@ engaged = 참여 조회/조회, avp = 평균 시청 비율(%), r20 = 길이 20% 
 | ep7 | short | OLD | 91 | 91 | 0.24 | 44.4 | 0.68 | 54.9 | 0.0 | 0.0 | 0.0 |
 | ep6 | short | OLD | 84 | 84 | 0.5 | 41.4 | 0.71 | 35.7 | 0.0 | 0.0 | 0.0 |
 | ep8 | short | OLD | 9 | 9 | 0.44 | 19.6 | 0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| ep9 | short | NEW | 11 | 11 | 0.27 | 55.6 | 0 | 0.0 | 0.0 | 0.0 | 0.0 |
-| ep10 | short | NEW | 1 | 1 | 1.0 | 32.6 | 0 | 0.0 | 0.0 | 0.0 | 0.0 |
 | ep4 | short | OLD | 223 | 223 | 0.16 | 35.2 | 0.6 | 4.5 | 0.0 | 0.0 | 0.0 |
 | season1 | long | OLD | 23 | 17 | 0.35 | 26.4 | 0 | 173.9 | 43.5 | 87.0 | 0.0 |
 | season2 | long | OLD | 41 | 41 | 0.12 | 2.5 | 0 | 24.4 | 0.0 | 0.0 | 0.0 |
@@ -21,5 +19,7 @@ engaged = 참여 조회/조회, avp = 평균 시청 비율(%), r20 = 길이 20% 
 | kind | group | n | views | first48 | engaged | avp | r20 | likes_k | shares_k | subs_k | us |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | short | OLD | 8 | 91 | 91 | 0.44 | 41.4 | 0.42 | 35.7 | 0.0 | 0.0 | 0.0 |
-| short | NEW | 2 | 11 | 11 | 1.0 | 55.6 | 0 | 0.0 | 0.0 | 0.0 | 0.0 |
 | long | OLD | 2 | 41 | 41 | 0.35 | 26.4 | 0 | 173.9 | 43.5 | 87.0 | 0.0 |
+
+Analytics data ends 2026-12-07; not yet comparable (live view count from the Data API):
+ep9 NEW 67, ep10 NEW 8, ep12 NEW 76, ep13 NEW 42, ep14 NEW 23, ep15 NEW 0, ep16 NEW 0, ep17 NEW 0, ep18 NEW 0

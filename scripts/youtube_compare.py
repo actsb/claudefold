@@ -50,10 +50,15 @@ def measure(tok, vid, start):
 
 def main(a):
     tok = U.token(); now = datetime.datetime.now(datetime.timezone.utc); rows = []
+    # Analytics lags two to three days behind: compare only videos whose first 48 hours are inside the data
+    days = report(tok, dimensions="day", metrics="views", sort="day", startDate=(now.date() - datetime.timedelta(days=10)).isoformat())
+    last = datetime.date.fromisoformat(max((d for d, v in days), default="2026-08-01")) if days else now.date()
+    live = {}
     for k, v, kind in videos():
         at = v.get("publish_at") or (v.get("uploaded", "2026-11-24") + "T15:00:00Z")
         start = datetime.datetime.fromisoformat(at.replace("Z", "+00:00"))
-        if now - start < datetime.timedelta(hours=48): continue
+        if now - start < datetime.timedelta(hours=48) or start.date() + datetime.timedelta(days=2) > last + datetime.timedelta(days=1):
+            live[k] = (v["id"], "NEW" if v["_new"] else "OLD"); continue
         m = measure(tok, v["id"], start.date())
         if m: rows.append({"key": k, "kind": kind, "group": "NEW" if v["_new"] else "OLD", **m})
     cols = ["views", "first48", "engaged", "avp", "r20", "likes_k", "shares_k", "subs_k", "us"]
@@ -66,6 +71,10 @@ def main(a):
             if rs:
                 med = lambda c: sorted(r[c] for r in rs)[len(rs) // 2]
                 lines.append(f"| {kind} | {g} | {len(rs)} | " + " | ".join(str(med(c)) for c in cols) + " |")
+    if live:
+        st = {x["id"]: x["statistics"].get("viewCount") for x in U.call(tok, "GET", f"{U.API}/videos?part=statistics&id=" + ",".join(i for i, g in live.values()))["items"]}
+        lines += ["", f"Analytics data ends {last}; not yet comparable (live view count from the Data API):",
+                  ", ".join(f"{k} {g} {st.get(i, '?')}" for k, (i, g) in live.items())]
     text = "\n".join(lines)
     print(text)
     if "--write" in a:
