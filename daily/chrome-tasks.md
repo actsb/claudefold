@@ -154,5 +154,14 @@ The scheduler uploaded these private with a scheduled publish time; titles, 10 t
   * Playlist: Verdict Picks Toon. Related video: Season 2 https://youtu.be/LIigQEAgJ8s.
   * Pinned comment (Prof H Lab): `Full review, today's price and how to clean the lid: https://acts39.blogspot.com/2026/09/owala-freesip-review-2026.html`
 
+## 20. YouTube Studio items for the scheduled uploads of 2026-12-10 (no API for these)
+The scheduler uploaded these private with a scheduled publish time; titles, 10 translations, tags, 6 subtitle tracks and thumbnails are set. Do not upload them again.
+* **ep17** https://youtu.be/rix41TkD4uw, "10,000 Lux From HOW Far? The SAD Lamp Box Trap ☀️", publishes Dec 11, 2026 11:00 New York.
+  * Playlist: Verdict Picks Toon. Related video: Season 2 https://youtu.be/LIigQEAgJ8s.
+  * Pinned comment (Prof H Lab): `Full guide, today's price and the 10,000-lux distance check: https://acts39.blogspot.com/2026/12/10000-lux-sad-lamps-2026.html`
+* **ep18** https://youtu.be/CXsMdMASIFQ, "Bissell Little Green 1400B or 3369? Same Name, Different Machine 🐶", publishes Dec 11, 2026 18:00 New York.
+  * Playlist: Verdict Picks Toon. Related video: Season 2 https://youtu.be/LIigQEAgJ8s.
+  * Pinned comment (Prof H Lab): `Full review, today's price and which Little Green you're buying: https://acts39.blogspot.com/2026/09/bissell-little-green-review-2026.html`
+
 ## Pin the Prof H Lab comment (2026-12-05)
 YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. season1 (https://youtu.be/VXqBhjOERLk)
