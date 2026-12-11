@@ -1,0 +1,72 @@
+[
+ [
+  {
+   "who": "narrator",
+   "text": "Per pound is the wrong number!"
+  }
+ ],
+ [
+  {
+   "who": "sam",
+   "text": "Coin flip."
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "Biscuit eats calories."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "Maker pages say Blue Buffalo has 5% fewer calories a pound than Pro Plan."
+  }
+ ],
+ [
+  {
+   "who": "sam",
+   "text": "He eats more?!"
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "Costco tracker says Kirkland is about $202 a year."
+  }
+ ],
+ [
+  {
+   "who": "sam",
+   "text": "No card!"
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "Still less than Pro Plan!"
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "Autoship caps at $20."
+  }
+ ],
+ [
+  {
+   "who": "sam",
+   "text": "Send to whoever buys dog food!"
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "Chewy owners rate Pro Plan 4.6 of 5, but gripe kibble changes between bags."
+  },
+  {
+   "who": "narrator",
+   "text": "Tap Prof H Lab, then the Verdict Picks link, since..."
+  }
+ ]
+]

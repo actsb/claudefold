@@ -1,0 +1,48 @@
+1
+00:00:00,150 --> 00:00:02,401
+Preis pro Kilo ist der falsche Wert!
+
+2
+00:00:02,901 --> 00:00:03,653
+Kopf oder Zahl.
+
+3
+00:00:04,351 --> 00:00:05,590
+Biscuit frisst Kalorien.
+
+4
+00:00:05,990 --> 00:00:11,256
+Laut Hersteller hat Blue Buffalo 5 % weniger Kalorien pro Kilo als Pro Plan.
+
+5
+00:00:11,656 --> 00:00:12,793
+Er frisst also mehr?!
+
+6
+00:00:13,193 --> 00:00:16,581
+Laut Costco-Tracker kostet Kirkland etwa $202 im Jahr.
+
+7
+00:00:16,981 --> 00:00:18,325
+Hab keine Karte!
+
+8
+00:00:18,725 --> 00:00:20,607
+Immer noch günstiger als Pro Plan!
+
+9
+00:00:21,975 --> 00:00:23,610
+Autoship-Rabatt ist bei $20 gedeckelt.
+
+10
+00:00:24,010 --> 00:00:26,267
+Schick das an alle, die Hundefutter kaufen!
+
+11
+00:00:26,667 --> 00:00:31,923
+Chewy-Kunden geben Pro Plan 4,6 von 5, meckern aber, dass die Kroketten je nach Sack variieren.
+
+12
+00:00:32,043 --> 00:00:35,804
+Tippe auf Prof H Lab und dann auf den Verdict Picks-Link, denn...
+

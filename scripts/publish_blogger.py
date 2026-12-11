@@ -401,6 +401,7 @@ POSTS = {
     },
     "dog-food-price-per-pound": {
         "dir": "posts/2026-12-dog-food-price-per-pound-chewy-walmart-target-costco",
+        "url": "https://acts39.blogspot.com/2026/12/dog-food-price-per-pound-2026.html",
         "title": "Dog Food Price per Pound 2026: Pro Plan vs Blue Buffalo vs Kirkland, $202 to $540 a Year",
         "slug_title": "Dog Food Price per Pound 2026",
         "labels": ["Pets", "Dog Food", "Price Check", "Comparison", "Save Money", "Amazon Finds"],

@@ -1,0 +1,48 @@
+1
+00:00:00,150 --> 00:00:02,401
+Per pound is the wrong number!
+
+2
+00:00:02,901 --> 00:00:03,653
+Coin flip.
+
+3
+00:00:04,351 --> 00:00:05,590
+Biscuit eats calories.
+
+4
+00:00:05,990 --> 00:00:11,256
+Maker pages say Blue Buffalo has 5% fewer calories a pound than Pro Plan.
+
+5
+00:00:11,656 --> 00:00:12,793
+He eats more?!
+
+6
+00:00:13,193 --> 00:00:16,581
+Costco tracker says Kirkland is about $202 a year.
+
+7
+00:00:16,981 --> 00:00:18,325
+No card!
+
+8
+00:00:18,725 --> 00:00:20,607
+Still less than Pro Plan!
+
+9
+00:00:21,975 --> 00:00:23,610
+Autoship caps at $20.
+
+10
+00:00:24,010 --> 00:00:26,267
+Send to whoever buys dog food!
+
+11
+00:00:26,667 --> 00:00:31,923
+Chewy owners rate Pro Plan 4.6 of 5, but gripe kibble changes between bags.
+
+12
+00:00:32,043 --> 00:00:35,804
+Tap Prof H Lab, then the Verdict Picks link, since...
+
