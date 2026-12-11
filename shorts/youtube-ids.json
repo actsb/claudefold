@@ -182,7 +182,7 @@
    "publish_at": "2026-12-06T15:00:00Z"
   },
   "season3": {
-   "id": null,
+   "id": "N7AyF8upJF8",
    "episodes": [
     "ep4",
     "ep14",
@@ -196,7 +196,10 @@
     "ep22"
    ],
    "built": "2026-12-11",
-   "note": "five days after season2's upload (Dec 6); every episode not yet in a season except ep23, which goes to season4"
+   "note": "five days after season2's upload (Dec 6); every episode not yet in a season except ep23, which goes to season4",
+   "url": "https://youtu.be/N7AyF8upJF8",
+   "uploaded": "2026-12-12",
+   "publish_at": "2026-12-12T15:00:00Z"
   }
  },
  "ep16": {
@@ -244,12 +247,15 @@
   "publish_at": "2026-12-11T23:00:00Z"
  },
  "ep19": {
-  "id": null,
+  "id": "s-MVc6-x9Gk",
   "post": "spot-cleaner-vs",
   "title": "Little Green vs Pet Pro vs CleanSlate: Which Spot Cleaner for Pet Accidents?",
   "caption": "Verdict Picks Toon, Episode 19: The 2 A.M. Puddle, in 38 seconds.",
   "seconds": 37.7,
-  "built": "2026-12-07"
+  "built": "2026-12-07",
+  "url": "https://youtube.com/shorts/s-MVc6-x9Gk",
+  "uploaded": "2026-12-12",
+  "publish_at": "2026-12-12T16:00:00Z"
  },
  "ep20": {
   "id": null,
