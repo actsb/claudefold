@@ -1,0 +1,433 @@
+{
+  "id": "ep23",
+  "series": "Verdict Picks Toon",
+  "episode": "Episode 23 · Dog food price per pound vs per calorie",
+  "ai_art": true,
+  "title": "Biscuit Eats Calories, Not Pounds",
+  "subtitle": "Two giant bags, the same price per pound, and Sam thinks it's a coin flip. Vera brings a calculator.",
+  "end": "Every bag priced per pound and per calorie at Chewy, PetSmart, Walmart, Target and Costco, with the year's cost for one dog, is below.",
+  "panels": [
+    {
+      "gap": 120,
+      "full": true,
+      "art": {
+        "size": "1024x1536",
+        "cast": [
+          "sam",
+          "biscuit"
+        ],
+        "prompt": "A bright generic pet supply store aisle with tall shelves of plain unlabeled dog food bags in soft colors. Sam stands in the aisle straining comically to hold up two huge plain dog food bags, one in each arm, one pale blue and one pale green, with no logos, no words and no pictures on them; his knees wobble. Biscuit the beagle puppy sits in the child seat of a shopping cart beside him, tongue out, delighted. Medium-wide shot; the upper third is the store's plain pale ceiling and the tops of the shelves. Full-bleed single image, edge to edge, no split frames, no bands. One continuous seamless scene from top to bottom with no horizontal line, no pasted strip, no blank area."
+      },
+      "items": [
+        {
+          "t": "say",
+          "who": "sam",
+          "kind": "shout",
+          "text": "Same price per pound. Coin flip!",
+          "x": 420,
+          "y": 40,
+          "w": 520,
+          "size": 32
+        },
+        {
+          "t": "sfx",
+          "text": "OOF",
+          "x": 140,
+          "y": 1060,
+          "size": 72,
+          "rot": -8
+        }
+      ]
+    },
+    {
+      "gap": 220,
+      "full": true,
+      "art": {
+        "size": "1024x1024",
+        "cast": [
+          "sam",
+          "biscuit"
+        ],
+        "prompt": "Close-up in the same pet store aisle: Biscuit the beagle puppy stretches out of the shopping cart to sniff the corner of a huge plain pale blue dog food bag with no logo and no words, tail wagging so fast it blurs; Sam, holding the bag, smiles and shrugs. Warm store light. The upper part is the calm plain pale wall of the store. Full-bleed single image, edge to edge, no split frames, no bands, no text."
+      },
+      "items": [
+        {
+          "t": "narr",
+          "text": "Sam buys about seven of these bags a year.",
+          "x": 24,
+          "y": 24,
+          "w": 420,
+          "size": 22
+        },
+        {
+          "t": "say",
+          "who": "sam",
+          "text": "Biscuit votes for... all of them.",
+          "x": 600,
+          "y": 24,
+          "w": 340,
+          "size": 25
+        }
+      ]
+    },
+    {
+      "gap": 540,
+      "full": true,
+      "art": {
+        "size": "1024x1024",
+        "cast": [
+          "vera"
+        ],
+        "prompt": "Dynamic impact panel, square: Vera seen from the waist up, leaning in with a playful but firm face, one hand raised like a stop sign toward the viewer, the other holding a plain unbranded pocket calculator with a blank screen. Behind her, one single uninterrupted burst of radiating light lines in warm orange and cream with little sparkles fills the whole frame from the very top edge to the bottom. Heroic, funny energy. Keep the top third calm. Full-bleed single image, edge to edge, no split frames, no text."
+      },
+      "items": [
+        {
+          "t": "say",
+          "who": "vera",
+          "kind": "shout",
+          "text": "Per pound is the wrong number!",
+          "x": 560,
+          "y": 40,
+          "w": 440,
+          "size": 34
+        },
+        {
+          "t": "sfx",
+          "text": "!!",
+          "x": 90,
+          "y": 620,
+          "size": 100,
+          "rot": -8
+        }
+      ]
+    },
+    {
+      "gap": 220,
+      "full": true,
+      "art": {
+        "size": "1536x1024",
+        "cast": [
+          "vera",
+          "sam",
+          "biscuit"
+        ],
+        "prompt": "In the same pet store aisle Vera turns one huge plain pale green dog food bag around and points with a magnifying glass at a small plain blank panel on its back (no words, no numbers, no logo); Sam leans in, squinting with curiosity; Biscuit peeks over the edge of the shopping cart. Warm light. The upper part is the calm plain ceiling and shelf tops. Full-bleed single image, edge to edge, no split frames, no bands, no text."
+      },
+      "items": [
+        {
+          "t": "say",
+          "who": "vera",
+          "text": "Read the calories. He eats until he's full, not until a pound is gone.",
+          "x": 20,
+          "y": 14,
+          "w": 400,
+          "size": 23
+        },
+        {
+          "t": "say",
+          "who": "sam",
+          "text": "The calories are on the bag?",
+          "x": 700,
+          "y": 14,
+          "w": 300,
+          "size": 25
+        }
+      ]
+    },
+    {
+      "gap": 160,
+      "h": 560,
+      "bg": "board",
+      "items": [
+        {
+          "t": "card",
+          "x": 40,
+          "y": 40,
+          "w": 640,
+          "size": 23,
+          "title": "Price per 1,000 calories",
+          "color": "#1B2A41",
+          "rows": [
+            [
+              "Kirkland, 40 lb",
+              "$0.48–$0.54",
+              "#1E8E5A"
+            ],
+            [
+              "Pro Plan CE, 47 lb",
+              "$1.19",
+              "#1B2A41"
+            ],
+            [
+              "Blue Buffalo LP, 34 lb",
+              "$1.35",
+              "#C9781B"
+            ],
+            [
+              "Why Blue costs more",
+              "5% fewer kcal a lb",
+              "#C9781B"
+            ]
+          ]
+        },
+        {
+          "t": "text",
+          "text": "Chewy, PetSmart, Dec 11, 2026; Kirkland: Costco warehouse tracker. kcal/kg from maker pages. Method: Tufts Petfoodology. Our math.",
+          "x": 360,
+          "y": 460,
+          "w": 640,
+          "size": 19,
+          "color": "#555"
+        }
+      ]
+    },
+    {
+      "gap": 540,
+      "full": true,
+      "art": {
+        "size": "1024x1024",
+        "cast": [
+          "sam",
+          "biscuit"
+        ],
+        "prompt": "Comedic super-deformed chibi version of Sam (warm brown skin, short dark curly hair, mustard-yellow hoodie, exactly as in his character sheet) in shock, eyes as huge white circles, mouth wide open, both bare brown hands (no gloves) on his head, while chibi Biscuit the beagle puppy sits beside him calmly licking his nose. Plain bright pastel background with a few comic shock lines, filling the whole frame from the very top edge. Full-bleed single image, edge to edge, no split frames, no text."
+      },
+      "items": [
+        {
+          "t": "say",
+          "who": "sam",
+          "kind": "shout",
+          "text": "So he eats MORE of the blue bag?!",
+          "x": 520,
+          "y": 40,
+          "w": 440,
+          "size": 32
+        }
+      ]
+    },
+    {
+      "gap": 160,
+      "h": 560,
+      "bg": "board",
+      "items": [
+        {
+          "t": "card",
+          "x": 40,
+          "y": 40,
+          "w": 640,
+          "size": 23,
+          "title": "One dog, one year, 1,100 kcal a day",
+          "color": "#1B2A41",
+          "rows": [
+            [
+              "Kirkland, Costco warehouse",
+              "about $202",
+              "#1E8E5A"
+            ],
+            [
+              "Pro Plan CE, 47 lb Autoship",
+              "about $455",
+              "#1B2A41"
+            ],
+            [
+              "Pro Plan CE, 35 lb",
+              "about $497",
+              "#1B2A41"
+            ],
+            [
+              "Blue Buffalo LP, 34 lb",
+              "about $540",
+              "#C9781B"
+            ]
+          ]
+        },
+        {
+          "t": "text",
+          "text": "About 3 cups of Pro Plan a day. Prices Dec 11, 2026 (Chewy, PetSmart, Walmart; Costco tracker). Our arithmetic; ask your vet how much your dog needs.",
+          "x": 360,
+          "y": 460,
+          "w": 640,
+          "size": 19,
+          "color": "#555"
+        }
+      ]
+    },
+    {
+      "gap": 220,
+      "full": true,
+      "art": {
+        "size": "1536x1024",
+        "cast": [
+          "jo",
+          "sam",
+          "biscuit"
+        ],
+        "prompt": "In the pet store aisle Jo walks up pushing her own shopping cart, smiling knowingly, holding up a plain blank membership-style card with no words and no logo between two fingers; Sam turns toward her with a hopeful, sheepish face; Biscuit wags in Sam's own empty shopping cart. Every shelf holds only plain solid-color bags with no pictures, no animals, no labels and no words; the carts hold nothing but Biscuit. Warm light. The upper part is the calm plain ceiling and shelf tops of the store. Full-bleed single image, edge to edge, no split frames, no bands, no text."
+      },
+      "items": [
+        {
+          "t": "say",
+          "who": "jo",
+          "text": "Warehouse-club food is less than half that. If you have the card.",
+          "x": 20,
+          "y": 14,
+          "w": 420,
+          "size": 24
+        },
+        {
+          "t": "say",
+          "who": "sam",
+          "text": "I do not have the card.",
+          "x": 720,
+          "y": 14,
+          "w": 280,
+          "size": 25
+        }
+      ]
+    },
+    {
+      "gap": 160,
+      "h": 560,
+      "bg": "board",
+      "items": [
+        {
+          "t": "card",
+          "x": 40,
+          "y": 40,
+          "w": 640,
+          "size": 23,
+          "title": "Kirkland: worth the membership?",
+          "color": "#1B2A41",
+          "rows": [
+            [
+              "Costco Gold Star",
+              "$65 a year",
+              "#1B2A41"
+            ],
+            [
+              "Kirkland + membership",
+              "$258–$283 a year",
+              "#1E8E5A"
+            ],
+            [
+              "Still less than Pro Plan by",
+              "about $170–$240 a year",
+              "#1E8E5A"
+            ],
+            [
+              "Costco.com now",
+              "25 lb bag, not 40 lb",
+              "#C9781B"
+            ]
+          ]
+        },
+        {
+          "t": "text",
+          "text": "Costco listing and Kirkland pet FAQ (made by Diamond Pet Foods); warehouse prices from a crowd-sourced tracker, undated. Our math at 1,100 kcal a day.",
+          "x": 360,
+          "y": 460,
+          "w": 640,
+          "size": 19,
+          "color": "#555"
+        }
+      ]
+    },
+    {
+      "gap": 220,
+      "full": true,
+      "art": {
+        "size": "1536x1024",
+        "cast": [
+          "vera",
+          "sam",
+          "biscuit"
+        ],
+        "prompt": "Vera, smiling slyly, holds up a plain smartphone whose blank glowing screen faces away from the viewer, while Sam, carrying one huge plain pale blue dog food bag with no logo over his shoulder, raises an eyebrow; Biscuit trots beside them on a leash. The front of a generic pet store at the checkout area, warm light. The upper part is the calm plain ceiling. Full-bleed single image, edge to edge, no split frames, no bands, no text."
+      },
+      "items": [
+        {
+          "t": "say",
+          "who": "vera",
+          "text": "And that 35% off your first Autoship? Capped at $20. Then it's 5%.",
+          "x": 20,
+          "y": 14,
+          "w": 420,
+          "size": 23
+        },
+        {
+          "t": "say",
+          "who": "sam",
+          "text": "Twenty dollars. Once.",
+          "x": 720,
+          "y": 14,
+          "w": 280,
+          "size": 25
+        }
+      ]
+    },
+    {
+      "gap": 600,
+      "full": true,
+      "art": {
+        "size": "1536x1024",
+        "cast": [
+          "sam",
+          "biscuit"
+        ],
+        "prompt": "A week later in Sam's cozy small kitchen in the evening: Sam crouches on the floor pouring kibble from a plain scoop into a dog bowl that holds two slightly different colors of plain kibble mixed together; Biscuit sits in front of the bowl, quivering with excitement, drool on his chin. A big plain pale blue food bag with no logo stands sealed with a clip in the corner. Warm lamp light. The upper part is the calm plain kitchen wall. Full-bleed single image, edge to edge, no split frames, no bands, no text."
+      },
+      "items": [
+        {
+          "t": "narr",
+          "text": "A week of mixing old and new food later.",
+          "x": 24,
+          "y": 24,
+          "w": 360,
+          "size": 22
+        },
+        {
+          "t": "say",
+          "who": "sam",
+          "text": "Day seven. All new food. Happy tummy.",
+          "x": 640,
+          "y": 24,
+          "w": 360,
+          "size": 25
+        }
+      ]
+    },
+    {
+      "gap": 200,
+      "full": true,
+      "art": {
+        "size": "1536x1024",
+        "cast": [
+          "vera",
+          "sam",
+          "biscuit"
+        ],
+        "prompt": "Cozy kitchen at dusk: Vera, smiling, waves goodbye from the doorway with her plain calculator under one arm; Sam waves back from the kitchen floor, and Biscuit lies blissfully on his back beside an empty dog bowl with one paw raised as if waving. Warm light. The upper part is the calm plain wall of the room. Full-bleed single image, edge to edge, no split frames, no bands, no text."
+      },
+      "items": [
+        {
+          "t": "say",
+          "who": "vera",
+          "text": "Send this to whoever buys the dog food!",
+          "x": 20,
+          "y": 14,
+          "w": 420,
+          "size": 25
+        },
+        {
+          "t": "say",
+          "who": "sam",
+          "text": "Per calorie. Not per pound.",
+          "x": 720,
+          "y": 14,
+          "w": 290,
+          "size": 25
+        }
+      ]
+    }
+  ]
+}

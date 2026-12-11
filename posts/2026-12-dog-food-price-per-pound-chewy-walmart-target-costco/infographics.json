@@ -1,84 +1,78 @@
 [
   {
+    "type": "matrix",
+    "name": "perpound",
+    "title": "Price per pound vs price per calorie",
+    "sub": "Biggest bags, prices seen Dec 11, 2026; per 1,000 kcal is the fair comparison (Tufts)",
+    "footer": "Prices: Chewy, PetSmart (read Dec 11, 2026), Walmart, Target (search results, Dec 11, 2026); Kirkland 40 lb warehouse range from the Warehouse Runner tracker (crowd-sourced, undated). Calories: 3,790 kcal/kg Pro Plan CE, 3,823 Large Breed, 3,613 Blue Buffalo, 3,754 Kirkland (maker and Costco pages). Our arithmetic.",
+    "columns": [
+      {"head": "Food and bag", "w": 300},
+      {"head": "Price", "w": 140},
+      {"head": "Per lb", "w": 120},
+      {"head": "Per 1,000 kcal", "w": 170},
+      {"head": "Where", "w": 140}
+    ],
+    "rows": [
+      {"verdict": "win", "cells": ["Kirkland Adult, 40 lb", "$32.69–$36.99", "$0.82–$0.92", "$0.48–$0.54", "Costco warehouse"]},
+      {"verdict": "ok", "cells": ["Pro Plan CE, 47 lb, Autoship", "$91.66", "$1.95", "$1.13", "Chewy"]},
+      {"verdict": "ok", "cells": ["Pro Plan CE, 47 lb", "$96.48", "$2.05", "$1.19", "Chewy"]},
+      {"verdict": "ok", "cells": ["Pro Plan CE, 35 lb", "$74.48", "$2.13", "$1.24", "Chewy, PetSmart, Walmart"]},
+      {"verdict": "ok", "cells": ["Pro Plan Large Breed, 34 lb", "$77.48", "$2.28", "$1.31", "Chewy, Walmart"]},
+      {"verdict": "ok", "cells": ["Blue Life Protection, 34 lb", "$72.99", "$2.15", "$1.31", "Target"]},
+      {"verdict": "no", "cells": ["Blue Life Protection, 34 lb", "$74.98", "$2.21", "$1.35", "PetSmart, Walmart, Chewy"]},
+      {"verdict": "no", "cells": ["Blue Life Protection, 30 lb", "$67.98", "$2.27", "$1.38", "Chewy, PetSmart"]}
+    ]
+  },
+  {
+    "type": "matrix",
+    "name": "peryear",
+    "title": "One dog, one year, 1,100 kcal a day",
+    "sub": "About 3 cups of Pro Plan a day, a common amount for a 36 to 50 lb adult",
+    "footer": "1,100 kcal x 365 days = 401,500 kcal a year, times the cost per 1,000 kcal in the table above. Feeding amounts vary by dog: weigh your dog and ask your vet. Costco Gold Star membership $65 a year. Our arithmetic, Dec 11, 2026 prices.",
+    "columns": [
+      {"head": "Food", "w": 300},
+      {"head": "Per day", "w": 140},
+      {"head": "Per year", "w": 170},
+      {"head": "Bags a year", "w": 200}
+    ],
+    "rows": [
+      {"verdict": "win", "cells": ["Kirkland, Costco warehouse", "$0.53–$0.60", "$193–$218", "about 6 x 40 lb"]},
+      {"verdict": "win", "cells": ["Kirkland + $65 membership", "$0.71–$0.78", "$258–$283", "about 6 x 40 lb"]},
+      {"verdict": "ok", "cells": ["Pro Plan CE, 47 lb Autoship", "$1.25", "$455", "5 x 47 lb"]},
+      {"verdict": "ok", "cells": ["Pro Plan CE, 35 lb", "$1.36", "$497", "about 7 x 35 lb"]},
+      {"verdict": "ok", "cells": ["Pro Plan Large Breed, 34 lb", "$1.45", "$528", "about 7 x 34 lb"]},
+      {"verdict": "no", "cells": ["Blue Life Protection, 34 lb Autoship", "$1.41", "$513", "about 7 x 34 lb"]},
+      {"verdict": "no", "cells": ["Blue Life Protection, 34 lb", "$1.48", "$540", "about 7 x 34 lb"]}
+    ]
+  },
+  {
     "type": "steps",
     "name": "howto",
-    "title": "The dog food price per pound in five minutes",
-    "sub": "WRITE: what the steps get you",
-    "footer": "WRITE: source (the manual, the brand's page)",
+    "title": "Price any dog food per calorie in five steps",
+    "sub": "The Tufts method; step 2 is the one people skip",
+    "footer": "Cailin R. Heinze, DACVIM (Nutrition), Tufts Petfoodology (June 10, 2019); WSAVA Guidelines on Selecting Pet Foods (2021); Chewy and PetSmart Autoship terms, read Dec 11, 2026.",
     "items": [
-      {
-        "head": "WRITE",
-        "body": "WRITE"
-      },
-      {
-        "head": "WRITE",
-        "body": "WRITE"
-      },
-      {
-        "head": "WRITE",
-        "body": "WRITE"
-      },
-      {
-        "head": "WRITE",
-        "body": "WRITE"
-      },
-      {
-        "head": "WRITE",
-        "body": "WRITE"
-      },
-      {
-        "head": "WRITE",
-        "body": "WRITE"
-      }
+      {"head": "Price per pound", "body": "Shelf price divided by bag weight. Bigger bags usually win by 3 to 5%."},
+      {"head": "Find kcal/kg", "body": "US labels must list calories (WSAVA). Pro Plan CE: 3,790 kcal/kg."},
+      {"head": "Per 1,000 kcal", "body": "Price per lb / (kcal/kg x 0.4536) x 1,000. Now foods compare fairly."},
+      {"head": "Times your dog", "body": "Daily kcal from the bag's chart or your vet, times 365."},
+      {"head": "Subtract Autoship", "body": "5% after the first order; the first order's 35% is capped at $20."},
+      {"head": "Switch slowly", "body": "Mix old and new over about a week to avoid loose stools."}
     ]
   },
   {
     "type": "stores",
     "name": "stores",
-    "title": "Where to buy it, and why Amazon usually wins",
-    "sub": "WRITE: month, what was compared",
-    "footer": "Prices and policies as seen in the month of writing; the buttons show today's.",
+    "title": "Where we found each bag",
+    "sub": "What each store showed on Dec 11, 2026",
+    "footer": "PetSmart pages read Dec 11, 2026; other prices from store listings in search results the same day; Costco warehouse prices from a crowd-sourced tracker. The buttons show today's price.",
     "rows": [
-      {
-        "store": "Amazon",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
-        "verdict": "win"
-      },
-      {
-        "store": "Walmart",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
-        "verdict": "ok"
-      },
-      {
-        "store": "Target",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
-        "verdict": "ok"
-      },
-      {
-        "store": "Brand store",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
-        "verdict": "ok"
-      },
-      {
-        "store": "Temu / look-alikes",
-        "price": "WRITE",
-        "ship": "WRITE",
-        "returns": "WRITE",
-        "note": "WRITE",
-        "verdict": "no"
-      }
+      {"store": "Chewy", "price": "Pro Plan 47 lb $96.48; Blue 34 lb $74.98", "ship": "Per Chewy", "returns": "365 days, opened food too", "note": "First Autoship up to $20 off, then 5%", "verdict": "win"},
+      {"store": "PetSmart", "price": "Pro Plan 47 lb $96.99; Blue 34 lb $74.98", "ship": "Per PetSmart", "returns": "Per PetSmart", "note": "$20 back on first Autoship, 17 lb+ bags, through Dec 26", "verdict": "ok"},
+      {"store": "Costco", "price": "Kirkland 40 lb $32.69–$36.99 in warehouse", "ship": "Online: 25 lb bag only", "returns": "Satisfaction guarantee", "note": "Membership $65 a year", "verdict": "win"},
+      {"store": "Target", "price": "Blue 34 lb $72.99", "ship": "Per Target", "returns": "Per Target", "note": "No big Pro Plan CE bag found", "verdict": "ok"},
+      {"store": "Walmart", "price": "Pro Plan 35 lb $74.48; Blue 34 lb $74.98", "ship": "Per Walmart", "returns": "Per Walmart", "note": "Kirkland only from resellers, marked up", "verdict": "ok"},
+      {"store": "Amazon", "price": "See today's price (button)", "ship": "Free with Prime", "returns": "Per Amazon's policy", "note": "Check the formula, bag size and \"sold by\"", "verdict": "ok"}
     ]
   }
 ]

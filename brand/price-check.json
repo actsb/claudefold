@@ -4321,9 +4321,105 @@
      "seen": "listed (model AM61), price not shown, Dec 9, 2026"
     }
    ]
+  },
+  {
+   "key": "pro-plan-complete-essentials-47",
+   "category": "pets",
+   "name": "Purina Pro Plan Complete Essentials Shredded Blend Chicken & Rice, 47 lb",
+   "guide": "dog-food-price-per-pound",
+   "card": [
+    "posts/2026-12-dog-food-price-per-pound-chewy-walmart-target-costco",
+    "pro-plan-complete-essentials"
+   ],
+   "model": "Complete Essentials Shredded Blend Chicken & Rice (formerly Savor), 47 lb; the 35 lb bag costs about 4% more per pound. Not Sport or Large Breed.",
+   "street": "$96.48 at Chewy ($91.66 Autoship), $96.99 at PetSmart; 35 lb $74.48 at Chewy, PetSmart, Walmart and Purina (Dec 11, 2026)",
+   "good": "$92 or less",
+   "great": "$80 or less",
+   "verdict": "ok",
+   "why": "Prices sat at $74.48 to $74.99 for 35 lb across stores through 2026; Autoship reaches our good line, and past Black Friday cuts of 30% (PetSmart 2025) suggest the great line only on sale days.",
+   "sources": "PetSmart pages Dec 11, 2026; Chewy and Purina store listings in search results, Dec 11, 2026",
+   "checked": "2026-12-11",
+   "stores": [
+    {
+     "name": "Purina",
+     "url": "https://shop.purina.com/canine-pro-plan-savor-shredded-blend-chicken-rice-formula-adult",
+     "seen": "35 lb $74.48 (search result, Dec 11, 2026)"
+    },
+    {
+     "name": "PetSmart",
+     "url": "https://petsmart.com/dog/food/dry-food/purina-pro-plan-complete-essentials-shredded-blend-adult-dry-dog-food---chicken-and-rice-5272611.html",
+     "seen": "47 lb $96.99, Dec 11, 2026"
+    },
+    {
+     "name": "Chewy",
+     "url": "https://www.chewy.com/purina-pro-plan-high-protein-shredded/dp/158672",
+     "seen": "47 lb $96.48, $91.66 Autoship (search result, Dec 11, 2026)"
+    }
+   ]
+  },
+  {
+   "key": "blue-buffalo-life-protection-34",
+   "category": "pets",
+   "name": "Blue Buffalo Life Protection Formula Adult Chicken & Brown Rice, 34 lb",
+   "guide": "dog-food-price-per-pound",
+   "card": [
+    "posts/2026-12-dog-food-price-per-pound-chewy-walmart-target-costco",
+    "blue-life-protection"
+   ],
+   "model": "Adult Chicken & Brown Rice, 34 lb (the 30 lb costs about 3% more per pound). Not Small Bite or Large Breed.",
+   "street": "$72.99 at Target, $74.98 at PetSmart, Walmart and Chewy ($71.22 Autoship); list $82.49 (Dec 11, 2026)",
+   "good": "$71 or less",
+   "great": "$62 or less",
+   "verdict": "ok",
+   "why": "Target's $72.99 and Chewy's Autoship are near our good line; Chewy took up to 30% off select Blue Buffalo for Black Friday 2026, so wait only if you can stock up next sale.",
+   "sources": "PetSmart page Dec 11, 2026; Target, Walmart, Chewy listings in search results, Dec 11, 2026",
+   "checked": "2026-12-11",
+   "stores": [
+    {
+     "name": "PetSmart",
+     "url": "https://www.petsmart.com/dog/food/dry-food/blue-buffalo-life-protection-formula-chicken-and-brown-rice-adult-dry-dog-food-5328886.html",
+     "seen": "$74.98 (was $82.49), Dec 11, 2026"
+    },
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/blue-buffalo-life-protection-formula-with-chicken-and-brown-rice-adult-dry-dog-food-34lbs/-/A-87393295",
+     "seen": "$72.99 (search result, Dec 11, 2026)"
+    },
+    {
+     "name": "Chewy",
+     "url": "https://www.chewy.com/blue-buffalo-life-protection-formula/dp/383360",
+     "seen": "$74.98, $71.22 Autoship (search result, Dec 11, 2026)"
+    }
+   ]
+  },
+  {
+   "key": "kirkland-adult-chicken-rice-vegetable",
+   "category": "pets",
+   "name": "Kirkland Signature Adult Formula Chicken, Rice & Vegetable dog food (Costco)",
+   "guide": "dog-food-price-per-pound",
+   "card": [
+    "posts/2026-12-dog-food-price-per-pound-chewy-walmart-target-costco",
+    "pro-plan-complete-essentials"
+   ],
+   "model": "Adult Chicken, Rice & Vegetable: 40 lb in many warehouses (item 25347); Costco.com now 25 lb (item 4000399008). Not Nature's Domain (grain-free).",
+   "street": "40 lb $32.69 to $36.99 in Costco warehouses (Warehouse Runner tracker, undated); 25 lb on Costco.com, price not confirmed Dec 11, 2026",
+   "good": "$37 or less for 40 lb",
+   "great": "$33 or less for 40 lb",
+   "verdict": "buy",
+   "why": "About $0.48 to $0.54 per 1,000 kcal in the warehouse bag, less than half any national brand we priced, even counting the $65 membership.",
+   "sources": "Costco listing and Kirkland pet FAQ; Warehouse Runner tracker; Dec 11, 2026",
+   "checked": "2026-12-11",
+   "stores": [
+    {
+     "name": "Costco",
+     "url": "https://www.costco.com/p/-/kirkland-signature-adult-formula-chicken-rice-and-vegetable-dog-food-25-lbs/4000399008",
+     "seen": "25 lb listed online; 40 lb in warehouses $32.69-$36.99 (tracker), Dec 11, 2026"
+    }
+   ]
   }
  ],
  "changelog": [
+  "Dec 11, 2026: dog food price per pound. Added Pro Plan Complete Essentials 47 lb ($96.48 at Chewy, $91.66 Autoship: ok), Blue Buffalo Life Protection Adult Chicken & Brown Rice 34 lb ($72.99 at Target: ok) and Kirkland Adult Chicken, Rice & Vegetable (40 lb $32.69-$36.99 in Costco warehouses: buy). No open FDA recall on any of them.",
   "Dec 10, 2026: pet products improve day. ChomChom Roller re-checked ($19.99 at PetSmart with code SAVE20: buy); Neakasa P1 Pro sold out at Neakasa at $82.99, so it leaves Price Check and the guide's Better pick is now the Neakasa P2 Pro ($79.99 at Neakasa, 2-liter cup: buy); Litter-Robot 4 re-checked ($699 at Whisker, $753 with the 3-year warranty, PetSmart $50 back through Dec 27: now buy). No CPSC recall on any of them.",
   "Dec 9, 2026: power bank recalls and airline rules. Added the Anker Nano A1259 ($35.99 at Best Buy: buy), UGREEN Nexode 20K 130W ($54.99 at Best Buy: buy), Anker MagGo A1654 ($71.99 at Best Buy: ok), INIU P50 ($34.99 at INIU: ok) and Baseus PicoGo AM61 ($53.99 with code at Baseus: ok). None is on a CPSC recall; Anker's A1257, A1263, A1647, A1652, A1681 and A1689 are.",
   "Dec 8, 2026: portable power stations improve day. Anker SOLIX C1000 Gen 2 re-checked ($799 list, 3–7 weeks to ship at Anker; $470 in Black Friday week: wait for $499 or less). Jackery Explorer 2000 v2 re-checked (wait for $799 or less). Added the EcoFlow DELTA 3 Plus ($719 pre-order at EcoFlow: wait) and the BLUETTI Elite 200 V2 ($949 at BLUETTI: ok). No CPSC recall on any of them.",

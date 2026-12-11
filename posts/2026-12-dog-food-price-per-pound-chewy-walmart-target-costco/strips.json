@@ -2,13 +2,13 @@
   "strips": [
     {
       "id": "in-real-life",
-      "card": "dog-food-price-per-pound",
-      "title": "A day with the dog food price per pound — in real life",
+      "card": "pro-plan-complete-essentials",
+      "title": "Pricing your next bag of dog food: in real life",
       "panels": [
         {
           "glyph": "clock",
-          "head": "WRITE",
-          "text": "WRITE",
+          "head": "Before you shop",
+          "text": "Find kcal/kg on the bag. Price per pound means little until you divide by calories (Tufts).",
           "host": {
             "pose": "present"
           }
@@ -16,18 +16,18 @@
         {
           "glyph": "check",
           "product": true,
-          "head": "WRITE",
-          "text": "WRITE"
+          "head": "At the store",
+          "text": "Biggest bag your dog finishes before its best-by date: the 47 lb Pro Plan is 4% cheaper a pound than the 35."
         },
         {
           "glyph": "warning",
-          "head": "WRITE",
-          "text": "WRITE"
+          "head": "First Autoship",
+          "text": "Chewy and PetSmart cap the first-order discount at $20. After that it is 5% off, and prices can rise."
         },
         {
           "glyph": "sun",
-          "head": "WRITE",
-          "text": "WRITE",
+          "head": "Switching",
+          "text": "Mix old and new food over about a week. Most loose-stool stories start with a fast switch.",
           "host": {
             "pose": "thumbsup"
           }

@@ -1,32 +1,113 @@
 {
   "category": "generic",
-  "buy_title": "The exact dog food price per pound to order, and what to check on the listing",
-  "buy_total": "The button shows today's price; as an Amazon Associate we earn from qualifying purchases, and it never changes what you pay.",
+  "buy_title": "The dog food to order by the calorie, and what to check on the listing",
+  "buy_total": "The buttons are paid links: as an Amazon Associate we earn from qualifying purchases, and it never changes what you pay. Prices in this guide come from Chewy, PetSmart, Walmart, Target, Petco, Purina's store and Costco trackers, seen December 11, 2026, and move with sales; the buttons show today's price.",
   "cards": [
     {
-      "id": "dog-food-price-per-pound",
+      "id": "pro-plan-complete-essentials",
       "category": "generic",
-      "name": "Dog food price per pound across stores",
-      "short": "dog food price per pound",
-      "badge": "WRITE: category · why it is the value pick",
-      "chip": "WRITE: three spec words",
+      "name": "Purina Pro Plan Complete Essentials Shredded Blend Chicken & Rice, adult dry dog food (47 lb)",
+      "short": "Pro Plan Complete Essentials",
+      "badge": "Our top pick · the lowest cost per calorie of the brand names",
+      "chip": "3,790 kcal/kg · 35 or 47 lb bag · probiotics",
       "art": {
         "shape": "tile",
-        "label": "dog food price per pound"
+        "label": "Pro Plan Complete Essentials"
       },
-      "price": "WRITE: a price band, or a non-Amazon price with source and date (never an Amazon price)",
-      "buy_if": "WRITE: who it is for",
-      "skip_if": "WRITE: who should skip it and what to buy instead",
-      "owners": "WRITE: praise / complaints from owner reviews at non-Amazon retailers or forums, with source and date (never Amazon stars, counts or quotes)",
-      "cta": "https://www.amazon.com/s?k=Purina+Pro+Plan+large+breed&tag=verdictpicks-20",
+      "price": "$96.48 for 47 lb at Chewy ($91.66 with Autoship) and $96.99 at PetSmart; $74.48 for 35 lb at Chewy, PetSmart, Walmart and Purina's store (Dec 11, 2026)",
+      "buy_if": "your dog does well on chicken and rice and you want a widely sold, vet-familiar food at the lowest cost per calorie among the big national brands: about $1.25 to $1.36 a day for a dog that eats 1,100 kcal (our math, Dec 11, 2026 prices).",
+      "skip_if": "you have a Costco membership and a dog that does fine on Kirkland: the same calories cost about 60% less there. Skip it too if your dog needs a large-kibble or prescription diet; ask your vet.",
+      "owners": "Chewy shows 4.6 of 5 from 16,623 ratings and Petco 4.7 from about 2,050 reviews (search results, Dec 11, 2026). Praise: firm stools, dogs eat it, vets and breeders recommend it. Complaint: kibble size and the look of the shredded pieces vary between bags.",
+      "cta": "https://www.amazon.com/s?k=Purina+Pro+Plan+Complete+Essentials+Shredded+Blend+Chicken+Rice+47+lb&tag=verdictpicks-20",
+      "video": "ZCHYcybFixg",
+      "video_title": "Costco Kirkland's vs Purina Pro Plan (Dog food Review)",
+      "video_channel": "AnimalDocRea",
+      "video_why": "A veterinarian's channel puts the two bags most people are choosing between side by side, label to label. It is the comparison this guide prices.",
+      "buy": {
+        "tier": "Top pick",
+        "pick": "Pro Plan Complete Essentials Shredded Blend Chicken & Rice (formerly Savor), 47 lb; the 35 lb bag costs about 4% more per pound",
+        "check": "\"Complete Essentials\" and \"Shredded Blend Chicken & Rice\" in the title, the bag weight (47 or 35 lb), sold and shipped by the store itself; a third-party seller far above $100 for 47 lb is a markup",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "blue-life-protection",
+      "category": "generic",
+      "name": "Blue Buffalo Life Protection Formula Adult Chicken & Brown Rice, dry dog food (34 lb)",
+      "short": "Blue Buffalo Life Protection",
+      "badge": "The no-by-product pick · about 9% more per calorie",
+      "chip": "3,613 kcal/kg · 30 or 34 lb bag · LifeSource Bits",
+      "art": {
+        "shape": "tile",
+        "label": "Blue Buffalo Life Protection"
+      },
+      "price": "$72.99 for 34 lb at Target, $74.98 at PetSmart, Walmart and Chewy ($71.22 with Autoship) (Dec 11, 2026)",
+      "buy_if": "you want a food with no chicken by-product meal and a grain-inclusive recipe, and your dog already does well on it: it costs about $1.41 to $1.48 a day for 1,100 kcal (our math, Dec 11, 2026 prices).",
+      "skip_if": "price per calorie is your first rule: it has fewer calories per pound than Pro Plan, so the same dog eats about 5% more of it. Skip the 30 lb bag, which costs more per pound than the 34 lb.",
+      "owners": "Chewy shows 4.6 of 5 from about 14,689 ratings (30 lb) and Petco 4.7 from about 2,542 (34 lb) (search results, Dec 11, 2026). Praise: dogs like it, no by-product meal. Complaint: dogs leave the darker LifeSource Bits in the bowl; some Chewy boxes arrive with a ripped bag.",
+      "cta": "https://www.amazon.com/s?k=Blue+Buffalo+Life+Protection+Adult+Chicken+Brown+Rice+34+lb&tag=verdictpicks-20",
+      "video": "TkrCwz-nn14",
+      "video_title": "REVIEW Blue Buffalo Life Protection Formula Natural Adult Dry Dog Food",
+      "video_channel": "Just A Dad Tips",
+      "video_why": "An owner opens the bag on camera, so you can see the kibble and the LifeSource Bits that some dogs pick around before you buy 34 pounds of it.",
+      "buy": {
+        "tier": "If you want no by-products",
+        "pick": "Blue Buffalo Life Protection Formula Adult Chicken & Brown Rice, 34 lb (not Small Bite, not Large Breed)",
+        "check": "\"Adult\" and \"Chicken & Brown Rice\" in the title and 34 lb; check the best-by date on arrival, and ask for a refund if the bag arrives torn",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "pro-plan-large-breed",
+      "category": "generic",
+      "name": "Purina Pro Plan Adult Large Breed Chicken & Rice, dry dog food (34 lb)",
+      "short": "Pro Plan Large Breed",
+      "badge": "For big dogs · bigger kibble",
+      "chip": "3,823 kcal/kg · 407 kcal/cup · 34 or 47 lb",
+      "art": {
+        "shape": "tile",
+        "label": "Pro Plan Large Breed"
+      },
+      "price": "$77.48 for 34 lb at Chewy ($73.61 with Autoship) and Walmart (Dec 11, 2026)",
+      "buy_if": "you feed a large-breed adult and your vet prefers a large-breed formula: per calorie it lands between Complete Essentials and Blue Buffalo, about $1.37 to $1.45 a day for 1,100 kcal (our math).",
+      "skip_if": "your dog is under about 50 lb or does fine on regular kibble: Complete Essentials 47 lb gives the same brand for about 9% less per calorie.",
+      "owners": "Walmart shows 4.8 of 5 from 582 ratings (search result, Dec 11, 2026). The recurring complaint, in ConsumerAffairs and forum posts, is kibble that got smaller over time.",
+      "cta": "https://www.amazon.com/s?k=Purina+Pro+Plan+Adult+Large+Breed+Chicken+Rice+34+lb&tag=verdictpicks-20",
       "video": "",
       "video_title": "",
       "video_channel": "",
       "video_why": "",
       "buy": {
-        "tier": "The pick",
-        "pick": "WRITE: exact variant/size/colour",
-        "check": "WRITE: sold-by line, model number, what marks a counterfeit",
+        "tier": "For large breeds",
+        "pick": "Pro Plan Adult Large Breed Chicken & Rice, 34 lb (not the Sport or 7+ versions)",
+        "check": "\"Large Breed\" and \"Chicken & Rice\" in the title; the 47 lb bag is usually cheaper per pound",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "purina-one-plus",
+      "category": "generic",
+      "name": "Purina ONE +Plus Lamb & Rice, adult dry dog food (40 lb)",
+      "short": "Purina ONE +Plus",
+      "badge": "Budget brand name · about $1.48 a pound",
+      "chip": "40 lb bag · sold almost everywhere",
+      "art": {
+        "shape": "tile",
+        "label": "Purina ONE +Plus"
+      },
+      "price": "$59.00 for 40 lb at Walmart and PetSmart (search results, Dec 11, 2026)",
+      "buy_if": "you have no Costco membership and want a national brand for about a third less per pound than Pro Plan.",
+      "skip_if": "you want the lowest cost per calorie: we could not confirm its calorie count from Purina's page, so its cost per day is not in our table.",
+      "owners": "One forum owner moved a springer from Kirkland to Purina ONE and reported normal stools again (In-Depth Outdoors, 2024). We did not find enough dated owner reviews to rate it.",
+      "cta": "https://www.amazon.com/s?k=Purina+ONE+Plus+Lamb+Rice+dry+dog+food+40+lb&tag=verdictpicks-20",
+      "video": "",
+      "video_title": "",
+      "video_channel": "",
+      "video_why": "",
+      "buy": {
+        "tier": "Budget",
+        "pick": "Purina ONE +Plus Lamb & Rice, 40 lb",
+        "check": "\"+Plus\" and \"Lamb & Rice\" in the title and 40 lb",
         "label": "See today's price"
       }
     }

@@ -255,5 +255,25 @@
   ],
   "checked": "December 10, 2026",
   "anchor": "cost"
+ },
+ "2026-12-dog-food-price-per-pound-chewy-walmart-target-costco": {
+  "pick": "Purina Pro Plan Complete Essentials Shredded Blend Chicken & Rice, 47 lb (Kirkland if you shop at Costco)",
+  "why": "the lowest cost per calorie of the national brands we priced; Kirkland at a Costco warehouse costs less than half as much per calorie.",
+  "lines": [
+   [
+    "Price line",
+    "Pro Plan CE 47 lb $96.48 at Chewy ($91.66 Autoship) and $96.99 at PetSmart; Blue Buffalo LP 34 lb $72.99 at Target (December 11, 2026)."
+   ],
+   [
+    "Cost per year",
+    "At 1,100 kcal a day: about $202 in Kirkland (Costco warehouse), $455 to $497 in Pro Plan, $513 to $540 in Blue Buffalo (our math, December 11, 2026 prices)."
+   ],
+   [
+    "Bag-size trap",
+    "Costco.com now sells this Kirkland formula in a 25 lb bag that replaces the 40 lb item; Blue's 30 lb bag costs about 3% more a pound than its 34 lb."
+   ]
+  ],
+  "checked": "December 11, 2026",
+  "anchor": "math"
  }
 }

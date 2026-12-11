@@ -10,6 +10,14 @@ Blogger uses this text for each post's `<meta name="description">` and its share
 
 Every description is 150 characters or fewer (Blogger's limit). Newest first; the daily Routine adds each new post at the top of the list.
 
+## Dog Food Price per Pound 2026: Pro Plan vs Blue Buffalo vs Kirkland, $202 to $540 a Year
+
+https://acts39.blogspot.com/2026/12/dog-food-price-per-pound-2026.html
+
+```text
+Pro Plan vs Blue Buffalo vs Kirkland priced per pound and per calorie at Chewy, PetSmart, Target and Costco: $202 to $540 a year for one dog.
+```
+
 ## Best Pet Products on Amazon 2026: ChomChom, Neakasa P2 Pro, Litter-Robot 4
 
 https://acts39.blogspot.com/2026/09/best-pet-products-on-amazon-2026.html

@@ -1,26 +1,27 @@
 {
-  "hero": "dog-food-price-per-pound",
-  "title_size": 66,
+  "hero": "pro-plan-complete-essentials",
+  "title_size": 60,
   "title": [
-    "dog food price per pound:",
-    "WRITE: line two",
-    "WRITE: line three"
+    "Dog food price per pound:",
+    "$202 to $540 a year",
+    "for the same calories"
   ],
   "subtitle": [
-    "WRITE: one sentence of what the guide answers,",
-    "wrapped at about fifty characters per line,",
-    "three lines at most."
+    "Pro Plan, Blue Buffalo and Kirkland at Chewy,",
+    "Walmart, Target, PetSmart and Costco, priced",
+    "per pound and per calorie, Dec 11, 2026."
   ],
-  "footer": "Product of the day · Dog food price per pound across stores · Verdict Picks",
-  "alt": "Dog food price per pound across stores: is it worth it, how to use it, and why Amazon is the place to buy it (Verdict Picks)",
+  "footer": "Price check · Dog food price per pound 2026 · Verdict Picks",
+  "alt": "Dog food price per pound 2026: the same 1,100 calories a day cost about $202 a year in Kirkland at a Costco warehouse, $455 to $497 in Purina Pro Plan and $513 to $540 in Blue Buffalo Life Protection (Verdict Picks)",
   "pin": [
-    "WRITE: bullet one",
-    "WRITE: bullet two",
-    "WRITE: bullet three"
+    "Kirkland at Costco: about $202 a year",
+    "Pro Plan: $455-$497; Blue Buffalo: $513-$540",
+    "Per calorie, not per pound (Tufts), Dec 2026"
   ],
   "url": "https://acts39.blogspot.com/2026/12/dog-food-price-per-pound-2026.html",
   "style": "bright",
   "products": [
-    "dog-food-price-per-pound"
+    "pro-plan-complete-essentials",
+    "blue-life-protection"
   ]
 }
