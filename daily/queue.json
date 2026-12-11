@@ -1640,8 +1640,8 @@
   {
    "key": "dog-food-price-per-pound",
    "slug": "dog-food-price-per-pound-chewy-walmart-target-costco",
-   "date": "2026-12-09",
-   "status": "queued",
+   "date": "2026-12-11",
+   "status": "writing",
    "format": "roundup",
    "model": "posts/2026-10-best-bidet-2026",
    "name": "Dog food price per pound across stores",
@@ -1665,7 +1665,9 @@
    "hook": "pet products +93% in Cyber Week (Adobe); current results are undated affiliate pages; a monthly refresh gives readers a reason to come back",
    "picks": "Purina Pro Plan (one formula), Blue Buffalo Life Protection (one formula), Kirkland Signature (Costco): bag sizes, price per pound at Chewy (with and without Autoship), Walmart, Target, Costco, Petco, each dated; Amazon gets a link only, never a price",
    "cluster": "pets",
-   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
+   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)",
+   "url": "https://acts39.blogspot.com/2026/12/dog-food-price-per-pound-2026.html",
+   "dir": "posts/2026-12-dog-food-price-per-pound-chewy-walmart-target-costco"
   },
   {
    "key": "winter-wiper-blades",
