@@ -180,6 +180,23 @@
    "url": "https://youtu.be/LIigQEAgJ8s",
    "uploaded": "2026-12-06",
    "publish_at": "2026-12-06T15:00:00Z"
+  },
+  "season3": {
+   "id": null,
+   "episodes": [
+    "ep4",
+    "ep14",
+    "ep15",
+    "ep16",
+    "ep17",
+    "ep18",
+    "ep19",
+    "ep20",
+    "ep21",
+    "ep22"
+   ],
+   "built": "2026-12-11",
+   "note": "five days after season2's upload (Dec 6); every episode not yet in a season except ep23, which goes to season4"
   }
  },
  "ep16": {

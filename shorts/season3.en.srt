@@ -1,0 +1,1024 @@
+1
+00:00:00,300 --> 00:00:08,561
+More than 2.4 million power banks were recalled in the US. Is yours one? Ten wild stories, then the facts behind them.
+
+2
+00:00:08,911 --> 00:00:13,429
+Episode 4. My new robot vacuum says 30,000 Pa on the box.
+
+3
+00:00:13,579 --> 00:00:16,557
+But Biscuit has seen what's under the sofa.
+
+4
+00:00:16,907 --> 00:00:21,045
+This Black Friday ad shouts 30,000 Pa! Biggest number wins, right?
+
+5
+00:00:21,395 --> 00:00:27,409
+Pa is suction pressure in a sealed lab. But it's the biggest number in every ad.
+
+6
+00:00:27,759 --> 00:00:29,652
+Three days later, reality hits.
+
+7
+00:00:30,002 --> 00:00:35,993
+Owners don't send robots back for weak suction. They send them back because they get stuck!
+
+8
+00:00:36,343 --> 00:00:43,841
+In the 2026 Vacuum Wars obstacle tests, the Roborock Saros 10R and eufy Omni S2 both cleared 24 of 24.
+
+9
+00:00:44,191 --> 00:00:46,817
+So I just skip the suction number?
+
+10
+00:00:46,967 --> 00:00:51,478
+Read the pickup tests! That Pa number inflated 15-fold in five years.
+
+11
+00:00:51,828 --> 00:00:56,333
+Eleven thirty p.m. Thirty-three percent off! That has to be the deal.
+
+12
+00:00:56,683 --> 00:01:03,062
+RobovacGuide's July 2026 playbook shows the trap: a list price of $1,999 actually sells for about $1,400.
+
+13
+00:01:03,412 --> 00:01:06,045
+Wait... I only save about fifty dollars?!
+
+14
+00:01:06,395 --> 00:01:12,034
+And the box price isn't the whole price. Bags, filters, and mop solutions add up.
+
+15
+00:01:12,384 --> 00:01:19,520
+We estimate an Omni robot that washes its mop adds $250 to $400 over three years of daily runs.
+
+16
+00:01:19,870 --> 00:01:24,380
+Next morning. Step one: measure under the sofa. Three point five inches.
+
+17
+00:01:24,530 --> 00:01:27,920
+Maker specs say turret robots start at about 3.8.
+
+18
+00:01:28,270 --> 00:01:31,662
+Measure your clearance, and judge a deal in dollars.
+
+19
+00:01:31,812 --> 00:01:35,946
+Fits under the sofa, doesn't get stuck. Now that's a deal.
+
+20
+00:01:36,296 --> 00:01:45,294
+Read the tests, not the box! The Vacuum Wars 2026 obstacle course saw the Saros 10R and eufy Omni S2 ace 24 of 24.
+
+21
+00:01:45,444 --> 00:01:51,443
+And if your sofa is low, the Dreame X50 Ultra drops its turret to 3.5 inches.
+
+22
+00:01:51,793 --> 00:01:56,046
+On Reddit and Slickdeals, pet owners love brushes that don't tangle.
+
+23
+00:01:56,196 --> 00:02:00,313
+The main complaint is getting stuck, which sends robots straight back.
+
+24
+00:02:00,663 --> 00:02:09,671
+For pet hair and quiet, grab the eufy Omni S2. For daily vacuuming on a budget, the Roborock Q7 M5+ is $199.99 at Roborock.
+
+25
+00:02:09,821 --> 00:02:13,581
+Just skip the Saros Z70 and its weird sock-picking arm.
+
+26
+00:02:13,931 --> 00:02:19,936
+Episode 14. Grandma June's suitcase went on its own holiday last winter. This year, a tracker.
+
+27
+00:02:20,086 --> 00:02:22,331
+But whose phone are we using?
+
+28
+00:02:22,681 --> 00:02:24,924
+Ten days before the holiday trip.
+
+29
+00:02:25,074 --> 00:02:27,455
+My keys were right here. Again.
+
+30
+00:02:27,805 --> 00:02:31,313
+Last winter, Grandma's suitcase took its own two-day holiday.
+
+31
+00:02:31,663 --> 00:02:35,861
+Let's put a tracker on your keys. I'll help find them from my phone.
+
+32
+00:02:36,011 --> 00:02:39,381
+Dear, my phone is an iPhone. Yours isn't.
+
+33
+00:02:39,731 --> 00:02:41,614
+WAIT. TRACKERS PICK A SIDE?!
+
+34
+00:02:41,964 --> 00:02:48,320
+An AirTag 2 talks only to iPhones. Got an Android? Pick a tag made for your network.
+
+35
+00:02:48,670 --> 00:02:53,946
+Apple lists the iPhone AirTag 2 at $29, while Samsung's Galaxy SmartTag3 is $29.99.
+
+36
+00:02:54,296 --> 00:02:58,700
+Is the new one any louder? I can't hear the old kind.
+
+37
+00:02:58,850 --> 00:03:02,609
+Macworld measured 85 decibels. The first AirTag was only 66!
+
+38
+00:03:02,959 --> 00:03:09,347
+The four-pack lists for $99, but MacRumors saw it drop to $69.99 at Best Buy in October.
+
+39
+00:03:09,697 --> 00:03:12,953
+One in the suitcase, one on my keys.
+
+40
+00:03:13,103 --> 00:03:16,083
+No keyring hole, though. It needs a holder.
+
+41
+00:03:16,433 --> 00:03:19,058
+The battery is a CR2032 coin cell.
+
+42
+00:03:19,208 --> 00:03:24,092
+But Apple says some bitter-coated ones might not work, so check the pack.
+
+43
+00:03:24,442 --> 00:03:25,721
+Holiday week.
+
+44
+00:03:25,871 --> 00:03:30,738
+There it is. Right on the map, before we even reached the carousel.
+
+45
+00:03:31,088 --> 00:03:36,714
+Match the tag to the phone. Verdict Picks compares the AirTag 2 and alternatives below.
+
+46
+00:03:36,864 --> 00:03:39,129
+Which phone is in your pocket?
+
+47
+00:03:39,479 --> 00:03:46,614
+The AirTag 2 is louder. Macworld tests show 85 decibels, and Precision Finding locks on from about 74 feet!
+
+48
+00:03:46,764 --> 00:03:50,516
+Its CR2032 battery lasts more than a year, says Apple.
+
+49
+00:03:50,866 --> 00:03:56,505
+Target reviewers give the four-pack a 4.33 out of 5, praising the one-tap iPhone pairing.
+
+50
+00:03:56,655 --> 00:04:01,165
+The main complaint is no keyring hole, meaning it needs a holder.
+
+51
+00:04:01,515 --> 00:04:09,757
+If every phone is an iPhone, Target has the AirTag 2 for $89.99 for four. For Androids too, grab the Chipolo Pop.
+
+52
+00:04:09,907 --> 00:04:14,041
+And for the dog? Skip them all, there's no live GPS.
+
+53
+00:04:14,391 --> 00:04:17,594
+Episode 15. Grandma June's humidifier wants distilled water.
+
+54
+00:04:17,744 --> 00:04:19,661
+How many jugs is that a month?
+
+55
+00:04:20,011 --> 00:04:23,776
+December. Grandma June's air is so dry her sweater crackles.
+
+56
+00:04:23,926 --> 00:04:27,227
+My new humidifier! The air feels lovely.
+
+57
+00:04:27,577 --> 00:04:29,832
+Grandma... why are your books snowing?
+
+58
+00:04:30,182 --> 00:04:32,057
+That's your tap water, flying!
+
+59
+00:04:32,407 --> 00:04:39,148
+The EPA says to use water low in minerals like distilled, because the white dust minerals aren't removed.
+
+60
+00:04:39,499 --> 00:04:42,878
+Then I'll buy distilled. How much can water cost?
+
+61
+00:04:43,028 --> 00:04:46,008
+Let's do the math for a 6-liter hybrid.
+
+62
+00:04:46,358 --> 00:04:52,365
+At $1.37 for a Walmart store brand gallon, warm mist all day costs $130 a month.
+
+63
+00:04:52,715 --> 00:04:54,603
+A HUNDRED AND THIRTY DOLLARS?!
+
+64
+00:04:54,953 --> 00:05:02,812
+Ultrasonic mist throws the minerals into the air. A wick type leaves them in the filter, so tap water is fine.
+
+65
+00:05:03,162 --> 00:05:09,174
+Three kinds, three bills: ultrasonic means distilled water, evaporative needs wicks, and warm mist boils watts.
+
+66
+00:05:09,524 --> 00:05:12,904
+Next morning. Jo brings a ten-ish dollar gadget first.
+
+67
+00:05:13,054 --> 00:05:16,041
+Measure first. Aim for 30 to 50 percent.
+
+68
+00:05:16,391 --> 00:05:20,911
+A wick one for me. I'm not hauling jugs up the stairs.
+
+69
+00:05:21,061 --> 00:05:22,927
+And your books stay brown.
+
+70
+00:05:23,277 --> 00:05:28,906
+For any kind: empty, dry and refill daily. Clean every third day, says the EPA.
+
+71
+00:05:29,056 --> 00:05:34,294
+Characters and scenes are fictional; no product was used or tested in this story.
+
+72
+00:05:34,644 --> 00:05:41,779
+Distilled water adds up! A 6-liter ultrasonic on warm mist all day is $130 a month at Walmart prices.
+
+73
+00:05:41,929 --> 00:05:47,568
+A wick humidifier on tap water runs about $4 to $16 a month in wicks.
+
+74
+00:05:47,918 --> 00:05:56,927
+RTINGS found no noticeable rise in fine dust with tap water in a wick model. And the Vornado Evap40 pushes 4 gallons a day.
+
+75
+00:05:57,077 --> 00:06:01,952
+Three winters with the Honeywell HEV320B, wicks included, runs about $95 to $140.
+
+76
+00:06:02,302 --> 00:06:05,690
+Owners love wick models for having zero white dust.
+
+77
+00:06:05,840 --> 00:06:13,725
+The main complaint is upkeep with crusty wicks or scale, and the Mayo Clinic says aim for 30 to 50 percent.
+
+78
+00:06:14,075 --> 00:06:17,507
+Episode 16. Sam's water bottle keeps ice till tomorrow.
+
+79
+00:06:17,657 --> 00:06:20,677
+So why does it taste like a basement?
+
+80
+00:06:21,027 --> 00:06:22,801
+Monday, 7:40 a.m.
+
+81
+00:06:22,951 --> 00:06:26,336
+Seriously, why does my water taste like a basement?
+
+82
+00:06:26,686 --> 00:06:30,811
+Under the lid: a silicone ring nobody has ever taken out.
+
+83
+00:06:31,161 --> 00:06:33,418
+I rinse it every single day!
+
+84
+00:06:33,568 --> 00:06:36,199
+Biscuit, don't look at me like that.
+
+85
+00:06:36,549 --> 00:06:38,429
+WAIT. THE RING COMES OUT?!
+
+86
+00:06:38,779 --> 00:06:44,767
+The mold owners complain about lives in that ring. Pull the gasket out by its tab.
+
+87
+00:06:44,917 --> 00:06:47,148
+And wash it on its own.
+
+88
+00:06:47,498 --> 00:06:55,010
+Owala's FAQ says the lid can go on the top rack, but strongly advises washing the steel body by hand.
+
+89
+00:06:55,360 --> 00:06:57,969
+That's it? How long does this take?
+
+90
+00:06:58,119 --> 00:07:00,369
+About two minutes. Once a week.
+
+91
+00:07:00,719 --> 00:07:05,982
+On December 3rd, Target had the 24-ounce for $23.99, beating Owala's price of $29.99.
+
+92
+00:07:06,332 --> 00:07:07,111
+Wednesday.
+
+93
+00:07:07,261 --> 00:07:11,747
+Food Network's test says only the 24-ounce size fits a cup holder.
+
+94
+00:07:12,097 --> 00:07:15,424
+Coffee? Owala says no hot drinks in this one.
+
+95
+00:07:15,574 --> 00:07:19,333
+For hot drinks, check the Stanley and the Yeti below.
+
+96
+00:07:19,683 --> 00:07:20,645
+Sunday.
+
+97
+00:07:20,795 --> 00:07:23,799
+Ring out, top rack, body by hand. Done.
+
+98
+00:07:24,149 --> 00:07:30,161
+Pull the ring once a week. Verdict Picks compares the Owala FreeSip, Stanley and Yeti below.
+
+99
+00:07:30,311 --> 00:07:32,544
+When did you last pull yours?
+
+100
+00:07:32,894 --> 00:07:41,152
+According to WCPO, the Owala stays at 43.4 degrees after 24 hours. And you can tilt to sip or tip to chug.
+
+101
+00:07:41,302 --> 00:07:44,312
+Just no hot or fizzy drinks, says Owala.
+
+102
+00:07:44,662 --> 00:07:49,925
+Target reviewers give the 24-ounce a 4.3 out of 5, praising that sip-or-swig spout.
+
+103
+00:07:50,075 --> 00:07:54,585
+The main complaint is the lid with its complex buttons and hinges.
+
+104
+00:07:54,935 --> 00:08:00,548
+A broken lid doesn't mean a new bottle. A spare is just $6.99 at Owala.
+
+105
+00:08:00,698 --> 00:08:05,213
+But mold in the gasket isn't covered, so pull it out weekly!
+
+106
+00:08:05,563 --> 00:08:08,577
+Episode 17. Every light box says 10,000 lux.
+
+107
+00:08:08,727 --> 00:08:11,821
+Grandma June wants to know: from how far?
+
+108
+00:08:12,171 --> 00:08:14,616
+January. 7 a.m. Still dark outside.
+
+109
+00:08:14,766 --> 00:08:16,625
+Wake me when it's spring.
+
+110
+00:08:16,975 --> 00:08:20,740
+Grandma, a light box! This little one says 10,000 lux.
+
+111
+00:08:21,090 --> 00:08:23,351
+10,000 lux... from how far away?
+
+112
+00:08:23,701 --> 00:08:28,211
+Light spreads out. Lux at the lamp isn't lux at your face.
+
+113
+00:08:28,361 --> 00:08:30,866
+So I eat breakfast nose-first?
+
+114
+00:08:31,216 --> 00:08:37,609
+A Yale-led test of 24 light devices found only 7 hit 10,000 lux at their maker's distance.
+
+115
+00:08:37,959 --> 00:08:39,463
+Only SEVEN of 24?!
+
+116
+00:08:39,813 --> 00:08:45,439
+Yale asks for over 7,500 lux straight on at about 11 inches, with no glare.
+
+117
+00:08:45,789 --> 00:08:49,247
+Pick one measured at a distance you can sit at.
+
+118
+00:08:49,597 --> 00:08:54,475
+Yale measured the Carex Day-Light Classic Plus at 10,000 lux from 13 inches.
+
+119
+00:08:54,825 --> 00:08:57,336
+Step one: I'm asking my doctor.
+
+120
+00:08:57,486 --> 00:09:00,899
+Mayo Clinic says the same, especially with eye trouble.
+
+121
+00:09:01,249 --> 00:09:04,623
+And the box must say the distance. In writing!
+
+122
+00:09:04,773 --> 00:09:07,667
+From a store with a long return window.
+
+123
+00:09:08,017 --> 00:09:12,514
+Mornings, at the box's distance. Light from above, eyes open, no staring.
+
+124
+00:09:12,664 --> 00:09:19,790
+This is not medical advice. Characters and scenes are fictional; no product was used or tested in this story.
+
+125
+00:09:20,140 --> 00:09:29,909
+In that Yale-led test, only 7 of 24 devices hit 10,000 lux at their claimed distance! The small Verilux lamps are rated at just 6 inches.
+
+126
+00:09:30,059 --> 00:09:34,342
+Double the distance, and you get about a quarter of the light.
+
+127
+00:09:34,692 --> 00:09:42,199
+The Carex Day-Light Classic Plus was $145.60 at Walmart in December. Its big panel is backed by a 5-year warranty.
+
+128
+00:09:42,349 --> 00:09:47,986
+Move your head 5 inches to the side, and Yale still asks for 5,000 lux.
+
+129
+00:09:48,336 --> 00:09:54,724
+Owners love that a session fits into breakfast, and one on Trustpilot lasted from 2004 to 2026!
+
+130
+00:09:54,874 --> 00:09:59,004
+The main complaint across 7 sources is weak stands and arms.
+
+131
+00:09:59,354 --> 00:10:04,996
+Episode 18. Muddy paws on the good couch, and the cushion cover doesn't come off.
+
+132
+00:10:05,346 --> 00:10:06,977
+Saturday, 9:10 a.m.
+
+133
+00:10:07,127 --> 00:10:08,692
+Biscuit. The GOOD couch?
+
+134
+00:10:09,042 --> 00:10:12,803
+Fresh mud, and a cushion cover that doesn't come off.
+
+135
+00:10:13,153 --> 00:10:17,664
+Two 'Little Green' cleaners. Same name. Why is one so much cheaper?
+
+136
+00:10:18,014 --> 00:10:19,523
+WAIT. DIFFERENT MODEL NUMBERS?!
+
+137
+00:10:19,873 --> 00:10:25,138
+Read the model number, not the name. The classic Little Green is the 1400B.
+
+138
+00:10:25,288 --> 00:10:27,164
+Don't fall for the look-alike.
+
+139
+00:10:27,514 --> 00:10:33,896
+Bissell had the classic 1400B for $84.99 on December 6, while Walmart sold the 3369 for less.
+
+140
+00:10:34,246 --> 00:10:36,883
+Step one: vacuum the dry dirt first.
+
+141
+00:10:37,033 --> 00:10:39,267
+Before the machine even comes out?
+
+142
+00:10:39,617 --> 00:10:42,998
+Hot tap water is fine. Never boiled or microwaved.
+
+143
+00:10:43,147 --> 00:10:45,777
+Bissell's manual caps it at 140 degrees.
+
+144
+00:10:46,127 --> 00:10:47,263
+Twenty minutes later.
+
+145
+00:10:47,413 --> 00:10:50,042
+That came out of the CLEAN cushion?
+
+146
+00:10:50,392 --> 00:10:57,140
+In recent Target reviews, 4 of 20 owners report weak suction, and 2 say the spray just stops.
+
+147
+00:10:57,490 --> 00:11:01,244
+Evening. Rinse the hose, then let both tanks air-dry open.
+
+148
+00:11:01,394 --> 00:11:04,005
+So nothing sits wet in there overnight.
+
+149
+00:11:04,355 --> 00:11:12,608
+Check the model number before the price. Verdict Picks compares the Bissell Little Green 1400B, the Mini and the Hoover CleanSlate below.
+
+150
+00:11:12,758 --> 00:11:14,247
+What's your couch hiding?
+
+151
+00:11:14,597 --> 00:11:22,860
+The Little Green 1400B holds 48 ounces of hot tap water. At 9.65 pounds, it's light enough for stairs and the car.
+
+152
+00:11:23,010 --> 00:11:26,019
+Good Housekeeping even named it their Best Portable!
+
+153
+00:11:26,369 --> 00:11:34,254
+On Bissell's own listing, it scores 4.4 out of 5 from over a thousand reviews. Owners love seeing the dirty water.
+
+154
+00:11:34,404 --> 00:11:39,671
+The main complaint from 4 of 20 recent Target reviews is suction that weakens.
+
+155
+00:11:40,021 --> 00:11:46,772
+The Little Green 1400B was $84.99 at Bissell in December. Beware Walmart's cheaper 3369—it is not the 1400B.
+
+156
+00:11:46,922 --> 00:11:51,055
+And skip portables entirely for whole rooms or old set-in stains.
+
+157
+00:11:51,405 --> 00:11:55,899
+Episode 19. 2 a.m., one wet sock, accident number four this week.
+
+158
+00:11:56,049 --> 00:11:57,183
+Which spot cleaner?
+
+159
+00:11:57,533 --> 00:11:59,418
+Biscuit... AGAIN? It's 2 a.m.!
+
+160
+00:11:59,768 --> 00:12:01,830
+Accident number four this week.
+
+161
+00:12:02,180 --> 00:12:08,192
+A small one, a bigger one, or the giant? They all spray and suck. Which one?
+
+162
+00:12:08,542 --> 00:12:10,800
+Blot first. No steam on pee!
+
+163
+00:12:11,150 --> 00:12:13,036
+Stand on the towels? Really?
+
+164
+00:12:13,186 --> 00:12:16,572
+Really. Then a cool water rinse, and blot again.
+
+165
+00:12:16,922 --> 00:12:23,690
+The Humane World for Animals says skip steam and ammonia. Use an enzyme cleaner if the smell stays.
+
+166
+00:12:24,040 --> 00:12:27,022
+Now pick by the size of your messes.
+
+167
+00:12:27,172 --> 00:12:29,606
+Stairs too. Biscuit loves stairs.
+
+168
+00:12:29,956 --> 00:12:37,465
+The classic 1400B holds 48 ounces, while the Little Green Pet Pro bumps that up to 64 ounces for $139.99.
+
+169
+00:12:37,815 --> 00:12:40,070
+THAT came out of my rug?!
+
+170
+00:12:40,420 --> 00:12:49,422
+In the newest 20 Target reviews, 13 gave the Pet Pro 3908 4 or 5 stars. For the CleanSlate, 6 said the spray stopped.
+
+171
+00:12:49,772 --> 00:12:53,893
+Evening. Rinse the hose, tanks open to dry. Nothing sits wet.
+
+172
+00:12:54,243 --> 00:12:57,256
+Pet Pro for us. Biscuit's a frequent flyer.
+
+173
+00:12:57,406 --> 00:13:00,400
+Send this to anyone with a new puppy!
+
+174
+00:13:00,750 --> 00:13:09,012
+The SpotClean Pro 3624 packs a 96-ounce tank and a 22-foot cord, while the Little Green Pet Pro 3909 is 64 ounces.
+
+175
+00:13:09,162 --> 00:13:12,164
+And none of these four heat the water.
+
+176
+00:13:12,514 --> 00:13:21,408
+Target reviewers love that the Pet Pro is light enough for stairs, with 13 of its newest 20 reviews giving 4 or 5 stars.
+
+177
+00:13:21,558 --> 00:13:26,816
+The main complaint is the spray stops, seen in 6 of 20 CleanSlate reviews.
+
+178
+00:13:27,166 --> 00:13:34,305
+Formula cost per tank varies! The SpotClean Pro is about $0.81, while the CleanSlate with Hoover's premix is $13.12.
+
+179
+00:13:34,455 --> 00:13:38,569
+If accidents are rare, save about $55 and buy the 1400B.
+
+180
+00:13:38,919 --> 00:13:40,798
+Episode 20. Ice storm tonight.
+
+181
+00:13:40,948 --> 00:13:44,336
+If the power goes, my fridge goes with it.
+
+182
+00:13:44,686 --> 00:13:46,572
+December. Ice storm tonight.
+
+183
+00:13:46,722 --> 00:13:50,110
+If the power goes, my fridge goes with it.
+
+184
+00:13:50,460 --> 00:13:53,476
+Grandpa's old generator! I'll run it right here.
+
+185
+00:13:53,826 --> 00:13:55,338
+Not in the garage!
+
+186
+00:13:55,688 --> 00:14:03,954
+The CPSC says gas generators kill nearly 100 people a year. They must run outdoors, at least 20 feet from the house.
+
+187
+00:14:04,304 --> 00:14:08,064
+A battery power station runs indoors. No engine, no fumes.
+
+188
+00:14:08,214 --> 00:14:11,599
+So a very big phone charger for my fridge?
+
+189
+00:14:11,949 --> 00:14:20,588
+OutdoorGearLab tested the Anker SOLIX C1000 Gen 2. It measures 890 usable watt-hours, enough for a full-size fridge for 7 to 10 hours.
+
+190
+00:14:20,938 --> 00:14:22,578
+SEVEN HUNDRED NINETY-NINE DOLLARS?!
+
+191
+00:14:22,928 --> 00:14:27,437
+That's the list price. Anker sold it for $470 on Black Friday.
+
+192
+00:14:27,587 --> 00:14:30,322
+No storm coming? Wait for under $500.
+
+193
+00:14:30,672 --> 00:14:36,679
+Reviewers love lots of power for one carry, and that it recharges in under an hour.
+
+194
+00:14:37,029 --> 00:14:39,665
+2 a.m. The whole street is dark.
+
+195
+00:14:39,815 --> 00:14:41,322
+Quieter than Grandpa's snoring.
+
+196
+00:14:41,672 --> 00:14:45,061
+Recharge it inside. It won't charge below 32 degrees.
+
+197
+00:14:45,211 --> 00:14:48,219
+A full charge costs only about 22 cents!
+
+198
+00:14:48,569 --> 00:14:51,564
+And Grandpa's generator stays outside. Twenty feet out.
+
+199
+00:14:51,714 --> 00:14:54,242
+Send this to whoever owns a generator.
+
+200
+00:14:54,592 --> 00:15:02,105
+The Anker SOLIX C1000 Gen 2 delivers 890 usable watt-hours, enough for a full-size fridge for 7 to 10 hours.
+
+201
+00:15:02,255 --> 00:15:06,377
+And OutdoorGearLab clocked its wall recharge at a blazing 49 minutes.
+
+202
+00:15:06,727 --> 00:15:12,361
+Best Buy reviewers praise that fast recharge, and one MacRumors owner called it rock solid.
+
+203
+00:15:12,511 --> 00:15:17,777
+The main complaint is fan noise on fast charge, hitting up to 45 decibels.
+
+204
+00:15:18,127 --> 00:15:27,492
+If a storm is in the forecast, buy now. If not, wait for $499 or less—9to5Toys saw it hit $470 at Anker for Black Friday.
+
+205
+00:15:27,642 --> 00:15:31,780
+And remember, never run a gas generator indoors, says the CPSC.
+
+206
+00:15:32,130 --> 00:15:37,767
+Episode 21. Grandma June's trusty battery brick is ten years old. And a little puffy.
+
+207
+00:15:38,117 --> 00:15:40,380
+Grandma, NOT in the checked bag!
+
+208
+00:15:40,730 --> 00:15:44,117
+My trusty brick! Ten years and never a fuss.
+
+209
+00:15:44,467 --> 00:15:47,469
+It's puffy. Batteries aren't supposed to be puffy.
+
+210
+00:15:47,619 --> 00:15:49,665
+Maybe it ate well?
+
+211
+00:15:50,015 --> 00:15:52,671
+Swollen? Don't charge it. Don't fly it.
+
+212
+00:15:53,021 --> 00:15:59,623
+If it smells, bulges, or gets hot, stop using it. Take it to a household hazardous waste site.
+
+213
+00:15:59,973 --> 00:16:03,235
+Next: is your new one on the recall list?
+
+214
+00:16:03,385 --> 00:16:04,889
+Recalled? It's brand new!
+
+215
+00:16:05,239 --> 00:16:11,806
+Over 2.4 million power banks were recalled in 2025 and 2026, including about 1.16 million Anker A1263s.
+
+216
+00:16:12,156 --> 00:16:14,795
+Read the label: the model, then watt-hours.
+
+217
+00:16:14,945 --> 00:16:15,998
+Watt-what?
+
+218
+00:16:16,348 --> 00:16:22,734
+Watt-hours. A 10,000 milliamp-hour bank is about 37 watt-hours. Over 160 is not allowed on a plane.
+
+219
+00:16:23,084 --> 00:16:25,337
+Only ONE power bank on Southwest?!
+
+220
+00:16:25,687 --> 00:16:31,318
+Southwest limits you to one 100-watt-hour bank. Delta and American allow two. All carry-on only.
+
+221
+00:16:31,668 --> 00:16:32,794
+Two days later.
+
+222
+00:16:32,944 --> 00:16:37,076
+One bank, in my purse, out where they can see it.
+
+223
+00:16:37,426 --> 00:16:40,065
+Goodbye, brick. You were a good brick.
+
+224
+00:16:40,215 --> 00:16:43,200
+Send this to anyone flying home this month!
+
+225
+00:16:43,550 --> 00:16:49,551
+More than 2.4 million US power banks were recalled, including five Anker models in September 2025.
+
+226
+00:16:49,701 --> 00:16:56,082
+If yours is puffy, hot or smelly, stop using it and take it to household hazardous waste.
+
+227
+00:16:56,432 --> 00:17:02,068
+Southwest allows one per person, while Delta and American allow two, each under 100 watt-hours.
+
+228
+00:17:02,218 --> 00:17:05,708
+Every airline demands carry-on only, never the overhead bin.
+
+229
+00:17:06,058 --> 00:17:13,198
+For $35.99 at Best Buy, the Anker Nano 30W is about 36 watt-hours and has a built-in USB-C cable.
+
+230
+00:17:13,348 --> 00:17:19,357
+The main complaint from two reviews is heat, and watch out for the recalled A1263 look-alike!
+
+231
+00:17:19,707 --> 00:17:24,218
+Episode 22. Guests in ten minutes, and the couch is half dog.
+
+232
+00:17:24,368 --> 00:17:26,627
+I'm on my third sticky refill!
+
+233
+00:17:26,977 --> 00:17:28,505
+Guests in TEN minutes!
+
+234
+00:17:28,855 --> 00:17:33,779
+My third refill this week. He makes more fur than I can peel.
+
+235
+00:17:34,129 --> 00:17:36,007
+Stop feeding the sticky roller!
+
+236
+00:17:36,357 --> 00:17:43,862
+The ChomChom Roller is $19.99 at PetSmart and uses no refills. It pays for itself after about 4 sticky rolls.
+
+237
+00:17:44,212 --> 00:17:47,218
+Short strokes, back and forth, on taut fabric.
+
+238
+00:17:47,368 --> 00:17:48,874
+It's eating the fur!
+
+239
+00:17:49,224 --> 00:17:51,343
+Biscuit, NOOO!
+
+240
+00:17:51,693 --> 00:17:53,877
+Catch the fur before it lands.
+
+241
+00:17:54,027 --> 00:17:55,914
+A vacuum... on the dog?
+
+242
+00:17:56,264 --> 00:18:01,885
+The Neakasa P2 Pro grooming vacuum is $79.99 at Neakasa. Rule one: dry fur only.
+
+243
+00:18:02,235 --> 00:18:05,991
+Quick question: is a $699 robot litter box worth it?
+
+244
+00:18:06,341 --> 00:18:13,853
+In December, the Litter-Robot 4 was $699 at Whisker. It fails first on dusty sensors causing a false drawer-full alert.
+
+245
+00:18:14,203 --> 00:18:15,331
+Ten minutes later.
+
+246
+00:18:15,481 --> 00:18:17,443
+Couch: clean. Dog: smug.
+
+247
+00:18:17,793 --> 00:18:20,808
+Send this to whoever's couch is half dog!
+
+248
+00:18:20,958 --> 00:18:22,463
+Mine. It was mine.
+
+249
+00:18:22,813 --> 00:18:31,472
+For fur on the couch, use the ChomChom Roller. For fur on the pet, the Neakasa P2 Pro has a 2-liter hair cup!
+
+250
+00:18:31,622 --> 00:18:35,753
+And for scooping, the Litter-Robot 4 handles cats from 3 pounds.
+
+251
+00:18:36,103 --> 00:18:43,622
+On Best Buy, the Litter-Robot 4 has a 4.7 out of 5 from owners who love skipping the daily scoop.
+
+252
+00:18:43,772 --> 00:18:47,533
+The main complaint is dusty sensors causing false full alerts.
+
+253
+00:18:47,883 --> 00:18:56,135
+The Litter-Robot 4 costs $100 less than the 5, and reviewers prefer it! Over three years, it costs about $988 before litter.
+
+254
+00:18:56,285 --> 00:19:02,293
+Skip it if you have carpet pile, a motor-shy pet, or a cat under 3 pounds.
+
+255
+00:19:02,643 --> 00:19:05,626
+Every number in this video has a source.
+
+256
+00:19:05,776 --> 00:19:09,197
+Head over to Verdict Picks to read the full guides!
+
