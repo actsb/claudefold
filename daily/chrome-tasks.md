@@ -163,5 +163,15 @@ The scheduler uploaded these private with a scheduled publish time; titles, 10 t
   * Playlist: Verdict Picks Toon. Related video: Season 2 https://youtu.be/LIigQEAgJ8s.
   * Pinned comment (Prof H Lab): `Full review, today's price and which Little Green you're buying: https://acts39.blogspot.com/2026/09/bissell-little-green-review-2026.html`
 
+## 21. YouTube Studio items for the scheduled uploads of 2026-12-11 (no API for these)
+The scheduler uploaded these private with a scheduled publish time; titles, 10 translations, tags, subtitles (11 tracks for the long-form, 6 for the Short) and thumbnails are set. Do not upload them again.
+* **season3** https://youtu.be/N7AyF8upJF8, "AirTag 2, Owala FreeSip, Bissell Little Green, Power Banks & More: Verdict Picks Toon Season 3" (19:10, episodes 4 and 14 to 22), publishes Dec 12, 2026 10:00 New York.
+  * Playlist: Verdict Picks Toon.
+  * Set it as the **related video** of each of its Shorts: ep4, ep14, ep15, ep16, ep17, ep18, ep19 (and ep20, ep21, ep22 once the scheduler uploads them).
+  * Pinned comment (Prof H Lab): `Every guide in this season, with today's prices and the sources: https://acts39.blogspot.com/p/verdict-picks-toon.html`
+* **ep19** https://youtu.be/s-MVc6-x9Gk, "Little Green vs Pet Pro vs CleanSlate: Which Spot Cleaner for Pet Accidents? 🐶", publishes Dec 12, 2026 11:00 New York.
+  * Playlist: Verdict Picks Toon. Related video: Season 3 https://youtu.be/N7AyF8upJF8.
+  * Pinned comment (Prof H Lab): `Full comparison, today's prices and which spot cleaner fits your mess: https://acts39.blogspot.com/2026/12/little-green-vs-cleanslate-vs-spotclean.html`
+
 ## Pin the Prof H Lab comment (2026-12-05)
 YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. season1 (https://youtu.be/VXqBhjOERLk)
