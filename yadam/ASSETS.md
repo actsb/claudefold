@@ -18,6 +18,7 @@ Updated 2026-11-21 after the cloud work folder was wiped by a container restart.
 3. Secret royal inspector Park Mun-su 2-part Shorts (Vrew) — DONE on km: pwUkKgG4SDI, 2uEzs9TqiMo. Korean version for gsb: yadam/vrew/pm_ko_지시문.md (11-27)
 4. Over Arirang Pass best-scene Shorts (auto, pilot_short.py)
 5. Thousand-year centipede & scholar 2-part — DONE 12-05 in the cloud (no Vrew): Gemini images + Gemini TTS + Lyria music + yadam/story_short.py. gsb ko: uxr48eHPUAM (12-06 19:30 KST), n2iepSkl5xs (12-07 21:00 KST); km en: Qd10MwMd43Q (12-07 22:30 KST), taKqcEjZeYU (12-08 22:30 KST). Cost about KRW 3,000.
+6. Grandma & the rice thief 2-part (할머니와 도둑) — DONE 12-11 in the cloud, same pipeline (ko --speed 1.24/1.2, en 1.1, font 80). gsb ko: wRksJmLh2mk (12-12 19:30 KST), TvQe8V2kpf8 (12-13 19:30 KST); km en: E0xNBpbpuIo (12-12 22:30 KST), W48M8nXp4L0 (12-13 22:30 KST), both in Korean Folktale Shorts. Descriptions cross-linked. Cost about KRW 2,000. gsb already uses 19:00 KST daily for its own Shorts, so folktales go at 19:30.
 Cloud folktale pipeline: character sheet image first, pass it as reference to every scene, and list exactly which characters may appear in each scene (otherwise extra characters creep in). Narration per line, --speed 1.2 keeps 10 lines under 60 s.
 Lesson 12-05: Korean folktale Shorts on gsb get 10-100x the views of the English versions (tiger ko 1,029 vs en 13; Park Mun-su p1 ko 1,759 vs en 97). Make Korean first.
 No jeoseung saja / afterlife-judge topics on our channel.
