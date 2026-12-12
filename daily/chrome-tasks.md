@@ -173,5 +173,14 @@ The scheduler uploaded these private with a scheduled publish time; titles, 10 t
   * Playlist: Verdict Picks Toon. Related video: Season 3 https://youtu.be/N7AyF8upJF8.
   * Pinned comment (Prof H Lab): `Full comparison, today's prices and which spot cleaner fits your mess: https://acts39.blogspot.com/2026/12/little-green-vs-cleanslate-vs-spotclean.html`
 
+## 22. YouTube Studio items for the scheduled uploads of 2026-12-12 (no API for these)
+The scheduler uploaded these private with a scheduled publish time; titles, 10 translations, tags, 6 subtitle tracks and thumbnails are set. Do not upload them again.
+* **ep20** https://youtu.be/31UPv9zpH_Y, "Anker SOLIX C1000 Gen 2: Ice Storm Night Without a Gas Generator ⚡", publishes Dec 13, 2026 11:00 New York.
+  * Playlist: Verdict Picks Toon. Related video: Season 3 https://youtu.be/N7AyF8upJF8.
+  * Pinned comment (Prof H Lab): `Full guide, today's prices and the usable watt-hours: https://acts39.blogspot.com/2026/09/best-portable-power-stations-2026.html`
+* **ep21** https://youtu.be/At9B0xbg7L0, "Is Your Power Bank Recalled? Southwest Allows Just ONE 🔋✈️", publishes Dec 13, 2026 18:00 New York.
+  * Playlist: Verdict Picks Toon. Related video: Season 3 https://youtu.be/N7AyF8upJF8.
+  * Pinned comment (Prof H Lab): `Full recall list and every airline's power bank rule: https://acts39.blogspot.com/2026/12/power-bank-recalls-and-airline-rules.html`
+
 ## Pin the Prof H Lab comment (2026-12-05)
 YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. season1 (https://youtu.be/VXqBhjOERLk)
