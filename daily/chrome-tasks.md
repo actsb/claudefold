@@ -175,3 +175,7 @@ The scheduler uploaded these private with a scheduled publish time; titles, 10 t
 
 ## Pin the Prof H Lab comment (2026-12-05)
 YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. season1 (https://youtu.be/VXqBhjOERLk)
+
+
+## Pin the Prof H Lab comment (2026-12-12)
+YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep8 (https://youtu.be/VkU4TCJnXkc), ep9 (https://youtu.be/GEEk9U4Z7QQ), ep10 (https://youtu.be/6Kfjjnqk-ME), ep12 (https://youtu.be/2Yn9TEoW_o0), ep13 (https://youtu.be/t1Vaft_hZCc), ep14 (https://youtu.be/ik_gU0cMJOA), ep15 (https://youtu.be/fDooYKKhqss), ep16 (https://youtu.be/uldH1SML-AM), ep17 (https://youtu.be/rix41TkD4uw), ep4 (https://youtu.be/rnDGqxQQ50g), ep18 (https://youtu.be/CXsMdMASIFQ), season2 (https://youtu.be/LIigQEAgJ8s)
