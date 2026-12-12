@@ -153,8 +153,9 @@
   "search_console": null,
   "ga4": null,
   "adsense": null,
-  "amazon_clicks": null,
-  "amazon_orders": null,
-  "pinterest": null
+  "amazon_clicks": 11,
+  "amazon_orders": 0,
+  "pinterest": null,
+  "amazon_note": "Associates 'Summary for This Month' (Dec 1-11, 2026, all tracking IDs, last updated Dec 11): 11 clicks, 0 ordered items, 0 shipped, $0.00, conversion 0.00% (owner screenshot text, 2026-12-12)"
  }
 }
