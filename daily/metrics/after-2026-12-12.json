@@ -1,0 +1,160 @@
+{
+ "label": "after-2026-12-12",
+ "window": [
+  "2026-12-05",
+  "2026-12-11"
+ ],
+ "taken": "2026-12-12T01:11:43+00:00",
+ "blogger_pageviews": {
+  "ALL_TIME": 1557,
+  "THIRTY_DAYS": 1308,
+  "SEVEN_DAYS": 356
+ },
+ "live_posts": 51,
+ "channel": {
+  "viewCount": 1762,
+  "subscriberCount": 4,
+  "videoCount": 19
+ },
+ "youtube_totals": {
+  "views": 518,
+  "minutes": 42,
+  "avg_view_s": 17,
+  "subs_gained": 0,
+  "subs_lost": 0,
+  "likes": 9,
+  "comments": 1,
+  "shares": 0
+ },
+ "youtube_by_day": [
+  [
+   "2026-12-05",
+   0
+  ],
+  [
+   "2026-12-06",
+   93
+  ],
+  [
+   "2026-12-07",
+   188
+  ],
+  [
+   "2026-12-08",
+   151
+  ],
+  [
+   "2026-12-09",
+   86
+  ]
+ ],
+ "youtube_by_video": [
+  [
+   "rnDGqxQQ50g",
+   247,
+   16,
+   35.08
+  ],
+  [
+   "2Yn9TEoW_o0",
+   75,
+   17,
+   49.81
+  ],
+  [
+   "GEEk9U4Z7QQ",
+   66,
+   20,
+   60.31999999999999
+  ],
+  [
+   "LIigQEAgJ8s",
+   52,
+   25,
+   2.29
+  ],
+  [
+   "t1Vaft_hZCc",
+   40,
+   15,
+   43.46
+  ],
+  [
+   "ik_gU0cMJOA",
+   19,
+   12,
+   35.03
+  ],
+  [
+   "VkU4TCJnXkc",
+   11,
+   9,
+   19.57
+  ],
+  [
+   "6Kfjjnqk-ME",
+   8,
+   17,
+   46.23
+  ],
+  [
+   "VXqBhjOERLk",
+   0,
+   0,
+   0
+  ]
+ ],
+ "youtube_by_country": [
+  [
+   "US",
+   24,
+   2
+  ],
+  [
+   "TH",
+   0,
+   0
+  ]
+ ],
+ "youtube_by_source": [
+  [
+   "SHORTS",
+   322
+  ],
+  [
+   "YT_SEARCH",
+   160
+  ],
+  [
+   "SUBSCRIBER",
+   27
+  ],
+  [
+   "NO_LINK_OTHER",
+   3
+  ],
+  [
+   "EXT_URL",
+   2
+  ],
+  [
+   "YT_OTHER_PAGE",
+   1
+  ]
+ ],
+ "youtube_external_to_blog": [],
+ "site": {
+  "verdict_boxes": 14,
+  "favorites_links": 0,
+  "videos_with_id": 21,
+  "queued_topics": 32
+ },
+ "manual": {
+  "search_console": null,
+  "ga4": null,
+  "adsense": null,
+  "amazon_clicks": null,
+  "amazon_orders": null,
+  "pinterest": null
+ }
+}
