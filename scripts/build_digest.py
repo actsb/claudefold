@@ -117,7 +117,8 @@ def main(day, out):
     toon.sort(key=lambda kv: abs((datetime.date.fromisoformat(kv[1]["publish_at"][:10]) - sat).days))
 
     def guide(i):
-        return (posts.get(i.get("guide"), {}).get("url") or next((e["url"] for e in q if e.get("key") == i.get("guide") and e.get("url")), None))
+        u = (posts.get(i.get("guide"), {}).get("url") or next((e["url"] for e in q if e.get("key") == i.get("guide") and e.get("url")), None))
+        return f'{BLOG}/p/price-check.html#pc-{i["key"]}' if u and re.search(r"amazon", u, re.I) else u  # no Amazon in email, not even a slug
 
     def pc_anchor(i):
         return f'{BLOG}/p/price-check.html#pc-{i["key"]}'
@@ -176,6 +177,7 @@ def main(day, out):
         parts.append("</ul>")
     if added:
         gs = sorted({posts.get(i.get("guide"), {}).get("title", "").split(":")[0] for i in added} - {""})
+        gs = [g for g in gs if not re.search(r"amazon", g, re.I)]
         parts.append(p(f'New on Price Check: {len(added)} models with our buy-or-wait lines'
                        + (f' (from {html.escape(", ".join(gs[:3]))}{" and more" if len(gs) > 3 else ""})' if gs else "") + '. '
                        + a(BLOG + "/p/price-check.html", "See them all", bold=False)))

@@ -712,7 +712,7 @@
    "good": "under $20",
    "great": "about $16",
    "verdict": "buy",
-   "why": "On Dec 10, 2026 PetSmart's code put it at $19.99, inside our good line; we found no 2026 Black Friday deal outside Amazon, and it has no seasonal pattern. Buy when you need it.",
+   "why": "On Dec 10, 2026 PetSmart's code put it at $19.99, inside our good line; we found no 2026 Black Friday deal at the other stores we checked, and it has no seasonal pattern. Buy when you need it.",
    "sources": "PetSmart product page, Dec 10, 2026; Chewy search result, Dec 10, 2026",
    "checked": "2026-12-10",
    "stores": [
@@ -1360,13 +1360,13 @@
     "shovel"
    ],
    "model": "SCS4506PK telescoping car shovel.",
-   "street": "No confirmed US price found; folding car shovels ran about $15–$30 (Harbor Freight utility shovel $14.99, Oct 28, 2026; Walmart Garant about $25, snippet)",
-   "good": "under $25",
+   "street": "$22.65–$23.49 each at Zoro and $11.49 each at WebstaurantStore (sold in sixes, $68.94), Dec 12, 2026; one new single on eBay $14.99 plus shipping (snippet)",
+   "good": "under $20",
    "great": "about $15",
    "verdict": "ok",
-   "why": "We could not confirm this model's price; compare with a metal-bladed folding shovel at about $15 at Harbor Freight.",
-   "sources": "Harbor Freight page, Oct 28, 2026; Walmart snippet",
-   "checked": "2026-10-28",
+   "why": "Still no single-unit store price under $20 we could confirm on Dec 12; the six-pack at WebstaurantStore works out to $11.49 each if a neighbor or a car club splits it. Otherwise a $15 metal-bladed folding shovel does the same job.",
+   "sources": "Zoro and WebstaurantStore pages, Dec 12, 2026; eBay snippet; Suncast product page (model listed as SCS450)",
+   "checked": "2026-12-12",
    "stores": [
     {
      "name": "Suncast",
@@ -1376,6 +1376,11 @@
     {
      "name": "The Home Depot",
      "url": "https://www.homedepot.com/p/Suncast-Telescoping-Auto-Shovel-SCS4506PK/302369673"
+    },
+    {
+     "name": "Zoro",
+     "url": "https://www.zoro.com/suncast-telescoping-car-shovel-scs4506pk/i/G306914053",
+     "seen": "$23.49 each, Dec 2026"
     }
    ]
   },
@@ -1389,13 +1394,13 @@
     "mats"
    ],
    "model": "2-pack, 48 in mats, model 20333.",
-   "street": "$129.99 at Home Depot (snippet); $249.99 at Tractor Supply online (snippet)",
+   "street": "$129.95 at MAXSA (Dec 12, 2026); $129.99 at Home Depot; the same mats in Coyote Brown (20333-CB) $98.28 at Home Depot; $249.95 at Staples and $249.99 at Tractor Supply (snippets, Dec 2026)",
    "good": "under $130",
    "great": "about $100",
-   "verdict": "wait",
-   "why": "A $120 spread on one SKU means checking the seller; coarse sand at about $8 does most of the job, so skip unless your driveway needs it.",
-   "sources": "Home Depot and Tractor Supply listing snippets, Oct 2026; Sakrete sand $7.98 at Home Depot (NBC Select, Sept 24, 2026)",
-   "checked": "2026-10-28",
+   "verdict": "ok",
+   "why": "The orange 20333 sits at its $129.95 list everywhere we looked on Dec 12; the Coyote Brown 20333-CB at about $98 at Home Depot hits our great line, so pick that colour if you want mats. Coarse sand at about $8 still does most of the job, and skip the $250 listings.",
+   "sources": "MAXSA store, Dec 12, 2026; Home Depot, Staples and Tractor Supply listing snippets, Dec 2026",
+   "checked": "2026-12-12",
    "stores": [
     {
      "name": "MAXSA Innovations",
@@ -1418,18 +1423,23 @@
     "astro300"
    ],
    "model": "Astro 300 (3 AAA), not the rechargeable 300-R.",
-   "street": "No confirmed price found; Black Diamond Spot 400 about $49.95 at REI (snippet); Harbor Freight Braun 500 lumen $12.99 (Oct 28, 2026)",
-   "good": "under $30",
-   "great": "about $20",
+   "street": "$18.71 sale (was $24.95) at Black Diamond but out of stock, Dec 12, 2026; $19.95 at REI and $19.96 at Sportsman's (snippets, Dec 2026)",
+   "good": "under $22",
+   "great": "about $17",
    "verdict": "ok",
-   "why": "Price not confirmed; a $13 Harbor Freight headlamp is a fair budget alternative for one winter job.",
-   "sources": "REI snippet; Harbor Freight page, Oct 28, 2026",
-   "checked": "2026-10-28",
+   "why": "The Astro 300 now sells near $20 at REI; Black Diamond's own $18.71 sale is sold out. Under $20 is a fair price for a 300-lumen AAA headlamp you leave in the glovebox; a $13 Harbor Freight headlamp is still the budget fallback.",
+   "sources": "Black Diamond store page, Dec 12, 2026; REI and Sportsman's search snippets, Dec 2026",
+   "checked": "2026-12-12",
    "stores": [
     {
      "name": "Black Diamond",
      "url": "https://www.blackdiamondequipment.com/products/astro-300-headlamp",
-     "seen": "$24.95 list, Oct 2026"
+     "seen": "$18.71 sale, out of stock, Dec 2026"
+    },
+    {
+     "name": "REI",
+     "url": "https://www.rei.com/product/202772/black-diamond-astro-300-headlamp",
+     "seen": "$19.95, Dec 2026"
     }
    ]
   },
@@ -1443,18 +1453,18 @@
     "warmth"
    ],
    "model": "Rothco European surplus style wool blanket; Coleman foil emergency blanket.",
-   "street": "$53.99 at Rothco (snippet); $23.99 on eBay (snippet); Coleman foil blanket $9.12 at Walmart (snippet, undated)",
+   "street": "From $54.99 at Rothco, in stock, no sale (Dec 12, 2026); $23.99 on eBay and Coleman foil blanket $9.12 at Walmart (snippets, Oct 2026)",
    "good": "under $35",
    "great": "about $25",
    "verdict": "ok",
-   "why": "Wool is the warmth; foil is a light add-on. Prices are snippets, so check the live page.",
-   "sources": "Rothco, eBay and Walmart snippets, Oct 2026",
-   "checked": "2026-10-28",
+   "why": "Rothco's own price has not moved since October and shows no holiday sale on Dec 12; wool is the warmth and foil a light add-on, so a used or surplus wool blanket under $35 is the better buy.",
+   "sources": "Rothco product page, Dec 12, 2026; eBay and Walmart snippets, Oct 2026",
+   "checked": "2026-12-12",
    "stores": [
     {
      "name": "Rothco",
      "url": "https://www.rothco.com/product/rothco-european-surplus-style-blanket",
-     "seen": "from $54.99, Oct 2026"
+     "seen": "from $54.99, Dec 2026"
     }
    ]
   },
@@ -1468,13 +1478,13 @@
     "gb50"
    ],
    "model": "GB50, 1500A, gas up to 7.0 liters and diesel up to 4.5 liters.",
-   "street": "List $149.95 at NOCO's store and Best Buy",
+   "street": "$149.99 at Summit Racing (ships Dec 14, page read Dec 12, 2026); $149.99 at Bass Pro and $149.95 at BatteryMart (snippets, Dec 2026); list $149.95",
    "good": "under $130",
    "great": "about $120",
    "verdict": "ok",
-   "why": "Every store we saw charged the $149.95 list; our lines are 15% and 20% off list, the size of the GB40's usual deal cut. We found no dated GB50 sale history, so there is no reason to wait if you need it this month.",
-   "sources": "NOCO and Best Buy listings in search results, Oct 30, 2026",
-   "checked": "2026-10-30",
+   "why": "Black Friday came and went without a GB50 cut at the stores we checked: every one still charged the $149.95–$149.99 list on Dec 12. Our lines stay 15% and 20% off list; if you need a 1500A pack before a cold snap, list price is a fair buy.",
+   "sources": "Summit Racing page, Dec 12, 2026; Bass Pro and BatteryMart snippets, Dec 2026",
+   "checked": "2026-12-12",
    "stores": [
     {
      "name": "NOCO",
@@ -4419,6 +4429,7 @@
   }
  ],
  "changelog": [
+  "Week of Dec 12: weekly refresh. Re-checked the five oldest entries: Suncast SCS4506PK car shovel ($22.65–$23.49 at Zoro, $11.49 each in a six-pack at WebstaurantStore; lines lowered, ok), MAXSA Escaper Buddy 20333 ($129.95 list at MAXSA; the Coyote Brown 20333-CB about $98 at Home Depot hits the great line; now ok), Black Diamond Astro 300 ($19.95 at REI; Black Diamond's $18.71 sale sold out; ok), Rothco wool blanket (from $54.99, no sale; ok) and NOCO GB50 (still $149.95–$149.99 list after Black Friday; ok). Recall Check: three new CPSC recalls since Dec 5 (Nutribullet 600 and 900 series blenders, about 31.5 million; HALO lipstick power banks; StreamerBrightz lighted tassels), none on a model we recommend.",
   "Dec 11, 2026: dog food price per pound. Added Pro Plan Complete Essentials 47 lb ($96.48 at Chewy, $91.66 Autoship: ok), Blue Buffalo Life Protection Adult Chicken & Brown Rice 34 lb ($72.99 at Target: ok) and Kirkland Adult Chicken, Rice & Vegetable (40 lb $32.69-$36.99 in Costco warehouses: buy). No open FDA recall on any of them.",
   "Dec 10, 2026: pet products improve day. ChomChom Roller re-checked ($19.99 at PetSmart with code SAVE20: buy); Neakasa P1 Pro sold out at Neakasa at $82.99, so it leaves Price Check and the guide's Better pick is now the Neakasa P2 Pro ($79.99 at Neakasa, 2-liter cup: buy); Litter-Robot 4 re-checked ($699 at Whisker, $753 with the 3-year warranty, PetSmart $50 back through Dec 27: now buy). No CPSC recall on any of them.",
   "Dec 9, 2026: power bank recalls and airline rules. Added the Anker Nano A1259 ($35.99 at Best Buy: buy), UGREEN Nexode 20K 130W ($54.99 at Best Buy: buy), Anker MagGo A1654 ($71.99 at Best Buy: ok), INIU P50 ($34.99 at INIU: ok) and Baseus PicoGo AM61 ($53.99 with code at Baseus: ok). None is on a CPSC recall; Anker's A1257, A1263, A1647, A1652, A1681 and A1689 are.",
