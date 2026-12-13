@@ -738,27 +738,88 @@
     "kong"
    ],
    "model": "Classic red KONG, Large for 30–65 lb dogs (black is the Extreme).",
-   "street": "$13.99 at Target and PetSmart (Nov 16, 2026); $13.96 at Chewy (search snippet); KONG's list $13.96",
+   "street": "$13.96 at KONG, Chewy (list $15.99) and Walmart; $13.99 at Petco and PetSmart (Dec 13, 2026)",
    "good": "under $12",
    "great": "under $10",
    "verdict": "buy",
-   "why": "It is cheap all year; size matters more than price. Check that a low price is for the Large: KONG's list for the X-Small is $7.96.",
-   "sources": "Target and PetSmart, Nov 16, 2026; Chewy search snippet; kongcompany.com, Nov 14, 2026",
-   "checked": "2026-11-16",
+   "why": "It is cheap all year and no store cut the Large below $13.96 in December; PetSmart's buy 3, get the 4th free on toys (online, through Dec 17) brings four to about $10.49 each. Check that a low price is for the Large: KONG's X-Small is $7.96.",
+   "sources": "kongcompany.com and PetSmart (fetched), Chewy, Walmart and Petco search results, Dec 13, 2026",
+   "checked": "2026-12-13",
    "stores": [
     {
      "name": "KONG",
-     "url": "https://kongcompany.com/kong-classic",
-     "seen": "$13.96 list (Large), Nov 14, 2026"
+     "url": "https://www.kongcompany.com/kong-classic/",
+     "seen": "$13.96 (Large), Dec 13, 2026"
     },
     {
      "name": "Chewy",
-     "url": "https://www.chewy.com/kong-classic-dog-toy/dp/38485"
+     "url": "https://www.chewy.com/kong-classic-dog-toy/dp/38485",
+     "seen": "$13.96 (search result), Dec 13, 2026"
     },
     {
-     "name": "Target",
-     "url": "https://www.target.com/p/kong-classic-chew-toy-l/-/A-11065983",
-     "seen": "$13.99, Nov 16, 2026"
+     "name": "PetSmart",
+     "url": "https://www.petsmart.com/dog/toys/interactive-toys/kong-classic-dog-toy---treat-dispensing-1811625.html",
+     "seen": "$13.99, Dec 13, 2026"
+    }
+   ]
+  },
+  {
+   "key": "earth-rated-270",
+   "category": "pets",
+   "name": "Earth Rated poop bags, 270 unscented refill rolls",
+   "guide": "dogs",
+   "card": [
+    "posts/2026-09-dog-essentials-on-amazon",
+    "bags"
+   ],
+   "model": "270 bags on 18 rolls, unscented; the 900-count is the bulk size.",
+   "street": "$14.99 at Earth Rated and Chewy ($14.24 on Autoship); 900-count $39.99 at Earth Rated, Dec 13, 2026",
+   "good": "under 5.5¢ a bag",
+   "great": "under 4.5¢ a bag (the 900-count)",
+   "verdict": "ok",
+   "why": "A steady price with no December deal; buy when you are down to one roll, and the 900-count saves about $8 a year at two bags a day.",
+   "sources": "earthrated.com (fetched), Chewy search result, Dec 13, 2026",
+   "checked": "2026-12-13",
+   "stores": [
+    {
+     "name": "Earth Rated",
+     "url": "https://www.earthrated.com/products/bag-refills",
+     "seen": "$14.99 (270), $39.99 (900), Dec 13, 2026"
+    },
+    {
+     "name": "Chewy",
+     "url": "https://www.chewy.com/earth-rated-dog-poop-bags-refill/dp/113416",
+     "seen": "$14.99, $14.24 Autoship (search result), Dec 13, 2026"
+    }
+   ]
+  },
+  {
+   "key": "rabbitgoo-no-pull-harness",
+   "category": "pets",
+   "name": "Rabbitgoo No-Pull Dog Harness (Classic Fit, 2 leash clips)",
+   "guide": "dogs",
+   "card": [
+    "posts/2026-09-dog-essentials-on-amazon",
+    "harness"
+   ],
+   "model": "Classic Fit No Pull: two leash rings, four adjusters, handle. Not the 3-buckle Escape Proof model.",
+   "street": "$25.99 (XS–M) and $26.99 (L–XL) at Rabbitgoo; Walmart Large $20.98 (search result, seller unverified), Dec 13, 2026",
+   "good": "under $25",
+   "great": "under $21",
+   "verdict": "buy",
+   "why": "No December sale at Rabbitgoo, but free US holiday shipping and a lifetime warranty for verified defects; buy when you need it, from Rabbitgoo or a listing sold by Walmart.",
+   "sources": "rabbitgoo.com product page and guarantee page (fetched); Walmart search results, Dec 13, 2026",
+   "checked": "2026-12-13",
+   "stores": [
+    {
+     "name": "Rabbitgoo",
+     "url": "https://www.rabbitgoo.com/products/classic-no-pull-dog-harness",
+     "seen": "$25.99–$26.99, Dec 13, 2026"
+    },
+    {
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/rabbitgoo-Dog-Harness-No-Pull-Pet-Harness-2-Leash-Clips-Adjustable-Soft-Padded-Dog-Vest-Reflective-Outdoor-Pet-Oxford-Vest-Easy-Control-Handle-Large/338576127",
+     "seen": "$20.98 Large (search result), Dec 13, 2026"
     }
    ]
   },
@@ -4429,6 +4490,7 @@
   }
  ],
  "changelog": [
+  "Dec 13, 2026: dog essentials. Re-checked KONG Classic Large ($13.96 at KONG, Chewy and Walmart, $13.99 at Petco and PetSmart; PetSmart's 4th toy free through Dec 17; buy) and added the Rabbitgoo No-Pull Harness ($25.99–$26.99 at Rabbitgoo, $20.98 Large at Walmart; buy) and Earth Rated 270 bags ($14.99 at Earth Rated and Chewy; ok). No CPSC recall on any of them.",
   "Week of Dec 12: weekly refresh. Re-checked the five oldest entries: Suncast SCS4506PK car shovel ($22.65–$23.49 at Zoro, $11.49 each in a six-pack at WebstaurantStore; lines lowered, ok), MAXSA Escaper Buddy 20333 ($129.95 list at MAXSA; the Coyote Brown 20333-CB about $98 at Home Depot hits the great line; now ok), Black Diamond Astro 300 ($19.95 at REI; Black Diamond's $18.71 sale sold out; ok), Rothco wool blanket (from $54.99, no sale; ok) and NOCO GB50 (still $149.95–$149.99 list after Black Friday; ok). Recall Check: three new CPSC recalls since Dec 5 (Nutribullet 600 and 900 series blenders, about 31.5 million; HALO lipstick power banks; StreamerBrightz lighted tassels), none on a model we recommend.",
   "Dec 11, 2026: dog food price per pound. Added Pro Plan Complete Essentials 47 lb ($96.48 at Chewy, $91.66 Autoship: ok), Blue Buffalo Life Protection Adult Chicken & Brown Rice 34 lb ($72.99 at Target: ok) and Kirkland Adult Chicken, Rice & Vegetable (40 lb $32.69-$36.99 in Costco warehouses: buy). No open FDA recall on any of them.",
   "Dec 10, 2026: pet products improve day. ChomChom Roller re-checked ($19.99 at PetSmart with code SAVE20: buy); Neakasa P1 Pro sold out at Neakasa at $82.99, so it leaves Price Check and the guide's Better pick is now the Neakasa P2 Pro ($79.99 at Neakasa, 2-liter cup: buy); Litter-Robot 4 re-checked ($699 at Whisker, $753 with the 3-year warranty, PetSmart $50 back through Dec 27: now buy). No CPSC recall on any of them.",
