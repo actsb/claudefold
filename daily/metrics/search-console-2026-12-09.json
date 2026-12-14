@@ -1,0 +1,82 @@
+{
+ "site": "https://acts39.blogspot.com/",
+ "incomplete_from": null,
+ "this_week": {
+  "window": [
+   "2026-12-03",
+   "2026-12-09"
+  ],
+  "total": {
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9.0
+  },
+  "us": {
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9.0
+  },
+  "queries": {},
+  "pages": {
+   "/p/smart-glasses.html": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 9.0
+   }
+  }
+ },
+ "last_week": {
+  "window": [
+   "2026-11-26",
+   "2026-12-02"
+  ],
+  "total": {
+   "clicks": 0,
+   "impressions": 3,
+   "position": 5.0
+  },
+  "us": {
+   "clicks": 0,
+   "impressions": 3,
+   "position": 5.0
+  },
+  "queries": {},
+  "pages": {
+   "/": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 1.0
+   },
+   "/2026/11/echo-vs-homepod-vs-nest-vs-sonos-2026.html": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 7.0
+   },
+   "/p/about-verdict-picks.html": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 5.0
+   },
+   "/p/robot-vacuums.html": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 3.0
+   },
+   "/p/smart-glasses.html": {
+    "clicks": 0,
+    "impressions": 3,
+    "position": 6.0
+   },
+   "/p/verdict-picks-toon.html": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 6.0
+   },
+   "/p/wireless-earbuds.html": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 2.0
+   }
+  }
+ }
+}
