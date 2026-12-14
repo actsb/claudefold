@@ -44,7 +44,7 @@ def write_script(shots, context, path, words, extra="", facts=()):
               f"(narrator, vera, sam, jo, june; use a character only if that character is in the shot's speakers) and the words to say. "
               f"Characters may say their balloon lines, tightened or punched up, but keep their meaning. The narrator links the scenes. "
               f"HARD RULES: add no new facts; every number, price, date, model name and source must be one that appears in the shot texts or the FACTS, "
-              f"written the same way; keep source names when a number is said (say 'says CNET'); no Amazon ratings or prices; do not say the characters "
+              f"written the same way; keep source names when a number is said (say 'says CNET'); say who praises or complains only as the shot texts or FACTS say it (never move a praise to another store or source); no Amazon ratings or prices; do not say the characters "
               f"used or tested a product. The last shot ends by sending viewers to the full review on Verdict Picks (say 'Verdict Picks'; never 'link in the description': Shorts links are not clickable). "
               f"STORY AND CONTENT (owner rules, 2026-12-06; daily/toon-episodes.md): it is a fun, warm story first, with a character who wants "
               f"something, a funny problem and a happy turn, and the facts arrive inside the story, never as a list. The first shot (the first five "

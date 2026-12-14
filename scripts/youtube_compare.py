@@ -31,7 +31,9 @@ def videos():
         if v.get("id"): out.append((k, v, "long"))
     for k, v, kind in out:
         meta = ROOT / "shorts" / f"{k}-youtube.json"
-        v["_new"] = bool(v.get("plan")) or (meta.exists() and bool(json.loads(meta.read_text(encoding="utf-8")).get("plan")))
+        m = json.loads(meta.read_text(encoding="utf-8")) if meta.exists() else {}
+        v["_new"] = bool(v.get("plan") or m.get("plan"))
+        v["_hook"] = v.get("hook_type") or m.get("hook_type") or ""
     return out
 
 def measure(tok, vid, start):
@@ -60,13 +62,13 @@ def main(a):
         if now - start < datetime.timedelta(hours=48) or start.date() + datetime.timedelta(days=2) > last + datetime.timedelta(days=1):
             live[k] = (v["id"], "NEW" if v["_new"] else "OLD"); continue
         m = measure(tok, v["id"], start.date())
-        if m: rows.append({"key": k, "kind": kind, "group": "NEW" if v["_new"] else "OLD", **m})
+        if m: rows.append({"key": k, "kind": kind, "group": ("NEW-" + v["_hook"] if v["_hook"] else "NEW") if v["_new"] else "OLD", **m})
     cols = ["views", "first48", "engaged", "avp", "r20", "likes_k", "shares_k", "subs_k", "us"]
     lines = ["| video | kind | group | " + " | ".join(cols) + " |", "|" + "---|" * (3 + len(cols))]
     for r in rows: lines.append(f"| {r['key']} | {r['kind']} | {r['group']} | " + " | ".join(str(r[c]) for c in cols) + " |")
     lines += ["", "| kind | group | n | " + " | ".join(cols) + " |", "|" + "---|" * (3 + len(cols))]
     for kind in ("short", "long"):
-        for g in ("OLD", "NEW"):
+        for g in ("OLD", "NEW") + tuple(sorted({r["group"] for r in rows} - {"OLD", "NEW"})):
             rs = [r for r in rows if r["kind"] == kind and r["group"] == g]
             if rs:
                 med = lambda c: sorted(r[c] for r in rs)[len(rs) // 2]

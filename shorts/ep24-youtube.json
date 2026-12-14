@@ -2,7 +2,7 @@
  "video": "ep24.mp4",
  "thumbnail": "ep24-thumb.jpg",
  "orientation": "1080x1920",
- "seconds": 34.4,
+ "seconds": 33.9,
  "default_language": "en",
  "made_for_kids": false,
  "category": "Howto & Style",
@@ -235,5 +235,8 @@
     "mua yếm cho chó"
    ]
   }
- }
+ },
+ "layout": "v2",
+ "plan": "content rules 2026-12-06",
+ "hook_type": "trap"
 }

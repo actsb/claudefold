@@ -90,6 +90,18 @@ def panel_clip(png, art, D, band, out):
         "-filter_complex", flt, "-map", "[v]", "-r", FPS, "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", out)
 
 LAYOUT = os.environ.get("SHORTS_LAYOUT", "v2")
+# First-five-seconds hook type (daily/toon-episodes.md, "구 방식 대 새 방식 비교"): the 2026-12-13 comparison kept the v2 layout
+# and changed only the hook; the owner chose the trap hook for the next four Shorts (2026-12-14, ep24-ep27). youtube.json
+# "hook_type" overrides it for one Short. When the trap test is decided, set the winner here.
+HOOK_TYPE = "trap"
+HOOK_RULES = {
+    "trap": "HOOK TYPE: TRAP. The first line names the mistake or trap buyers fall into, as a surprising warning in plain words "
+            "('Your dog can back right out of a harness sized by weight!', 'Tastes like a basement? The mold lives in a ring nobody removes!'), "
+            "not a price and not praise; the story then shows the trap happening and the fix.",
+    "saving": "HOOK TYPE: SAVING. The first line is the biggest saving or value surprise, with its source.",
+    "spec": "HOOK TYPE: SPEC. The first line is the most striking spec and what it means in daily life.",
+    "praise": "HOOK TYPE: PRAISE. The first line is how strongly owners rate it, naming the non-Amazon source.",
+}
 
 def panel_clip_v2(png, art, D, out):
     """Clean art at the full width over its blurred copy (tall art fills the frame), push-in 9%; a card panel (no art)
@@ -188,7 +200,8 @@ def main(d, out, translate=True):
                            f"first three shots; a scene-setting panel gets no line or three words at most); every line is short enough to read as captions; "
                            f"the last line lands back on the opening question so the loop replays naturally. Shot 0 is the hook (owner-approved rule, 2026-12-12): exactly ONE line, "
                            f"at most 9 words, said by the narrator to the viewer ('your', 'you') or as a direct question, naming the trap or the most surprising number in the shot texts; "
-                           f"never introduce a character and never read the title", d / "narration-short.json", yt.get("words", 80), facts=yt.get("short_facts", []))
+                           f"never introduce a character and never read the title", d / "narration-short.json", yt.get("words", 80), facts=yt.get("short_facts", []),
+                            extra=HOOK_RULES[yt.get("hook_type", HOOK_TYPE)])
     # time every shot to its voice lines
     voiced, dur = [], []
     for k, lines in enumerate(script):
@@ -231,7 +244,7 @@ def main(d, out, translate=True):
     if cover.exists(): subprocess.run(["convert", str(cover), "-quality", "90", str(out / f"{sid}-thumb.jpg")], check=True)
     (out / f"{sid}-youtube.json").write_text(json.dumps({"video": mp4.name, "thumbnail": f"{sid}-thumb.jpg", "orientation": "1080x1920", "seconds": round(total, 1),
         "default_language": "en", "made_for_kids": False, "category": "Howto & Style", "altered_content": "No (stylised cartoon, not realistic)",
-        "paid_promotion": False, "voices": "Google Gemini TTS (AI voices)", "languages": LANGS, "metadata": meta}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        "paid_promotion": False, "voices": "Google Gemini TTS (AI voices)", "hook_type": yt.get("hook_type", HOOK_TYPE), "languages": LANGS, "metadata": meta}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     import shutil; shutil.rmtree(work, ignore_errors=True)
     print(f"{mp4} ({mp4.stat().st_size // 1024} KB, {total:.1f} s, {len(clips)} shots, {len(cues)} voice lines); subtitles: {', '.join(subs)}")
 

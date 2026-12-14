@@ -39,7 +39,7 @@
   "peitoral para cachorro",
   "狗胸背带"
  ],
- "hook": "Measure your dog's chest, not its weight.",
+ "hook": "Your dog can back right out of a harness sized by weight!",
  "short_facts": [
   "Fit a harness by the chest, behind the front legs, with two fingers under every strap.",
   "The Rabbitgoo No-Pull Harness was $26.99 for a Large at Rabbitgoo, with a lifetime warranty.",
@@ -57,5 +57,6 @@
   10,
   12
  ],
- "plan": "content rules 2026-12-06 (daily/toon-episodes.md)"
+ "plan": "content rules 2026-12-06 (daily/toon-episodes.md)",
+ "hook_type": "trap"
 }
