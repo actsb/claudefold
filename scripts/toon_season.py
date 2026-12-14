@@ -122,16 +122,22 @@ def main(cfg_path, out):
     for k, (kind, p, a, b, D, ref) in enumerate(shots):
         if ref[0] == "ep":
             pn = specs[ref[1]]["panels"][ref[2] - 1]; plan.append({"kind": f"story panel, episode {ref[1][2:]}", "text": TS.panel_lines(pn), "speakers": TS.panel_speakers(pn)})
-        elif k == 0: plan.append({"kind": "season opening over the key art", "text": [new_lines[ref[1]]], "speakers": ["narrator"]})
+        elif k == 0: plan.append({"kind": "season opening over the key art: the TRAP hook of the whole season",
+                                  "text": ([cfg["hook"]] if cfg.get("hook") else []) + [new_lines[ref[1]]], "speakers": ["narrator"]})
         elif k == len(shots) - 1: plan.append({"kind": "outro card", "text": [new_lines[ref[1]], "Links to the full guides are in the description."], "speakers": ["narrator", "vera"]})
-        elif ref[1] in open_cast: plan.append({"kind": "episode cold open", "text": [new_lines[ref[1]]], "speakers": ["narrator"] + open_cast[ref[1]]})
+        elif ref[1] in open_cast: plan.append({"kind": "episode cold open: open on this episode's trap", "text": [new_lines[ref[1]]], "speakers": ["narrator"] + open_cast[ref[1]]})
         else: plan.append({"kind": "Vera's whiteboard slide: read the key facts clearly, with one quick joke at most", "text": [new_lines[ref[1]]], "speakers": ["vera", "narrator"]})
     n = len(cfg["episodes"]); words = {3: "three"}.get(n, str(n))
     script = V.write_script(plan, cfg.get("brief", f"6-to-7-minute landscape YouTube video: {words} comic stories, each followed by Vera explaining the facts on a whiteboard"),
                             out / f"{sid}-narration.json", cfg.get("words", 900),
                             extra="Be a lively sitcom: in most story shots the narrator adds a quick joke or reaction, and characters banter. On whiteboard slides the rows are "
                                   "already on screen, so Vera does NOT read every row: she picks the two or three that matter most, says them with energy, and the narrator "
-                                  "adds one playful line; never read the word 'Source' or dashes aloud (name the source naturally once, e.g. 'says CNET').")
+                                  "adds one playful line; never read the word 'Source' or dashes aloud (name the source naturally once, e.g. 'says CNET'). "
+                                  # trap hook for long-forms too (owner, 2026-12-14; daily/toon-episodes.md)
+                                  + {"trap": "HOOK TYPE: TRAP, for the season opening (the first five seconds: the season's \"hook\" if given, else the "
+                                              "biggest trap across its episodes) and for every episode cold open (that episode's trap): the first line names "
+                                              "the mistake buyers fall into as a surprising warning in plain words, not a price and not praise; the story "
+                                              "then shows the trap and Vera's whiteboard gives the fix."}.get(cfg.get("hook_type", TS.HOOK_TYPE), TS.HOOK_RULES[cfg.get("hook_type", TS.HOOK_TYPE)]))
     voiced, dur = [], []
     for k, ((kind, p, a, b, D, ref), lines) in enumerate(zip(shots, script)):
         vs = [(l, *V.synth(l["text"], l["who"])) for l in lines]

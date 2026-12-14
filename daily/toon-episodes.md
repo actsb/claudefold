@@ -186,3 +186,15 @@ Videos (shorts/): ep1.mp4, ep2.mp4, ep3.mp4, ep5.mp4, ep6.mp4, ep7.mp4, ep8.mp4 
   - 코드: `scripts/toon_shorts.py`의 `HOOK_TYPE = "trap"`이 기본값이고, 출력 `shorts/epN-youtube.json`에 `hook_type`이 기록됩니다.
   - 매일 루틴은 새 쇼츠의 `youtube.json`에 함정형 `hook` 한 줄을 씁니다.
   - 비교는 `youtube_compare.py`가 `NEW-trap` 그룹으로 따로 묶습니다. 4편이 48시간을 넘기고 분석 데이터에 들어오면(12/22 비교 때 진행 상황 확인) 새 방식(절약·스펙형 훅)과 비교해 이긴 훅을 기본값으로 정합니다.
+- **2026-12-14 (운영자 결정): 롱폼도 함정형 훅으로 만듭니다.**
+  - **시즌 오프닝(첫 5초):** 그 시즌 회차들 가운데 가장 큰 함정 하나를 놀라운 경고로 말합니다.
+    - `shorts/season<N>.json`에 `"hook"` 한 줄을 씁니다.
+    - 예: "Half the power banks in your drawer could be on a recall list!"
+    - 가격이나 칭찬으로 시작하지 않습니다.
+  - **회차 콜드 오픈:** 회차마다 그 회차의 함정으로 시작합니다.
+    - 새 16:9 콜드 오픈 그림도 함정이 벌어지는 순간을 그립니다(하네스에서 빠져나가는 Biscuit, 링 안의 곰팡이).
+    - 이어서 Vera의 칠판이 해결책(스펙, 가성비, 아마존 외 후기, 가장 싼 가격 1~2개)을 줍니다.
+  - **코드:** `scripts/toon_season.py`가 시즌 오프닝과 콜드 오픈에 함정형 지시를 붙입니다. 기본값은 `toon_shorts.HOOK_TYPE`이고, 시즌 JSON의 `"hook_type"`으로 바꿀 수 있습니다.
+  - **비교:**
+    - 시즌 3의 오프닝("More than 2.4 million power banks were recalled… Is yours one?")은 이미 함정형에 가깝습니다. 12/22 비교에서 시즌 1·2와 견줍니다.
+    - 다음 시즌 4부터 회차 콜드 오픈까지 함정형으로 만들고, 공개 7일 뒤 같은 표로 비교합니다.
