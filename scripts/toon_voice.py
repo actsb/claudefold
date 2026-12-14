@@ -6,7 +6,7 @@ write_script(shots, context, path, words)  -> [[{"who": ..., "text": ...}, ...] 
 synth(text, who)                          -> (wav path, seconds)   (cached in shorts/voice/)
 mix(lines_at, total, music, out_wav)      -> narration placed at its times over the music, music ducked to 0.16
 """
-import array, base64, hashlib, json, pathlib, re, subprocess, sys, urllib.request, wave
+import array, base64, hashlib, json, os, pathlib, re, subprocess, sys, urllib.request, wave
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import toon_shorts as TS
 
@@ -25,7 +25,7 @@ SR = 24000
 
 def _post(model, body):
     req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", data=json.dumps(body).encode(),
-                                 headers={"x-goog-api-key": "proxy-injected", "Content-Type": "application/json"})
+                                 headers={"x-goog-api-key": os.environ.get("GEMINI_API_KEY", "proxy-injected"), "Content-Type": "application/json"})
     return json.load(urllib.request.urlopen(req, timeout=300))
 
 def nums(s): return set(re.findall(r"\d[\d,.]*\d|\d", s.replace(",", "")))

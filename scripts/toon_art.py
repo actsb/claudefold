@@ -37,7 +37,7 @@ def gen_native(prompt, size, refs=()):
     parts = [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(pathlib.Path(r).read_bytes()).decode()}} for r in refs]
     parts.append({"text": prompt})
     body = json.dumps({"contents": [{"parts": parts}], "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": RATIO.get(size, "3:2")}}}).encode()
-    req = urllib.request.Request(NATIVE.format(model=NATIVE_MODEL), data=body, headers={"x-goog-api-key": "proxy-injected", "Content-Type": "application/json"})
+    req = urllib.request.Request(NATIVE.format(model=NATIVE_MODEL), data=body, headers={"x-goog-api-key": os.environ.get("GEMINI_API_KEY", "proxy-injected"), "Content-Type": "application/json"})
     r = json.load(urllib.request.urlopen(req, timeout=300))
     for p in r["candidates"][0]["content"]["parts"]:
         if "inlineData" in p: return base64.b64decode(p["inlineData"]["data"])

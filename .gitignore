@@ -3,3 +3,6 @@ __pycache__/
 shorts/*-work/
 shorts/thumbs/work/
 shorts/voice/
+node_modules/
+package-lock.json
+.local/
