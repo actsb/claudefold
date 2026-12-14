@@ -27,6 +27,7 @@ Art: Google Gemini (gemini-2.5-flash-image) from our scripts, via `scripts/toon_
 | 21 | Grandma June's Puffy Brick | posts/2026-12-power-bank-recalls-airline-rules-2026 | 13 | 2026-12-09; Short 2026-12-09 |
 | 22 | Ten Minutes, One Furry Couch | posts/2026-09-best-pet-products-on-amazon | 12 | 2026-12-10 (improve day); Short 2026-12-10 |
 | 23 | Biscuit Eats Calories, Not Pounds | posts/2026-12-dog-food-price-per-pound-chewy-walmart-target-costco | 12 | 2026-12-11; Short 2026-12-11 |
+| 24 | Biscuit Reverses Out | posts/2026-09-dog-essentials-on-amazon | 12 | 2026-12-13 (improve day); Short 2026-12-13 |
 
 Videos (shorts/): ep1.mp4, ep2.mp4, ep3.mp4, ep5.mp4, ep6.mp4, ep7.mp4, ep8.mp4 to ep13.mp4 (built 2026-11-30), ep14.mp4 (built 2026-12-01), ep15.mp4 (built 2026-12-02), ep16.mp4 (built 2026-12-03), ep17.mp4 (built 2026-12-04), ep18.mp4 (built 2026-12-06), ep19.mp4 (built 2026-12-07), ep20.mp4 (built 2026-12-08), ep21.mp4 (built 2026-12-09; YouTube IDs in shorts/youtube-ids.json) (YouTube Shorts, 1080x1920) season1.mp4 (episodes 1-3, 1920x1080, 4:13, chapters) and season2.mp4 (episodes 8-13, 1920x1080, 18:43, chapters, built 2026-11-30; upload request in daily/youtube-upload-2026-11-30.md), each with 11-language subtitles and metadata; Blogger page "Verdict Picks Toon" (brand/pages/toon.html, scripts/toon_page.py).
 
@@ -170,3 +171,10 @@ Videos (shorts/): ep1.mp4, ep2.mp4, ep3.mp4, ep5.mp4, ep6.mp4, ep7.mp4, ep8.mp4 
   - 데이터가 12/10까지 들어오는 12/13에 다시 비교합니다.
   - `youtube_compare.py`는 분석 데이터가 아직 덮지 않은 영상을 표에서 빼고, 실시간 조회수만 따로 적도록 고쳤습니다.
   - 시즌 3 롱폼은 아직 만들어지지 않았습니다(시즌 2 공개 12/6). 새 원칙으로 만드는 첫 롱폼이 공개되면 7일 뒤 롱폼을 비교합니다.
+- **2026-12-13 (결정 규칙 적용: 부분 확정):** Analytics 데이터가 12/10까지 들어와 새 방식 쇼츠 5편(ep9, ep10, ep12, ep13, ep14)을 구 방식 8편과 비교했습니다(`research/youtube-compare-2026-12-13.md`, 그룹별 중앙값).
+  - 평균 시청 비율 46.2% 대 41.4%(+4.8%p, 기준 +10%p 미달).
+  - 20% 지점 유지율 0.64 대 0.42(+0.22, 기준 +0.15 충족).
+  - 첫 48시간 조회 47 대 91(0.5배, 기준 1.5배 미달).
+  - 한 가지만 나아졌으므로 규칙대로 **부분 확정**입니다. 유지율을 올린 요소(큰 자막, 전체 폭 그림, 7~9컷, 분당 160단어)는 남기고, 다음 4편은 첫 5초 이슈의 종류(절약/스펙/후기/함정)를 바꿔 다시 비교합니다. 이 변경은 운영자 확인 후 적용합니다.
+  - 참고: ep16(새 방식)은 실시간 조회 313으로 가장 많지만 아직 분석 데이터 밖입니다.
+  - 롱폼: 시즌 3(`N7AyF8upJF8`, 12/12 공개)은 새 원칙(첫 5초 훅, 스펙·가성비·아마존 외 후기)으로 만들었습니다. 그래서 `shorts/youtube-ids.json`의 `seasons.season3`에 `plan`을 넣어 새 방식으로 묶었습니다. 공개 7일 뒤 데이터가 들어오는 12/22에 시즌 1·2와 비교합니다. 참고로 시즌 2(구 방식, 18:43)는 평균 시청 비율이 2.3%였습니다.

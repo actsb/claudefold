@@ -1,0 +1,430 @@
+{
+ "id": "ep24",
+ "series": "Verdict Picks Toon",
+ "episode": "Episode 24 · The harness, the frozen toy and the bag that holds",
+ "ai_art": true,
+ "title": "Biscuit Reverses Out",
+ "subtitle": "Biscuit pulls like a sled team, backs out of his harness at the gate, and howls through Sam's nine o'clock meeting.",
+ "end": "The Rabbitgoo harness, the KONG Classic and Earth Rated bags compared below: December prices at other stores, sizes and what fails first.",
+ "panels": [
+  {
+   "gap": 120,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "prompt": "Early winter evening on a quiet tree-lined suburban sidewalk under a streetlight, light snow on the grass. Biscuit, the small beagle puppy, wearing only a red collar, strains forward on a taut plain leash, front paws off the ground, nose toward a squirrel on a tree; Sam is pulled forward off balance, arm fully stretched, mouth open in surprise, breath visible in the cold air. Medium-wide shot; the upper third is plain dusky sky and bare branches. Full-bleed single image, edge to edge, no split frames, no bands; the upper part continues without any line or change of color.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "kind": "shout",
+     "text": "Biscuit, it's a walk, not a race!",
+     "x": 380,
+     "y": 40,
+     "w": 560,
+     "size": 31
+    },
+    {
+     "t": "sfx",
+     "text": "YANK",
+     "x": 120,
+     "y": 1060,
+     "size": 76,
+     "rot": -6
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "prompt": "At a front garden gate at night under a porch light: Biscuit the beagle puppy has just backed completely out of a loose plain tan padded dog harness, which now lies empty on the path still clipped to the leash; Biscuit stands free next to it, head low, tail wagging, looking cheeky. Sam bends forward in shock, holding the leash attached to the empty harness. The upper part is the plain dark house wall. Full-bleed single image, edge to edge, no split frames, no bands; the upper part continues without any line or change of color.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Wait... how is he reversing out of it?!",
+     "x": 24,
+     "y": 24,
+     "w": 560,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 540,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "prompt": "Dynamic impact panel, square: Vera seen from the chest up, facing the viewer with a playful but firm face, holding up her right hand at shoulder height with the palm facing the viewer and exactly two fingers (index and middle) raised upright and pressed together, thumb folded over the other fingers, like counting 'two'. Behind her one single uninterrupted radial burst of mint-green and cream light lines spreading from the center to every edge, including the very top edge. No lines, borders, frames, gutters or strips anywhere. Full-bleed single image, edge to edge, no split frames, no bands; the upper part continues without any line or change of color.",
+    "cast": [
+     "vera"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "kind": "shout",
+     "text": "Two fingers. Not a fist!",
+     "x": 560,
+     "y": 40,
+     "w": 440,
+     "size": 34
+    },
+    {
+     "t": "sfx",
+     "text": "!!",
+     "x": 90,
+     "y": 620,
+     "size": 100,
+     "rot": -8
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 540,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Harness fit: the 90-second check",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Measure",
+       "chest behind the front legs",
+       "#1B2A41"
+      ],
+      [
+       "Fit",
+       "two fingers under every strap",
+       "#1E8E5A"
+      ],
+      [
+       "Pulling days",
+       "clip the front ring",
+       "#1E8E5A"
+      ],
+      [
+       "Rabbitgoo No-Pull, Large",
+       "$26.99 at Rabbitgoo",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Rabbitgoo size guide and AKC fit advice; rabbitgoo.com price, Dec 13, 2026. Walmart: 4.5 of 5 from 748 reviews.",
+     "x": 360,
+     "y": 440,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "On the snowy sidewalk under a streetlight, Vera kneels beside Biscuit the beagle puppy, who now wears a snug plain navy padded harness with a leash ring on the chest (no logo); she slides two flat fingers under the chest strap to show the fit. Sam crouches next to them, watching closely and nodding. Calm, warm evening light. The upper part is plain dusky sky. Full-bleed single image, edge to edge, no split frames, no bands; the upper part continues without any line or change of color.",
+    "cast": [
+     "vera",
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Measure the chest, not the weight. Clip the front ring on pulling days.",
+     "x": 10,
+     "y": 14,
+     "w": 360,
+     "size": 22
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "He turned toward me instead of the squirrel!",
+     "x": 660,
+     "y": 14,
+     "w": 340,
+     "size": 23
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "prompt": "Morning in a small bright apartment: Sam in his hoodie sits at a desk with a plain open laptop (no logo, blank screen) and a headset, wincing, while Biscuit the beagle puppy stands behind him howling at the front door, head tilted back. A plain wall clock without numbers. The upper part of the picture is the calm plain apartment wall. Full-bleed single image, edge to edge, no split frames, no bands; the upper part continues without any line or change of color.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Monday, 8:58 a.m. Meeting at nine.",
+     "x": 24,
+     "y": 24,
+     "w": 380,
+     "size": 22
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Not now, buddy... please.",
+     "x": 560,
+     "y": 24,
+     "w": 420,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "In the apartment kitchen, Vera opens a plain white freezer door and hands Sam a frosty plain red rubber stuffable dog toy shaped like three stacked rounded bulbs with a hole on top (generic, no logo, no text). Sam looks curious. Biscuit sits at their feet, staring up at the toy with intense hope. Bright morning light. The upper part is the plain kitchen wall. Full-bleed single image, edge to edge, no split frames, no bands; the upper part continues without any line or change of color.",
+    "cast": [
+     "vera",
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Stuffed last night, frozen solid. That's your meeting.",
+     "x": 10,
+     "y": 14,
+     "w": 380,
+     "size": 23
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "A toy from the freezer?",
+     "x": 720,
+     "y": 14,
+     "w": 280,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 540,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "A frozen KONG: the cheapest quiet",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "KONG Classic Large",
+       "$13.96 at KONG and Chewy",
+       "#1E8E5A"
+      ],
+      [
+       "Large fits",
+       "dogs 30–65 lb",
+       "#1B2A41"
+      ],
+      [
+       "Between sizes",
+       "go up, never down",
+       "#C9781B"
+      ],
+      [
+       "Chews through rubber?",
+       "black KONG Extreme",
+       "#1B2A41"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "kongcompany.com size chart and price; Chewy search result, Dec 13, 2026. Petco: 4.6 of 5 from about 848.",
+     "x": 360,
+     "y": 440,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "A cold dark winter evening in a small park: Sam in thick winter gloves fumbles with a thin plain gray plastic bag that is tearing open at the side as he holds it, with a worried face; Biscuit the beagle puppy in his navy harness looks away innocently at a bush. Light snow falling. The upper part is plain dark evening sky. Full-bleed single image, edge to edge, no split frames, no bands; the upper part continues without any line or change of color.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Not the cheap bag. Not tonight.",
+     "x": 20,
+     "y": 14,
+     "w": 380,
+     "size": 25
+    },
+    {
+     "t": "sfx",
+     "text": "RRRIP",
+     "x": 900,
+     "y": 700,
+     "size": 70,
+     "rot": -8
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Bags: the thing you buy forever",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "One dog, 2 bags a day",
+       "730 a year",
+       "#1B2A41"
+      ],
+      [
+       "Earth Rated 270",
+       "$14.99 · 5.6¢ a bag",
+       "#1E8E5A"
+      ],
+      [
+       "Earth Rated 900",
+       "$39.99 · 4.4¢ a bag",
+       "#1E8E5A"
+      ],
+      [
+       "A year of bags",
+       "$32–$41",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "earthrated.com and Chewy, Dec 13, 2026; our math. CNN Underscored's 2026 test: Earth Rated most durable of 8 brands.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 600,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "One week later, a crisp sunny winter morning on the tree-lined sidewalk: Sam walks relaxed and smiling with a loose leash; Biscuit the beagle puppy trots calmly beside him in the snug navy harness; a small plain bone-shaped bag dispenser (no logo) is clipped to the leash. The upper part is plain pale blue sky. Full-bleed single image, edge to edge, no split frames, no bands; the upper part continues without any line or change of color.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "One week later.",
+     "x": 24,
+     "y": 24,
+     "w": 260,
+     "size": 22
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Loose leash. Full roll. Quiet Mondays.",
+     "x": 620,
+     "y": 24,
+     "w": 380,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Cozy living room in the evening: Vera and Sam sit on a gray sofa smiling; Biscuit the beagle puppy lies on the rug between them happily licking a plain red rubber stuffable toy (generic, no logo) held between his paws. Warm lamp light. The upper part is the plain living-room wall. Full-bleed single image, edge to edge, no split frames, no bands; the upper part continues without any line or change of color.",
+    "cast": [
+     "vera",
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Send this to whoever just got a puppy!",
+     "x": 20,
+     "y": 14,
+     "w": 420,
+     "size": 25
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Pro tip: freeze two.",
+     "x": 720,
+     "y": 14,
+     "w": 280,
+     "size": 25
+    }
+   ]
+  }
+ ]
+}

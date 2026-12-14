@@ -182,9 +182,22 @@ The scheduler uploaded these private with a scheduled publish time; titles, 10 t
   * Playlist: Verdict Picks Toon. Related video: Season 3 https://youtu.be/N7AyF8upJF8.
   * Pinned comment (Prof H Lab): `Full recall list and every airline's power bank rule: https://acts39.blogspot.com/2026/12/power-bank-recalls-and-airline-rules.html`
 
+## 23. YouTube Studio items for the scheduled uploads of 2026-12-13 (no API for these)
+The scheduler uploaded these private with a scheduled publish time; titles, 10 translations, tags, 6 subtitle tracks and thumbnails are set. Do not upload them again.
+* **ep22** https://youtu.be/GKubfVeCeQo, "ChomChom Roller vs Sticky Rollers: Dog Hair Gone Before Guests Arrive 🐶", publishes Dec 14, 2026 11:00 New York.
+  * Playlist: Verdict Picks Toon. Related video: Season 3 https://youtu.be/N7AyF8upJF8.
+  * Pinned comment (Prof H Lab): `Full guide, today's prices and what fails first: https://acts39.blogspot.com/2026/09/best-pet-products-on-amazon-2026.html`
+* **ep23** https://youtu.be/z2ABCB084lA, "Pro Plan vs Blue Buffalo vs Kirkland: Dog Food Per Pound Is the Wrong Number 🐶", publishes Dec 14, 2026 18:00 New York.
+  * Playlist: Verdict Picks Toon. Related video: Season 4 once it is uploaded (due about Dec 17); until then Season 3 https://youtu.be/N7AyF8upJF8.
+  * Pinned comment (Prof H Lab): `Full price-per-pound and per-calorie table: https://acts39.blogspot.com/2026/12/dog-food-price-per-pound-2026.html`
+
 ## Pin the Prof H Lab comment (2026-12-05)
 YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. season1 (https://youtu.be/VXqBhjOERLk)
 
 
 ## Pin the Prof H Lab comment (2026-12-12)
 YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep8 (https://youtu.be/VkU4TCJnXkc), ep9 (https://youtu.be/GEEk9U4Z7QQ), ep10 (https://youtu.be/6Kfjjnqk-ME), ep12 (https://youtu.be/2Yn9TEoW_o0), ep13 (https://youtu.be/t1Vaft_hZCc), ep14 (https://youtu.be/ik_gU0cMJOA), ep15 (https://youtu.be/fDooYKKhqss), ep16 (https://youtu.be/uldH1SML-AM), ep17 (https://youtu.be/rix41TkD4uw), ep4 (https://youtu.be/rnDGqxQQ50g), ep18 (https://youtu.be/CXsMdMASIFQ), season2 (https://youtu.be/LIigQEAgJ8s)
+
+
+## Pin the Prof H Lab comment (2026-12-13)
+YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep19 (https://youtu.be/s-MVc6-x9Gk), season3 (https://youtu.be/N7AyF8upJF8)

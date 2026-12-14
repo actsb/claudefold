@@ -1,100 +1,100 @@
 {
-  "category": "harness",
-  "buy_title": "The exact version to order, one tap each",
-  "buy_total": "All three at everyday prices: under $60, roughly one groomer visit. On a deal day (Prime Big Deal Days, October 6–7), expect roughly 15–25% off the harness and the bags. Prices change hourly, so the buttons show today's; as an Amazon Associate we earn from qualifying purchases.",
-  "cards": [
-    {
-      "id": "harness",
-      "category": "harness",
-      "name": "Rabbitgoo No-Pull Dog Harness",
-      "short": "Rabbitgoo No-Pull Harness",
-      "badge": "Walk · the harness in every dog-park photo",
-      "chip": "Front + back clip · reflective · 4 adjusters",
-      "art": {
-        "shape": "tile",
-        "label": "Rabbitgoo No-Pull Harness"
-      },
-      "price": "under $30 by size and colour · deal days have taken roughly a quarter off",
-      "buy_if": "your dog pulls, slips collars, or you want a handle for curbs and vet scales; it is the four-adjuster harness that fits most dogs on the first try.",
-      "skip_if": "you have a strong, reactive or escape-artist dog — spend a little more (under $50) on a three-strap escape-proof harness or a 2 Hounds Freedom instead.",
-      "owners": "Owner themes from forums and trainer reviews. Praise: four adjustment points, the handle, reflective piping, the price. Complaints: armpit rub when worn loose, and buckles on a small share of units.",
-      "cta": "https://www.amazon.com/s?k=rabbitgoo+no+pull+dog+harness+2+leash+clips&tag=verdictpicks-20",
-      "video": "DReSNmNJ6S0",
-      "video_title": "How to adjust a Rabbitgoo No-Pull Dog Harness: neck and chest strap adjustment",
-      "video_channel": "YouTube how-to · May 2021",
-      "video_why": "The neck and chest sliders are the whole difference between a harness that stays on a spitz-type dog and one that doesn't. Four minutes on exactly those two straps.",
-      "buy": {
-        "tier": "Good · the walk",
-        "pick": "Measure the chest just behind the front legs and choose the size that puts that number mid-range. A 50-lb Jindo lands in Large.",
-        "check": "Sold by the rabbitgoo store or Amazon; \"2 leash clips\" in the title; pick a colour that's in stock (prices differ by colour).",
-        "label": "See today's price"
-      }
-    },
-    {
-      "id": "kong",
-      "category": "kong",
-      "name": "KONG Classic (natural rubber, made in the USA)",
-      "short": "KONG Classic",
-      "badge": "Enrichment · the toy vets name first",
-      "chip": "Natural rubber · stuffable · dishwasher-safe",
-      "art": {
-        "body": "#C8102E",
-        "accent": "#F4B942"
-      },
-      "price": "under $20 in most sizes · the Large was $9.96 at Chewy and from $7.96 at Walmart (September 2026)",
-      "buy_if": "you want one toy that does crate training, rainy days, separation departures and slow dinners for years, at the cost of a sandwich.",
-      "skip_if": "your dog shreds rubber — get the black KONG Extreme in the same size, or go up one size; a KONG that can be clamped whole is a KONG that fails.",
-      "owners": "4.6 out of 5 from Chewy owners (September 2026). Praise: nearly indestructible for normal chewers, and a frozen peanut-butter KONG buys twenty quiet minutes. Complaints: ignored unless stuffed, smells if not washed, too small when bought by guess.",
-      "cta": "https://www.amazon.com/s?k=KONG+Classic+dog+toy+large+natural+rubber&tag=verdictpicks-20",
-      "video": "3tCjekqSC3M",
-      "video_title": "5 stuffed KONG recipes: how to stuff a KONG dog toy",
-      "video_channel": "YouTube how-to",
-      "video_why": "Five fillings, easy to hard. The stuffing is the product; an empty KONG is a red doorstop, and the freezer is where the twenty minutes come from.",
-      "buy": {
-        "tier": "Better · enrichment",
-        "pick": "Large for 30–65 lb dogs (Noeul's size). Between sizes, go up, never down; power chewers get the black Extreme.",
-        "check": "\"Ships from and sold by Amazon.com\" or the KONG store; red \"Classic\" for normal chewers, black \"Extreme\" for destroyers; the 2-pack is the cheaper per-toy route.",
-        "label": "See today's price"
-      },
-      "photo": {
-        "file": "brand/photos/kong-classic.jpg",
-        "kind": "brand",
-        "credit": "Photo: Olgierd, CC BY 2.0, Wikimedia Commons",
-        "source": "https://commons.wikimedia.org/wiki/File:KONG_-_the_perfect_toy_for_a_dog_(50751011862).jpg",
-        "terms": "https://creativecommons.org/licenses/by/2.0/",
-        "uses": [
-          "web",
-          "social"
-        ],
-        "checked": "2026-11-01"
-      }
-    },
-    {
-      "id": "bags",
-      "category": "bags",
-      "name": "Earth Rated Dog Poop Bags (270, unscented, refill rolls)",
-      "short": "Earth Rated Poop Bags",
-      "badge": "Consumable · three walks a day, 365 days",
-      "chip": "Leak-proof · 9 x 13 in · 15 per roll",
-      "art": {
-        "shape": "tile",
-        "label": "Earth Rated Poop Bags"
-      },
-      "price": "under $15 for 270 · $14.99 at Chewy (September 2026) · less with Subscribe & Save",
-      "buy_if": "you walk a dog: this is the one thing you'll buy every four months for the rest of the dog's life, and the one that must not fail.",
-      "skip_if": "you want the absolute cheapest bag that still passed the same durability test — Amazon Basics 900-count at under two cents a bag.",
-      "owners": "CNN Underscored's 2026 test winner and Wirecutter's pick. Praise: thick, opens with cold fingers, the \"3 bags left\" sticker. Complaints: an occasional roll that sticks, and lavender divides households.",
-      "cta": "https://www.amazon.com/s?k=Earth+Rated+dog+poop+bags+270+unscented+refill+rolls&tag=verdictpicks-20",
-      "video": "kd1S5MI-RyE",
-      "video_title": "Earth Rated dog poop bags and dispenser: an honest review",
-      "video_channel": "YouTube owner review · October 2025",
-      "video_why": "A 2025 owner review of the rolls and the leash dispenser. Watch the tear-off and the thickness; that is the entire purchase decision for a bag.",
-      "buy": {
-        "tier": "Best value · consumable",
-        "pick": "270-count unscented on refill rolls (15 a roll, fits any dispenser); add the leash dispenser once, not every time.",
-        "check": "Tick Subscribe & Save for 5–15% off; sold by Earth Rated or Amazon; unscented unless you already know you like lavender.",
-        "label": "See today's price"
-      }
-    }
-  ]
+ "category": "harness",
+ "buy_title": "The exact version to order, one tap each",
+ "buy_total": "All three at the makers' own prices on December 13, 2026: $55.94 ($26.99 + $13.96 + $14.99), about one groomer visit; the KONG and the bags sell at about the same price at Chewy, Walmart, Petco and PetSmart. Prices change hourly, so the buttons show today's; as an Amazon Associate we earn from qualifying purchases.",
+ "cards": [
+  {
+   "id": "harness",
+   "category": "harness",
+   "name": "Rabbitgoo No-Pull Dog Harness",
+   "short": "Rabbitgoo No-Pull Harness",
+   "badge": "Walk · the harness in every dog-park photo",
+   "chip": "Front + back clip · reflective · 4 adjusters",
+   "art": {
+    "shape": "tile",
+    "label": "Rabbitgoo No-Pull Harness"
+   },
+   "price": "About $26 · Rabbitgoo store $25.99–$26.99, Dec 2026",
+   "buy_if": "your dog pulls, slips collars, or you want a handle for curbs and vet scales; it is the four-adjuster harness that fits most dogs on the first try.",
+   "skip_if": "you have a strong, reactive or escape-artist dog — spend a little more (under $50) on a three-strap escape-proof harness or a 2 Hounds Freedom instead.",
+   "owners": "Walmart owners: 4.5 of 5 from 748 reviews; Rabbitgoo's store: 796 reviews (Dec 13, 2026). Praise: easy on, sturdy rings, the price. Complaints: small sizes run short, tight on deep chests, stiff buckles. Lifetime warranty for verified defects.",
+   "cta": "https://www.amazon.com/s?k=rabbitgoo+no+pull+dog+harness+2+leash+clips&tag=verdictpicks-20",
+   "video": "DReSNmNJ6S0",
+   "video_title": "How to Adjust A Rabbitgoo No Pull Dog Harness | Neck & Chest Strap Adjustment",
+   "video_channel": "Rabbitgoo (official) · YouTube",
+   "video_why": "The neck and chest sliders are the whole difference between a harness that stays on a spitz-type dog and one that doesn't. Four minutes on exactly those two straps.",
+   "buy": {
+    "tier": "Good · the walk",
+    "pick": "Measure the chest just behind the front legs and choose the size that puts that number mid-range. A 50-lb Jindo lands in Large.",
+    "check": "Sold by the rabbitgoo store or Amazon; \"2 leash clips\" in the title; pick a colour that's in stock (prices differ by colour).",
+    "label": "See today's price"
+   }
+  },
+  {
+   "id": "kong",
+   "category": "kong",
+   "name": "KONG Classic (natural rubber, made in the USA)",
+   "short": "KONG Classic",
+   "badge": "Enrichment · the toy vets name first",
+   "chip": "Natural rubber · stuffable · dishwasher-safe",
+   "art": {
+    "body": "#C8102E",
+    "accent": "#F4B942"
+   },
+   "price": "About $14 (Large) · KONG, Chewy, Walmart, Dec 2026",
+   "buy_if": "you want one toy that does crate training, rainy days, separation departures and slow dinners for years, at the cost of a sandwich.",
+   "skip_if": "your dog shreds rubber — get the black KONG Extreme in the same size, or go up one size; a KONG that can be clamped whole is a KONG that fails.",
+   "owners": "Petco: 4.6 of 5 from about 848 ratings; Chewy's summary of about 3,678 reviews: durability 87% positive (search results, Dec 13, 2026). Praise: durable for normal chewers, keeps a dog busy when stuffed and frozen. Complaints: pieces bitten off a too-small toy; ignored if left empty.",
+   "cta": "https://www.amazon.com/s?k=KONG+Classic+dog+toy+large+natural+rubber&tag=verdictpicks-20",
+   "video": "3tCjekqSC3M",
+   "video_title": "5 Stuffed Kong Recipes: How to Stuff a Kong Dog Toy!",
+   "video_channel": "K9 of Mine · YouTube",
+   "video_why": "Five fillings, easy to hard. The stuffing is the product; an empty KONG is a red doorstop, and the freezer is where the twenty minutes come from.",
+   "buy": {
+    "tier": "Better · enrichment",
+    "pick": "Large for 30–65 lb dogs (Noeul's size). Between sizes, go up, never down; power chewers get the black Extreme.",
+    "check": "\"Ships from and sold by Amazon.com\" or the KONG store; red \"Classic\" for normal chewers, black \"Extreme\" for destroyers; the 2-pack is the cheaper per-toy route.",
+    "label": "See today's price"
+   },
+   "photo": {
+    "file": "brand/photos/kong-classic.jpg",
+    "kind": "brand",
+    "credit": "Photo: Olgierd, CC BY 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:KONG_-_the_perfect_toy_for_a_dog_(50751011862).jpg",
+    "terms": "https://creativecommons.org/licenses/by/2.0/",
+    "uses": [
+     "web",
+     "social"
+    ],
+    "checked": "2026-11-01"
+   }
+  },
+  {
+   "id": "bags",
+   "category": "bags",
+   "name": "Earth Rated Dog Poop Bags (270, unscented, refill rolls)",
+   "short": "Earth Rated Poop Bags",
+   "badge": "Consumable · three walks a day, 365 days",
+   "chip": "Leak-proof · 9 x 13 in · 15 per roll",
+   "art": {
+    "shape": "tile",
+    "label": "Earth Rated Poop Bags"
+   },
+   "price": "About $15 for 270 · Earth Rated and Chewy, Dec 2026",
+   "buy_if": "you walk a dog: this is the one thing you'll buy every four months for the rest of the dog's life, and the one that must not fail.",
+   "skip_if": "you want the absolute cheapest bag that still passed the same durability test — Amazon Basics 900-count at under two cents a bag.",
+   "owners": "Most durable of eight brands in CNN Underscored's 2026 test; Chewy shows 4.8 of 5 and 93% positive on durability (Dec 13, 2026). Praise: thick, leakproof, the \"3 bags left\" sticker. Complaints: the first bag on a roll can tear; lavender divides households.",
+   "cta": "https://www.amazon.com/s?k=Earth+Rated+dog+poop+bags+270+unscented+refill+rolls&tag=verdictpicks-20",
+   "video": "kd1S5MI-RyE",
+   "video_title": "Earth Rated Dog Poop Bags & Dispenser - An Honest Review",
+   "video_channel": "K9sOverCoffee · YouTube",
+   "video_why": "A 2025 owner review of the rolls and the leash dispenser. Watch the tear-off and the thickness; that is the entire purchase decision for a bag.",
+   "buy": {
+    "tier": "Best value · consumable",
+    "pick": "270-count unscented on refill rolls (15 a roll, fits any dispenser); add the leash dispenser once, not every time.",
+    "check": "Tick Subscribe & Save for 5–15% off; sold by Earth Rated or Amazon; unscented unless you already know you like lavender.",
+    "label": "See today's price"
+   }
+  }
+ ]
 }

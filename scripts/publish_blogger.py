@@ -103,7 +103,8 @@ POSTS = {
     "dogs": {
         "dir": "posts/2026-09-dog-essentials-on-amazon",
         "url": "https://acts39.blogspot.com/2026/09/best-value-dog-essentials-on-amazon-2026.html",
-        "title": "Best-Value Dog Essentials on Amazon 2026: No-Pull Harness, KONG Classic, Poop Bags",
+        "title": "Best-Value Dog Essentials 2026: Rabbitgoo Harness, KONG Classic, Earth Rated Bags",
+        "aliases": ["Best-Value Dog Essentials on Amazon 2026: No-Pull Harness, KONG Classic, Poop Bags"],   # title it was live under until Dec 13, 2026
         "slug_title": "Best Value Dog Essentials on Amazon 2026",
         "labels": ["Dogs", "Dog Supplies", "Pets", "Pet Products", "Buying Guide", "Best Sellers", "For Pet Owners", "Dog Harness", "Dog Toys", "Poop Bags", "Under $30", "Amazon vs Chewy", "Amazon Finds"],
     },
