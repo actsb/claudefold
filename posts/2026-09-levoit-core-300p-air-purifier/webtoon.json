@@ -1,0 +1,419 @@
+{
+ "id": "ep25",
+ "series": "Verdict Picks Toon",
+ "episode": "Episode 25 · The number on the box, the bedroom and the red light",
+ "ai_art": true,
+ "title": "The 1,073-Square-Foot Sneeze",
+ "subtitle": "Sam sets a small purifier in a big open living room because the box says up to 1,073 sq ft, and keeps sneezing until Vera explains what that number means.",
+ "end": "The Levoit Core 300-P compared below: the real room size, December prices at other stores, the filter bill and what fails first.",
+ "panels": [
+  {
+   "gap": 120,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "prompt": "Winter afternoon in a big open-plan living room with a kitchen behind, windows shut, snow outside. Sam sits on the couch mid-sneeze, eyes squeezed shut, a tissue in his hand, a small pile of used tissues beside him; Biscuit the beagle puppy sits on the couch cushion shedding a little cloud of fur, also scrunching his nose as if about to sneeze. Far away in the corner of the big room, squeezed between a bookshelf and the wall, stands a small plain white cylindrical air purifier with no logo and no text, looking tiny in the huge space. Medium-wide shot; the upper third is plain pale wall and ceiling. Full-bleed single image, edge to edge, no split frames, no bands; the upper part continues without any line or change of color.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "sfx",
+     "text": "ACHOO!",
+     "x": 420,
+     "y": 60,
+     "size": 86,
+     "rot": -6
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "kind": "shout",
+     "text": "The box said it covers this whole room!",
+     "x": 40,
+     "y": 980,
+     "w": 560,
+     "size": 29
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "prompt": "Close-up: Sam holds up an empty plain white cardboard box with no printing at all, pointing at its blank side with his other hand, looking betrayed and puzzled; Biscuit the beagle puppy peeks out from inside the empty box, ears flopped, one tissue stuck on his head. Cozy living room light. The upper part is a plain pale wall. Full-bleed single image, edge to edge, no split frames, no bands; the upper part continues without any line or change of color.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Up to 1,073 square feet, it says. So why am I still sneezing?",
+     "x": 24,
+     "y": 24,
+     "w": 600,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 540,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "prompt": "Dynamic impact panel, square: Vera seen from the chest up, facing the viewer with a playful but firm face, holding up her right index finger upright like counting 'one', eyebrows raised. Behind her one single uninterrupted radial burst of sky-blue and cream light lines spreading from the center to every edge, including the very top edge. No lines, borders, frames, gutters or strips anywhere. Full-bleed single image, edge to edge, no split frames, no bands; the upper part continues without any line or change of color.",
+    "cast": [
+     "vera"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "kind": "shout",
+     "text": "That number means ONE air change an hour!",
+     "x": 520,
+     "y": 40,
+     "w": 470,
+     "size": 32
+    },
+    {
+     "t": "sfx",
+     "text": "!!",
+     "x": 90,
+     "y": 620,
+     "size": 100,
+     "rot": -8
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "The number on the box vs. the room",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Box: up to 1,073 sq ft",
+       "1 air change an hour",
+       "#C9781B"
+      ],
+      [
+       "Real fit: 219 sq ft",
+       "4.8 air changes an hour",
+       "#1E8E5A"
+      ],
+      [
+       "Smoke CADR",
+       "141 CFM (AHAM-verified)",
+       "#1B2A41"
+      ],
+      [
+       "EPA rule: CADR ≥ 2/3 of floor",
+       "about 210 sq ft",
+       "#1E8E5A"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Levoit Core 300-P specification; AHAM CADR; US EPA indoor air filtration factsheet (June 2026).",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "A cozy small bedroom in the evening with a bed and a nightstand: Vera sets a small plain white cylindrical air purifier (no logo, no text) on the floor in open space a clear distance away from the wall and the curtains, gesturing with her hand to show the gap; Sam stands in the doorway holding Biscuit the beagle puppy in his arms, his other hand on the door handle, about to close the door, nodding. Warm lamp light. The upper part is plain wall. Full-bleed single image, edge to edge, no split frames, no bands; the upper part continues without any line or change of color.",
+    "cast": [
+     "vera",
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "One room. Fifteen inches of space. Door shut.",
+     "x": 20,
+     "y": 14,
+     "w": 460,
+     "size": 25
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "So... the bedroom.",
+     "x": 760,
+     "y": 14,
+     "w": 240,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "What testers measured",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Test room PM1 to zero",
+       "54 minutes (HouseFresh)",
+       "#1E8E5A"
+      ],
+      [
+       "Smoke removed",
+       "99% in 46 minutes (TechGearLab)",
+       "#1E8E5A"
+      ],
+      [
+       "Sleep mode, measured",
+       "28–37 dB",
+       "#1B2A41"
+      ],
+      [
+       "Core 300-P today",
+       "PRICE_LINE",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "PRICE_SRC",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Night in the same small bedroom, lights off, soft blue moonlight through the window: Sam sleeps peacefully on his back, mouth slightly open; Biscuit the beagle puppy is curled up asleep at the foot of the bed; on the floor a small plain white cylindrical air purifier (no logo, no text) glows with one tiny soft light. Calm and funny. The upper part is plain dark wall. Full-bleed single image, edge to edge, no split frames, no bands; the upper part continues without any line or change of color.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "sfx",
+     "text": "zzz",
+     "x": 620,
+     "y": 160,
+     "size": 64,
+     "rot": -6
+    },
+    {
+     "t": "narr",
+     "text": "Sleep mode: quieter than Biscuit's snoring.",
+     "x": 24,
+     "y": 24,
+     "w": 420,
+     "size": 22
+    }
+   ]
+  },
+  {
+   "gap": 600,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Daytime in the same small bedroom months later, bright winter light: Sam kneels on the floor in a panic in front of the small plain white cylindrical air purifier (no logo, no text), whose single small indicator light on top now glows red; he clutches his head with both hands, mouth wide open; Biscuit the beagle puppy hides behind Sam's leg, peeking at the red light with big worried eyes. The upper part is plain wall. Full-bleed single image, edge to edge, no split frames, no bands; the upper part continues without any line or change of color.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Seven months later.",
+     "x": 24,
+     "y": 24,
+     "w": 260,
+     "size": 22
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "kind": "shout",
+     "text": "Red light! It's broken!",
+     "x": 640,
+     "y": 24,
+     "w": 360,
+     "size": 28
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "prompt": "Close-up of Vera crouching beside a small plain white cylindrical air purifier (no logo, no text), calmly pressing and holding one finger on a single round button on its top, with a small amused smile and one eyebrow raised; a fresh plain white cylindrical filter in its open unprinted wrapping lies beside her on the floor. The upper part is plain wall. Full-bleed single image, edge to edge, no split frames, no bands; the upper part continues without any line or change of color.",
+    "cast": [
+     "vera"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "It's a timer, not a sensor. New filter, then hold three seconds.",
+     "x": 24,
+     "y": 24,
+     "w": 620,
+     "size": 25
+    },
+    {
+     "t": "sfx",
+     "text": "click",
+     "x": 760,
+     "y": 760,
+     "size": 56,
+     "rot": -6
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "The real price is the filter",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Genuine Core 300-RF",
+       "FILTER_LINE",
+       "#1B2A41"
+      ],
+      [
+       "How often",
+       "every 6–8 months",
+       "#1E8E5A"
+      ],
+      [
+       "Three years, all in",
+       "THREE_YEAR",
+       "#C9781B"
+      ],
+      [
+       "Want auto mode and an app?",
+       "Core 300S-P, same filter",
+       "#1B2A41"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "FILTER_SRC",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Bright weekend morning in the small bedroom: Sam stretches happily by the open curtains, breathing in deeply with a big relieved smile, no tissues anywhere; Biscuit the beagle puppy rolls on his back on the bed with his tongue out, happy. The small plain white cylindrical air purifier (no logo, no text) stands in open space by the wall. The upper part is plain wall and window frame. Full-bleed single image, edge to edge, no split frames, no bands; the upper part continues without any line or change of color.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "One room. Door shut. Filter on time.",
+     "x": 20,
+     "y": 14,
+     "w": 420,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "prompt": "Vera, Sam and Biscuit the beagle puppy together in the bright bedroom doorway, Vera giving a cheerful wave toward the viewer, Sam grinning and pointing at the small plain white cylindrical air purifier (no logo, no text) inside the room, Biscuit wagging his tail. Warm, friendly ending. The upper part is plain wall. Full-bleed single image, edge to edge, no split frames, no bands; the upper part continues without any line or change of color.",
+    "cast": [
+     "vera",
+     "sam",
+     "biscuit"
+    ]
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Send this to whoever bought one for the living room!",
+     "x": 20,
+     "y": 14,
+     "w": 440,
+     "size": 25
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Pro tip: read the CADR, not the box.",
+     "x": 680,
+     "y": 14,
+     "w": 320,
+     "size": 25
+    }
+   ]
+  }
+ ]
+}
