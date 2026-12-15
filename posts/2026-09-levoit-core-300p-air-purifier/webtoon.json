@@ -12,7 +12,7 @@
    "full": true,
    "art": {
     "size": "1024x1536",
-    "prompt": "Winter afternoon in a big open-plan living room with a kitchen behind, windows shut, snow outside. Sam sits on the couch mid-sneeze, eyes squeezed shut, a tissue in his hand, a small pile of used tissues beside him; Biscuit the beagle puppy sits on the couch cushion shedding a little cloud of fur, also scrunching his nose as if about to sneeze. Far away in the corner of the big room, squeezed between a bookshelf and the wall, stands a small plain white cylindrical air purifier with no logo and no text, looking tiny in the huge space. Medium-wide shot; the upper third is plain pale wall and ceiling. Full-bleed single image, edge to edge, no split frames, no bands; the upper part continues without any line or change of color.",
+    "prompt": "Winter afternoon in a big open-plan living room with a kitchen behind, windows shut, snow outside. Sam (warm brown skin, short dark curly hair, mustard-yellow hoodie, exactly as in his character sheet) sits on the couch mid-sneeze, eyes squeezed shut, a tissue in his hand, a small pile of used tissues beside him; Biscuit the beagle puppy sits on the couch cushion shedding a little cloud of fur, also scrunching his nose as if about to sneeze. Far away in the corner of the big room, squeezed between a bookshelf and the wall, stands a small plain white cylindrical air purifier with no logo and no text, looking tiny in the huge space. Medium-wide shot; the upper third is plain pale wall and ceiling. Full-bleed single image, edge to edge, no split frames, no bands; the upper part continues without any line or change of color.",
     "cast": [
      "sam",
      "biscuit"
@@ -387,7 +387,7 @@
    "full": true,
    "art": {
     "size": "1536x1024",
-    "prompt": "Vera, Sam and Biscuit the beagle puppy together in the bright bedroom doorway, Vera giving a cheerful wave toward the viewer, Sam grinning and pointing at the small plain white cylindrical air purifier (no logo, no text) inside the room, Biscuit wagging his tail. Warm, friendly ending. The upper part is plain wall. Full-bleed single image, edge to edge, no split frames, no bands; the upper part continues without any line or change of color.",
+    "prompt": "Inside the bright small bedroom, seen from within the room: Vera, Sam and Biscuit the beagle puppy stand together, Vera giving a cheerful wave toward the viewer, Sam grinning and pointing at the small plain white cylindrical air purifier (no logo, no text) standing in open space on the floor, Biscuit wagging his tail. Warm, friendly ending. The whole upper third of the image is one continuous plain cream wall with no door frame, no lintel, no ceiling line and no horizontal edges. Full-bleed single image, edge to edge, no split frames, no bands, no borders; the upper part continues without any line or change of color.",
     "cast": [
      "vera",
      "sam",
