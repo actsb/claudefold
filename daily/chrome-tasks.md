@@ -191,6 +191,15 @@ The scheduler uploaded these private with a scheduled publish time; titles, 10 t
   * Playlist: Verdict Picks Toon. Related video: Season 4 once it is uploaded (due about Dec 17); until then Season 3 https://youtu.be/N7AyF8upJF8.
   * Pinned comment (Prof H Lab): `Full price-per-pound and per-calorie table: https://acts39.blogspot.com/2026/12/dog-food-price-per-pound-2026.html`
 
+## 24. YouTube Studio items for the scheduled uploads of 2026-12-15 (no API for these)
+The scheduler uploaded these private with a scheduled publish time; titles, 10 translations, tags, 6 subtitle tracks and thumbnails are set. Do not upload them again.
+* **ep24** https://youtu.be/MgPJGjbJ8RM, "Rabbitgoo Harness, KONG Classic, Earth Rated Bags: The Dog Starter Kit That Lasts 🐶", publishes Dec 16, 2026 11:00 New York.
+  * Playlist: Verdict Picks Toon. Related video: Season 4 once it is uploaded (due about Dec 17); until then Season 3 https://youtu.be/N7AyF8upJF8.
+  * Pinned comment (Prof H Lab): `Full guide, sizes, three-year cost and what fails first: https://acts39.blogspot.com/2026/09/best-value-dog-essentials-on-amazon-2026.html`
+* **ep25** https://youtu.be/L9TaMXT8F5E, "Levoit Core 300-P: The 1,066 Sq Ft on the Box Is a Trap 🌬️", publishes Dec 16, 2026 18:00 New York.
+  * Playlist: Verdict Picks Toon. Related video: Season 4 once it is uploaded (due about Dec 17); until then Season 3 https://youtu.be/N7AyF8upJF8.
+  * Pinned comment (Prof H Lab): `Full review, today's price and the three-year cost: https://acts39.blogspot.com/2026/09/levoit-core-300p-review-2026.html`
+
 ## Pin the Prof H Lab comment (2026-12-05)
 YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. season1 (https://youtu.be/VXqBhjOERLk)
 
@@ -201,3 +210,7 @@ YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ →
 
 ## Pin the Prof H Lab comment (2026-12-13)
 YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep19 (https://youtu.be/s-MVc6-x9Gk), season3 (https://youtu.be/N7AyF8upJF8)
+
+
+## Pin the Prof H Lab comment (2026-12-15)
+YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep20 (https://youtu.be/31UPv9zpH_Y), ep21 (https://youtu.be/At9B0xbg7L0), ep22 (https://youtu.be/GKubfVeCeQo), ep23 (https://youtu.be/z2ABCB084lA)

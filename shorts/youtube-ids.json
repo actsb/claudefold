@@ -281,7 +281,8 @@
   "built": "2026-12-08",
   "url": "https://youtube.com/shorts/31UPv9zpH_Y",
   "uploaded": "2026-12-13",
-  "publish_at": "2026-12-13T16:00:00Z"
+  "publish_at": "2026-12-13T16:00:00Z",
+  "comment": "UgyUcuWfGnscywNVM9J4AaABAg"
  },
  "ep21": {
   "id": "At9B0xbg7L0",
@@ -293,7 +294,8 @@
   "plan": "content rules 2026-12-06",
   "url": "https://youtube.com/shorts/At9B0xbg7L0",
   "uploaded": "2026-12-13",
-  "publish_at": "2026-12-13T23:00:00Z"
+  "publish_at": "2026-12-13T23:00:00Z",
+  "comment": "UgxTq1uqgPAeNjFDZ0p4AaABAg"
  },
  "ep22": {
   "id": "GKubfVeCeQo",
@@ -305,7 +307,8 @@
   "plan": "content rules 2026-12-06",
   "url": "https://youtube.com/shorts/GKubfVeCeQo",
   "uploaded": "2026-12-14",
-  "publish_at": "2026-12-14T16:00:00Z"
+  "publish_at": "2026-12-14T16:00:00Z",
+  "comment": "Ugxj0N0LYpMEMp3PtTR4AaABAg"
  },
  "ep23": {
   "id": "z2ABCB084lA",
@@ -317,26 +320,33 @@
   "plan": "content rules 2026-12-06",
   "url": "https://youtube.com/shorts/z2ABCB084lA",
   "uploaded": "2026-12-14",
-  "publish_at": "2026-12-14T23:00:00Z"
+  "publish_at": "2026-12-14T23:00:00Z",
+  "comment": "Ugw4C_1TICYoqqbls094AaABAg"
  },
  "ep24": {
-  "id": null,
+  "id": "MgPJGjbJ8RM",
   "post": "dogs",
   "title": "Rabbitgoo Harness, KONG Classic, Earth Rated Bags: The Dog Starter Kit That Lasts 🐶",
   "caption": "Verdict Picks Toon, Episode 24: Biscuit Reverses Out, in 34 seconds.",
   "seconds": 34.4,
   "built": "2026-12-13",
   "plan": "content rules 2026-12-06",
-  "hook_type": "trap"
+  "hook_type": "trap",
+  "url": "https://youtube.com/shorts/MgPJGjbJ8RM",
+  "uploaded": "2026-12-16",
+  "publish_at": "2026-12-16T16:00:00Z"
  },
  "ep25": {
-  "id": null,
+  "id": "L9TaMXT8F5E",
   "post": "levoit300",
   "title": "Levoit Core 300-P: The 1,066 Sq Ft on the Box Is a Trap 🌬️",
   "caption": "Verdict Picks Toon, Episode 25: The 1,066-Square-Foot Sneeze, in 35 seconds.",
   "seconds": 35.0,
   "built": "2026-12-15",
   "plan": "content rules 2026-12-06",
-  "hook_type": "trap"
+  "hook_type": "trap",
+  "url": "https://youtube.com/shorts/L9TaMXT8F5E",
+  "uploaded": "2026-12-16",
+  "publish_at": "2026-12-16T23:00:00Z"
  }
 }
