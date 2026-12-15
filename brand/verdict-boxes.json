@@ -295,5 +295,25 @@
   ],
   "checked": "December 13, 2026",
   "anchor": "cost"
+ },
+ "2026-09-levoit-core-300p-air-purifier": {
+  "pick": "Levoit Core 300-P (for one bedroom)",
+  "why": "a 143 CFM purifier for about 222 sq ft at $84.99, TechGearLab's Best Buy pick, rated 4.8 of 5 by 548 Best Buy owners.",
+  "lines": [
+   [
+    "Price line",
+    "$84.99 at Levoit and $99.99 at Target; the genuine filter $25.99 at Target (December 15, 2026)."
+   ],
+   [
+    "3-year cost",
+    "About $330–$405 all in: the unit, five filters and 24–35.5 W around the clock at 18.17 cents per kWh (our math; EIA, September 2026)."
+   ],
+   [
+    "Room-size trap",
+    "\"Up to 1,066 sq ft\" is one air change an hour; at 4.8 an hour it is about 222 sq ft (Levoit)."
+   ]
+  ],
+  "checked": "December 15, 2026",
+  "anchor": "specs"
  }
 }

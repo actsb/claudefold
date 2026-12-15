@@ -1,0 +1,113 @@
+{
+ "id": "ep25",
+ "title": "The 1,066-Square-Foot Sneeze",
+ "panels": 12,
+ "ai_art": true,
+ "series": "Verdict Picks Toon",
+ "slices": [
+  {
+   "file": "ep25-1.webp",
+   "w": 800,
+   "h": 620,
+   "alt": "Comic, part 1 of 13: Verdict Picks Toon: The 1,066-Square-Foot Sneeze"
+  },
+  {
+   "file": "ep25-2.webp",
+   "w": 800,
+   "h": 1362,
+   "alt": "Comic, part 2 of 13: (Sound: ACHOO!) Sam: The box said it covers this whole room!"
+  },
+  {
+   "file": "ep25-3.webp",
+   "w": 800,
+   "h": 1180,
+   "alt": "Comic, part 3 of 13: Sam: Up to 1,066 square feet, it says. So why am I still sneezing?"
+  },
+  {
+   "file": "ep25-4.webp",
+   "w": 800,
+   "h": 1150,
+   "alt": "Comic, part 4 of 13: Vera: That number means ONE air change an hour! (Sound: !!)"
+  },
+  {
+   "file": "ep25-5.webp",
+   "w": 800,
+   "h": 750,
+   "alt": "Comic, part 5 of 13: Board, The number on the box vs. the room: Box: up to 1,066 sq ft 1 air change an hour; Real fit: 222 sq ft 4.8 air changes an hour; Clean-air rate (CADR) 143 CFM; EPA rule: CADR ≥ 2/3 of floor about 215 sq ft Levoit Core 300-P product page, Dec 15, 2026; US EPA indoor air filtration factsheet (June 2026)."
+  },
+  {
+   "file": "ep25-6.webp",
+   "w": 800,
+   "h": 727,
+   "alt": "Comic, part 6 of 13: Vera: One room. Fifteen inches of space. Door shut. Sam: So... the bedroom."
+  },
+  {
+   "file": "ep25-7.webp",
+   "w": 800,
+   "h": 750,
+   "alt": "Comic, part 7 of 13: Board, What testers measured: Test room PM1 to zero 54 minutes (HouseFresh); Smoke removed 99% in 46 minutes (TechGearLab); Sleep mode, measured 28–37 dB; Core 300-P today $84.99 at Levoit levoit.com, Dec 15, 2026 ($99.99 list). Best Buy owners: 4.8 of 5 from 548 reviews. HouseFresh, Feb 2026; TechGearLab, May 2026."
+  },
+  {
+   "file": "ep25-8.webp",
+   "w": 800,
+   "h": 947,
+   "alt": "Comic, part 8 of 13: (Sound: zzz) Caption: Sleep mode: quieter than Biscuit's snoring."
+  },
+  {
+   "file": "ep25-9.webp",
+   "w": 800,
+   "h": 937,
+   "alt": "Comic, part 9 of 13: Caption: Seven months later. Sam: Red light! It's broken!"
+  },
+  {
+   "file": "ep25-10.webp",
+   "w": 800,
+   "h": 959,
+   "alt": "Comic, part 10 of 13: Vera: It's a timer, not a sensor. New filter, then hold three seconds. (Sound: click)"
+  },
+  {
+   "file": "ep25-11.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 11 of 13: Board, The real price is the filter: Genuine filter, 1-pack $25.99 Target · $29.99 Levoit; How often every 6–8 months; Three years, all in about $330–$405; Want a 2-year filter? Eleva 300X, $104.99 Target and levoit.com, Dec 15, 2026; our math: unit, five filters, 24–35.5 W all day (HouseFresh) at 18.17¢/kWh (EIA, Sept 2026)."
+  },
+  {
+   "file": "ep25-12.webp",
+   "w": 800,
+   "h": 917,
+   "alt": "Comic, part 12 of 13: Sam: One room. Door shut. Filter on time."
+  },
+  {
+   "file": "ep25-13.webp",
+   "w": 800,
+   "h": 1163,
+   "alt": "Comic, part 13 of 13: Vera: Send this to whoever bought one for the living room! Sam: Pro tip: read the CADR, not the box. The Levoit Core 300-P compared below: the real room size, December prices at other stores, the filter bill and what fails first."
+  }
+ ],
+ "transcript": [
+  "Verdict Picks Toon: The 1,066-Square-Foot Sneeze",
+  "(Sound: ACHOO!)",
+  "Sam: The box said it covers this whole room!",
+  "Sam: Up to 1,066 square feet, it says. So why am I still sneezing?",
+  "Vera: That number means ONE air change an hour!",
+  "(Sound: !!)",
+  "Board, The number on the box vs. the room: Box: up to 1,066 sq ft 1 air change an hour; Real fit: 222 sq ft 4.8 air changes an hour; Clean-air rate (CADR) 143 CFM; EPA rule: CADR ≥ 2/3 of floor about 215 sq ft",
+  "Levoit Core 300-P product page, Dec 15, 2026; US EPA indoor air filtration factsheet (June 2026).",
+  "Vera: One room. Fifteen inches of space. Door shut.",
+  "Sam: So... the bedroom.",
+  "Board, What testers measured: Test room PM1 to zero 54 minutes (HouseFresh); Smoke removed 99% in 46 minutes (TechGearLab); Sleep mode, measured 28–37 dB; Core 300-P today $84.99 at Levoit",
+  "levoit.com, Dec 15, 2026 ($99.99 list). Best Buy owners: 4.8 of 5 from 548 reviews. HouseFresh, Feb 2026; TechGearLab, May 2026.",
+  "(Sound: zzz)",
+  "Caption: Sleep mode: quieter than Biscuit's snoring.",
+  "Caption: Seven months later.",
+  "Sam: Red light! It's broken!",
+  "Vera: It's a timer, not a sensor. New filter, then hold three seconds.",
+  "(Sound: click)",
+  "Board, The real price is the filter: Genuine filter, 1-pack $25.99 Target · $29.99 Levoit; How often every 6–8 months; Three years, all in about $330–$405; Want a 2-year filter? Eleva 300X, $104.99",
+  "Target and levoit.com, Dec 15, 2026; our math: unit, five filters, 24–35.5 W all day (HouseFresh) at 18.17¢/kWh (EIA, Sept 2026).",
+  "Sam: One room. Door shut. Filter on time.",
+  "Vera: Send this to whoever bought one for the living room!",
+  "Sam: Pro tip: read the CADR, not the box.",
+  "The Levoit Core 300-P compared below: the real room size, December prices at other stores, the filter bill and what fails first."
+ ]
+}

@@ -539,27 +539,64 @@
     "posts/2026-09-levoit-core-300p-air-purifier",
     "levoit300"
    ],
-   "model": "Core 300-P; its filter is the genuine Core 300-RF.",
-   "street": "About $85–$100 at big retailers (Sept 2026)",
-   "good": "under $70",
-   "great": "$50–$60",
-   "verdict": "wait",
-   "why": "Home Depot ran it near $49 in some stores in November 2025 (prices varied by region). No confirmed Black Friday 2026 price yet (checked Nov 3, 2026); September 2026 prices were $89.98 Home Depot and $89.99 Levoit.com. Black Friday is Nov 27, Cyber Monday Nov 30: wait for under $85.",
-   "sources": "Slickdeals threads, Nov 6 and Nov 26, 2025; retailer pages, Sept 2026",
-   "checked": "2026-11-03",
+   "model": "Core 300-P (143 CFM, 222 sq ft at 4.8 ACH); its filter is the genuine Core 300 Series Original (Core 300-P-RF). Not the PlasmaPro 300-P, a different model.",
+   "street": "$84.99 at Levoit, $99.99 at Target and Best Buy (Dec 15, 2026); list $99.99",
+   "good": "under $85",
+   "great": "$75 or less",
+   "verdict": "buy",
+   "why": "$84.99 at Levoit on Dec 15, 2026 is $4 above its $80.99 Black Friday price and 15% off list; Target and Best Buy sit at the $99.99 list. Budget about $330–$405 over three years with filters and power.",
+   "sources": "levoit.com product JSON and target.com, Dec 15, 2026; Levoit Black Friday page (search result, Nov 2026); bestbuy.com search result",
+   "checked": "2026-12-15",
    "stores": [
     {
      "name": "Levoit",
      "url": "https://levoit.com/products/core300-p-air-purifier",
-     "seen": "$99.99 list, Oct 2026"
+     "seen": "$84.99, Dec 15, 2026"
     },
     {
-     "name": "The Home Depot",
-     "url": "https://www.homedepot.com/p/LEVOIT-Core-300-P-Coverage-220-sq-ft-Activated-Carbon-Filter-Large-Room-Air-Purifer-in-White-EAPAPLVNUS0132Y/317951088"
+     "name": "Target",
+     "url": "https://www.target.com/p/levoit-core-300-air-purifier-white/-/A-81910071",
+     "seen": "$99.99, Dec 15, 2026"
     },
     {
      "name": "Best Buy",
-     "url": "https://www.bestbuy.com/product/levoit-core-300-p-air-purifier-white/J3Y7X9S5S4"
+     "url": "https://www.bestbuy.com/site/levoit-core-300-p-air-purifier-white/6462880.p",
+     "seen": "$99.99 (search result), Dec 2026"
+    }
+   ]
+  },
+  {
+   "key": "levoit-core-300-filter",
+   "category": "comfort",
+   "name": "Levoit Core 300 Series Original Filter (genuine Core 300-P-RF)",
+   "guide": "levoit300",
+   "card": [
+    "posts/2026-09-levoit-core-300p-air-purifier",
+    "core300rf"
+   ],
+   "model": "Genuine 3-in-1 filter for the Core 300, 300-P and 300S; Pet Allergy ($35.99), Toxin Absorber ($35.99) and Smoke Remover ($39.99) versions fit too.",
+   "street": "$25.99 at Target; $29.99 at Levoit, Home Depot and Kohl's; Levoit 2-pack $54.99 (Dec 15, 2026)",
+   "good": "under $27",
+   "great": "$25 or less",
+   "verdict": "buy",
+   "why": "Target's $25.99 was the lowest genuine price on Dec 15, 2026; Levoit's 2-pack works out at $27.50 each. One every 6–8 months.",
+   "sources": "target.com and levoit.com, Dec 15, 2026; homedepot.com and kohls.com search results",
+   "checked": "2026-12-15",
+   "stores": [
+    {
+     "name": "Levoit",
+     "url": "https://levoit.com/products/core300-p-air-purifier-replacement-filter",
+     "seen": "$29.99; 2-pack $54.99, Dec 15, 2026"
+    },
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/levoit-core-300-replacement-filter/-/A-94598520",
+     "seen": "$25.99, Dec 15, 2026"
+    },
+    {
+     "name": "The Home Depot",
+     "url": "https://www.homedepot.com/p/LEVOIT-Core-300-P-7-76-in-x-6-22-in-x-7-76-in-3-Stage-Filtration-Air-Purifier-Original-Replacement-Filter-1-Pack-HEACAFLVNUS0012/317963268",
+     "seen": "$29.99 (search result), Dec 2026"
     }
    ]
   },
@@ -4490,6 +4527,7 @@
   }
  ],
  "changelog": [
+  "Dec 15, 2026: Levoit Core 300-P. Re-checked the Core 300-P ($84.99 at Levoit, $4 above its $80.99 Black Friday price; $99.99 at Target and Best Buy; now buy, was wait) and added the genuine Core 300 filter ($25.99 at Target, $29.99 at Levoit, 2-pack $54.99; buy). No CPSC recall for Levoit or VeSync.",
   "Dec 13, 2026: dog essentials. Re-checked KONG Classic Large ($13.96 at KONG, Chewy and Walmart, $13.99 at Petco and PetSmart; PetSmart's 4th toy free through Dec 17; buy) and added the Rabbitgoo No-Pull Harness ($25.99–$26.99 at Rabbitgoo, $20.98 Large at Walmart; buy) and Earth Rated 270 bags ($14.99 at Earth Rated and Chewy; ok). No CPSC recall on any of them.",
   "Week of Dec 12: weekly refresh. Re-checked the five oldest entries: Suncast SCS4506PK car shovel ($22.65–$23.49 at Zoro, $11.49 each in a six-pack at WebstaurantStore; lines lowered, ok), MAXSA Escaper Buddy 20333 ($129.95 list at MAXSA; the Coyote Brown 20333-CB about $98 at Home Depot hits the great line; now ok), Black Diamond Astro 300 ($19.95 at REI; Black Diamond's $18.71 sale sold out; ok), Rothco wool blanket (from $54.99, no sale; ok) and NOCO GB50 (still $149.95–$149.99 list after Black Friday; ok). Recall Check: three new CPSC recalls since Dec 5 (Nutribullet 600 and 900 series blenders, about 31.5 million; HALO lipstick power banks; StreamerBrightz lighted tassels), none on a model we recommend.",
   "Dec 11, 2026: dog food price per pound. Added Pro Plan Complete Essentials 47 lb ($96.48 at Chewy, $91.66 Autoship: ok), Blue Buffalo Life Protection Adult Chicken & Brown Rice 34 lb ($72.99 at Target: ok) and Kirkland Adult Chicken, Rice & Vegetable (40 lb $32.69-$36.99 in Costco warehouses: buy). No open FDA recall on any of them.",

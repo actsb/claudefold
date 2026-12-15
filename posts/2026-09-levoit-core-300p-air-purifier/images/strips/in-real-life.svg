@@ -18,7 +18,7 @@
 <g transform="translate(344.75 84) scale(0.36)"><rect x="60" y="60" width="480" height="280" rx="28" fill="#F4F2EC"/><rect x="60" y="60" width="480" height="280" rx="28" fill="none" stroke="#E3E1DB" stroke-width="2"/><g font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><text x="300" y="200" text-anchor="middle" font-size="40" font-weight="800" fill="#1B2A41">Levoit Core 300-P</text></g></g>
 <g transform="translate(495.0 82) scale(0.55)"><circle cx="70" cy="70" r="54" fill="#1E8E5A"/><path d="M 42 72 L 62 92 L 100 50" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g>
 <text x="330.5" y="296.48" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="800" fill="#1B2A41">12 minutes per air change</text>
-<text x="330.5" y="322.48" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#333">On high it turns a 219 sq ft</text>
+<text x="330.5" y="322.48" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#333">On high it turns a 222 sq ft</text>
 <text x="330.5" y="343.48" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#333">room over about 4.8 times an</text>
 <text x="330.5" y="364.48" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#333">hour (Levoit&#x27;s spec). One room,</text>
 <text x="330.5" y="385.48" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="15.5" fill="#333">one unit.</text>

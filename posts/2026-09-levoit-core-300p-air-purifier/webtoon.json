@@ -3,8 +3,8 @@
  "series": "Verdict Picks Toon",
  "episode": "Episode 25 · The number on the box, the bedroom and the red light",
  "ai_art": true,
- "title": "The 1,073-Square-Foot Sneeze",
- "subtitle": "Sam sets a small purifier in a big open living room because the box says up to 1,073 sq ft, and keeps sneezing until Vera explains what that number means.",
+ "title": "The 1,066-Square-Foot Sneeze",
+ "subtitle": "The box says up to 1,066 sq ft. Sam keeps sneezing anyway.",
  "end": "The Levoit Core 300-P compared below: the real room size, December prices at other stores, the filter bill and what fails first.",
  "panels": [
   {
@@ -22,8 +22,8 @@
     {
      "t": "sfx",
      "text": "ACHOO!",
-     "x": 420,
-     "y": 60,
+     "x": 460,
+     "y": 170,
      "size": 86,
      "rot": -6
     },
@@ -32,9 +32,9 @@
      "who": "sam",
      "kind": "shout",
      "text": "The box said it covers this whole room!",
-     "x": 40,
+     "x": 80,
      "y": 980,
-     "w": 560,
+     "w": 540,
      "size": 29
     }
    ]
@@ -54,7 +54,7 @@
     {
      "t": "say",
      "who": "sam",
-     "text": "Up to 1,073 square feet, it says. So why am I still sneezing?",
+     "text": "Up to 1,066 square feet, it says. So why am I still sneezing?",
      "x": 24,
      "y": 24,
      "w": 600,
@@ -108,30 +108,30 @@
      "color": "#1B2A41",
      "rows": [
       [
-       "Box: up to 1,073 sq ft",
+       "Box: up to 1,066 sq ft",
        "1 air change an hour",
        "#C9781B"
       ],
       [
-       "Real fit: 219 sq ft",
+       "Real fit: 222 sq ft",
        "4.8 air changes an hour",
        "#1E8E5A"
       ],
       [
-       "Smoke CADR",
-       "141 CFM (AHAM-verified)",
+       "Clean-air rate (CADR)",
+       "143 CFM",
        "#1B2A41"
       ],
       [
        "EPA rule: CADR ≥ 2/3 of floor",
-       "about 210 sq ft",
+       "about 215 sq ft",
        "#1E8E5A"
       ]
      ]
     },
     {
      "t": "text",
-     "text": "Levoit Core 300-P specification; AHAM CADR; US EPA indoor air filtration factsheet (June 2026).",
+     "text": "Levoit Core 300-P product page, Dec 15, 2026; US EPA indoor air filtration factsheet (June 2026).",
      "x": 360,
      "y": 460,
      "w": 640,
@@ -204,14 +204,14 @@
       ],
       [
        "Core 300-P today",
-       "PRICE_LINE",
+       "$84.99 at Levoit",
        "#C9781B"
       ]
      ]
     },
     {
      "t": "text",
-     "text": "PRICE_SRC",
+     "text": "levoit.com, Dec 15, 2026 ($99.99 list). Best Buy owners: 4.8 of 5 from 548 reviews. HouseFresh, Feb 2026; TechGearLab, May 2026.",
      "x": 360,
      "y": 460,
      "w": 640,
@@ -305,8 +305,8 @@
     {
      "t": "sfx",
      "text": "click",
-     "x": 760,
-     "y": 760,
+     "x": 560,
+     "y": 700,
      "size": 56,
      "rot": -6
     }
@@ -327,8 +327,8 @@
      "color": "#1B2A41",
      "rows": [
       [
-       "Genuine Core 300-RF",
-       "FILTER_LINE",
+       "Genuine filter, 1-pack",
+       "$25.99 Target · $29.99 Levoit",
        "#1B2A41"
       ],
       [
@@ -338,19 +338,19 @@
       ],
       [
        "Three years, all in",
-       "THREE_YEAR",
+       "about $330–$405",
        "#C9781B"
       ],
       [
-       "Want auto mode and an app?",
-       "Core 300S-P, same filter",
+       "Want a 2-year filter?",
+       "Eleva 300X, $104.99",
        "#1B2A41"
       ]
      ]
     },
     {
      "t": "text",
-     "text": "FILTER_SRC",
+     "text": "Target and levoit.com, Dec 15, 2026; our math: unit, five filters, 24–35.5 W all day (HouseFresh) at 18.17¢/kWh (EIA, Sept 2026).",
      "x": 360,
      "y": 460,
      "w": 640,

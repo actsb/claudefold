@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Levoit Core 300-P Air Purifier (product render)">
 <rect x="60" y="60" width="480" height="280" rx="28" fill="#F4F2EC"/><rect x="60" y="60" width="480" height="280" rx="28" fill="none" stroke="#E3E1DB" stroke-width="2"/><g font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif"><text x="300" y="200" text-anchor="middle" font-size="40" font-weight="800" fill="#1B2A41">Levoit Core 300-P</text></g>
 <g font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
-<rect x="18" y="18" width="296" height="28" rx="14" fill="#1B2A41"/>
-<text x="166.0" y="37" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">219 sq ft · 24 dB sleep · 3-in-1 filter</text>
+<rect x="18" y="18" width="253" height="28" rx="14" fill="#1B2A41"/>
+<text x="144.5" y="37" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">222 sq ft · 143 CFM · 24 dB sleep</text>
 <text x="22" y="380" font-size="22" font-weight="700" fill="#1B2A41">Levoit Core 300-P</text>
 <text x="578" y="382" text-anchor="end" font-size="11" fill="#9a9a9a"></text>
 </g>
