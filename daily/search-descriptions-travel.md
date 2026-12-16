@@ -2,6 +2,8 @@
 
 These are kept apart from `search-descriptions.md` on purpose: `scripts/site_index.py` treats every entry there as a live post. After a travel post goes live, its entry can move there.
 
+**All 13 were entered in the editor on December 16, 2026.** An API update of the post keeps the description (checked).
+
 Blogger has no API for this field. Where: Blogger, the post, **Post settings, Search description**, paste, **Update**. An update of a scheduled post keeps its date.
 
 ## Georgia (Country) Winter Itinerary: 6 Days by Road
