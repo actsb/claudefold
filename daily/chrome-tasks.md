@@ -200,6 +200,12 @@ The scheduler uploaded these private with a scheduled publish time; titles, 10 t
   * Playlist: Verdict Picks Toon. Related video: Season 4 once it is uploaded (due about Dec 17); until then Season 3 https://youtu.be/N7AyF8upJF8.
   * Pinned comment (Prof H Lab): `Full review, today's price and the three-year cost: https://acts39.blogspot.com/2026/09/levoit-core-300p-review-2026.html`
 
+## 25. YouTube Studio items for the scheduled upload of 2026-12-16 (no API for these)
+The scheduler uploaded this private with a scheduled publish time; title, 10 translations, tags, 6 subtitle tracks and the thumbnail are set. Do not upload it again.
+* **ep26** https://youtu.be/DbTwSCpJy6M, "Bosch ICON vs Rain-X Latitude: Never Yank a Frozen Wiper Off the Glass ❄️", publishes Dec 17, 2026 11:00 New York.
+  * Playlist: Verdict Picks Toon. Related video: Season 4 once it is uploaded (due about Dec 17); until then Season 3 https://youtu.be/N7AyF8upJF8.
+  * Pinned comment (Prof H Lab): `Full guide, cost per year and what fails first: https://acts39.blogspot.com/2026/12/winter-wiper-blades-2026.html`
+
 ## Pin the Prof H Lab comment (2026-12-05)
 YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. season1 (https://youtu.be/VXqBhjOERLk)
 
