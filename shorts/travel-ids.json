@@ -50,7 +50,14 @@
   "at": "2026-12-19T14:30:00-05:00",
   "post": "hub",
   "captions": [
-   "en"
+   "ar",
+   "de",
+   "en",
+   "es",
+   "fr",
+   "id",
+   "pt",
+   "ru"
   ],
   "en_word_groups": true
  },
