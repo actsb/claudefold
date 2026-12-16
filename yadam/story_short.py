@@ -25,6 +25,7 @@ def main():
     ap.add_argument("--font", default="Noto Sans CJK KR"); ap.add_argument("--font-size", type=int, default=74)
     ap.add_argument("--margin-v", type=int, default=170)
     ap.add_argument("--speed", type=float, default=1.0, help="narration tempo (1.0-1.3), pitch kept")
+    ap.add_argument("--wide", action="store_true", help="16:9 1920x1080 for long videos: still in the middle over a blurred copy, subtitles across the full width")
     a = ap.parse_args()
     lines = [l.rstrip("\n") for l in open(a.text, encoding="utf-8") if l.strip()]
     assert len(a.img) == len(a.vo) == len(lines), "need the same number of images, voice clips and lines"
@@ -45,12 +46,14 @@ def main():
         starts.append(t if i == 0 else t - XF); t = starts[-1] + d
     total = t
     # subtitles on a real 1080x1920 canvas
+    CW, CH = (1920, 1080) if a.wide else (1080, 1920)
+    fs, mv, ml = (int(a.font_size * 0.85), 55, 160) if a.wide else (a.font_size, a.margin_v, 60)
     ass = os.path.join(tmp, "s.ass")
     with open(ass, "w", encoding="utf-8") as f:
-        f.write("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\n"
+        f.write(f"[Script Info]\nScriptType: v4.00+\nPlayResX: {CW}\nPlayResY: {CH}\nWrapStyle: 0\n\n[V4+ Styles]\n"
                 "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,"
                 "ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\n"
-                f"Style: D,{a.font},{a.font_size},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,2,2,60,60,{a.margin_v},1\n\n"
+                f"Style: D,{a.font},{fs},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,2,2,{ml},{ml},{mv},1\n\n"
                 "[Events]\nFormat: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n")
         for i, l in enumerate(lines):
             s0 = starts[i] + (XF if i else 0) + LEAD - 0.1
@@ -60,7 +63,13 @@ def main():
     for i, (img, d) in enumerate(zip(a.img, seg)):
         n = int(round(d * 30))
         inputs += ["-loop", "1", "-t", f"{d:.3f}", "-i", img]
-        fc.append(f"[{i}:v]scale=1188:2112,zoompan=z='1+0.06*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s=1080x1920:fps=30,setsar=1,format=yuv420p[v{i}]")
+        zp = f"zoompan=z='1+0.06*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}"
+        if a.wide:
+            fc.append(f"[{i}:v]split[p{i}][q{i}];[p{i}]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,gblur=sigma=40,eq=brightness=-0.18,"
+                      f"fps=30,setsar=1[bg{i}];[q{i}]scale=668:1188,{zp}:s=608x1080:fps=30,setsar=1[fg{i}];"
+                      f"[bg{i}][fg{i}]overlay=(W-w)/2:0:shortest=1,format=yuv420p[v{i}]")
+        else:
+            fc.append(f"[{i}:v]scale=1188:2112,{zp}:s=1080x1920:fps=30,setsar=1,format=yuv420p[v{i}]")
     v = "[v0]"
     for i in range(1, len(seg)):
         fc.append(f"{v}[v{i}]xfade=transition=fade:duration={XF}:offset={starts[i]:.3f}[x{i}]"); v = f"[x{i}]"
