@@ -57,7 +57,10 @@
    "fr",
    "id",
    "pt",
-   "ru"
+   "ru",
+   "tr",
+   "it",
+   "hi"
   ],
   "en_word_groups": true
  },
@@ -68,7 +71,12 @@
   "at": "2026-12-20T14:30:00-05:00",
   "post": "tbilisi",
   "captions": [
-   "en"
+   "en",
+   "es",
+   "pt",
+   "fr",
+   "de",
+   "ar"
   ],
   "en_word_groups": true
  },
