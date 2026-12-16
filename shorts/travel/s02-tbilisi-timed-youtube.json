@@ -13,7 +13,11 @@
   "zh-Hans",
   "hi",
   "id",
-  "vi"
+  "vi",
+  "ar",
+  "ru",
+  "tr",
+  "it"
  ],
  "tags": [
   "Georgia country",
@@ -34,7 +38,7 @@
    "end": "Our own photos, clips and timings from a winter group tour; faces are blurred. The narration is a synthetic AI voice (Google Gemini) and the music is made by our own script. Prices and rules checked in December 2026: check the official page before you go."
   },
   "es": {
-   "title": "Tiflis en un día: 1 hora 55 minutos de vistas tomaron 4 horas 51 minutos",
+   "title": "Tiflis en un día: 1 h 55 min de visitas, 4 h 51 min en total",
    "about": "Cronometramos un día de invierno en Tiflis. El mercado de flores, la Crónica de Georgia y el mercado del Puente Seco tomaron menos de dos horas. Ir de uno a otro, con el almuerzo, tomó más tiempo.",
    "guide": "Precios, horarios, fuentes y nuestros tiempos:",
    "facts": "Mercado de flores 25 min, Crónica de Georgia 33 min, mercado del Puente Seco 57 min, viajes y almuerzo 2 h 56 min.",
@@ -59,11 +63,11 @@
   },
   "de": {
    "title": "Tiflis an 1 Tag: 1 Std. 55 Min. Sightseeing dauerten 4 Std. 51 Min.",
-   "about": "Wir haben einen Wintertag in Tiflis gestoppt. Der Blumenmarkt, die Chronik von Georgien und der Flohmarkt an der Trockenen Brücke dauerten unter zwei Stunden. Die Fahrt dazwischen mit Mittagessen dauerte länger.",
+   "about": "An einem Wintertag in Tiflis haben wir die Zeit gestoppt. Der Blumenmarkt, die Chronik von Georgien und der Flohmarkt an der Trockenen Brücke dauerten unter zwei Stunden. Die Wege dazwischen mit Mittagessen dauerten länger.",
    "guide": "Preise, Zeiten, Quellen und unsere Zeiten:",
    "facts": "Blumenmarkt 25 min, Chronik von Georgien 33 min, Flohmarkt Trockene Brücke 57 min, Fahrt und Mittagessen 2 h 56 min.",
    "chapters": "",
-   "end": "Unsere eigenen Fotos, Clips und Zeiten von einer Gruppenreise im Winter; Gesichter sind unkenntlich gemacht. Die Erzählung ist eine synthetische KI-Stimme (Google Gemini) und die Musik wird durch unser eigenes Skript erstellt. Preise und Regeln im Dezember 2026 überprüft: Prüfen Sie die offizielle Seite, bevor Sie reisen."
+   "end": "Unsere eigenen Fotos, Clips und Zeiten von einer Gruppenreise im Winter; Gesichter sind unkenntlich gemacht. Die Erzählung ist eine synthetische KI-Stimme (Google Gemini) und die Musik wird durch unser eigenes Skript erstellt. Preise und Regeln im Dezember 2026 überprüft: Schau vor der Reise auf die offizielle Seite."
   },
   "ja": {
    "title": "1日で巡るトビリシ：1時間55分の観光スポットに4時間51分かかった",
@@ -90,10 +94,10 @@
    "end": "我们自己在冬季跟团游中拍摄的照片、片段和记录的时间；人脸已模糊处理。旁白使用的是合成AI语音（Google Gemini），音乐由我们自己的脚本制作。价格和规则于2026年12月核实：请在出发前查看官方页面。"
   },
   "hi": {
-   "title": "एक दिन में त्बिलिसी: 1 घंटे 55 मिनट के स्थलों में 4 घंटे 51 मिनट लगे",
-   "about": "हमने तिब्लिसी में सर्दियों के एक दिन का समय नोट किया। फूल बाजार, क्रॉनिकल ऑफ जॉर्जिया और ड्राई ब्रिज बाजार में दो घंटे से कम समय लगा। उनके बीच यात्रा करने और दोपहर के भोजन में अधिक समय लगा।",
+   "title": "त्बिलिसी में एक दिन: 1 घंटा 55 मिनट की साइटसीइंग में लगे 4 घंटे 51 मिनट",
+   "about": "हमने त्बिलिसी में सर्दियों के एक दिन का समय नोट किया। फ्लावर मार्केट, क्रॉनिकल ऑफ़ जॉर्जिया और ड्राई ब्रिज मार्केट में दो घंटे से कम समय लगा। इनके बीच आने-जाने और लंच में उससे ज़्यादा समय लगा।",
    "guide": "कीमतें, घंटे, स्रोत और हमारा समय:",
-   "facts": "फूल बाजार 25 min, क्रॉनिकल ऑफ जॉर्जिया 33 min, ड्राई ब्रिज बाजार 57 min, यात्रा और दोपहर का भोजन 2 h 56 min।",
+   "facts": "फ्लावर मार्केट 25 मिनट, क्रॉनिकल ऑफ़ जॉर्जिया 33 मिनट, ड्राई ब्रिज मार्केट 57 मिनट, आना-जाना और लंच 2 घंटे 56 मिनट।",
    "chapters": "",
    "end": "सर्दियों के ग्रुप टूर से हमारी अपनी तस्वीरें, क्लिप और समय; चेहरों को धुंधला कर दिया गया है। नरेशन एक सिंथेटिक एआई वॉयस (Google Gemini) है और संगीत हमारी खुद की स्क्रिप्ट द्वारा बनाया गया है। कीमतें और नियम दिसंबर 2026 में जांचे गए: जाने से पहले आधिकारिक पेज देखें।"
   },
@@ -101,7 +105,7 @@
    "title": "Tbilisi Seharian: Wisata 1 Jam 55 Menit Butuh 4 Jam 51 Menit",
    "about": "Kami menghitung waktu satu hari musim dingin di Tbilisi. Pasar bunga, Chronicle of Georgia, dan pasar Dry Bridge memakan waktu kurang dari dua jam. Perjalanan di antara ketiganya, bersama dengan makan siang, memakan waktu lebih lama.",
    "guide": "Harga, jam operasi, sumber, dan catatan waktu kami:",
-   "facts": "Pasar bunga 25 min, Chronicle of Georgia 33 min, pasar Dry Bridge 57 min, perjalanan dan makan siang 2 h 56 min.",
+   "facts": "Pasar bunga 25 menit, Chronicle of Georgia 33 menit, pasar Dry Bridge 57 menit, perjalanan dan makan siang 2 jam 56 menit.",
    "chapters": "",
    "end": "Foto, klip, dan catatan waktu kami sendiri dari tur grup musim dingin; wajah disamarkan. Narasi menggunakan suara AI sintetis (Google Gemini) dan musik dibuat oleh skrip kami sendiri. Harga dan aturan diperiksa pada Desember 2026: periksa halaman resmi sebelum Anda pergi."
   },
@@ -112,6 +116,38 @@
    "facts": "Chợ hoa 25 min, Biên niên sử Georgia 33 min, chợ Dry Bridge 57 min, di chuyển và ăn trưa 2 h 56 min.",
    "chapters": "",
    "end": "Ảnh, clip và thời gian của chính chúng tôi từ một chuyến du lịch theo nhóm vào mùa đông; các khuôn mặt đã được làm mờ. Lời thuyết minh là giọng nói AI tổng hợp (Google Gemini) và âm nhạc được tạo bởi kịch bản riêng của chúng tôi. Giá và các quy định được kiểm tra vào tháng 12 năm 2026: hãy kiểm tra trang chính thức trước khi bạn đi."
+  },
+  "ar": {
+   "title": "تبليسي في يوم: ساعة و55 دقيقة من المعالم استغرقت 4 ساعات و51 دقيقة",
+   "about": "قمنا بتوقيت يوم شتوي واحد في تبليسي. استغرق سوق الزهور ونصب تاريخ جورجيا وسوق الجسر الجاف أقل من ساعتين. لكن التنقل بينها، مع تناول الغداء، استغرق وقتا أطول.",
+   "guide": "الأسعار والأوقات والمصادر وتوقيتاتنا:",
+   "facts": "سوق الزهور 25 دقيقة، نصب تاريخ جورجيا 33 دقيقة، سوق الجسر الجاف 57 دقيقة، التنقل والغداء ساعتان و56 دقيقة.",
+   "end": "صورنا ومقاطعنا وتوقيتاتنا الخاصة من جولة جماعية شتوية؛ الوجوه مموهة. التعليق الصوتي مولد بالذكاء الاصطناعي (Google Gemini) والموسيقى من صنعنا. تم التحقق من الأسعار والقواعد في ديسمبر 2026: راجع الصفحة الرسمية قبل الذهاب.",
+   "chapters": ""
+  },
+  "ru": {
+   "title": "Тбилиси за день: 1 ч 55 мин осмотра заняли 4 ч 51 мин",
+   "about": "Мы засекли время одного зимнего дня в Тбилиси. Цветочный рынок, монумент «Летопись Грузии» и рынок на Сухом мосту заняли меньше двух часов. Дорога между ними вместе с обедом отняла больше времени.",
+   "guide": "Цены, часы работы, источники и наш хронометраж:",
+   "facts": "Цветочный рынок — 25 мин, «Летопись Грузии» — 33 мин, рынок на Сухом мосту — 57 мин, дорога и обед — 2 ч 56 мин.",
+   "end": "Наши собственные фото, видео и хронометраж из зимнего группового тура; лица скрыты. Озвучка — синтетический ИИ-голос (Google Gemini), а музыка написана нашим скриптом. Цены и правила проверены в декабре 2026 года: перед поездкой сверяйтесь с официальным сайтом.",
+   "chapters": ""
+  },
+  "tr": {
+   "title": "Bir Günde Tiflis: 1 Saat 55 Dakikalık Gezi 4 Saat 51 Dakika Sürdü",
+   "about": "Tiflis'te bir kış gününün süresini tuttuk. Çiçek pazarı, Gürcistan Tarihi Anıtı ve Kuru Köprü pazarı iki saatten kısa sürdü. Öğle yemeğiyle birlikte bunların arasında seyahat etmek ise daha uzun sürdü.",
+   "guide": "Fiyatlar, saatler, kaynaklar ve zamanlamalarımız:",
+   "facts": "Çiçek pazarı 25 dk, Gürcistan Tarihi Anıtı 33 dk, Kuru Köprü pazarı 57 dk, yolculuk ve öğle yemeği 2 sa 56 dk.",
+   "end": "Bir kış grup turundan kendi fotoğraflarımız, videolarımız ve zamanlamalarımız; yüzler bulanıklaştırıldı. Dış ses sentetik bir yapay zekaya (Google Gemini) ait ve müzik kendi yazılımımızla yapıldı. Fiyatlar ve kurallar Aralık 2026'da kontrol edildi: Gitmeden önce resmi sayfayı kontrol et.",
+   "chapters": ""
+  },
+  "it": {
+   "title": "Tbilisi in 1 giorno: 1 h 55 min di visite hanno richiesto 4 h 51 min",
+   "about": "Abbiamo cronometrato una giornata invernale a Tbilisi. Il mercato dei fiori, le Cronache della Georgia e il mercato del Ponte Secco hanno richiesto meno di due ore. Gli spostamenti tra di essi, con il pranzo, hanno richiesto più tempo.",
+   "guide": "Prezzi, orari, fonti e i nostri tempi:",
+   "facts": "Mercato dei fiori 25 min, Cronache della Georgia 33 min, mercato del Ponte Secco 57 min, spostamenti e pranzo 2 h 56 min.",
+   "end": "Le nostre foto, clip e tempistiche da un tour di gruppo invernale; i volti sono oscurati. La narrazione è una voce IA sintetica (Google Gemini) e la musica è realizzata da un nostro script. Prezzi e regole verificati a dicembre 2026: controlla la pagina ufficiale prima di partire.",
+   "chapters": ""
   }
  }
 }

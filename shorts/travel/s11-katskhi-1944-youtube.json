@@ -13,7 +13,11 @@
   "zh-Hans",
   "hi",
   "id",
-  "vi"
+  "vi",
+  "ar",
+  "ru",
+  "tr",
+  "it"
  ],
  "tags": [
   "Georgia country",
@@ -35,7 +39,7 @@
   },
   "es": {
    "title": "Pilar de Katskhi, Georgia: ¿se puede escalar?",
-   "about": "El Pilar de Katskhi es una roca de 130 pies con una pequeña iglesia en la cima. Los visitantes no pueden escalarlo.",
+   "about": "El Pilar de Katskhi es una roca de 40 metros con una pequeña iglesia en la cima. Los visitantes no pueden escalarlo.",
    "guide": "Precios, horarios, fuentes y nuestros tiempos:",
    "facts": "El primer ascenso documentado fue en 1944 y ya había ruinas milenarias allí. La entrada es gratis. Nuestro autobús tardó 3 horas 30 minutos y nos quedamos 25 minutos.",
    "chapters": "",
@@ -43,15 +47,15 @@
   },
   "pt": {
    "title": "Pilar de Katskhi, Geórgia: Dá Para Escalar?",
-   "about": "O Pilar de Katskhi é uma rocha de 130 pés com uma pequena igreja no topo. Os visitantes não podem escalá-lo.",
+   "about": "O Pilar de Katskhi é uma rocha de 40 metros com uma pequena igreja no topo. Os visitantes não podem escalá-lo.",
    "guide": "Preços, horários, fontes e nossos tempos:",
    "facts": "A primeira escalada documentada foi em 1944, e ruínas milenares já estavam lá. A entrada é grátis. Nosso ônibus levou 3 horas 30 minutos, e ficamos 25 minutos.",
    "chapters": "",
    "end": "Nossas próprias fotos, clipes e tempos de uma excursão em grupo no inverno; os rostos estão desfocados. A narração é uma voz de IA sintética (Google Gemini) e a música é feita por nosso próprio script. Preços e regras verificados em dezembro de 2026: verifique a página oficial antes de ir."
   },
   "fr": {
-   "title": "Piton de Katskhi, Géorgie : Peut-on y grimper ?",
-   "about": "Le piton de Katskhi est un rocher de 130 pieds surmonté d'une petite église. Les visiteurs ne peuvent pas l'escalader.",
+   "title": "Piton de Katskhi, Géorgie : peut-on y grimper ?",
+   "about": "Le piton de Katskhi est un rocher de 40 mètres surmonté d'une petite église. Les visiteurs ne peuvent pas l'escalader.",
    "guide": "Prix, horaires, sources et nos chronométrages :",
    "facts": "La première ascension documentée a eu lieu en 1944, et des ruines millénaires s'y trouvaient déjà. L'entrée est gratuite. Notre bus a mis 3 heures 30 minutes, et nous sommes restés 25 minutes.",
    "chapters": "",
@@ -59,11 +63,11 @@
   },
   "de": {
    "title": "Kazchi-Säule, Georgien: Kann man sie besteigen?",
-   "about": "Die Katskhi-Säule ist ein 130 Fuß hoher Felsen mit einer kleinen Kirche darauf. Besucher dürfen nicht hinaufklettern.",
+   "about": "Die Kazchi-Säule ist ein 40 Meter hoher Felsen mit einer kleinen Kirche darauf. Besucher dürfen nicht hinaufklettern.",
    "guide": "Preise, Öffnungszeiten, Quellen und unsere Zeiten:",
    "facts": "Die erste dokumentierte Besteigung fand 1944 statt, und tausend Jahre alte Ruinen waren bereits dort. Der Eintritt ist frei. Unser Bus brauchte 3 Stunden 30 Minuten, und wir blieben 25 Minuten.",
    "chapters": "",
-   "end": "Unsere eigenen Fotos, Clips und Zeiten von einer Wintergruppentour; Gesichter sind unkenntlich gemacht. Die Erzählung ist eine synthetische KI-Stimme (Google Gemini) und die Musik wurde durch unser eigenes Skript erstellt. Preise und Regeln überprüft im Dezember 2026: Überprüfen Sie die offizielle Seite, bevor Sie gehen."
+   "end": "Unsere eigenen Fotos, Clips und Zeiten von einer Wintergruppentour; Gesichter sind unkenntlich gemacht. Die Erzählung ist eine synthetische KI-Stimme (Google Gemini) und die Musik wurde durch unser eigenes Skript erstellt. Preise und Regeln überprüft im Dezember 2026: Schau vor der Reise auf die offizielle Seite."
   },
   "ja": {
    "title": "ジョージア・カツヒの柱：上に登ることはできる？",
@@ -91,17 +95,17 @@
   },
   "hi": {
    "title": "कात्स्खी पिलर, जॉर्जिया: क्या आप इस पर चढ़ सकते हैं?",
-   "about": "कत्स्खी पिलर 130-फुट की एक चट्टान है जिसके शीर्ष पर एक छोटा चर्च है। आगंतुक इस पर चढ़ नहीं सकते हैं।",
+   "about": "कात्स्खी पिलर 40 मीटर (130 फुट) ऊंची चट्टान है, जिसके ऊपर एक छोटा चर्च है। टूरिस्ट इस पर नहीं चढ़ सकते।",
    "guide": "कीमतें, घंटे, स्रोत और हमारे समय:",
-   "facts": "पहली प्रलेखित चढ़ाई 1944 में हुई थी, और हजार साल पुराने खंडहर पहले से ही वहां मौजूद थे। प्रवेश निःशुल्क है। हमारी बस को 3 घंटे 30 मिनट लगे, और हम 25 मिनट रुके।",
+   "facts": "पहली दर्ज चढ़ाई 1944 में हुई थी, और हज़ार साल पुराने खंडहर ऊपर पहले से मौजूद थे। एंट्री फ्री है। हमारी बस को 3 घंटे 30 मिनट लगे, और हम 25 मिनट रुके।",
    "chapters": "",
    "end": "सर्दियों के ग्रुप टूर से हमारी अपनी तस्वीरें, क्लिप और समय; चेहरे धुंधले कर दिए गए हैं। कथन एक सिंथेटिक एआई वॉयस (Google Gemini) है और संगीत हमारी अपनी स्क्रिप्ट द्वारा बनाया गया है। कीमतें और नियम दिसंबर 2026 में जांचे गए: जाने से पहले आधिकारिक पृष्ठ की जांच करें।"
   },
   "id": {
    "title": "Pilar Katskhi, Georgia: Apakah Bisa Didaki?",
-   "about": "Pilar Katskhi adalah tebing batu setinggi 130 kaki dengan sebuah gereja kecil di puncaknya. Pengunjung tidak diperbolehkan mendakinya.",
+   "about": "Pilar Katskhi adalah batu setinggi 40 meter (130 kaki) dengan gereja kecil di puncaknya. Pengunjung tidak boleh memanjatnya.",
    "guide": "Harga, jam operasional, sumber, dan catatan waktu kami:",
-   "facts": "Pendakian pertama yang terdokumentasi adalah pada tahun 1944, dan reruntuhan berusia ribuan tahun sudah ada di sana. Masuknya gratis. Bus kami memakan waktu 3 jam 30 menit, dan kami tinggal selama 25 menit.",
+   "facts": "Pendakian pertama yang tercatat terjadi pada 1944, dan reruntuhan berumur 1.000 tahun sudah ada di sana. Masuknya gratis. Bus kami butuh 3 jam 30 menit, dan kami di sana selama 25 menit.",
    "chapters": "",
    "end": "Foto, klip, dan catatan waktu kami sendiri dari tur grup musim dingin; wajah disamarkan. Narasi menggunakan suara AI sintetis (Google Gemini) dan musik dibuat oleh skrip kami sendiri. Harga dan aturan diperiksa pada bulan Desember 2026: periksa halaman resmi sebelum Anda pergi."
   },
@@ -112,6 +116,38 @@
    "facts": "Chuyến leo núi đầu tiên được ghi nhận là vào năm 1944, và những tàn tích hàng nghìn năm tuổi đã có sẵn ở đó. Vào cửa miễn phí. Xe buýt của chúng tôi mất 3 giờ 30 phút, và chúng tôi ở lại 25 phút.",
    "chapters": "",
    "end": "Những bức ảnh, video và thời gian của riêng chúng tôi từ một chuyến tham quan theo nhóm vào mùa đông; các khuôn mặt đã được làm mờ. Lời thuyết minh là giọng nói AI tổng hợp (Google Gemini) và âm nhạc được tạo bởi tập lệnh riêng của chúng tôi. Giá cả và các quy tắc đã được kiểm tra vào tháng 12 năm 2026: hãy kiểm tra trang web chính thức trước khi bạn đi."
+  },
+  "ar": {
+   "title": "عمود كاتسخي في جورجيا: هل يمكن تسلقه؟",
+   "about": "عمود كاتسخي صخرة بارتفاع 40 مترا تعلوها كنيسة صغيرة. لا يُسمح للزوار بتسلقها.",
+   "guide": "الأسعار، أوقات العمل، المصادر ومواعيدنا:",
+   "facts": "أول تسلق موثق كان في عام 1944، وكانت هناك بالفعل أطلال عمرها ألف عام. الدخول مجاني. استغرق طريق الحافلة 3 ساعات و 30 دقيقة، وبقينا هناك لمدة 25 دقيقة.",
+   "end": "صورنا ومقاطعنا ومواعيدنا الخاصة من جولة شتوية جماعية؛ تم تمويه الوجوه. التعليق الصوتي باستخدام ذكاء اصطناعي (Google Gemini) والموسيقى من برمجتنا الخاصة. تم التحقق من الأسعار والقوانين في ديسمبر 2026: تحقق من الصفحة الرسمية قبل الذهاب.",
+   "chapters": ""
+  },
+  "ru": {
+   "title": "Столп Кацхи в Грузии: можно ли на него подняться?",
+   "about": "Столп Кацхи — это 40-метровая скала с небольшой церковью на вершине. Посетителям подниматься на него запрещено.",
+   "guide": "Цены, часы работы, источники и наш хронометраж:",
+   "facts": "Первое задокументированное восхождение состоялось в 1944 году, и там уже находились руины тысячелетней давности. Вход бесплатный. У нашего автобуса дорога заняла 3 часа 30 минут, а пробыли мы там 25 минут.",
+   "end": "Наши собственные фото, видео и хронометраж из зимнего группового тура; лица размыты. Озвучка создана искусственным интеллектом (Google Gemini), музыка написана нашим скриптом. Цены и правила проверены в декабре 2026 года: перед поездкой проверяйте официальную страницу.",
+   "chapters": ""
+  },
+  "tr": {
+   "title": "Katshi Sütunu (Katskhi), Gürcistan: Tırmanabilir misin?",
+   "about": "Katshi Sütunu, tepesinde küçük bir kilise olan 40 metrelik bir kaya. Ziyaretçilerin tırmanması yasak.",
+   "guide": "Fiyatlar, saatler, kaynaklar ve zamanlamalarımız:",
+   "facts": "Belgelenmiş ilk tırmanış 1944'te yapıldı ve orada halihazırda bin yıllık kalıntılar vardı. Giriş ücretsiz. Otobüsümüzün oraya varması 3 saat 30 dakika sürdü ve 25 dakika kaldık.",
+   "end": "Kışın yapılan bir grup turundan kendi fotoğraflarımız, videolarımız ve zamanlamalarımız; yüzler bulanıklaştırıldı. Dış ses sentetik bir yapay zeka sesi (Google Gemini) ve müzik kendi yazılımımızla yapıldı. Fiyatlar ve kurallar Aralık 2026'da kontrol edildi: gitmeden önce resmi sayfayı kontrol et.",
+   "chapters": ""
+  },
+  "it": {
+   "title": "Pilastro di Katskhi, Georgia: si può scalare?",
+   "about": "Il Pilastro di Katskhi è una roccia di 40 metri con una chiesetta in cima. I visitatori non possono scalarlo.",
+   "guide": "Prezzi, orari, fonti e i nostri tempi:",
+   "facts": "La prima scalata documentata fu nel 1944, e c'erano già rovine millenarie. L'ingresso è gratuito. Il nostro autobus ci ha messo 3 ore e 30 minuti, e siamo rimasti 25 minuti.",
+   "end": "Le nostre foto, clip e tempi da un tour di gruppo invernale; i volti sono sfocati. La narrazione è una voce IA sintetica (Google Gemini) e la musica è creata dal nostro script. Prezzi e regole verificati a dicembre 2026: controlla la pagina ufficiale prima di partire.",
+   "chapters": ""
   }
  }
 }

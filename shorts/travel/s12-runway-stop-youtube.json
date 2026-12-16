@@ -13,7 +13,11 @@
   "zh-Hans",
   "hi",
   "id",
-  "vi"
+  "vi",
+  "ar",
+  "ru",
+  "tr",
+  "it"
  ],
  "tags": [
   "Turkey travel",
@@ -35,33 +39,33 @@
   },
   "es": {
    "title": "Tours en bus por Turquía: pregunta por las paradas de compras",
-   "about": "Dieciséis minutos después de salir de Ephesus, nuestro grupo de tour estaba en un desfile de moda en una tienda de cuero.",
+   "about": "Dieciséis minutos después de salir de Éfeso, nuestro grupo estaba en un desfile de moda en una tienda de cuero.",
    "guide": "Precios, horarios, fuentes y nuestros tiempos:",
-   "facts": "La parada duró 36 minutos; nuestra caminata por Ephesus tomó unos 60. Nunca fue obligatorio comprar. Pregunta cuántas tiendas hay en tu tour, y cuánto dura cada parada.",
+   "facts": "La parada duró 36 minutos; nuestra caminata por Éfeso tomó unos 60. Nunca fue obligatorio comprar. Pregunta cuántas tiendas hay en tu tour y cuánto dura cada parada.",
    "chapters": "",
    "end": "Nuestras propias fotos, clips y tiempos de un tour grupal de invierno; los rostros están desenfocados. La narración es una voz de IA sintética (Google Gemini) y la música está hecha por nuestro propio script. Precios y reglas verificados en diciembre de 2026: revisa la página oficial antes de ir."
   },
   "pt": {
    "title": "Tours de Ônibus na Turquia: Pergunte Sobre Paradas de Compras",
-   "about": "Dezesseis minutos após sair de Ephesus, nosso grupo de turismo estava em um desfile de moda numa loja de couro.",
+   "about": "Dezesseis minutos após sair de Éfeso, nosso grupo de turismo estava em um desfile de moda numa loja de couro.",
    "guide": "Preços, horários, fontes e nossos tempos:",
-   "facts": "A parada durou 36 minutos; nossa caminhada por Ephesus levou cerca de 60. Comprar nunca foi obrigatório. Pergunte quantas lojas estão no seu tour e qual a duração de cada parada.",
+   "facts": "A parada durou 36 minutos; nossa caminhada por Éfeso levou cerca de 60. Comprar nunca foi obrigatório. Pergunte quantas lojas estão no seu tour e qual a duração de cada parada.",
    "chapters": "",
    "end": "Nossas próprias fotos, clipes e tempos de um tour em grupo no inverno; os rostos estão desfocados. A narração é uma voz de IA sintética (Google Gemini) e a música é feita por nosso próprio script. Preços e regras verificados em dezembro de 2026: verifique a página oficial antes de ir."
   },
   "fr": {
    "title": "Circuits en bus en Turquie : renseignez-vous sur les arrêts shopping",
-   "about": "Seize minutes après avoir quitté Ephesus, notre groupe de visite était à un défilé de mode dans un magasin de cuir.",
+   "about": "Seize minutes après avoir quitté Éphèse, notre groupe était à un défilé de mode dans un magasin de cuir.",
    "guide": "Prix, horaires, sources et nos chronométrages :",
-   "facts": "L'arrêt a duré 36 minutes ; notre marche à travers Ephesus a pris environ 60. L'achat n'a jamais été obligatoire. Demandez combien de magasins sont prévus sur votre circuit et combien de temps dure chaque arrêt.",
+   "facts": "L'arrêt a duré 36 minutes ; notre marche à travers Éphèse a pris environ 60 minutes. L'achat n'a jamais été obligatoire. Demandez combien de magasins sont prévus sur votre circuit et combien de temps dure chaque arrêt.",
    "chapters": "",
    "end": "Nos propres photos, clips et chronométrages d'un circuit de groupe en hiver ; les visages sont floutés. La narration est une voix d'IA synthétique (Google Gemini) et la musique est créée par notre propre script. Prix et règles vérifiés en décembre 2026 : consultez la page officielle avant de partir."
   },
   "de": {
    "title": "Türkei-Busreisen: Frag nach Shopping-Stopps",
-   "about": "Sechzehn Minuten nachdem wir Ephesus verlassen hatten, war unsere Reisegruppe bei einer Modenschau in einem Ledergeschäft.",
+   "about": "Sechzehn Minuten nachdem wir Ephesos verlassen hatten, war unsere Reisegruppe bei einer Modenschau in einem Ledergeschäft.",
    "guide": "Preise, Öffnungszeiten, Quellen und unsere Zeiten:",
-   "facts": "Der Stopp dauerte 36 Minuten; unser Spaziergang durch Ephesus dauerte etwa 60. Ein Kauf war nie erforderlich. Fragen Sie, wie viele Geschäfte auf Ihrer Tour sind und wie lange jeder Stopp dauert.",
+   "facts": "Der Stopp dauerte 36 Minuten; unser Rundgang durch Ephesos dauerte etwa 60. Kaufen war nie Pflicht. Frag, wie viele Geschäfte auf deiner Tour liegen und wie lange jeder Stopp dauert.",
    "chapters": "",
    "end": "Unsere eigenen Fotos, Clips und Zeiten von einer Wintergruppenreise; Gesichter sind unkenntlich gemacht. Die Erzählung ist eine synthetische KI-Stimme (Google Gemini) und die Musik wird von unserem eigenen Skript erstellt. Preise und Regeln überprüft im Dezember 2026: Vor der Reise die offizielle Seite prüfen."
   },
@@ -91,17 +95,17 @@
   },
   "hi": {
    "title": "तुर्की बस टूर: शॉपिंग स्टॉप्स के बारे में पूछें",
-   "about": "Ephesus से निकलने के सोलह मिनट बाद, हमारा टूर ग्रुप एक चमड़े की दुकान में फैशन शो में था।",
+   "about": "इफिसुस से निकलने के 16 मिनट बाद, हमारा टूर ग्रुप एक लेदर स्टोर में फैशन शो देख रहा था।",
    "guide": "कीमतें, घंटे, स्रोत और हमारा समय:",
-   "facts": "यह स्टॉप 36 मिनट तक चला; Ephesus में हमारी पैदल यात्रा में लगभग 60 मिनट लगे। कुछ भी खरीदना कभी अनिवार्य नहीं था। पूछें कि आपके टूर पर कितनी दुकानें हैं, और प्रत्येक स्टॉप कितनी देर का है।",
+   "facts": "यह स्टॉप 36 मिनट का था; इफिसुस घूमने में हमें लगभग 60 मिनट लगे थे। कुछ भी खरीदना ज़रूरी नहीं था। पूछ लें कि आपके टूर में कितनी दुकानें हैं, और हर स्टॉप कितनी देर का है।",
    "chapters": "",
    "end": "सर्दियों के ग्रुप टूर से हमारी अपनी तस्वीरें, क्लिप और समय; चेहरों को धुंधला कर दिया गया है। नरेशन एक सिंथेटिक एआई आवाज़ (Google Gemini) है और संगीत हमारी खुद की स्क्रिप्ट द्वारा बनाया गया है। दिसंबर 2026 में जांची गई कीमतें और नियम: जाने से पहले आधिकारिक पेज देखें।"
   },
   "id": {
    "title": "Tur Bus Turki: Tanyakan Soal Tempat Mampir Belanja",
-   "about": "Enam belas menit setelah meninggalkan Ephesus, grup tur kami berada di peragaan busana di sebuah toko kulit.",
+   "about": "Enam belas menit setelah meninggalkan Efesus, grup tur kami berada di peragaan busana di sebuah toko kulit.",
    "guide": "Harga, jam operasional, sumber, dan catatan waktu kami:",
-   "facts": "Pemberhentian itu berlangsung selama 36 menit; perjalanan kami menyusuri Ephesus memakan waktu sekitar 60 menit. Tidak pernah ada kewajiban untuk membeli. Tanyakan ada berapa toko dalam tur Anda, dan berapa lama durasi setiap pemberhentian.",
+   "facts": "Pemberhentian itu berlangsung 36 menit; jalan kaki kami di Efesus sekitar 60 menit. Tidak pernah ada kewajiban membeli. Tanyakan ada berapa toko dalam turmu, dan berapa lama tiap pemberhentian.",
    "chapters": "",
    "end": "Foto, klip, dan catatan waktu kami sendiri dari tur grup musim dingin; wajah disamarkan. Narasinya adalah suara AI sintetis (Google Gemini) dan musiknya dibuat oleh skrip kami sendiri. Harga dan aturan diperiksa pada Desember 2026: periksa halaman resmi sebelum Anda pergi."
   },
@@ -112,6 +116,38 @@
    "facts": "Điểm dừng kéo dài 36 phút; chuyến đi bộ qua Ephesus của chúng tôi mất khoảng 60 phút. Việc mua sắm chưa bao giờ là bắt buộc. Hãy hỏi xem có bao nhiêu cửa hàng trong tour của bạn, và mỗi điểm dừng kéo dài bao lâu.",
    "chapters": "",
    "end": "Hình ảnh, video và thời gian riêng của chúng tôi từ một tour du lịch nhóm vào mùa đông; các khuôn mặt đã được làm mờ. Lời thuyết minh là giọng nói AI tổng hợp (Google Gemini) và âm nhạc do tập lệnh riêng của chúng tôi tạo ra. Giá và các quy định được kiểm tra vào tháng 12 năm 2026: hãy kiểm tra trang chính thức trước khi bạn đi."
+  },
+  "ar": {
+   "title": "جولات تركيا بالحافلة: اسألوا عن محطات التسوق",
+   "about": "بعد 16 دقيقة من مغادرة أفسس، حضرت مجموعتنا السياحية عرض أزياء في متجر للجلود.",
+   "guide": "الأسعار، الأوقات، المصادر وتوقيتاتنا:",
+   "facts": "استمر التوقف 36 دقيقة؛ واستغرقت جولتنا في أفسس حوالي 60 دقيقة. الشراء لم يكن إلزامياً على الإطلاق. اسألوا عن عدد المتاجر في جولتكم السياحية، ومدة كل توقف.",
+   "end": "صورنا ومقاطعنا وتوقيتاتنا الخاصة من جولة جماعية شتوية؛ الوجوه مموهة. التعليق الصوتي مولد بالذكاء الاصطناعي (Google Gemini) والموسيقى من إعدادنا. تم التحقق من الأسعار والقواعد في ديسمبر 2026: تحقق من الصفحة الرسمية قبل الذهاب.",
+   "chapters": ""
+  },
+  "ru": {
+   "title": "Автобусные туры по Турции: узнайте про магазины",
+   "about": "Через 16 минут после выезда из Эфеса наша туристическая группа оказалась на показе мод в магазине кожи.",
+   "guide": "Цены, часы работы, источники и наш хронометраж:",
+   "facts": "Остановка заняла 36 минут; наша прогулка по Эфесу длилась около 60. Покупки не были обязательными. Узнайте, сколько магазинов в вашем туре и сколько длится каждая остановка.",
+   "end": "Наши собственные фото, видео и хронометраж из зимнего группового тура; лица размыты. Озвучка — синтетический ИИ-голос (Google Gemini), музыка создана нашим скриптом. Цены и правила проверены в декабре 2026 года: перед поездкой проверяйте официальную страницу.",
+   "chapters": ""
+  },
+  "tr": {
+   "title": "Türkiye Otobüs Turları: Alışveriş Molalarını Sor",
+   "about": "Efes'ten ayrıldıktan 16 dakika sonra tur grubumuz bir deri mağazasındaki moda şovundaydı.",
+   "guide": "Fiyatlar, saatler, kaynaklar ve zamanlamalarımız:",
+   "facts": "Mola 36 dakika sürdü; Efes yürüyüşümüz yaklaşık 60 dakika aldı. Satın almak asla zorunlu değildi. Turunda kaç mağaza olduğunu ve her molanın ne kadar süreceğini sor.",
+   "end": "Bir kış grup turundan kendi fotoğraflarımız, videolarımız ve zamanlamalarımız; yüzler bulanıklaştırıldı. Dış ses sentetik bir yapay zeka sesidir (Google Gemini) ve müzik kendi yazılımımızla yapıldı. Fiyatlar ve kurallar Aralık 2026'da kontrol edildi: gitmeden önce resmi sayfayı kontrol et.",
+   "chapters": ""
+  },
+  "it": {
+   "title": "Tour in bus in Turchia: chiedi delle soste shopping",
+   "about": "Sedici minuti dopo aver lasciato Efeso, il nostro gruppo era a una sfilata di moda in un negozio di articoli in pelle.",
+   "guide": "Prezzi, orari, fonti e le nostre tempistiche:",
+   "facts": "La sosta è durata 36 minuti; la nostra passeggiata per Efeso ne ha richiesti circa 60. Acquistare non è mai stato obbligatorio. Chiedi quanti negozi sono previsti nel tuo tour e quanto dura ogni sosta.",
+   "end": "Foto, clip e tempistiche dal nostro tour di gruppo invernale; i volti sono oscurati. La voce narrante è un'IA sintetica (Google Gemini) e la musica è creata da un nostro script. Prezzi e regole verificati a dicembre 2026: controlla la pagina ufficiale prima di partire.",
+   "chapters": ""
   }
  }
 }

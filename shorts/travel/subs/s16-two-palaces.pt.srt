@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:03,625
+Dois palácios de Istambul. Cada um fecha num dia diferente.
+
+2
+00:00:03,665 --> 00:00:05,744
+Dolmabahçe fecha na segunda-feira.
+
+3
+00:00:05,744 --> 00:00:07,708
+Topkapi fecha na terça-feira.
+
+4
+00:00:07,708 --> 00:00:09,912
+Ambos fecham no Dia de Ano Novo.
+
+5
+00:00:09,952 --> 00:00:12,209
+Topkapi custa 54 dólares, com o Harém.
+
+6
+00:00:12,209 --> 00:00:14,067
+Dolmabahçe custa 47 online.
+
+7
+00:00:14,107 --> 00:00:17,128
+Nós cronometramos. Cerca de uma hora no Topkapi.
+
+8
+00:00:17,128 --> 00:00:21,481
+Uma hora e meia no Dolmabahçe, com a fila do ingresso.
+
+9
+00:00:21,521 --> 00:00:25,137
+Um dia para ambos? Que seja de quarta a domingo.
+
+10
+00:00:25,177 --> 00:00:28,402
+Então confira o dia da semana antes de comprar o ingresso:

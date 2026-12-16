@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:03,324
+Tiket terusan Istanbul $113 ini tidak mencakup Hagia Sophia.
+
+2
+00:00:03,364 --> 00:00:05,425
+Basilica Cistern juga tidak termasuk.
+
+3
+00:00:05,425 --> 00:00:06,990
+Istana Dolmabahçe juga tidak.
+
+4
+00:00:07,030 --> 00:00:09,326
+Yang ditanggungnya: Topkapi, $54.
+
+5
+00:00:09,326 --> 00:00:11,037
+Museum Arkeologi, 16.
+
+6
+00:00:11,037 --> 00:00:12,530
+Menara Galata, 32.
+
+7
+00:00:12,570 --> 00:00:14,387
+Totalnya 102.
+
+8
+00:00:14,387 --> 00:00:16,445
+Masih lebih murah dari tiket terusannya.
+
+9
+00:00:16,485 --> 00:00:18,925
+Museum keempat biasanya membuatnya sepadan.
+
+10
+00:00:18,925 --> 00:00:22,330
+Cuma dua hari di kota ini? Tak usah beli tiket terusan.
+
+11
+00:00:22,370 --> 00:00:25,476
+Jumlahkan daftarmu sendiri sebelum membeli, karena

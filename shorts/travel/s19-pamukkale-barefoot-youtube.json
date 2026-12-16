@@ -13,7 +13,11 @@
   "zh-Hans",
   "hi",
   "id",
-  "vi"
+  "vi",
+  "ar",
+  "ru",
+  "tr",
+  "it"
  ],
  "tags": [
   "Turkey travel",
@@ -34,7 +38,7 @@
    "end": "Our own photos, clips and timings from a winter group tour; faces are blurred. The narration is a synthetic AI voice (Google Gemini) and the music is made by our own script. Prices and rules checked in December 2026: check the official page before you go."
   },
   "es": {
-   "title": "Pamukkale en invierno: 14 minutos descalzo",
+   "title": "Pamukkale en invierno: 14 minutos sin zapatos",
    "about": "En Pamukkale hay que descalzarse, incluso en invierno. Qué se siente y cuántas piscinas tenían agua.",
    "guide": "Precios, horarios, fuentes y nuestros tiempos:",
    "facts": "En nuestra visita de invierno solo unas pocas piscinas tenían agua. La entrada cuesta €30 (unos $32) ahora y €35 ($38) a partir del 1 de abril de 2027, e incluye la ciudad romana de Hierápolis.",
@@ -42,10 +46,10 @@
    "end": "Nuestras propias fotos, clips y tiempos de un viaje en grupo en invierno; los rostros están borrosos. La narración es una voz sintética de IA (Google Gemini) y la música está hecha por nuestro propio script. Precios y reglas verificados en diciembre de 2026: revisa la página oficial antes de ir."
   },
   "pt": {
-   "title": "Pamukkale no Inverno: 14 Minutos Descalço",
+   "title": "Pamukkale no Inverno: 14 Minutos de Pés Descalços",
    "about": "Em Pamukkale você tira os sapatos, mesmo no inverno. Como é a sensação e quantas piscinas tinham água.",
    "guide": "Preços, horários, fontes e nossos tempos:",
-   "facts": "Na nossa visita de inverno, apenas algumas piscinas tinham água. O ingresso custa €30 (cerca de $32) agora e €35 ($38) a partir de 1 de abril de 2027, e inclui a cidade romana de Hierápolis.",
+   "facts": "Na nossa visita de inverno, apenas algumas piscinas tinham água. O ingresso custa €30 (cerca de US$ 32) agora e €35 (US$ 38) a partir de 1º de abril de 2027, e inclui a cidade romana de Hierápolis.",
    "chapters": "",
    "end": "Nossas próprias fotos, clipes e tempos de uma excursão em grupo no inverno; os rostos estão desfocados. A narração é uma voz de IA sintética (Google Gemini) e a música foi feita pelo nosso próprio script. Preços e regras verificados em dezembro de 2026: verifique a página oficial antes de ir."
   },
@@ -53,7 +57,7 @@
    "title": "Pamukkale en hiver : 14 minutes pieds nus",
    "about": "À Pamukkale, vous enlevez vos chaussures, même en hiver. Ce que l'on ressent et combien de bassins avaient de l'eau.",
    "guide": "Prix, horaires, sources et nos temps :",
-   "facts": "Lors de notre visite hivernale, seuls quelques bassins contenaient de l'eau. Le billet est à €30 (environ $32) maintenant et €35 ($38) à partir du 1er avril 2027, et inclut la cité romaine de Hiérapolis.",
+   "facts": "Lors de notre visite hivernale, seuls quelques bassins contenaient de l'eau. Le billet est à 30 € (environ 32 $) maintenant et à 35 € (38 $) à partir du 1er avril 2027, et inclut la cité romaine de Hiérapolis.",
    "chapters": "",
    "end": "Nos propres photos, vidéos et temps d'un voyage de groupe en hiver ; les visages sont floutés. La narration est une voix de synthèse IA (Google Gemini) et la musique est créée par notre propre script. Prix et règles vérifiés en décembre 2026 : consultez la page officielle avant de partir."
   },
@@ -61,7 +65,7 @@
    "title": "Pamukkale im Winter: 14 Minuten barfuß",
    "about": "In Pamukkale zieht man auch im Winter die Schuhe aus. Wie es sich anfühlt und wie viele Becken Wasser hatten.",
    "guide": "Preise, Öffnungszeiten, Quellen und unsere Zeiten:",
-   "facts": "Bei unserem Winterbesuch hatten nur wenige Becken Wasser. Das Ticket kostet jetzt €30 (etwa $32) und €35 ($38) ab dem 1. April 2027 und beinhaltet die römische Stadt Hierapolis.",
+   "facts": "Bei unserem Winterbesuch hatten nur wenige Becken Wasser. Das Ticket kostet jetzt 30 € (etwa 32 $), ab dem 1. April 2027 dann 35 € (38 $); die römische Stadt Hierapolis ist inbegriffen.",
    "chapters": "",
    "end": "Unsere eigenen Fotos, Clips und Zeiten von einer Winter-Gruppenreise; Gesichter sind unkenntlich gemacht. Die Erzählung ist eine synthetische KI-Stimme (Google Gemini) und die Musik wird durch unser eigenes Skript erstellt. Preise und Regeln überprüft im Dezember 2026: Bitte die offizielle Seite vor der Reise überprüfen."
   },
@@ -99,7 +103,7 @@
   },
   "id": {
    "title": "Pamukkale di Musim Dingin: 14 Menit Nyeker",
-   "about": "Di Pamukkale Anda harus melepas sepatu, bahkan di musim dingin. Bagaimana rasanya, dan berapa banyak kolam yang ada airnya.",
+   "about": "Di Pamukkale kamu harus melepas sepatu, bahkan di musim dingin. Seperti apa rasanya, dan berapa banyak kolam yang ada airnya.",
    "guide": "Harga, jam operasional, sumber, dan waktu kami:",
    "facts": "Pada kunjungan musim dingin kami, hanya beberapa kolam yang berisi air. Tiketnya seharga €30 (sekitar $32) sekarang dan €35 ($38) mulai 1 April 2027, dan sudah termasuk kota Romawi Hierapolis.",
    "chapters": "",
@@ -112,6 +116,38 @@
    "facts": "Trong chuyến thăm mùa đông của chúng tôi, chỉ có một vài hồ có nước. Giá vé hiện tại là €30 (khoảng $32) và sẽ là €35 ($38) từ ngày 1 tháng 4 năm 2027, đã bao gồm thành phố La Mã Hierapolis.",
    "chapters": "",
    "end": "Hình ảnh, video và thời gian thực tế của chúng tôi từ một chuyến đi theo nhóm vào mùa đông; các khuôn mặt đã được làm mờ. Lời thuyết minh là giọng nói AI tổng hợp (Google Gemini) và âm nhạc được tạo bằng tập lệnh của riêng chúng tôi. Giá cả và các quy định được kiểm tra vào tháng 12 năm 2026: hãy kiểm tra trang web chính thức trước khi bạn đi."
+  },
+  "ar": {
+   "title": "باموكالي في الشتاء: 14 دقيقة حافي القدمين",
+   "about": "في باموكالي عليكم خلع أحذيتكم، حتى في فصل الشتاء. كيف يكون هذا الشعور، وكم بركة كان فيها ماء.",
+   "guide": "الأسعار، أوقات العمل، المصادر وتوقيتاتنا:",
+   "facts": "خلال زيارتنا الشتوية، كانت بضع برك فقط تحتوي على الماء. سعر التذكرة هو 30 يورو (حوالي 32 دولاراً) الآن، وسيصبح 35 يورو (38 دولاراً) اعتباراً من 1 أبريل 2027، ويشمل مدينة هيرابوليس الرومانية.",
+   "end": "صورنا ومقاطعنا وتوقيتاتنا الخاصة من جولة جماعية شتوية؛ تم تمويه الوجوه. التعليق الصوتي مولد بالذكاء الاصطناعي (Google Gemini) والموسيقى من إعدادنا. تم التحقق من الأسعار والقوانين في ديسمبر 2026: تحقق من الصفحة الرسمية قبل ذهابك.",
+   "chapters": ""
+  },
+  "ru": {
+   "title": "Памуккале зимой: 14 минут босиком",
+   "about": "В Памуккале вы снимаете обувь даже зимой. Каково это, и в скольких бассейнах была вода.",
+   "guide": "Цены, часы работы, источники и наш хронометраж:",
+   "facts": "Во время нашего зимнего визита вода была лишь в нескольких бассейнах. Билет сейчас стоит €30 (около $32), а с 1 апреля 2027 года — €35 ($38), в стоимость входит римский город Иераполис.",
+   "end": "Наши собственные фото, видео и тайминги из зимнего группового тура; лица размыты. Озвучка — синтетический ИИ-голос (Google Gemini), музыка создана нашим собственным скриптом. Цены и правила проверены в декабре 2026: перед поездкой проверяйте официальный сайт.",
+   "chapters": ""
+  },
+  "tr": {
+   "title": "Kışın Pamukkale: Çıplak Ayakla 14 Dakika",
+   "about": "Pamukkale'de kışın bile ayakkabılarını çıkarıyorsun. Nasıl hissettirdiği ve kaç havuzda su olduğu.",
+   "guide": "Fiyatlar, saatler, kaynaklar ve zamanlamalarımız:",
+   "facts": "Kış ziyaretimizde sadece birkaç havuzda su vardı. Bilet yabancı ziyaretçiler için şu an 30 € (yaklaşık 32 $), 1 Nisan 2027'den itibaren 35 € (38 $); Roma kenti Hierapolis de dahil.",
+   "end": "Kışın katıldığımız grup turundan kendi fotoğraflarımız, kliplerimiz ve zamanlamalarımız; yüzler bulanıklaştırıldı. Anlatım sentetik bir yapay zeka sesi (Google Gemini) ve müzik kendi yazılımımızla yapıldı. Fiyatlar ve kurallar Aralık 2026'da kontrol edildi: gitmeden önce resmi sayfayı kontrol et.",
+   "chapters": ""
+  },
+  "it": {
+   "title": "Pamukkale in inverno: 14 minuti a piedi nudi",
+   "about": "A Pamukkale ti togli le scarpe, anche in inverno. Cosa si prova e quante vasche avevano l'acqua.",
+   "guide": "Prezzi, orari, fonti e i nostri tempi:",
+   "facts": "Durante la nostra visita invernale solo poche vasche avevano l'acqua. Il biglietto ora costa €30 (circa $32) e dal 1° aprile 2027 costerà €35 ($38), e include la città romana di Ierapoli.",
+   "end": "Le nostre foto, i video e i tempi di un tour di gruppo invernale; i volti sono oscurati. La narrazione è una voce sintetica IA (Google Gemini) e la musica è generata da un nostro script. Prezzi e regole controllati a dicembre 2026: controlla la pagina ufficiale prima di partire.",
+   "chapters": ""
   }
  }
 }

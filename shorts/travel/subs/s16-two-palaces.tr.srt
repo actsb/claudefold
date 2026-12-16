@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:03,625
+İki İstanbul sarayı. İkisi de farklı günlerde kapanıyor.
+
+2
+00:00:03,665 --> 00:00:05,744
+Dolmabahçe pazartesi günleri kapalı.
+
+3
+00:00:05,744 --> 00:00:07,708
+Topkapı ise salı günleri kapalı.
+
+4
+00:00:07,708 --> 00:00:09,912
+İkisi de 1 Ocak'ta kapalı.
+
+5
+00:00:09,952 --> 00:00:12,209
+Topkapı yabancılara, Harem dahil 54 dolar.
+
+6
+00:00:12,209 --> 00:00:14,067
+Dolmabahçe internette 47 dolar.
+
+7
+00:00:14,107 --> 00:00:17,128
+İkisini de ölçtük. Topkapı'da yaklaşık bir saat.
+
+8
+00:00:17,128 --> 00:00:21,481
+Bilet kuyruğuyla Dolmabahçe'de bir buçuk saat.
+
+9
+00:00:21,521 --> 00:00:25,137
+İkisi için tek gün mü? Çarşamba-pazar arasına denk getir.
+
+10
+00:00:25,177 --> 00:00:28,402
+Bilet almadan önce haftanın gününü kontrol et:

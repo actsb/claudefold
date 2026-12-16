@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:03,324
+Bu 113 dolarlık MuseumPass İstanbul'a Ayasofya dahil değil.
+
+2
+00:00:03,364 --> 00:00:05,425
+Yerebatan Sarnıcı da dahil değil.
+
+3
+00:00:05,425 --> 00:00:06,990
+Dolmabahçe Sarayı da.
+
+4
+00:00:07,030 --> 00:00:09,326
+Kapsadıkları: Topkapı, 54 dolar.
+
+5
+00:00:09,326 --> 00:00:11,037
+Arkeoloji Müzeleri, 16.
+
+6
+00:00:11,037 --> 00:00:12,530
+Galata Kulesi, 32.
+
+7
+00:00:12,570 --> 00:00:14,387
+Toplam 102 ediyor.
+
+8
+00:00:14,387 --> 00:00:16,445
+Hâlâ karttan daha ucuz.
+
+9
+00:00:16,485 --> 00:00:18,925
+Dördüncü müze genelde maliyeti çıkarır.
+
+10
+00:00:18,925 --> 00:00:22,330
+Şehirde iki günün varsa kartı alma.
+
+11
+00:00:22,370 --> 00:00:25,476
+Almadan önce kendi listenin tutarını hesapla, çünkü

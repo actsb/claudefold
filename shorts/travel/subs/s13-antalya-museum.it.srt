@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:02,333
+Questo museo ha un biglietto d'ingresso.
+
+2
+00:00:02,333 --> 00:00:03,999
+Ma non ha un edificio.
+
+3
+00:00:04,039 --> 00:00:07,873
+Per le autorità il Museo di Antalya poteva non reggere a un sisma.
+
+4
+00:00:07,873 --> 00:00:10,670
+La demolizione è iniziata a settembre 2025.
+
+5
+00:00:10,710 --> 00:00:13,953
+Ne è previsto uno nuovo nello stesso posto.
+
+6
+00:00:13,993 --> 00:00:20,247
+Eppure il listino ufficiale per il 2027 prevede ancora un biglietto: 16 €.
+
+7
+00:00:20,287 --> 00:00:23,914
+Vai a Perge o alla Porta di Adriano, che è gratis.
+
+8
+00:00:23,954 --> 00:00:26,942
+E controlla prima di tenerti libero un pomeriggio, perché

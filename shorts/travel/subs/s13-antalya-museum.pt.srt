@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:02,333
+Este museu tem um preço de ingresso.
+
+2
+00:00:02,333 --> 00:00:03,999
+Ele não tem prédio.
+
+3
+00:00:04,039 --> 00:00:07,873
+Avaliou-se que o Museu de Antalya poderia não resistir a um terremoto.
+
+4
+00:00:07,873 --> 00:00:10,670
+A demolição começou em setembro de 2025.
+
+5
+00:00:10,710 --> 00:00:13,953
+Um novo está planejado no mesmo local.
+
+6
+00:00:13,993 --> 00:00:20,247
+E, no entanto, a tabela oficial de 2027 ainda traz o ingresso dele: 16 euros.
+
+7
+00:00:20,287 --> 00:00:23,914
+Vá a Perge ou à Porta de Adriano, que é de graça.
+
+8
+00:00:23,954 --> 00:00:26,942
+E verifique antes de reservar uma tarde, porque

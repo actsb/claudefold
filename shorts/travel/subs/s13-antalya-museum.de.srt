@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:02,333
+Dieses Museum hat einen Ticketpreis.
+
+2
+00:00:02,333 --> 00:00:03,999
+Es hat kein Gebäude.
+
+3
+00:00:04,039 --> 00:00:07,873
+Die Behörden meinten, das Antalya-Museum könnte ein Beben nicht überstehen.
+
+4
+00:00:07,873 --> 00:00:10,670
+Der Abriss begann im September 2025.
+
+5
+00:00:10,710 --> 00:00:13,953
+Ein Neubau ist am selben Ort geplant.
+
+6
+00:00:13,993 --> 00:00:20,247
+Trotzdem steht es 2027 noch mit 16 Euro auf der offiziellen Preisliste.
+
+7
+00:00:20,287 --> 00:00:23,914
+Geh nach Perge oder zum Hadrianstor, das ist gratis.
+
+8
+00:00:23,954 --> 00:00:26,942
+Und prüf das, bevor du dir den Nachmittag freihältst, denn

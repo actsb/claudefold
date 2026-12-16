@@ -13,7 +13,11 @@
   "zh-Hans",
   "hi",
   "id",
-  "vi"
+  "vi",
+  "ar",
+  "ru",
+  "tr",
+  "it"
  ],
  "tags": [
   "Georgia country",
@@ -35,22 +39,22 @@
   },
   "es": {
    "title": "Vino georgiano Qvevri: las tinajas bajo el suelo",
-   "about": "Esos círculos de vidrio en el suelo de una bodega de Georgia son las bocas de jarras de vino de arcilla enterradas, llamadas qvevri.",
+   "about": "Esos círculos de vidrio en el suelo de una bodega de Georgia son las bocas de tinajas de barro enterradas para el vino, llamadas qvevri.",
    "guide": "Precios, horarios, fuentes y nuestros tiempos:",
-   "facts": "La jarra se sella y se deja bajo tierra de cinco a seis meses. La UNESCO cataloga el método como patrimonio cultural inmaterial (2013). La sección transversal es nuestro propio dibujo, sin escala.",
+   "facts": "La tinaja se sella y se deja bajo tierra de cinco a seis meses. La UNESCO cataloga el método como patrimonio cultural inmaterial (2013). La sección transversal es nuestro propio dibujo, no está a escala.",
    "chapters": "",
    "end": "Nuestras propias fotos, clips y tiempos de un viaje grupal de invierno; las caras están borrosas. La narración es una voz sintética de IA (Google Gemini) y la música está hecha por nuestro propio guión. Precios y reglas verificados en diciembre de 2026: consulte la página oficial antes de ir."
   },
   "pt": {
-   "title": "Vinho Qvevri da Geórgia: As Jarras Sob o Chão",
-   "about": "Esses círculos de vidro no chão de uma vinícola da Geórgia são as bocas de jarras de vinho de argila enterradas, chamadas qvevri.",
+   "title": "Vinho Qvevri da Geórgia: As Ânforas Sob o Chão",
+   "about": "Esses círculos de vidro no chão de uma vinícola da Geórgia são as bocas de ânforas de barro enterradas para o vinho, chamadas qvevri.",
    "guide": "Preços, horários, fontes e nossos cronogramas:",
-   "facts": "A jarra é selada e deixada no subsolo por cinco a seis meses. A UNESCO lista o método como patrimônio cultural imaterial (2013). O corte transversal é nosso próprio desenho, fora de escala.",
+   "facts": "A ânfora é selada e deixada no subsolo por cinco a seis meses. A UNESCO lista o método como patrimônio cultural imaterial (2013). O corte transversal é nosso próprio desenho, fora de escala.",
    "chapters": "",
    "end": "Nossas próprias fotos, clipes e tempos de uma excursão em grupo no inverno; os rostos estão desfocados. A narração é uma voz sintética de IA (Google Gemini) e a música é feita pelo nosso próprio script. Preços e regras verificados em dezembro de 2026: verifique a página oficial antes de ir."
   },
   "fr": {
-   "title": "Vin géorgien Qvevri : Les jarres sous le plancher",
+   "title": "Vin géorgien en qvevri : les jarres sous le sol",
    "about": "Ces cercles de verre sur le sol d'une cave en Géorgie sont les embouchures de jarres à vin en argile enfouies, appelées qvevri.",
    "guide": "Prix, horaires, sources et nos chronométrages :",
    "facts": "La jarre est scellée et laissée sous terre pendant cinq à six mois. L'UNESCO inscrit la méthode comme patrimoine culturel immatériel (2013). La coupe transversale est notre propre dessin, non à l'échelle.",
@@ -91,7 +95,7 @@
   },
   "hi": {
    "title": "जॉर्जियन क्वेवरी वाइन: फर्श के नीचे मटके",
-   "about": "जॉर्जिया की वाइनरी के फ़र्श में बने वो कांच के घेरे मिट्टी के दबे हुए वाइन के मटकों के मुंह हैं, जिन्हें qvevri कहा जाता है।",
+   "about": "जॉर्जिया की वाइनरी के फ़र्श में बने वो कांच के घेरे ज़मीन में दबे मिट्टी के वाइन मटकों के मुंह हैं, जिन्हें क्वेवरी (qvevri) कहते हैं।",
    "guide": "कीमतें, समय, स्रोत और हमारी टाइमिंग:",
    "facts": "मटके को सील करके पांच से छह महीने के लिए जमीन के नीचे छोड़ दिया जाता है। UNESCO ने इस तरीके को अमूर्त सांस्कृतिक विरासत (2013) के रूप में सूचीबद्ध किया है। क्रॉस-सेक्शन हमारा अपना चित्र है, जो पैमाने के अनुसार नहीं है।",
    "chapters": "",
@@ -99,9 +103,9 @@
   },
   "id": {
    "title": "Anggur Qvevri Georgia: Guci di Bawah Lantai",
-   "about": "Lingkaran kaca di lantai kilang anggur Georgia itu adalah mulut kendi anggur dari tanah liat yang terkubur, yang disebut qvevri.",
+   "about": "Lingkaran kaca di lantai kilang anggur Georgia itu adalah mulut guci anggur dari tanah liat yang terkubur, yang disebut qvevri.",
    "guide": "Harga, jam operasional, sumber, dan catatan waktu kami:",
-   "facts": "Kendi disegel dan dibiarkan di bawah tanah selama lima hingga enam bulan. UNESCO mendaftarkan metode ini sebagai warisan budaya takbenda (2013). Gambar penampang adalah buatan kami sendiri, tidak sesuai skala.",
+   "facts": "Guci disegel dan dibiarkan di bawah tanah selama lima hingga enam bulan. UNESCO mendaftarkan metode ini sebagai warisan budaya takbenda (2013). Gambar penampang adalah buatan kami sendiri, tidak sesuai skala.",
    "chapters": "",
    "end": "Foto, klip, dan catatan waktu kami sendiri dari tur grup musim dingin; wajah disensor. Narasinya adalah suara AI sintetis (Google Gemini) dan musiknya dibuat oleh skrip kami sendiri. Harga dan aturan diperiksa pada Desember 2026: periksa halaman resminya sebelum Anda pergi."
   },
@@ -112,6 +116,38 @@
    "facts": "Chiếc chum được niêm phong và để dưới lòng đất trong năm đến sáu tháng. UNESCO công nhận phương pháp này là di sản văn hóa phi vật thể (2013). Hình ảnh mặt cắt ngang là bản vẽ của riêng chúng tôi, không theo đúng tỷ lệ.",
    "chapters": "",
    "end": "Hình ảnh, video và thời gian của riêng chúng tôi từ một chuyến du lịch nhóm vào mùa đông; các khuôn mặt đã được làm mờ. Lời thuyết minh là giọng nói AI tổng hợp (Google Gemini) và âm nhạc được tạo bởi kịch bản riêng của chúng tôi. Giá và quy định được kiểm tra vào tháng 12 năm 2026: hãy kiểm tra trang web chính thức trước khi bạn đi."
+  },
+  "ar": {
+   "title": "نبيذ كفيفري الجورجي: الجرار المدفونة تحت الأرض",
+   "about": "تلك الدوائر الزجاجية في أرضية مصنع نبيذ جورجي هي فوهات جرار نبيذ طينية مدفونة تُعرف باسم كفيفري.",
+   "guide": "الأسعار والأوقات والمصادر وتوقيتاتنا:",
+   "facts": "تُغلق الجرة وتُترك تحت الأرض لمدة خمسة إلى ستة أشهر. أدرجت اليونسكو هذه الطريقة ضمن التراث الثقافي غير المادي (2013). الرسم المقطعي من رسمنا الخاص، وليس بمقياس رسم دقيق.",
+   "end": "صورنا ومقاطعنا وتوقيتاتنا الخاصة من جولة جماعية شتوية؛ الوجوه مموهة. التعليق الصوتي مولد بالذكاء الاصطناعي (Google Gemini) والموسيقى من صنعنا. تم التحقق من الأسعار والقواعد في ديسمبر 2026: راجع الصفحة الرسمية قبل الذهاب.",
+   "chapters": ""
+  },
+  "ru": {
+   "title": "Грузинское вино в квеври: кувшины под полом",
+   "about": "Эти стеклянные круги в полу грузинской винодельни — горлышки зарытых в землю глиняных винных кувшинов, которые называются квеври.",
+   "guide": "Цены, часы работы, источники и наш хронометраж:",
+   "facts": "Кувшин запечатывают и оставляют под землей на пять-шесть месяцев. ЮНЕСКО признало этот метод нематериальным культурным наследием (2013). Разрез в видео — наш собственный рисунок, масштаб не соблюден.",
+   "end": "Наши собственные фото, видео и хронометраж из зимнего группового тура; лица скрыты. Озвучка — синтетический ИИ-голос (Google Gemini), а музыка написана нашим скриптом. Цены и правила проверены в декабре 2026 года: перед поездкой сверяйтесь с официальным сайтом.",
+   "chapters": ""
+  },
+  "tr": {
+   "title": "Gürcü Kvevri Şarabı: Zeminin Altındaki Küpler",
+   "about": "Bir Gürcü şaraphanesinin zeminindeki o cam daireler, kvevri adı verilen toprağa gömülü kil şarap küplerinin ağızlarıdır.",
+   "guide": "Fiyatlar, saatler, kaynaklar ve zamanlamalarımız:",
+   "facts": "Küp mühürlenir ve beş ila altı ay yeraltında bırakılır. UNESCO, bu yöntemi somut olmayan kültürel miras olarak listeliyor (2013). Kesit kendi çizimimizdir, ölçekli değildir.",
+   "end": "Bir kış grup turundan kendi fotoğraflarımız, videolarımız ve zamanlamalarımız; yüzler bulanıklaştırıldı. Dış ses sentetik bir yapay zekaya (Google Gemini) ait ve müzik kendi yazılımımızla yapıldı. Fiyatlar ve kurallar Aralık 2026'da kontrol edildi: Gitmeden önce resmi sayfayı kontrol et.",
+   "chapters": ""
+  },
+  "it": {
+   "title": "Vino Qvevri georgiano: le anfore sotto al pavimento",
+   "about": "Quei cerchi di vetro nel pavimento di una cantina georgiana sono le imboccature di anfore di argilla da vino sepolte, chiamate qvevri.",
+   "guide": "Prezzi, orari, fonti e i nostri tempi:",
+   "facts": "L'anfora viene sigillata e lasciata sottoterra per cinque o sei mesi. L'UNESCO inserisce questo metodo nel patrimonio culturale immateriale (2013). La sezione trasversale è un nostro disegno, non in scala.",
+   "end": "Le nostre foto, clip e tempistiche da un tour di gruppo invernale; i volti sono oscurati. La narrazione è una voce IA sintetica (Google Gemini) e la musica è realizzata da un nostro script. Prezzi e regole verificati a dicembre 2026: controlla la pagina ufficiale prima di partire.",
+   "chapters": ""
   }
  }
 }

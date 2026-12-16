@@ -13,7 +13,11 @@
   "zh-Hans",
   "hi",
   "id",
-  "vi"
+  "vi",
+  "ar",
+  "ru",
+  "tr",
+  "it"
  ],
  "tags": [
   "Turkey travel",
@@ -53,7 +57,7 @@
    "title": "Cappadoce : les montgolfières n'ont volé que 8 jours de tout février 2026",
    "about": "En février 2026, les montgolfières de Cappadoce ont volé 8 jours sur 28. Comment s'organiser en fonction.",
    "guide": "Prix, horaires, sources et notre chronométrage :",
-   "facts": "Janvier 2026 a compté 9 jours de vol et juin 25 (chiffres de l'autorité de l'aviation turque rapportés par Daily Sabah). L'autorité décide chaque matin. Nous n'avons pas volé. Le calendrier indique le nombre de jours, pas les dates exactes.",
+   "facts": "Janvier 2026 a compté 9 jours de vol et juin 25 (chiffres de l'autorité turque de l'aviation rapportés par Daily Sabah). L'autorité décide chaque matin. Nous n'avons pas fait de vol. Le calendrier indique le nombre de jours, pas les dates exactes.",
    "chapters": "",
    "end": "Nos propres photos, vidéos et chronométrages d'un voyage de groupe en hiver ; les visages sont floutés. La narration est une voix IA synthétique (Google Gemini) et la musique est créée par notre propre script. Prix et règles vérifiés en décembre 2026 : consultez la page officielle avant de partir."
   },
@@ -63,7 +67,7 @@
    "guide": "Preise, Zeiten, Quellen und unsere Zeitpläne:",
    "facts": "Der Januar 2026 hatte 9 Flugtage und der Juni 25 (Zahlen der türkischen Luftfahrtbehörde, berichtet von Daily Sabah). Die Behörde entscheidet jeden Morgen. Wir sind nicht geflogen. Der Kalender zeigt die Anzahl der Tage, nicht die genauen Daten.",
    "chapters": "",
-   "end": "Unsere eigenen Fotos, Clips und Zeitpläne von einer Wintergruppenreise; Gesichter sind unkenntlich gemacht. Der Kommentar ist eine synthetische KI-Stimme (Google Gemini) und die Musik wurde durch unser eigenes Skript erstellt. Preise und Regeln im Dezember 2026 überprüft: Besuchen Sie die offizielle Seite, bevor Sie reisen."
+   "end": "Unsere eigenen Fotos, Clips und Zeitpläne von einer Wintergruppenreise; Gesichter sind unkenntlich gemacht. Der Kommentar ist eine synthetische KI-Stimme (Google Gemini) und die Musik wurde durch unser eigenes Skript erstellt. Preise und Regeln im Dezember 2026 überprüft: Schau vor der Reise auf die offizielle Seite."
   },
   "ja": {
    "title": "2026年2月、カッパドキアの気球が飛んだのは1ヶ月でたった8日間だけ",
@@ -98,7 +102,7 @@
    "end": "सर्दियों के ग्रुप टूर से हमारी अपनी तस्वीरें, क्लिप और समय; चेहरों को धुंधला कर दिया गया है। कथन एक सिंथेटिक AI आवाज़ (Google Gemini) है और संगीत हमारी अपनी स्क्रिप्ट द्वारा बनाया गया है। कीमतें और नियम दिसंबर 2026 में जांचे गए: जाने से पहले आधिकारिक पेज देखें।"
   },
   "id": {
-   "title": "Balon Cappadocia Hanya Terbang 8 Hari Sepanjang Februari 2026",
+   "title": "Balon Kapadokia Hanya Terbang 8 Hari Sepanjang Februari 2026",
    "about": "Pada Februari 2026, balon udara Kapadokia terbang pada 8 hari dari 28 hari. Cara merencanakan perjalanan berdasarkan hal tersebut.",
    "guide": "Harga, jam, sumber, dan waktu kami:",
    "facts": "Januari 2026 memiliki 9 hari terbang dan Juni 25 hari (angka otoritas penerbangan Turki yang dilaporkan oleh Daily Sabah). Otoritas memutuskan setiap pagi. Kami tidak terbang. Kalender menunjukkan jumlah hari, bukan tanggal pastinya.",
@@ -112,6 +116,38 @@
    "facts": "Tháng 1 năm 2026 có 9 ngày bay và tháng 6 là 25 ngày (số liệu của cơ quan hàng không Thổ Nhĩ Kỳ do Daily Sabah báo cáo). Cơ quan này quyết định vào mỗi buổi sáng. Chúng tôi đã không bay. Lịch hiển thị số ngày, không phải ngày thực tế.",
    "chapters": "",
    "end": "Ảnh, video và lịch trình của chính chúng tôi từ một chuyến du lịch theo nhóm vào mùa đông; các khuôn mặt đã được làm mờ. Lời thuyết minh là giọng nói AI tổng hợp (Google Gemini) và âm nhạc được tạo bởi kịch bản riêng của chúng tôi. Giá và các quy tắc đã được kiểm tra vào tháng 12 năm 2026: hãy kiểm tra trang chính thức trước khi bạn đi."
+  },
+  "ar": {
+   "title": "مناطيد كابادوكيا حلقت لمدة 8 أيام فقط في فبراير 2026",
+   "about": "في فبراير 2026، حلقت مناطيد كابادوكيا في 8 أيام فقط من أصل 28 يوماً. كيف تخططون لرحلتكم بناءً على ذلك.",
+   "guide": "الأسعار، الأوقات، المصادر وتوقيتاتنا:",
+   "facts": "شهد يناير 2026 طيران المناطيد لمدة 9 أيام ويونيو 25 يوماً (أرقام هيئة الطيران التركية كما نقلت ديلي صباح). الهيئة تتخذ القرار كل صباح. نحن لم نحلق. التقويم يوضح عدد الأيام، وليس التواريخ الفعلية.",
+   "end": "صورنا ومقاطعنا وتوقيتاتنا الخاصة من جولة جماعية شتوية؛ الوجوه مموهة. التعليق الصوتي مولد بالذكاء الاصطناعي (Google Gemini) والموسيقى من إعدادنا. تم التحقق من الأسعار والقواعد في ديسمبر 2026: تحقق من الصفحة الرسمية قبل الذهاب.",
+   "chapters": ""
+  },
+  "ru": {
+   "title": "Каппадокия: в феврале 2026 года шары летали всего 8 дней",
+   "about": "В феврале 2026 года воздушные шары в Каппадокии летали 8 дней из 28. Как планировать поездку с учетом этого.",
+   "guide": "Цены, часы работы, источники и наш хронометраж:",
+   "facts": "В январе 2026 года было 9 летных дней, а в июне — 25 (данные турецкого управления авиации, по сообщению Daily Sabah). Управление принимает решение каждое утро. Мы не летали. В календаре показано количество дней, а не конкретные даты.",
+   "end": "Наши собственные фото, видео и хронометраж из зимнего группового тура; лица размыты. Озвучка — синтетический ИИ-голос (Google Gemini), музыка создана нашим скриптом. Цены и правила проверены в декабре 2026 года: перед поездкой проверяйте официальную страницу.",
+   "chapters": ""
+  },
+  "tr": {
+   "title": "Kapadokya Balonları: Şubat 2026'da Sadece 8 Uçuş Günü",
+   "about": "Şubat 2026'da Kapadokya'nın sıcak hava balonları 28 günün sadece 8 gününde uçtu. Buna göre planını nasıl yapmalısın.",
+   "guide": "Fiyatlar, saatler, kaynaklar ve zamanlamalarımız:",
+   "facts": "Ocak 2026'da 9, haziranda 25 uçuş günü vardı (Daily Sabah'ın aktardığı Sivil Havacılık Genel Müdürlüğü verileri). Karar her sabah veriliyor. Biz uçmadık. Takvim gerçek tarihleri değil, gün sayısını gösteriyor.",
+   "end": "Bir kış grup turundan kendi fotoğraflarımız, videolarımız ve zamanlamalarımız; yüzler bulanıklaştırıldı. Dış ses sentetik bir yapay zeka sesidir (Google Gemini) ve müzik kendi yazılımımızla yapıldı. Fiyatlar ve kurallar Aralık 2026'da kontrol edildi: gitmeden önce resmi sayfayı kontrol et.",
+   "chapters": ""
+  },
+  "it": {
+   "title": "Mongolfiere in Cappadocia: solo 8 giorni di volo a febbraio 2026",
+   "about": "A febbraio 2026 le mongolfiere della Cappadocia hanno volato 8 giorni su 28. Come organizzarsi di conseguenza.",
+   "guide": "Prezzi, orari, fonti e le nostre tempistiche:",
+   "facts": "Gennaio 2026 ha avuto 9 giorni di volo e giugno 25 (dati dell'autorità aeronautica turca riportati dal Daily Sabah). L'autorità decide ogni mattina. Noi non abbiamo volato. Il calendario mostra il numero di giorni, non le date esatte.",
+   "end": "Foto, clip e tempistiche dal nostro tour di gruppo invernale; i volti sono oscurati. La voce narrante è un'IA sintetica (Google Gemini) e la musica è creata da un nostro script. Prezzi e regole verificati a dicembre 2026: controlla la pagina ufficiale prima di partire.",
+   "chapters": ""
   }
  }
 }

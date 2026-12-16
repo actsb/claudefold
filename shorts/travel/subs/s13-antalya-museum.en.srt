@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:02,333
+This museum has a ticket price.
+
+2
+00:00:02,333 --> 00:00:03,999
+It has no building.
+
+3
+00:00:04,039 --> 00:00:07,873
+Officials judged that the Antalya Museum might not survive an earthquake.
+
+4
+00:00:07,873 --> 00:00:10,670
+Demolition began in September twenty twenty-five.
+
+5
+00:00:10,710 --> 00:00:13,953
+A replacement is planned on the same site.
+
+6
+00:00:13,993 --> 00:00:20,247
+And yet the official price list for twenty twenty-seven still gives it a ticket: sixteen euros.
+
+7
+00:00:20,287 --> 00:00:23,914
+Go to Perge, or Hadrian's Gate, which is free.
+
+8
+00:00:23,954 --> 00:00:26,942
+And check before you save an afternoon, because

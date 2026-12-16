@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:02,333
+Museum ini punya harga tiket.
+
+2
+00:00:02,333 --> 00:00:03,999
+Tapi tidak punya bangunan.
+
+3
+00:00:04,039 --> 00:00:07,873
+Pejabat menilai Museum Antalya mungkin tak selamat dari gempa.
+
+4
+00:00:07,873 --> 00:00:10,670
+Pembongkaran dimulai pada September 2025.
+
+5
+00:00:10,710 --> 00:00:13,953
+Penggantinya direncanakan di lokasi yang sama.
+
+6
+00:00:13,993 --> 00:00:20,247
+Namun daftar harga resmi untuk 2027 masih cantumkan tiket: 16 euro.
+
+7
+00:00:20,287 --> 00:00:23,914
+Pergilah ke Perge, atau ke Gerbang Hadrian yang gratis.
+
+8
+00:00:23,954 --> 00:00:26,942
+Dan periksa sebelum kamu luangkan soremu, karena

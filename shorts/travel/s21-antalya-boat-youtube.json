@@ -13,7 +13,11 @@
   "zh-Hans",
   "hi",
   "id",
-  "vi"
+  "vi",
+  "ar",
+  "ru",
+  "tr",
+  "it"
  ],
  "tags": [
   "Turkey travel",
@@ -45,23 +49,23 @@
    "title": "Passeio de Barco em Antalya: Pergunte Estas 3 Coisas Primeiro",
    "about": "Nunca perguntamos quanto custou nosso barco no porto de Antalya. Pergunte o preço, os minutos e a rota antes de embarcar.",
    "guide": "Preços, horários, fontes e nossos tempos:",
-   "facts": "Nosso passeio durou 42 minutos e passou por uma pequena cachoeira nas falésias da cidade. Em pacotes de turismo coreanos, um passeio de barco foi listado a €60 ($65); passeios de um dia que incluem um barco custam cerca de $27 a $49.",
+   "facts": "Nosso passeio durou 42 minutos e passou por uma pequena cachoeira nas falésias da cidade. Em pacotes de turismo coreanos, um passeio de barco foi listado a €60 (US$ 65); passeios de um dia que incluem um barco custavam cerca de US$ 27 a US$ 49.",
    "chapters": "",
    "end": "Nossas próprias fotos, clipes e tempos de uma excursão de inverno em grupo; os rostos estão desfocados. A narração é uma voz de IA sintética (Google Gemini) e a música é feita por nosso próprio script. Preços e regras verificados em dezembro de 2026: verifique a página oficial antes de ir."
   },
   "fr": {
-   "title": "Excursion en bateau à Antalya : Demandez d'abord ces 3 choses",
-   "about": "Nous n'avons jamais demandé combien coûtait notre bateau dans le port d'Antalya. Demandez le prix, les minutes et l'itinéraire avant de monter.",
+   "title": "Excursion en bateau à Antalya : demandez d'abord ces 3 choses",
+   "about": "Nous n'avons jamais demandé le prix de notre bateau au port d'Antalya. Demandez le prix, la durée et l'itinéraire avant de monter.",
    "guide": "Prix, horaires, sources et nos chronométrages :",
-   "facts": "Notre trajet a duré 42 minutes et est passé par une petite cascade sur les falaises de la ville. Sur les voyages organisés coréens, une promenade en bateau était affichée à €60 ($65) ; les excursions d'une journée incluant un bateau coûtaient entre $27 et $49.",
+   "facts": "Notre trajet a duré 42 minutes et est passé devant une petite cascade sur les falaises de la ville. Dans les voyages organisés coréens, une promenade en bateau était affichée à 60 € (65 $) ; les excursions d'une journée incluant un bateau coûtaient environ 27 à 49 $.",
    "chapters": "",
    "end": "Nos propres photos, vidéos et chronométrages d'un voyage de groupe en hiver ; les visages sont floutés. La narration est une voix d'IA synthétique (Google Gemini) et la musique est créée par notre propre script. Prix et règles vérifiés en décembre 2026 : consultez la page officielle avant de partir."
   },
   "de": {
-   "title": "Antalya Bootstour: Frag zuerst diese 3 Dinge",
-   "about": "Wir haben nie gefragt, was unser Boot im Hafen von Antalya kostet. Frag nach dem Preis, den Minuten und der Route, bevor du einsteigst.",
+   "title": "Bootstour in Antalya: Frag zuerst diese 3 Dinge",
+   "about": "Wir haben nie gefragt, was unser Boot im Hafen von Antalya kostet. Frag nach Preis, Dauer und Route, bevor du einsteigst.",
    "guide": "Preise, Öffnungszeiten, Quellen und unsere Zeiten:",
-   "facts": "Unsere Fahrt dauerte 42 Minuten und führte an einem kleinen Wasserfall an den Klippen der Stadt vorbei. Bei koreanischen Pauschalreisen wurde eine Bootsfahrt mit €60 ($65) angegeben; Tagestouren, die ein Boot einschließen, kosteten etwa $27 bis $49.",
+   "facts": "Unsere Fahrt dauerte 42 Minuten und führte an einem kleinen Wasserfall an den Klippen der Stadt vorbei. Bei koreanischen Pauschalreisen war eine Bootsfahrt mit 60 € (65 $) angegeben; Tagestouren mit Boot kosteten etwa 27 bis 49 $.",
    "chapters": "",
    "end": "Unsere eigenen Fotos, Clips und Zeiten von einer winterlichen Gruppenreise; Gesichter sind unkenntlich gemacht. Die Erzählung ist eine synthetische KI-Stimme (Google Gemini) und die Musik wurde durch unser eigenes Skript erstellt. Preise und Regeln im Dezember 2026 überprüft: Überprüfe die offizielle Seite, bevor du gehst."
   },
@@ -91,15 +95,15 @@
   },
   "hi": {
    "title": "अंताल्या बोट टूर: पहले ये 3 बातें पूछ लें",
-   "about": "हमने कभी नहीं पूछा कि हमारी अंताल्या हार्बर बोट की कीमत क्या है। नाव पर चढ़ने से पहले कीमत, मिनट और मार्ग के बारे में पूछें।",
+   "about": "हमने कभी नहीं पूछा कि अंताल्या हार्बर की हमारी नाव का किराया कितना है। नाव पर चढ़ने से पहले किराया, समय और रूट पूछ लें।",
    "guide": "कीमतें, घंटे, स्रोत और हमारे समय:",
-   "facts": "हमारी यात्रा में 42 मिनट लगे और शहर की चट्टानों पर एक छोटे से झरने से गुज़रे। कोरियाई पैकेज टूर पर नाव की सवारी €60 ($65) पर सूचीबद्ध थी; एक नाव सहित दिन के दौरे की कीमत लगभग $27 से $49 थी।",
+   "facts": "हमारी सवारी 42 मिनट की थी और शहर की चट्टानों से गिरते एक छोटे झरने के पास से गुज़री। कोरियन पैकेज टूर में नाव की सवारी €60 ($65) की थी; नाव वाले दिन भर के टूर लगभग $27 से $49 के थे।",
    "chapters": "",
    "end": "सर्दियों के समूह दौरे से हमारी खुद की तस्वीरें, क्लिप और समय; चेहरे धुंधले हैं। वर्णन एक कृत्रिम AI आवाज़ (Google Gemini) है और संगीत हमारी खुद की स्क्रिप्ट द्वारा बनाया गया है। कीमतें और नियम दिसंबर 2026 में जांचे गए: जाने से पहले आधिकारिक पृष्ठ की जांच करें।"
   },
   "id": {
    "title": "Tur Perahu Antalya: Tanyakan 3 Hal Ini Dulu",
-   "about": "Kami tidak pernah menanyakan berapa biaya perahu pelabuhan Antalya kami. Tanyakan harga, menit, dan rutenya sebelum Anda naik.",
+   "about": "Kami tidak pernah menanyakan ongkos perahu kami di pelabuhan Antalya. Tanyakan harga, lama perjalanan, dan rutenya sebelum kamu naik.",
    "guide": "Harga, jam, sumber, dan waktu kami:",
    "facts": "Perjalanan kami memakan waktu 42 menit dan melewati air terjun kecil di tebing kota. Pada paket tur Korea, perjalanan perahu terdaftar seharga €60 ($65); tur harian yang termasuk perahu berkisar antara $27 hingga $49.",
    "chapters": "",
@@ -112,6 +116,38 @@
    "facts": "Chuyến đi của chúng tôi mất 42 phút và đi qua một thác nước nhỏ trên vách đá của thành phố. Trong các tour trọn gói của Hàn Quốc, chuyến đi thuyền được niêm yết với giá €60 ($65); các tour du lịch trong ngày bao gồm cả đi thuyền có giá khoảng $27 đến $49.",
    "chapters": "",
    "end": "Hình ảnh, video và thời gian của chính chúng tôi từ một chuyến du lịch theo nhóm vào mùa đông; các khuôn mặt đã được làm mờ. Lời thuyết minh là giọng nói AI tổng hợp (Google Gemini) và âm nhạc được tạo bởi kịch bản riêng của chúng tôi. Giá và các quy định được kiểm tra vào tháng 12 năm 2026: hãy kiểm tra trang web chính thức trước khi bạn đi."
+  },
+  "ar": {
+   "title": "جولة قارب أنطاليا: اسألوا عن هذه الأشياء الثلاثة أولاً",
+   "about": "لم نسأل أبداً عن تكلفة قاربنا في ميناء أنطاليا. اسألوا عن السعر، والمدة، والمسار قبل الصعود.",
+   "guide": "الأسعار، أوقات العمل، المصادر وتوقيتاتنا:",
+   "facts": "استغرقت رحلتنا 42 دقيقة ومرت بشلال صغير على جروف المدينة. في الجولات السياحية الكورية، سُجلت جولة القارب بـ 60 يورو (65 دولاراً)؛ وتتراوح الجولات اليومية التي تشمل رحلة بالقارب من 27 إلى 49 دولاراً.",
+   "end": "صورنا ومقاطعنا وتوقيتاتنا الخاصة من جولة جماعية شتوية؛ تم تمويه الوجوه. التعليق الصوتي مولد بالذكاء الاصطناعي (Google Gemini) والموسيقى من إعدادنا. تم التحقق من الأسعار والقوانين في ديسمبر 2026: تحقق من الصفحة الرسمية قبل ذهابك.",
+   "chapters": ""
+  },
+  "ru": {
+   "title": "Морская прогулка в Анталье: сначала узнайте эти 3 вещи",
+   "about": "Мы так и не спросили, сколько стоила наша лодка в порту Антальи. Узнайте цену, время в пути и маршрут до того, как вы зайдете на борт.",
+   "guide": "Цены, часы работы, источники и наш хронометраж:",
+   "facts": "Наша поездка заняла 42 минуты и прошла мимо небольшого водопада на городских скалах. В корейских пакетных турах прогулка на лодке стоила €60 ($65); однодневные туры, включающие лодку, обходились примерно от $27 до $49.",
+   "end": "Наши собственные фото, видео и тайминги из зимнего группового тура; лица размыты. Озвучка — синтетический ИИ-голос (Google Gemini), музыка создана нашим собственным скриптом. Цены и правила проверены в декабре 2026: перед поездкой проверяйте официальный сайт.",
+   "chapters": ""
+  },
+  "tr": {
+   "title": "Antalya Tekne Turu: Önce Bu 3 Şeyi Sor",
+   "about": "Antalya limanındaki teknemizin fiyatını hiç sormadık. Tekneye adım atmadan önce fiyatı, süreyi ve rotayı sor.",
+   "guide": "Fiyatlar, saatler, kaynaklar ve zamanlamalarımız:",
+   "facts": "Yolculuğumuz 42 dakika sürdü ve şehir falezlerindeki küçük bir şelalenin yanından geçti. Kore çıkışlı paket turlarda tekne turu 60 € (65 $) olarak listelenmişti; tekne içeren günübirlik turlar ise yaklaşık 27 $ ile 49 $ arasındaydı.",
+   "end": "Kışın katıldığımız grup turundan kendi fotoğraflarımız, kliplerimiz ve zamanlamalarımız; yüzler bulanıklaştırıldı. Anlatım sentetik bir yapay zeka sesi (Google Gemini) ve müzik kendi yazılımımızla yapıldı. Fiyatlar ve kurallar Aralık 2026'da kontrol edildi: gitmeden önce resmi sayfayı kontrol et.",
+   "chapters": ""
+  },
+  "it": {
+   "title": "Gita in barca ad Antalya: chiedi prima queste 3 cose",
+   "about": "Non abbiamo mai chiesto quanto costasse la nostra barca nel porto di Antalya. Chiedi il prezzo, la durata e l'itinerario prima di salire.",
+   "guide": "Prezzi, orari, fonti e i nostri tempi:",
+   "facts": "Il nostro giro è durato 42 minuti ed è passato davanti a una piccola cascata sulle scogliere della città. Nei tour organizzati coreani un giro in barca costava €60 ($65); i tour di un giorno che includono la barca costavano dai $27 ai $49.",
+   "end": "Le nostre foto, i video e i tempi di un tour di gruppo invernale; i volti sono oscurati. La narrazione è una voce sintetica IA (Google Gemini) e la musica è generata da un nostro script. Prezzi e regole controllati a dicembre 2026: controlla la pagina ufficiale prima di partire.",
+   "chapters": ""
   }
  }
 }

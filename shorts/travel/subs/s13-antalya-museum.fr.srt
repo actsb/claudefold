@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:02,333
+Ce musée a un prix d'entrée.
+
+2
+00:00:02,333 --> 00:00:03,999
+Il n'a pas de bâtiment.
+
+3
+00:00:04,039 --> 00:00:07,873
+Les autorités craignaient que le musée d'Antalya ne résiste pas à un séisme.
+
+4
+00:00:07,873 --> 00:00:10,670
+La démolition a commencé en septembre 2025.
+
+5
+00:00:10,710 --> 00:00:13,953
+Un nouveau musée est prévu au même endroit.
+
+6
+00:00:13,993 --> 00:00:20,247
+Pourtant, la grille officielle des tarifs 2027 lui donne encore un prix : 16 €.
+
+7
+00:00:20,287 --> 00:00:23,914
+Allez à Pergé, ou à la porte d'Hadrien, qui est gratuite.
+
+8
+00:00:23,954 --> 00:00:26,942
+Et vérifiez avant de garder une après-midi, car

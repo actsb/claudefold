@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:03,629
+On n'a jamais demandé le prix de ce bateau. Demandez avant.
+
+2
+00:00:03,669 --> 00:00:05,792
+Le vieux port d'Antalya, en Turquie.
+
+3
+00:00:05,792 --> 00:00:08,046
+Le trajet a duré 42 minutes.
+
+4
+00:00:08,086 --> 00:00:12,081
+Minute 11 : une petite cascade, tombant des falaises de la ville.
+
+5
+00:00:12,121 --> 00:00:14,869
+Minute 13 : la pleine mer. Puis le retour.
+
+6
+00:00:14,909 --> 00:00:19,574
+Dans les voyages organisés coréens, un tour en bateau ici coûtait 65 dollars.
+
+7
+00:00:19,574 --> 00:00:23,035
+Les excursions d'un jour avec bateau commençaient à 27.
+
+8
+00:00:23,075 --> 00:00:27,585
+Alors : quel prix, combien de minutes, et jusqu'où ? Retenez notre erreur :

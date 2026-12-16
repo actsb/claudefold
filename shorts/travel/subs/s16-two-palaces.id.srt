@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:03,625
+Dua istana Istanbul. Masing-masing tutup di hari berbeda.
+
+2
+00:00:03,665 --> 00:00:05,744
+Dolmabahçe tutup pada hari Senin.
+
+3
+00:00:05,744 --> 00:00:07,708
+Topkapi tutup pada hari Selasa.
+
+4
+00:00:07,708 --> 00:00:09,912
+Keduanya tutup saat Tahun Baru.
+
+5
+00:00:09,952 --> 00:00:12,209
+Topkapi harganya $54, termasuk Harem.
+
+6
+00:00:12,209 --> 00:00:14,067
+Dolmabahçe harganya $47 secara daring.
+
+7
+00:00:14,107 --> 00:00:17,128
+Kami catat waktu keduanya. Sekitar satu jam di Topkapi.
+
+8
+00:00:17,128 --> 00:00:21,481
+Satu setengah jam di Dolmabahçe, beserta antrean tiketnya.
+
+9
+00:00:21,521 --> 00:00:25,137
+Satu hari untuk keduanya? Pilih hari Rabu sampai Minggu.
+
+10
+00:00:25,177 --> 00:00:28,402
+Jadi periksa harinya sebelum kamu membeli tiket:

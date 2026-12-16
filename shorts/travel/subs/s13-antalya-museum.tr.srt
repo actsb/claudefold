@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:02,333
+Bu müzenin bir bilet fiyatı var.
+
+2
+00:00:02,333 --> 00:00:03,999
+Ama binası yok.
+
+3
+00:00:04,039 --> 00:00:07,873
+Yetkililer, Antalya Müzesi'nin depreme dayanamayabileceği sonucuna vardı.
+
+4
+00:00:07,873 --> 00:00:10,670
+Yıkım Eylül 2025'te başladı.
+
+5
+00:00:10,710 --> 00:00:13,953
+Aynı yere yenisinin yapılması planlanıyor.
+
+6
+00:00:13,993 --> 00:00:20,247
+Yine de 2027 resmi fiyat listesinde hâlâ bileti var: yabancılara 16 euro.
+
+7
+00:00:20,287 --> 00:00:23,914
+Perge'ye veya ücretsiz olan Hadrian Kapısı'na git.
+
+8
+00:00:23,954 --> 00:00:26,942
+Öğleden sonranı ayırmadan önce kontrol et, çünkü

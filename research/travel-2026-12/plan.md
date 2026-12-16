@@ -123,4 +123,4 @@ No FAQ block, no FAQPage markup, no product links. Only the hubs link to a produ
 | Jan 09 14:30 | Jan 10 04:30 | Antalya Boat Tour: Ask These 3 Things First | `ayHDiYDwfro` (s21-antalya-boat) |
 | Jan 10 12:30 | Jan 11 02:30 | Turkey in 6 Winter Days by Bus: We Timed the Tour | `4VETUzVf5p0` (long2-turkey) |
 
-English caption files are on 11 of the 23 videos (daily API quota). The captions are also burned into every picture. The rest: `python scripts/travel_upload.py --captions <how many> en`, 400 units each, with the routine's 18:53 Korea run kept in mind.
+Subtitles: 11 languages on every video, see `subtitle-languages.md`.

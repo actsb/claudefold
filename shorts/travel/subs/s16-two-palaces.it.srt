@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:03,625
+Due palazzi di Istanbul. Ognuno chiude in un giorno diverso.
+
+2
+00:00:03,665 --> 00:00:05,744
+Dolmabahçe è chiuso il lunedì.
+
+3
+00:00:05,744 --> 00:00:07,708
+Il Topkapi è chiuso il martedì.
+
+4
+00:00:07,708 --> 00:00:09,912
+Entrambi chiudono a Capodanno.
+
+5
+00:00:09,952 --> 00:00:12,209
+Il Topkapi costa 54 $, Harem incluso.
+
+6
+00:00:12,209 --> 00:00:14,067
+Dolmabahçe costa 47 $ online.
+
+7
+00:00:14,107 --> 00:00:17,128
+Li abbiamo cronometrati. Circa un'ora al Topkapi.
+
+8
+00:00:17,128 --> 00:00:21,481
+Un'ora e mezza a Dolmabahçe, con la fila per i biglietti.
+
+9
+00:00:21,521 --> 00:00:25,137
+Un giorno per entrambi? Vai da mercoledì a domenica.
+
+10
+00:00:25,177 --> 00:00:28,402
+Controlla il giorno della settimana prima di fare il biglietto:

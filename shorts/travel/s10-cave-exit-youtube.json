@@ -13,7 +13,11 @@
   "zh-Hans",
   "hi",
   "id",
-  "vi"
+  "vi",
+  "ar",
+  "ru",
+  "tr",
+  "it"
  ],
  "tags": [
   "Georgia country",
@@ -35,7 +39,7 @@
   },
   "es": {
    "title": "Cueva de Prometeo: sales por otro lado, no por donde entraste",
-   "about": "No sales de la Cueva de Prometeo por donde entraste. Un largo túnel te deja en el aparcamiento.",
+   "about": "No sales de la Cueva de Prometeo por donde entraste. Un largo túnel te deja en el estacionamiento.",
    "guide": "Precios, horarios, fuentes y nuestros tiempos:",
    "facts": "Pasamos 41 minutos dentro, en invierno, con un guía. Lleva calzado con buen agarre y lleva tu bolso contigo.",
    "chapters": "",
@@ -51,7 +55,7 @@
   },
   "fr": {
    "title": "Grotte de Prométhée : on sort ailleurs, pas par là où on entre",
-   "about": "Vous ne quittez pas la Grotte de Prométhée par là où vous êtes entré. Un long tunnel vous dépose au parking.",
+   "about": "On ne sort pas de la grotte de Prométhée par là où on est entré. Un long tunnel débouche sur le parking.",
    "guide": "Prix, horaires, sources et nos durées :",
    "facts": "Nous avons passé 41 minutes à l'intérieur, en hiver, avec un guide. Portez des chaussures adhérentes et prenez votre sac avec vous.",
    "chapters": "",
@@ -61,9 +65,9 @@
    "title": "Prometheus-Höhle: Man kommt nicht da raus, wo man reingeht",
    "about": "Man verlässt die Prometheus-Höhle nicht auf dem gleichen Weg, auf dem man gekommen ist. Ein langer Tunnel führt zum Parkplatz hinaus.",
    "guide": "Preise, Öffnungszeiten, Quellen und unsere Zeiten:",
-   "facts": "Wir verbrachten 41 Minuten drinnen, im Winter, mit einem Guide. Tragen Sie rutschfeste Schuhe und nehmen Sie Ihre Tasche mit.",
+   "facts": "Wir waren 41 Minuten drinnen, im Winter, mit einem Guide. Trag rutschfeste Schuhe und nimm deine Tasche mit.",
    "chapters": "",
-   "end": "Unsere eigenen Fotos, Clips und Zeiten von einer Gruppentour im Winter; Gesichter sind unkenntlich gemacht. Die Erzählung ist eine synthetische KI-Stimme (Google Gemini) und die Musik wurde durch unser eigenes Skript erstellt. Preise und Regeln überprüft im Dezember 2026: Überprüfen Sie die offizielle Seite, bevor Sie gehen."
+   "end": "Unsere eigenen Fotos, Clips und Zeiten von einer Gruppentour im Winter; Gesichter sind unkenntlich gemacht. Die Erzählung ist eine synthetische KI-Stimme (Google Gemini) und die Musik wurde durch unser eigenes Skript erstellt. Preise und Regeln überprüft im Dezember 2026: Schau vor der Reise auf die offizielle Seite."
   },
   "ja": {
    "title": "プロメテウス洞窟：入った場所とは違う別の出口から出ます",
@@ -90,8 +94,8 @@
    "end": "来自冬季团队游的我们自己的照片、视频和时间记录；人脸已模糊处理。旁白是合成的AI语音（Google Gemini），音乐由我们自己的脚本制作。价格和规则于2026年12月核实：出发前请查看官方网页。"
   },
   "hi": {
-   "title": "प्रोमेथियस केव: आप वहां से बाहर नहीं निकलते जहां से घुसे थे",
-   "about": "आप प्रोमेथियस केव से उस रास्ते से बाहर नहीं निकलते जिससे आप आए थे। एक लंबी सुरंग आपको पार्किंग स्थल पर निकालती है।",
+   "title": "प्रोमेथियस गुफा: आप वहां से बाहर नहीं निकलते जहां से घुसे थे",
+   "about": "आप प्रोमेथियस गुफा से उस रास्ते बाहर नहीं निकलते जिससे आए थे। एक लंबी सुरंग आपको पार्किंग में निकालती है।",
    "guide": "कीमतें, घंटे, स्रोत और हमारा समय:",
    "facts": "हमने सर्दियों में, एक गाइड के साथ, अंदर 41 मिनट बिताए। अच्छी ग्रिप वाले जूते पहनें और अपना बैग अपने साथ ले जाएं।",
    "chapters": "",
@@ -99,9 +103,9 @@
   },
   "id": {
    "title": "Gua Prometheus: Pintu Keluarnya Beda dari Pintu Masuk",
-   "about": "Anda tidak keluar dari Gua Prometheus dari jalan Anda masuk. Sebuah terowongan panjang akan membawa Anda keluar di tempat parkir.",
+   "about": "Kamu tidak keluar dari Gua Prometheus lewat jalan masuk. Terowongan panjang membawamu keluar di tempat parkir.",
    "guide": "Harga, jam operasional, sumber, dan waktu kami:",
-   "facts": "Kami menghabiskan 41 menit di dalam, pada musim dingin, bersama pemandu. Kenakan sepatu yang tidak licin dan bawa tas Anda bersama Anda.",
+   "facts": "Kami menghabiskan 41 menit di dalam, pada musim dingin, bersama pemandu. Pakai sepatu yang tidak licin dan bawa tasmu.",
    "chapters": "",
    "end": "Foto, klip, dan catatan waktu kami sendiri dari tur grup musim dingin; wajah disensor. Narasi menggunakan suara AI sintetis (Google Gemini) dan musik dibuat oleh skrip kami sendiri. Harga dan aturan diperiksa pada Desember 2026: periksa halaman resmi sebelum Anda pergi."
   },
@@ -112,6 +116,38 @@
    "facts": "Chúng tôi đã dành 41 phút bên trong, vào mùa đông, với một hướng dẫn viên. Hãy mang giày có độ bám tốt và mang theo túi xách của bạn.",
    "chapters": "",
    "end": "Hình ảnh, video clip và thời gian của chính chúng tôi từ chuyến tham quan theo nhóm vào mùa đông; các khuôn mặt đã được làm mờ. Lời thuyết minh là giọng nói AI tổng hợp (Google Gemini) và âm nhạc được tạo bởi tập lệnh riêng của chúng tôi. Giá cả và quy định đã được kiểm tra vào tháng 12 năm 2026: hãy kiểm tra trang web chính thức trước khi bạn đi."
+  },
+  "ar": {
+   "title": "كهف بروميثيوس: باب الخروج ليس باب الدخول",
+   "about": "لن تغادروا كهف بروميثيوس من طريق الدخول نفسه. سيخرجكم نفق طويل عند موقف السيارات.",
+   "guide": "الأسعار، أوقات العمل، المصادر ومواعيدنا:",
+   "facts": "قضينا 41 دقيقة بالداخل في الشتاء مع مرشد. ارتدوا أحذية مانعة للانزلاق وخذوا حقائبكم معكم.",
+   "end": "صورنا ومقاطعنا ومواعيدنا الخاصة من جولة شتوية جماعية؛ تم تمويه الوجوه. التعليق الصوتي باستخدام ذكاء اصطناعي (Google Gemini) والموسيقى من برمجتنا الخاصة. تم التحقق من الأسعار والقوانين في ديسمبر 2026: تحقق من الصفحة الرسمية قبل الذهاب.",
+   "chapters": ""
+  },
+  "ru": {
+   "title": "Пещера Прометея: выход не там, где вход",
+   "about": "Из пещеры Прометея вы выходите не там, где зашли. Длинный туннель выводит вас на парковку.",
+   "guide": "Цены, часы работы, источники и наш хронометраж:",
+   "facts": "Мы провели внутри 41 минуту, зимой, с гидом. Надевайте обувь с хорошим сцеплением и берите сумку с собой.",
+   "end": "Наши собственные фото, видео и хронометраж из зимнего группового тура; лица размыты. Озвучка создана искусственным интеллектом (Google Gemini), музыка написана нашим скриптом. Цены и правила проверены в декабре 2026 года: перед поездкой проверяйте официальную страницу.",
+   "chapters": ""
+  },
+  "tr": {
+   "title": "Prometheus Mağarası: Girdiğin Yerden Çıkmıyorsun",
+   "about": "Prometheus Mağarası'ndan geldiğin yoldan çıkmıyorsun. Uzun bir tünel seni otoparka çıkarıyor.",
+   "guide": "Fiyatlar, saatler, kaynaklar ve zamanlamalarımız:",
+   "facts": "Kışın içeride rehberle 41 dakika geçirdik. Altı kaymaz ayakkabılar giy ve çantanı yanına al.",
+   "end": "Kışın yapılan bir grup turundan kendi fotoğraflarımız, videolarımız ve zamanlamalarımız; yüzler bulanıklaştırıldı. Dış ses sentetik bir yapay zeka sesi (Google Gemini) ve müzik kendi yazılımımızla yapıldı. Fiyatlar ve kurallar Aralık 2026'da kontrol edildi: gitmeden önce resmi sayfayı kontrol et.",
+   "chapters": ""
+  },
+  "it": {
+   "title": "Grotta di Prometeo: non si esce da dove si entra",
+   "about": "Dalla Grotta di Prometeo non si esce da dove si è entrati. Un lungo tunnel ti fa uscire al parcheggio.",
+   "guide": "Prezzi, orari, fonti e i nostri tempi:",
+   "facts": "Abbiamo trascorso 41 minuti all'interno, in inverno, con una guida. Indossa scarpe antiscivolo e porta la tua borsa con te.",
+   "end": "Le nostre foto, clip e tempi da un tour di gruppo invernale; i volti sono sfocati. La narrazione è una voce IA sintetica (Google Gemini) e la musica è creata dal nostro script. Prezzi e regole verificati a dicembre 2026: controlla la pagina ufficiale prima di partire.",
+   "chapters": ""
   }
  }
 }

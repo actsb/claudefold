@@ -2,13 +2,11 @@
 """Translate, upload and schedule the travel videos (shorts/travel/meta.json) on the Prof H Lab channel.
 
   python scripts/travel_upload.py --translate [id ...]   # 11-language titles and descriptions into shorts/travel/<id>-youtube.json (Gemini text)
-  python scripts/travel_upload.py --subs [id ...]        # translated subtitle files .local/travel/video/<id>.<lang>.srt (6 languages, long-forms 11)
   python scripts/travel_upload.py --upload [id ...]      # upload as private with publishAt; skips a video already recorded
-  python scripts/travel_upload.py --captions N [langs]   # add up to N caption tracks (400 quota units each), English first
   python scripts/travel_upload.py --status               # what YouTube has: privacy, time, processing, captions
   python scripts/travel_upload.py --meta [id ...]        # send the current title, description and translations again
 
-Kept apart from youtube_schedule.py: IDs and times go to shorts/travel-ids.json, so the daily routine never picks these up.
+Subtitle tracks: scripts/travel_subs.py. Kept apart from youtube_schedule.py: IDs and times go to shorts/travel-ids.json, so the daily routine never picks these up.
 Videos stay in .local/travel/video (the owner's own photos are not committed). Narration is synthetic, so containsSyntheticMedia is true.
 """
 import json, pathlib, re, sys, urllib.error, urllib.request, uuid
@@ -16,7 +14,6 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import toon_voice as V, youtube_upload as Y
 ROOT = pathlib.Path(__file__).resolve().parent.parent; T = ROOT / "shorts" / "travel"; VID = ROOT / ".local" / "travel" / "video"; REC = ROOT / "shorts" / "travel-ids.json"
 LANGS = {"es": "Spanish", "pt": "Portuguese (Brazil)", "fr": "French", "de": "German", "ja": "Japanese", "ko": "Korean", "zh-Hans": "Chinese (Simplified)", "hi": "Hindi", "id": "Indonesian", "vi": "Vietnamese"}
-SUBS = ["id", "vi", "pt", "es", "ko"]
 END = ("Our own photos, clips and timings from a winter group tour; faces are blurred. The narration is a synthetic AI voice (Google Gemini) and the music is made by our own script. "
        "Prices and rules checked in December 2026: check the official page before you go.")
 
@@ -78,7 +75,7 @@ def titles(ids):
 def body(i, m):
     x = json.loads((T / f"{i}-youtube.json").read_text(encoding="utf-8"))["text"]; x["en"]["chapters"] = chapters(i)
     sn = {"title": m["title"], "description": describe(i, m, x["en"], x["en"]["end"])[:5000], "tags": m["tags"], "categoryId": "19", "defaultLanguage": "en", "defaultAudioLanguage": "en"}
-    return sn, {l: {"title": x[l]["title"][:100], "description": describe(i, m, x[l], x[l]["end"])[:5000]} for l in LANGS}
+    return sn, {l: {"title": x[l]["title"][:100], "description": describe(i, m, x[l], x[l]["end"])[:5000]} for l in x if l != "en"}
 
 def upload(ids):
     M = meta(); tok = Y.token()
@@ -104,30 +101,6 @@ def remeta(ids):
     for i in ids or r:
         sn, loc = body(i, M[i]); Y.call(tok, "PUT", f"{Y.API}/videos?part=snippet,localizations", json.dumps({"id": r[i]["video"], "snippet": sn, "localizations": loc}).encode()); r[i]["title"] = M[i]["title"]; save(r); print("updated", i)
 
-def subs(ids):
-    for i in ids or meta():
-        f = VID / f"{i}.en.srt"; cues = [c.split("\n", 2) for c in f.read_text(encoding="utf-8").strip().split("\n\n")]; langs = list(LANGS) if i.startswith("long") else SUBS
-        todo = [l for l in langs if not (VID / f"{i}.{l}.srt").exists()]
-        for k in range(0, len(todo), 5):
-            part = todo[k:k + 5]; lines = {str(n): c[2] for n, c in enumerate(cues)}
-            out = gem("Translate these subtitle cues of a spoken travel video. Keep the numbering: every cue gets the part of the sentence that fits there, short and natural; keep numbers, prices and place names; 'Georgia' is the country. Answer with JSON {language code: {cue number: text}}.\n"
-                      f"Languages: {json.dumps({l: LANGS[l] for l in part})}\nCues: {json.dumps(lines, ensure_ascii=False)}")
-            for l in part:
-                if set(out.get(l, {})) != set(lines): print(f"  {i} {l}: cue numbers differ, skipped"); continue
-                (VID / f"{i}.{l}.srt").write_text("\n".join(f"{c[0]}\n{c[1]}\n{out[l][str(n)]}\n" for n, c in enumerate(cues)), encoding="utf-8")
-        print("subtitles", i)
-
-def captions(n, langs):
-    r = rec(); tok = Y.token(); order = langs or ["en"] + list(LANGS)
-    for l in order:
-        for i in sorted(r, key=lambda k: r[k]["at"]):
-            f = VID / f"{i}.{l}.srt"
-            if n <= 0: return
-            if l in r[i]["captions"] or not f.exists(): continue
-            b = uuid.uuid4().hex
-            d = (f"--{b}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n" + json.dumps({"snippet": {"videoId": r[i]["video"], "language": l, "name": "", "isDraft": False}}) + f"\r\n--{b}\r\nContent-Type: application/octet-stream\r\n\r\n").encode() + f.read_bytes() + f"\r\n--{b}--\r\n".encode()
-            Y.call(tok, "POST", "https://www.googleapis.com/upload/youtube/v3/captions?uploadType=multipart&part=snippet", d, f"multipart/related; boundary={b}"); r[i]["captions"].append(l); save(r); n -= 1; print("captions", i, l, flush=True)
-
 def status():
     r = rec(); tok = Y.token(); ids = [x["video"] for x in r.values()]; by = {}
     for k in range(0, len(ids), 50):
@@ -142,8 +115,6 @@ if __name__ == "__main__":
     if not a: sys.exit(__doc__)
     if a[0] == "--translate": translate(a[1:])
     elif a[0] == "--titles": titles(a[1:])
-    elif a[0] == "--subs": subs(a[1:])
     elif a[0] == "--upload": upload(a[1:])
-    elif a[0] == "--captions": captions(int(a[1]), a[2:])
     elif a[0] == "--meta": remeta(a[1:])
     else: status()
