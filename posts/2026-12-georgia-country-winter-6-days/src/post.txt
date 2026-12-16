@@ -1,0 +1,64 @@
+title: Georgia (Country) Winter Itinerary: 6 Days by Road
+desc: Six winter days by road: our leg times with stops, the 30,000 GEL insurance every visitor needs, US entry rules and current train fares.
+place: Georgia (country)
+checked: December 16, 2026
+---
+!cover | Two rivers of different colors meeting below Jvari Monastery near Mtskheta, Georgia, in winter
+Yes, six days is enough for a winter loop from Tbilisi to the Black Sea and back, if you can take long days on a bus: the last one had about seven and a half hours between stops, a one-hour meal included. Americans need no visa, but every visitor needs health and accident insurance. Hate buses? Stay in Tbilisi and take day trips.
+
+## The six days, with our real times
+| Day | Route | Time between stops | Weather we had |
+| 1 | Tbilisi, day and evening | In town | Gray by day |
+| 2 | Jvari Monastery and Mtskheta, back to Tbilisi | About 30 min to Jvari | Blue sky |
+| 3 | Uplistsikhe, Gori, Kutaisi | About 2 h, then 40 min, then 2 h 20 min | Blue sky |
+| 4 | Prometheus Cave, the black-sand coast, Batumi | About 2 h 40 min from the cave to the beach | Overcast |
+| 5 | Batumi and the coast north of it | In town | Overcast |
+| 6 | Katskhi Pillar, back to Tbilisi | About 3 h 30 min, then 4 h | Rain and fog |
+
+The times are gaps between our photos, so they include short stops. The 4 hours on day 6 include a roadside meal of just over an hour. This is a tour-group pace. Treat it as the minimum.
+
+The four-lane Rikoti highway between east and west Georgia opened in full at the end of December 2025 ([Civil Georgia](https://civil.ge/archives/716286)), so your drive may be shorter than ours. Check a map app.
+
+!fig route | Schematic route map: Tbilisi, Mtskheta, Uplistsikhe and Gori, Kutaisi, Batumi, Katskhi Pillar and back to Tbilisi | Our loop as a sketch, not to scale. Leg times are ours, with stops.
+
+## Do Americans need a visa for Georgia?
+No. The State Department says US citizens can stay up to 365 days without one, and that overstays are fined ([travel.state.gov](https://travel.state.gov/en/international-travel/travel-advisories/georgia.html)). Two rules matter more:
+
+- **Insurance.** Since January 1, 2026 visitors must hold health and accident insurance of at least 30,000 GEL (about $11,600) for every day of the stay, arrival and departure days included. It can be paper or electronic, in English or Georgian, from a foreign insurer ([Georgian foreign ministry](https://switzerland.mfa.gov.ge/en/news/370174-saqartveloshi-mogzaurobis-msurvelta-sakuradghebod), [US Embassy](https://ge.usembassy.gov/georgia-to-require-insurance-for-all-tourists-starting-1-1-2026/)). The airline or the border officer may ask for it ([gov.uk](https://www.gov.uk/foreign-travel-advice/georgia/entry-requirements)). A credit card's trip cover may not say "accident" or show the limit, so carry a certificate that does.
+- **Medicine.** Georgia's drug rules are strict. Over-the-counter medicines that contain codeine are illegal, and prescription medicine should travel with the prescription and its original box ([gov.uk](https://www.gov.uk/foreign-travel-advice/georgia/entry-requirements)). If you take an opioid, a stimulant or a strong sedative, ask the Georgian embassy before you pack it.
+
+## Is it safe right now?
+The State Department had Georgia at Level 1, its lowest level, when we checked, and says not to travel to South Ossetia and Abkhazia, which are occupied by Russia ([advisory list](https://travel.state.gov/en/international-travel/travel-advisories.html)). None of our stops is inside them. Demonstrations are common in front of Parliament on Rustaveli Avenue in Tbilisi; the British government advises visitors to stay away from them ([gov.uk](https://www.gov.uk/foreign-travel-advice/georgia/safety-and-security)). In winter, pack a small carbon monoxide alarm if you rent an apartment with a gas heater.
+
+!photo tbilisi_067 | Sunset over the roofs of Tbilisi seen from the Narikala ridge | Day 1: Tbilisi from the ridge beside Narikala Fortress.
+
+## What it costs to get around
+| What | Price | Note |
+| Train Tbilisi to Batumi | 35 / 75 / 125 GEL ($14 / $29 / $48) | Two a day in winter, 4 h 1 min ([guide, November 2026](https://thegeorgianguide.com/practical-info/georgia-trains-guide/)) |
+| Driving Tbilisi to Batumi | 372 km (231 mi), about 5 h 40 min without stops | [Guide](https://thegeorgianguide.com/practical-info/tbilisi-to-batumi/) |
+| Bolt from Tbilisi airport | About 18 to 25 GEL ($7 to $10) by day, 30 to 40 GEL ($12 to $15) at night | [Guide](https://thegeorgianguide.com/guides/getting-around-georgia/) |
+| Money | 1 GEL is about $0.39 | [National Bank of Georgia](https://nbg.gov.ge/), December 16, 2026 |
+
+Bolt is the local answer to Uber. ATMs take Visa and Mastercard, but villages have few. Outlets are the European two-round-pin type, 220 volts, so bring an adapter.
+
+We did not take the train; our group went by road. If you are on your own, take the train to Batumi, then hire a driver for the way back and sleep in Kutaisi, so the cave and the pillar fall on different days. There was no nonstop flight from the US when we checked; Istanbul and Athens are two one-stop connections.
+
+!photo uplistsikhe_010 | A carved cave hall at Uplistsikhe under a blue winter sky | Day 3: Uplistsikhe, a town cut into rock.
+
+## One small country, two winters
+The surprise was how sharply the weather changed. Tbilisi gets roughly 20 to 27 inches of rain and snow a year; Batumi, on the Black Sea, gets about 96 ([Tbilisi](https://en.wikipedia.org/wiki/Tbilisi), [Batumi](https://en.wikipedia.org/wiki/Batumi)). We had hard blue sky in the east and gray, wet days in the west, in the same week. January highs and lows average 44°F and 31°F in Tbilisi, and 44°F and 40°F in Batumi, according to the same pages. Pack a warm coat and a real raincoat.
+
+!photo batumi_068 | The wide pebble beach at Batumi under a gray winter sky | Day 5: the pebble beach at Batumi.
+
+## Mistakes to avoid
+- **Putting the pillar on the last day.** We reached Katskhi in fog and still had 4 hours to go. If the forecast is bad, give that day to Kutaisi.
+- **Planning Monday for caves.** Official pages disagree about Monday opening at Prometheus Cave, and guides disagree about Uplistsikhe. Go Tuesday to Sunday.
+- **Thinking in miles.** Short distances take long in the hills and in town traffic.
+- **Forgetting the new power bank rules.** Several airlines changed their limits in 2026, so check [the current rules](/2026/12/power-bank-recalls-and-airline-rules.html).
+
+!photo katskhi_002 | Katskhi Pillar rising into fog above wet stone steps | Day 6: Katskhi Pillar, in and out of the fog.
+
+## The city posts
+Each stop has its own post with prices, hours and our minutes. They go up over the next days and are all listed under [Georgia and Türkiye Trip](/search/label/Georgia%20and%20T%C3%BCrkiye%20Trip).
+
+!video long long1-georgia | Georgia (the country) in 6 winter days

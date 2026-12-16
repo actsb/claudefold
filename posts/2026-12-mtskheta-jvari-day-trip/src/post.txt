@@ -1,0 +1,54 @@
+title: Mtskheta Day Trip From Tbilisi: Jvari Costs and Timing
+desc: Jvari took us 21 minutes, old Mtskheta 3 h 39 min. Current bus and taxi fares from Tbilisi, and why the cheap bus won't reach the hilltop.
+place: Mtskheta, Georgia
+checked: December 16, 2026
+---
+!cover | The Aragvi and Mtkvari rivers meeting below Jvari Monastery, one green and one brown
+Mtskheta, Georgia's old capital, is the easiest half day out of Tbilisi: a minibus costs about 2 GEL ($0.77) and both big churches are free. The catch is Jvari, the hilltop church in every photo. The bus doesn't go up there. We spent 21 minutes at Jvari and 3 hours 39 minutes in the old town, lunch included.
+
+## Prices and hours
+| What | Price | Hours and notes |
+| Minibus from Didube, Tbilisi | About 2 GEL ($0.77) | Every 20 to 30 minutes, 25 to 35 minutes' ride ([guide](https://thegeorgianguide.com/destinations/mtskheta-guide/)) |
+| Taxi, town to Jvari | From about 15 GEL ($6) | One way. With waiting and the ride back, guides quote 15 to 30 GEL ($6 to $12). Agree on the wait first |
+| Hired driver from Tbilisi | About 81 GEL ($31) per car, one way | Same guide |
+| Svetitskhoveli Cathedral | Free | Gates 8 a.m. to 10 p.m. (checked by the guide in September). Groups are kept out during services, about 9 a.m. to 1 p.m. on Sunday and 5 to 8 p.m. on Saturday |
+| Jvari Monastery | Free | Doors from 10 a.m. |
+| Samtavro | Free | About 9 a.m. to dusk |
+
+GEL is the Georgian lari; 1 GEL is about $0.39.
+
+There is no train: the Mtskheta station is closed for restoration, according to the same guide. Some older pages still suggest one.
+
+## Does the bus go to Jvari Monastery?
+No. The minibus stops in the old town, across the river from the hill. Your choices are a taxi from town, a hired driver, or a Bolt from Tbilisi straight to Jvari first and the cheap minibus home from town. We would do the last one. One warning: it can be hard to find a Bolt on top of the hill, so ask your driver to wait and take you down.
+
+!photo mtskheta_026 | Jvari Monastery on its grassy hill under a blue winter sky | Jvari, built around 590 to 605. The wall on the right is the only shelter from the wind.
+
+## Our time, stop by stop
+!fig bars | Bar chart of our Mtskheta half day: Jvari 21 min, cathedral and souvenir street 31, riverside walk about 40, Samtavro 12 | Lunch, about an hour, and the gaps between stops are left out.
+
+- **Jvari, 21 minutes.** Fifteen of them went to the view. Two rivers, the Aragvi and the Mtkvari, meet below, and in winter they were two colors, one jade and one muddy, side by side before they mixed. The wind was strong enough to blow hair sideways.
+- **Svetitskhoveli and the souvenir street, 31 minutes.** There was scaffolding on one wall. A conservation program of up to 5 million GEL is planned for 2026 and 2027 ([Georgia Today](https://georgiatoday.ge/georgia-to-launch-rehabilitation-of-svetitskhoveli-cathedral-with-gel-5-million-program/)), so expect some.
+- **Riverside, about 40 minutes.** Jvari stays in sight on its hill the whole way.
+- **Samtavro, 12 minutes,** between tall cypresses just before sunset.
+
+We took 4 hours 47 minutes from Jvari to Samtavro as a group; on your own, allow at least five.
+
+!photo mtskheta_063 | Svetitskhoveli Cathedral behind its battlement wall in Mtskheta | Svetitskhoveli, finished in 1029. Georgian kings are buried inside.
+
+## The wine under the floor
+We ate at a riverside winery restaurant where round openings in the floor turned out to be wine jars. A qvevri is an egg-shaped clay jar buried to its neck; the wine is sealed in and left for five to six months. UNESCO lists the method as living heritage ([UNESCO](https://ich.unesco.org/en/RL/ancient-georgian-traditional-qvevri-wine-making-method-00870)). Khinkali, the big soup dumplings, are worth ordering too. Hold one by its knot and sip the broth first.
+
+!photo mtskheta_086 | Round openings of buried clay wine jars in a stone floor | Buried qvevri jars in a stone floor near Mtskheta.
+
+## What should you wear in the churches?
+Cover shoulders and knees. Women cover their hair, so carry a scarf; Samtavro is the strictest of the three. These are working churches. A wedding was under way when we walked into Svetitskhoveli, and we wished we had put the camera away sooner.
+
+!photo mtskheta_082 | The river at Mtskheta with yellow willows and Jvari on the far hill | The riverside walk, with Jvari on the hill at the center.
+
+## What we would do differently
+Sort out the ride up to Jvari before anything else, because the minibus leaves you below it. Dress for the hill, not for Tbilisi: the wind makes it much colder. And stay for more than one church, since the cathedral, the river and Samtavro are a short walk apart.
+
+We came by tour vehicle, so the bus and taxi fares are from guides, not from our receipts. Pair this with [one winter day in Tbilisi]({tbilisi}), or see the whole [six-day Georgia loop]({hub}).
+
+!video short s04-jvari-rivers | Jvari Monastery: two rivers, two colors

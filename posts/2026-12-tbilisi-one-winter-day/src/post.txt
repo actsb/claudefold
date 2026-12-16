@@ -1,0 +1,62 @@
+title: Tbilisi, Georgia (Country): One Winter Day, Timed
+desc: We timed a winter day in Georgia's capital: 1 h 55 min at the sights, 4 h 51 min in all. What's free, what's closed, and cable car fares.
+place: Tbilisi, Georgia
+checked: December 16, 2026
+---
+!cover | Tbilisi at sunset in winter, seen from the Narikala ridge
+One day covers Tbilisi's old town, one market and one sunset, if you stay central. We added the Chronicle of Georgia, a hilltop monument at the city's edge, and 1 hour 55 minutes of sights became a 4-hour-51-minute outing; driving and lunch took the rest. Most sights are free. With only one day, leave the monument out.
+
+## Prices and hours
+| What | Price | Hours and notes |
+| Narikala ridge and viewpoints | Free | The fortress interior is closed for restoration with no reopening date ([guide, September 2026](https://mytbilisi.ge/places/narikala)) |
+| Rike to Narikala cable car | About 2.50 GEL ($1) one way | Carry a Metromoney card; sources disagree on whether bank cards work ([guide, December 2026](https://thegeorgianguide.com/practical-info/tbilisi-public-transport/)) |
+| Metro or bus | 1 GEL ($0.39) with Metromoney | About 1.50 GEL with a foreign bank card (same guide) |
+| Dry Bridge market | Free to browse | Painters 10 a.m. to 5 p.m. daily ([tourism office](https://georgia.travel/flea-markets/painters-market)) |
+| Gabriadze clock | Free | Puppet show at noon and 7 p.m. ([tourism office](https://georgia.travel/gabriadze-clock-tower)) |
+| Chronicle of Georgia | Free, open air | Outside the center; most guides suggest a Bolt ride |
+
+GEL is the Georgian lari; 1 GEL is about $0.39.
+
+## Is Narikala Fortress open?
+Not inside. The walls are fenced off while they are restored, but the ridge path beside them, the viewpoints and the Mother of Georgia statue nearby are open. Stay on the path and don't cross the fences. For the view, the fortress hardly matters. We were on the ridge about 25 minutes before sunset and stayed 19 minutes, and in that time the roofs below us went from gray to pink. The statue is a 7-minute walk from the upper cable car station.
+
+!photo tbilisi_071 | Tbilisi's rooftops and cathedral turning gold at sunset, seen from the ridge | The view from the ridge. The closed fortress is behind us.
+
+## Where our day went
+!fig bars | Bar chart of our Tbilisi day: 1 h 55 min at three sights and 2 h 56 min on travel and lunch | Three sights came to 1 h 55 min. Travel and lunch took the rest.
+
+- **Fruit stalls and flower market: 25 minutes.** Yellow mimosa, tulips and boxes of roses in the middle of winter.
+- **Chronicle of Georgia: 33 minutes,** after a 42-minute gap to get there. It is a ring of giant carved pillars on a windy hill north of the city, begun in 1985 by Zurab Tsereteli, who also made the teardrop 9/11 memorial in Bayonne, New Jersey ([background](https://en.wikipedia.org/wiki/Zurab_Tsereteli)). There is no shelter, so bring a hat.
+- **Dry Bridge market: 57 minutes.** Old books, badges, medals and paintings on blankets and tables.
+
+We moved with a group and a schedule, so give each stop more time than we did. The evening was a separate walk: ridge, wine shop, riverside lights, dinner, then 8 minutes in the yard of Sameba Cathedral, 3 hours 14 minutes in all.
+
+!photo tbilisi_022 | Bunches of yellow, pink and purple flowers at a Tbilisi market in winter | The flower market, in winter.
+
+## Is one day enough for Tbilisi?
+Yes for the old town, no if you add the edges. Here is the day we would do now:
+
+- **Late morning:** flower market and Dry Bridge, about an hour and a half together.
+- **Noon:** the Gabriadze clock, if you want the puppets. We stopped by on another morning, too early for the puppets.
+- **Afternoon:** old-town lanes and lunch.
+- **Before sunset:** up to the ridge, at least half an hour early.
+- **Night:** the river. Sameba stays lit long after dark.
+
+With a second day, don't add more Tbilisi. Go to Mtskheta, half an hour away.
+
+!photo tbilisi_062 | A sloping old-town street in Tbilisi with parked cars and old balconies | An old-town lane between the market and the river.
+
+## Getting in from the airport
+Bolt, the local answer to Uber, was quoted at about 18 to 25 GEL ($7 to $10) by day and 30 to 40 GEL ($12 to $15) after midnight or in a surge. Bus 337 costs 1 GEL and takes 50 to 70 minutes, but it leaves the airport only from about 7 a.m. to 11 p.m. ([guide](https://thegeorgianguide.com/practical-info/tbilisi-public-transport/)). We arrived in the dark, and the first thing we saw was the cathedral, lit gold on its hill.
+
+!photo tbilisi_086 | City lights reflected in the river in Tbilisi at night | The river after dinner.
+
+## Mistakes to avoid
+- **Counting only sight time.** Ours was 40 percent of the outing.
+- **Arriving at the ridge at sunset.** The best light came before it.
+- **Treating churches as photo stops.** They are working churches; women usually cover their hair.
+- **Joining or filming rallies** near Parliament on Rustaveli Avenue. Walk around them.
+
+We did not go inside Sameba, and the cable car fare comes from a guide, not from our own ticket. The full loop is in our [six-day Georgia itinerary]({hub}).
+
+!video short s02-tbilisi-timed | Tbilisi in one winter day, timed

@@ -1,0 +1,346 @@
+{
+ "library_post": "2674800072484812289",
+ "note": "Scheduled travel posts. Kept apart from publish_blogger.py POSTS so the daily routine never republishes or duplicates them.",
+ "labels": [
+  "Georgia and Türkiye Trip"
+ ],
+ "posts": [
+  {
+   "n": 1,
+   "key": "hub",
+   "slug": "2026-12-georgia-country-winter-6-days",
+   "title": "Georgia (Country) Winter Itinerary: 6 Days by Road",
+   "publish": "2026-12-19T09:00:00-05:00",
+   "country": "georgia",
+   "cover": {
+    "photo": "mtskheta_004",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "text": "Six winter days, every leg timed",
+    "tag": "Georgia, the country"
+   },
+   "photos": [
+    "tbilisi_067",
+    "uplistsikhe_010",
+    "batumi_068",
+    "katskhi_002"
+   ],
+   "id": "2447680105474922788",
+   "url": "https://acts39.blogspot.com/2026/12/georgia-country-winter-itinerary-6-days.html",
+   "status": "SCHEDULED"
+  },
+  {
+   "n": 2,
+   "key": "tbilisi",
+   "slug": "2026-12-tbilisi-one-winter-day",
+   "title": "Tbilisi, Georgia (Country): One Winter Day, Timed",
+   "publish": "2026-12-20T09:00:00-05:00",
+   "country": "georgia",
+   "cover": {
+    "photo": "tbilisi_066",
+    "focus": [
+     0.5,
+     0.36
+    ],
+    "text": "One winter day, timed",
+    "tag": "Tbilisi, Georgia"
+   },
+   "photos": [
+    "tbilisi_022",
+    "tbilisi_062",
+    "tbilisi_071",
+    "tbilisi_086"
+   ],
+   "id": "8743493615616554877",
+   "url": "https://acts39.blogspot.com/2026/12/tbilisi-georgia-country-one-winter-day.html",
+   "status": "SCHEDULED"
+  },
+  {
+   "n": 3,
+   "key": "mtskheta",
+   "slug": "2026-12-mtskheta-jvari-day-trip",
+   "title": "Mtskheta Day Trip From Tbilisi: Jvari Costs and Timing",
+   "publish": "2026-12-22T09:00:00-05:00",
+   "country": "georgia",
+   "cover": {
+    "photo": "mtskheta_014",
+    "focus": [
+     0.5,
+     0.6
+    ],
+    "text": "The bus doesn't go to Jvari",
+    "tag": "Mtskheta, Georgia"
+   },
+   "photos": [
+    "mtskheta_026",
+    "mtskheta_063",
+    "mtskheta_086",
+    "mtskheta_082"
+   ],
+   "id": "694899286254809160",
+   "url": "https://acts39.blogspot.com/2026/12/mtskheta-day-trip-from-tbilisi-jvari.html",
+   "status": "SCHEDULED"
+  },
+  {
+   "n": 4,
+   "key": "uplistsikhe",
+   "slug": "2026-12-uplistsikhe-cave-town",
+   "title": "Uplistsikhe, Georgia (Country): Is One Hour Enough?",
+   "publish": "2026-12-24T09:00:00-05:00",
+   "country": "georgia",
+   "cover": {
+    "photo": "uplistsikhe_010",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "text": "Is one hour enough?",
+    "tag": "Uplistsikhe, Georgia"
+   },
+   "photos": [
+    "uplistsikhe_018",
+    "uplistsikhe_007",
+    "uplistsikhe_041",
+    "uplistsikhe_005"
+   ],
+   "id": "7027125943592142755",
+   "url": "https://acts39.blogspot.com/2026/12/uplistsikhe-georgia-country-is-one-hour.html",
+   "status": "SCHEDULED"
+  },
+  {
+   "n": 5,
+   "key": "prometheus",
+   "slug": "2026-12-prometheus-cave-boat",
+   "title": "Prometheus Cave, Georgia (Country): Is the Boat Worth It?",
+   "publish": "2026-12-26T09:00:00-05:00",
+   "country": "georgia",
+   "cover": {
+    "photo": "kutaisi_032",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "text": "Ticket, boat and 41 minutes inside",
+    "tag": "Prometheus Cave, Georgia"
+   },
+   "photos": [
+    "kutaisi_020",
+    "kutaisi_027",
+    "kutaisi_023",
+    "kutaisi_019"
+   ],
+   "id": "8140460472615362130",
+   "url": "https://acts39.blogspot.com/2026/12/prometheus-cave-georgia-country-is-boat.html",
+   "status": "SCHEDULED"
+  },
+  {
+   "n": 6,
+   "key": "batumi",
+   "slug": "2026-12-batumi-in-winter",
+   "title": "Batumi in Winter: Is Georgia's Black Sea City Worth It?",
+   "publish": "2026-12-27T09:00:00-05:00",
+   "country": "georgia",
+   "cover": {
+    "photo": "batumi_032",
+    "focus": [
+     0.5,
+     0.62
+    ],
+    "text": "Worth it in winter?",
+    "tag": "Batumi, Georgia"
+   },
+   "photos": [
+    "batumi_068",
+    "batumi_003",
+    "batumi_109",
+    "batumi_008"
+   ],
+   "id": "7007138829640277762",
+   "url": "https://acts39.blogspot.com/2026/12/batumi-in-winter-is-georgias-black-sea.html",
+   "status": "SCHEDULED"
+  },
+  {
+   "n": 7,
+   "key": "katskhi",
+   "slug": "2026-12-katskhi-pillar",
+   "title": "Katskhi Pillar, Georgia (Country): Can You Climb It?",
+   "publish": "2026-12-29T09:00:00-05:00",
+   "country": "georgia",
+   "cover": {
+    "photo": "katskhi_002",
+    "focus": [
+     0.5,
+     0.35
+    ],
+    "text": "Can you climb it?",
+    "tag": "Katskhi Pillar, Georgia"
+   },
+   "photos": [
+    "katskhi_025",
+    "katskhi_009",
+    "katskhi_005",
+    "katskhi_013"
+   ],
+   "id": "3283270292016990136",
+   "url": "https://acts39.blogspot.com/2026/12/katskhi-pillar-georgia-country-can-you.html",
+   "status": "SCHEDULED"
+  },
+  {
+   "n": 8,
+   "key": "turkey",
+   "slug": "2026-12-turkey-winter-6-days",
+   "title": "Turkey 6-Day Winter Itinerary: Real Bus Times and Rules",
+   "publish": "2026-12-31T09:00:00-05:00",
+   "country": "turkey",
+   "cover": {
+    "photo": "cappadocia_027",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "text": "Six winter days by coach, timed",
+    "tag": "Türkiye (Turkey)"
+   },
+   "photos": [
+    "ephesus_033",
+    "pamukkale_062",
+    "antalya_020",
+    "istanbul_142"
+   ],
+   "id": "6171129701253104898",
+   "url": "https://acts39.blogspot.com/2026/12/turkey-6-day-winter-itinerary-real-bus.html",
+   "status": "SCHEDULED"
+  },
+  {
+   "n": 9,
+   "key": "cappadocia",
+   "slug": "2027-01-cappadocia-winter-balloons",
+   "title": "Cappadocia in Winter: Will the Balloons Fly?",
+   "publish": "2027-01-02T09:00:00-05:00",
+   "country": "turkey",
+   "cover": {
+    "photo": "cappadocia_015",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "text": "Will the balloons fly?",
+    "tag": "Cappadocia, Türkiye"
+   },
+   "photos": [
+    "cappadocia_038",
+    "cappadocia_060",
+    "cappadocia_064",
+    "cappadocia_066"
+   ],
+   "id": "3257809640969775173",
+   "url": "https://acts39.blogspot.com/2027/01/cappadocia-in-winter-will-balloons-fly.html",
+   "status": "SCHEDULED"
+  },
+  {
+   "n": 10,
+   "key": "istanbul",
+   "slug": "2027-01-istanbul-museum-pass",
+   "title": "Is the Istanbul Museum Pass Worth It? Prices and Math",
+   "publish": "2027-01-03T09:00:00-05:00",
+   "country": "turkey",
+   "cover": {
+    "photo": "istanbul_116",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "text": "Is the museum pass worth $113?",
+    "tag": "Istanbul, Türkiye"
+   },
+   "photos": [
+    "istanbul_011",
+    "istanbul_206",
+    "istanbul_223",
+    "istanbul_178"
+   ],
+   "id": "4185119554435260456",
+   "url": "https://acts39.blogspot.com/2027/01/is-istanbul-museum-pass-worth-it-prices.html",
+   "status": "SCHEDULED"
+  },
+  {
+   "n": 11,
+   "key": "ephesus",
+   "slug": "2027-01-ephesus-terrace-houses",
+   "title": "Are the Ephesus Terrace Houses Worth the Extra Ticket?",
+   "publish": "2027-01-05T09:00:00-05:00",
+   "country": "turkey",
+   "cover": {
+    "photo": "ephesus_007",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "text": "Worth $16 more?",
+    "tag": "Ephesus, Türkiye"
+   },
+   "photos": [
+    "ephesus_033",
+    "ephesus_009",
+    "ephesus_047",
+    "ephesus_041"
+   ],
+   "id": "3783211889860633494",
+   "url": "https://acts39.blogspot.com/2027/01/are-ephesus-terrace-houses-worth-extra.html",
+   "status": "SCHEDULED"
+  },
+  {
+   "n": 12,
+   "key": "pamukkale",
+   "slug": "2027-01-pamukkale-in-winter",
+   "title": "Pamukkale in Winter: Are the Pools Dry?",
+   "publish": "2027-01-07T09:00:00-05:00",
+   "country": "turkey",
+   "cover": {
+    "photo": "pamukkale_063",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "text": "Are the pools dry?",
+    "tag": "Pamukkale, Türkiye"
+   },
+   "photos": [
+    "pamukkale_065",
+    "pamukkale_016",
+    "pamukkale_047",
+    "pamukkale_053"
+   ],
+   "id": "8291748089522966163",
+   "url": "https://acts39.blogspot.com/2027/01/pamukkale-in-winter-are-pools-dry.html",
+   "status": "SCHEDULED"
+  },
+  {
+   "n": 13,
+   "key": "antalya",
+   "slug": "2027-01-antalya-in-winter",
+   "title": "Antalya in Winter: Is One Evening Enough?",
+   "publish": "2027-01-09T09:00:00-05:00",
+   "country": "turkey",
+   "cover": {
+    "photo": "antalya_011",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "text": "Is one evening enough?",
+    "tag": "Antalya, Türkiye"
+   },
+   "photos": [
+    "antalya_020",
+    "antalya_045",
+    "antalya_031"
+   ],
+   "id": "4386045347203875534",
+   "url": "https://acts39.blogspot.com/2027/01/antalya-in-winter-is-one-evening-enough.html",
+   "status": "SCHEDULED"
+  }
+ ]
+}

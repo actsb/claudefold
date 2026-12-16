@@ -1,0 +1,66 @@
+title: Cappadocia in Winter: Will the Balloons Fly?
+desc: Balloons flew on 9 days in January 2026 and 8 in February. How to plan around that, plus Göreme prices and status after the rockfall.
+place: Cappadocia, Türkiye
+checked: December 16, 2026
+---
+!cover | Uçhisar castle rock in silhouette above snowy valleys in Cappadocia
+Plan on the balloon not flying. In January 2026 balloons went up on 9 days, and in February on 8. Go to Cappadocia in winter for the snow on the valleys and the rock churches, and treat a flight as a bonus. Book it for your first morning and keep a spare.
+
+## Göreme after the rockfall: read this first
+> On October 29, 2026, rock fell near the entrance of the Göreme Open Air Museum after heavy rain. Three people died and five were hurt ([Greek Reporter](https://greekreporter.com/2026/10/30/fairy-chimney-collapse-turkey-cappadocia/)). The ministry lists the museum as open, but we found no notice about changes at the entrance. Ask the museum or your hotel that morning, stay behind the tape, and skip it after heavy rain. Our own visit was before the rockfall, so nothing below describes the entrance as it is now.
+
+## Prices and hours
+| What | Now | From April 1, 2027 | Winter hours |
+| Göreme Open Air Museum | €20 ($21.50) | €22 ($24) | 8 a.m. to 5 p.m., last ticket 4:15 |
+| Dark Church, inside it | €6 ($6.50) extra | €7 ($7.50) | 8 a.m. to 5 p.m., last ticket 4:45 (enter the museum by 4:15) |
+| Derinkuyu or Kaymaklı underground city | €13 ($14) each | €15 ($16) | 8 a.m. to 5 p.m., last ticket 4:15 |
+| Zelve and Paşabağ | €12 ($13) | €13 ($14) | 8 a.m. to 5 p.m., last ticket 4:15 |
+| MuseumPass Cappadocia, 3 days | €65 ($70) | €75 ($81) | |
+
+Sources: the [ministry's page for Göreme](https://muze.gov.tr/muze-detay?SectionId=GRM01&DistId=GRM) and its [pass page](https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-19-009); 2027 prices from a [reprint of the official price list](https://www.alomaliye.com/2026/09/08/2027-yili-muze-ve-orenyeri-giris-ucretleri-aciklandi/).
+
+## How often are winter flights canceled?
+!fig bars | Bar chart of balloon flying days in 2026: January 9, February 8, June 25 | Days with flights, 2026. We found no count for December.
+
+More often than not. Aviation authority figures reported by the press show 9 flying days in January 2026, 8 in February and 25 in June ([Daily Sabah](https://www.dailysabah.com/life/fairy-chimneys-from-above-cappadocias-balloon-boom-continues/news)). The authority's local desk decides go or no-go early each morning, mostly on wind, and a pilot can still stand down ([Wego](https://blog.wego.com/cappadocia-balloon-cancellation/)). That means a canceled flight isn't your operator's fault, and when the desk says no, another company won't fly either.
+
+How to plan for it:
+- **Book the first morning** and leave at least one more free after it.
+- **Read the refund terms.** You want money back, not a voucher.
+- **Never book it for the morning of a flight home.**
+- **Expect a wide price range.** US-facing sites showed roughly $129 to $276 ([example](https://www.travelocity.com/things-to-do/cappadocia-hot-air-balloon-tour-over-fairychimneys.a1073825.activity-details)); packages sold in South Korea added it for €320 ($344).
+
+We did not fly. Our balloon photos from this trip are from Pamukkale, where balloons go up too.
+
+!photo cappadocia_060 | Snow-dusted rock valleys around Göreme under a blue winter sky | What winter gives you instead: clear air and snow in the shade.
+
+## Is Cappadocia worth it without the balloon?
+Yes. Our half day was this:
+
+- **Uçhisar and Pigeon Valley viewpoint, 3 to 9 minutes,** with camels waiting in the forecourt.
+- **A second panorama, a 14-minute drive away.** Both viewpoints together took 26 minutes.
+- **Göreme Open Air Museum, 34 minutes.** Chapels, kitchens and dining halls cut into cones of soft rock.
+- **Lunch,** a stew cooked in a clay pot.
+
+Our 34 minutes at Göreme were too few. Give it an hour and a half if you want to wait in line for the churches. Cameras are banned inside the Dark Church, and guides say the same of the other painted churches, so we show you only the outside.
+
+!photo cappadocia_038 | A cone of rock with carved rooms at the Göreme Open Air Museum | Homes and chapels were cut into cones like this one.
+
+## Which underground city should you pick?
+Derinkuyu is the deepest, about 280 feet, nearly a football field stood on end. Kaymaklı covers more ground but is shallower. Don't pick it for comfort: the [ministry](https://muze.gov.tr/muze-detay?SectionId=KYY01&DistId=KYY) describes its passages as low, narrow and sloping. They cost the same. We went down into one late in the day for a short visit. None of our photos shows its name, so we can't tell you which. What we can tell you is that the passages are low and narrow. If you are claustrophobic, skip both.
+
+!photo cappadocia_064 | A path winding between rock cones in the Göreme valley in winter | The path at Göreme, with ice in the shade.
+
+## Getting there
+Fly to Istanbul, then to Kayseri or Nevşehir; the Kayseri flight takes about an hour and a half. Our bus from the Göreme area to Kayseri airport took around 2 hours with stops. From Antalya, the drive is 308 miles, so allow 7 to 8 hours or fly.
+
+!photo cappadocia_066 | Meat and vegetable stew in a clay bowl with rice in Cappadocia | Lunch: pottery kebab with rice.
+
+## What to avoid
+- **Arriving at Göreme after 4 p.m.** The ticket desk closes at 4:15 p.m.
+- **Trusting valley paths in snow.** They disappear. Wear waterproof boots and stay on marked ones.
+- **Paying for the pass by reflex.** Göreme, the Dark Church and one underground city come to €39. The pass is €65.
+
+The route that brought us here: [six winter days in Turkey]({turkey}).
+
+!video short s14-balloon-days | Cappadocia balloons: 8 flying days in February 2026

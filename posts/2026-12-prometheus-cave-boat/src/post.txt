@@ -1,0 +1,55 @@
+title: Prometheus Cave, Georgia (Country): Is the Boat Worth It?
+desc: Entry is 40 GEL (about $15.50); the boat adds 30 GEL. Our guided walk took 41 minutes. What to ask about winter boats and Mondays.
+place: Prometheus Cave, Georgia
+checked: December 16, 2026
+---
+!cover | Tall stalagmites lit white and green inside Prometheus Cave, Georgia
+Prometheus Cave is worth the stop without the boat. The walk is the show: 41 minutes inside for us, with colored lights over stone curtains, for 40 GEL ($15.50) including a guide. The boat adds 30 GEL ($11.60), and the park lists it for spring, summer and autumn only, so don't plan a winter visit around it.
+
+## Prices and hours
+| What | Price | Notes |
+| Adult ticket, foreign visitor | 40 GEL ($15.50) | Guide included (agency price list, as read by [this guide](https://thegeorgianguide.com/destinations/prometheus-sataplia-guide/) in October 2026) |
+| Ages 6 to 18 | 5.50 GEL ($2.10) | Under 6 free |
+| Boat | 30 GEL ($11.60) extra | Buy it with the entry ticket; stops when the water rises |
+| Winter hours | 10 a.m. to 5 p.m. | See the Monday note below |
+| Driver from Kutaisi (fare listed to nearby Tskaltubo; confirm the cave) | About 39 GEL ($15) one way | [Guide](https://thegeorgianguide.com/destinations/prometheus-sataplia-guide/) |
+
+GEL is the Georgian lari; 1 GEL is about $0.39.
+
+Older pages show 23 or 25 GEL. Those prices are out of date.
+
+## Is the boat included, and does it run in winter?
+It is not included, and you can't count on it in winter. The [park's own page](https://nationalparks.ge/en/site/prometheuscave) offers the boat in spring, summer and autumn and doesn't mention winter. Its [guide page](https://www.nationalparks.ge/en/site/prometheuscave/guide) adds that boats stop when the water rises. We walked and didn't take the boat, so we can't tell you what the ride is like. One guide says winter boats do run but are canceled more often by high water, and that tickets are not refunded ([guide](https://thegeorgianguide.com/destinations/prometheus-sataplia-guide/)). If it matters to you, ask before you pay: the number on the park's page is +995 577 10 14 17.
+
+## Is it open on Mondays?
+Check first. One official page says every day; another says every day except Monday. We would go Tuesday to Sunday.
+
+!photo kutaisi_020 | Stone curtains and hanging formations lit from below in Prometheus Cave | Stone curtains near the start of the walk.
+
+## How long does the cave take?
+!fig line | Bar chart of minutes from the start of the forest path: visitor center 11, inside the cave 20, exit tunnel 61, juice stalls 82 | Minutes from the start of the forest path.
+
+Allow an hour and a half. We were 82 minutes from the first step on the forest path to the last one in the parking lot, and 41 of those were inside, following a guide without long stops. Everyone walks with a guide, so your time inside should be close to ours.
+
+The route is 1,420 meters, most of a mile, with stairs and railings the whole way. The floor was wet and shiny in places. Of 22 known halls, 6 are open to visitors, according to the park. The lights change from room to room: white, blue, purple, then red. The moment we remember is standing in what looked like plain darkness when the red came on and a whole wall of stone appeared above us.
+
+!photo kutaisi_027 | A pale rock formation glowing in the dark inside Prometheus Cave | Phones struggle in here. Wait for the lights, then shoot.
+
+## The exit is not the entrance
+Nobody had told us this. You leave through a long concrete tunnel and come out beside the parking lot, not back at the visitor center. That is good news for tired legs, but don't leave a bag or a person at the entrance and expect to meet there. At the exit, vendors press pomegranate and orange juice by hand. Bring small bills.
+
+!photo kutaisi_023 | A massive stalagmite column inside Prometheus Cave | It is about 57°F inside all year, warmer than a winter street.
+
+## Getting there
+The cave is about 20 km (12 miles) from Kutaisi, half an hour by car. Minivans go by way of Tskaltubo for a few GEL. From Tbilisi it is a long day trip, so one night in Kutaisi makes sense. We arrived in Kutaisi after dark, walked the White Bridge and had dinner by the river, then saw the cave next morning. From the cave to the Black Sea coast took us about 2 hours 40 minutes.
+
+!photo kutaisi_019 | Rows of small stalactites above a lit rock wall in Prometheus Cave | Six of the cave's 22 known halls are open.
+
+## Mistakes to avoid
+- **Sneakers with worn soles.** The stairs are wet.
+- **A heavy coat.** It is about 57°F and very humid inside ([showcaves.com](https://showcaves.com/english/ge/showcaves/Prometheus.html)). Carry a light jacket.
+- **Confusing it with Sataplia,** a different cave nearby that is known for dinosaur footprints.
+
+Before this: [Uplistsikhe cave town]({uplistsikhe}). The whole loop: [six winter days in Georgia]({hub}).
+
+!video short s08-prometheus-red | Prometheus Cave: dark, then red

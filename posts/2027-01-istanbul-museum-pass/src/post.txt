@@ -1,0 +1,62 @@
+title: Is the Istanbul Museum Pass Worth It? Prices and Math
+desc: The €105 pass covers Topkapi and its Harem, not Hagia Sophia, the cistern or Dolmabahçe. When it pays, and the price from April 2027.
+place: Istanbul, Türkiye
+checked: December 16, 2026
+---
+!cover | Red-lit columns reflected in the water of the Basilica Cistern, Istanbul
+For most first visits, no. The Istanbul MuseumPass costs €105 ($113) for five days. It covers Topkapi Palace and the Archaeological Museums, but not Hagia Sophia, the Basilica Cistern or Dolmabahçe, three of the sights people buy it for. It starts to pay at your fourth covered museum. Skip it if you have two days; buy it if you have four and love museums.
+
+## What the pass covers
+| Sight | Own price | On the pass? |
+| Topkapi Palace with the Harem and Hagia Irene | 2,750 TL ($54) | Yes |
+| Istanbul Archaeological Museums | €15 ($16) | Yes |
+| Galata Tower | €30 ($32) | Yes |
+| Turkish and Islamic Arts Museum | About €17 ($18) | Yes |
+| Hagia Sophia, visitor gallery | About €25 ($27) | No |
+| Basilica Cistern | About 2,250 TL ($44); confirm at the door | No |
+| Dolmabahçe Palace | 2,000 TL ($39) on the price page, 2,400 TL ($47) in the official online shop | No |
+
+Sources: the ministry's [pass page](https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-05-009) and [pass map](https://muze.gov.tr/urun-detay?CatalogNo=WEB-MSP01-05-009); National Palaces for [Topkapi](https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Sarayi) and [Dolmabahçe](https://www.millisaraylar.gov.tr/Lokasyon/3/dolmabahce-sarayi); a [price tracker](https://theistanbulinsider.com/entrance-fees-of-istanbuls-main-tourist-attractions/) for the cistern, the Islamic Arts museum and Hagia Sophia.
+
+## How many sights make it pay?
+!fig bars | Bar chart comparing the 113 dollar pass with the added ticket prices: two sights 70, three 102, four 120 | Separate tickets against the pass, in dollars.
+
+Four. Topkapi plus the Archaeological Museums is $70. Add Galata Tower and you reach $102, still under $113. Add the Turkish and Islamic Arts Museum and you are at $120, ahead by about $7. From April 1, 2027 the pass is €120 ($129), Galata Tower €35, the Archaeological Museums €16 and the Islamic Arts museum €19 ([official price list, reprinted](https://www.alomaliye.com/2026/09/08/2027-yili-muze-ve-orenyeri-giris-ucretleri-aciklandi/)). At today's Topkapi price, the same four sights then only break even; you need a fifth.
+
+The pass can still save you a ticket line or two, which is worth something on a short trip.
+
+!photo istanbul_011 | Hagia Sophia seen from outside on a cloudy winter day | Hagia Sophia is not on the pass. This was our visit; the main dome has since been wrapped in a gray cover for repairs.
+
+## Closing days that catch people out
+- **Topkapi is closed on Tuesday. Dolmabahçe is closed on Monday.** Both also close on January 1 and on the first day of Eid al-Fitr, the holiday after Ramadan, around March 9 in 2027. Dolmabahçe also closes on the first day of the Feast of Sacrifice, around May 16.
+- **Hagia Sophia** closes to sightseers around Friday noon prayer. Sightseers now use a separate paid route to the upper gallery. Our tour group was on the ground floor, which is for worship, so our 19 minutes are no guide to your visit. Cover shoulders and knees, and women their hair.
+- **The Basilica Cistern** changed operator in June 2026 and reopened on June 6 ([NTV](https://www.ntv.com.tr/turkiye/yerebatan-sarnici-yeniden-acildi-1727460)). Prices and websites from before then are out of date.
+
+!photo istanbul_206 | The golden ribbed dome of Hagia Sophia from below | The dome as we saw it. It is now under restoration, covered outside with a work platform inside, so expect a different view ([Daily Sabah](https://www.dailysabah.com/life/hagia-sophia-restoration-turns-to-its-most-vulnerable-area/news)).
+
+## How long each sight took us
+| Sight | Our time |
+| Topkapi Palace | About 64 minutes |
+| Archaeological Museums | About 1 hour |
+| Basilica Cistern | 18 minutes |
+| Grand Bazaar | 41 minutes |
+| Dolmabahçe, including the ticket line | 91 minutes |
+| Bosphorus boat | 31 minutes |
+
+These are group times; an hour at Topkapi means walking past a lot. What stayed with us was the Archaeological Museums. We came in out of the rain and spent 23 minutes in the sarcophagus hall alone. The museum's most famous piece, the Alexander Sarcophagus, is the one to look for. If you only buy one "extra" ticket, buy that one.
+
+!photo istanbul_178 | A ferry passing hillside apartment buildings on the Bosphorus | Seen from our 31-minute Bosphorus boat: a city ferry below the hillside apartments.
+
+## Istanbul in winter
+We had a full day of rain, then woke up to snow. Pack waterproof shoes and plan one indoor sight for each half day. Grand Bazaar, then the palace, then the museum next door works well in rain, because everything sits within a short walk or tram ride.
+
+!photo istanbul_223 | Boats at the Istanbul waterfront on a winter day | The waterfront after the snow stopped.
+
+## Mistakes to avoid
+- **Buying the pass for Hagia Sophia or the cistern.** It does nothing there.
+- **Following "Topkapı" signs on public transit.** That is a district miles from the palace. You want Sultanahmet or Gülhane on the T1 tram.
+- **Buying from a street seller.** Use the ministry's site or a museum desk.
+
+More from this trip: [Turkey in six winter days]({turkey}) and [Cappadocia in winter]({cappadocia}).
+
+!video short s15-istanbul-pass | The $113 Istanbul pass: what it skips
