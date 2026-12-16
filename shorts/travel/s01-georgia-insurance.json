@@ -1,0 +1,80 @@
+{
+ "id": "s01-georgia-insurance",
+ "format": "short",
+ "place": "Georgia, the country",
+ "seed": 11,
+ "shots": [
+  {
+   "clip": {
+    "f": "v5",
+    "at": 20
+   },
+   "say": "Americans can stay a year. Not one day without insurance.",
+   "big": "A year, no visa. But...",
+   "hl": "year,"
+  },
+  {
+   "img": [
+    "tbilisi_071",
+    "tbilisi_067"
+   ],
+   "say": "This is Georgia, the country, not the state.",
+   "place": "Georgia, the country"
+  },
+  {
+   "img": [
+    "mtskheta_063"
+   ],
+   "say": "No visa for three hundred sixty-five days.",
+   "card": {
+    "kind": "stat",
+    "big": "365",
+    "note": "days without a visa, US passport",
+    "source": "travel.state.gov",
+    "title": ""
+   }
+  },
+  {
+   "img": [
+    "uplistsikhe_007"
+   ],
+   "say": "But now every visitor needs health and accident coverage: about eleven thousand six hundred dollars' worth, for every day of the trip.",
+   "card": {
+    "kind": "list",
+    "title": "What the policy needs",
+    "rows": [
+     [
+      "Health and accident",
+      "both"
+     ],
+     [
+      "Minimum coverage",
+      "$11,600"
+     ],
+     [
+      "Days covered",
+      "every one"
+     ]
+    ],
+    "source": "30,000 GEL. Georgian foreign ministry, December 2026"
+   }
+  },
+  {
+   "img": [
+    "mtskheta_026",
+    "uplistsikhe_018@.45,.4",
+    "mtskheta_005"
+   ],
+   "say": "Your airline may ask for it. The border officer may, too. Paper or digital, in English, is fine."
+  },
+  {
+   "img": [
+    "tbilisi_091@.75,.5",
+    "tbilisi_086"
+   ],
+   "say": "So save the certificate before you fly:",
+   "big": "Save it before you fly",
+   "hl": "Save"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "s06-uplistsikhe-carved",
+ "format": "short",
+ "place": "Uplistsikhe, Georgia",
+ "seed": 16,
+ "shots": [
+  {
+   "img": [
+    "uplistsikhe_010@.35,.5",
+    "uplistsikhe_007@.5,.5"
+   ],
+   "say": "Nobody built this town. They carved it.",
+   "big": "Carved, not built",
+   "hl": "Carved"
+  },
+  {
+   "img": [
+    "uplistsikhe_007@.25,.6",
+    "uplistsikhe_027",
+    "uplistsikhe_028"
+   ],
+   "say": "Uplistsikhe, in Georgia, the country. Halls, stairs, even columns, cut out of one ridge.",
+   "tts": "Ooplis-tsee-kheh, in Georgia, the country. Halls, stairs, even columns, cut out of one ridge."
+  },
+  {
+   "img": [
+    "uplistsikhe_005"
+   ],
+   "say": "The big hall is seven minutes in. The bare ridge took us longest: seventeen minutes.",
+   "card": {
+    "kind": "bars",
+    "title": "50 minutes in total",
+    "rows": [
+     [
+      "To the big hall",
+      7,
+      "7 min"
+     ],
+     [
+      "On the open ridge",
+      17,
+      "17 min",
+      1
+     ]
+    ],
+    "source": "Our photo timestamps, winter, group tour"
+   }
+  },
+  {
+   "img": [
+    "uplistsikhe_035@.3,.5",
+    "uplistsikhe_040"
+   ],
+   "say": "Long stretches have no railing, and the rock is worn smooth. Good shoes, please.",
+   "big": "No railing",
+   "hl": "No"
+  },
+  {
+   "img": [
+    "uplistsikhe_018@.35,.5"
+   ],
+   "say": "It's five dollars eighty. Go Tuesday to Sunday.",
+   "card": {
+    "kind": "stat",
+    "big": "$5.80",
+    "note": "adult ticket. Go Tuesday to Sunday",
+    "source": "heritagesites.ge, December 2026",
+    "title": ""
+   }
+  },
+  {
+   "img": [
+    "uplistsikhe_041@.8,.4",
+    "uplistsikhe_041@.3,.5"
+   ],
+   "say": "The brick church on top came later. That, they built. But the town?",
+   "move": [
+    "in",
+    "left"
+   ]
+  }
+ ]
+}

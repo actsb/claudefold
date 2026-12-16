@@ -1,0 +1,648 @@
+{
+ "id": "long2-turkey",
+ "format": "long",
+ "place": "Ephesus",
+ "seed": 42,
+ "shots": [
+  {
+   "img": [
+    "ephesus_033",
+    "ephesus_047"
+   ],
+   "say": "Sixteen minutes after Ephesus, we were at a fashion show.",
+   "place": "Ephesus",
+   "chapter": "Ruins, then a fashion show"
+  },
+  {
+   "img": [
+    "pamukkale_045",
+    "antalya_020"
+   ],
+   "say": "The next day, four and a half hours on the road to the sea, lunch included.",
+   "place": "Türkiye"
+  },
+  {
+   "img": [
+    "cappadocia_015",
+    "istanbul_178"
+   ],
+   "say": "Six winter days in Turkey, by bus, with the times from our own photos.",
+   "tts": "Six winter days in Turkey, by bus, with the times from our own photos."
+  },
+  {
+   "img": [
+    "cappadocia_027"
+   ],
+   "say": "Here's the route. Ephesus. Pamukkale, the white hill. Antalya, on the Mediterranean. Then the long one, to Cappadocia. And a flight to Istanbul.",
+   "card": {
+    "kind": "route",
+    "title": "Turkey in six winter days",
+    "pts": [
+     [
+      "Ephesus",
+      27.0,
+      37.9,
+      0,
+      -44
+     ],
+     [
+      "Pamukkale",
+      29.3,
+      38.6,
+      0,
+      -44
+     ],
+     [
+      "Antalya",
+      30.9,
+      37.0,
+      0,
+      44
+     ],
+     [
+      "Cappadocia",
+      34.8,
+      38.7,
+      0,
+      44
+     ],
+     [
+      "Istanbul",
+      29.0,
+      41.0,
+      0,
+      -44
+     ]
+    ],
+    "legs": [
+     [
+      0,
+      1,
+      "3 h 40",
+      0,
+      34
+     ],
+     [
+      1,
+      2,
+      "4 h 30",
+      -60,
+      10
+     ],
+     [
+      2,
+      3,
+      "308 mi",
+      60,
+      30
+     ],
+     [
+      3,
+      4,
+      "flight"
+     ]
+    ],
+    "upto": 0,
+    "source": "Our times, stops included. Schematic: positions are approximate"
+   },
+   "chapter": "The route"
+  },
+  {
+   "img": [
+    "ephesus_030",
+    "cappadocia_050"
+   ],
+   "say": "It was a group tour. That means somebody else drives, and somebody else decides. So every time you hear is the tour's pace. Treat it as the minimum."
+  },
+  {
+   "img": [
+    "ephesus_002",
+    "ephesus_035",
+    "ephesus_032"
+   ],
+   "say": "Day one. Ephesus, under a clear blue sky. We walked downhill, from the upper streets to the harbor end, in about an hour.",
+   "place": "Ephesus",
+   "chapter": "Day 1: Ephesus, one hour"
+  },
+  {
+   "img": [
+    "ephesus_009",
+    "ephesus_013",
+    "ephesus_005",
+    "ephesus_020"
+   ],
+   "say": "Three minutes in, there's a second ticket desk. It's sixteen dollars for the Terrace Houses: seven Roman homes under one roof, with painted walls and mosaic floors. It took us less than twenty minutes. Pay it, if you can do stairs."
+  },
+  {
+   "img": [
+    "ephesus_034",
+    "ephesus_033"
+   ],
+   "say": "The Library of Celsus came at minute twenty-seven. The front was put back together in the nineteen seventies, out of its own broken pieces."
+  },
+  {
+   "img": [
+    "ephesus_043",
+    "ephesus_051",
+    "ephesus_050"
+   ],
+   "say": "The theater at minute forty-one. The exit at minute sixty."
+  },
+  {
+   "img": [
+    "ephesus_059"
+   ],
+   "say": "And then, sixteen minutes later, a runway. Guests were dressed up and sent down it. Then the doors opened to the sales floor.",
+   "card": {
+    "kind": "title",
+    "kicker": "16 minutes after Ephesus",
+    "title": "A fashion show",
+    "note": "In a leather store"
+   }
+  },
+  {
+   "img": [
+    "ephesus_041"
+   ],
+   "say": "It ran for thirty-six minutes. Nobody has to buy anything. But we'd had sixty minutes for the whole ancient city.",
+   "card": {
+    "kind": "bars",
+    "title": "How the day went",
+    "rows": [
+     [
+      "Ephesus",
+      60,
+      "60 min"
+     ],
+     [
+      "The leather store",
+      36,
+      "36 min",
+      1
+     ]
+    ],
+    "source": "Our photo timestamps, winter, group tour"
+   }
+  },
+  {
+   "img": [
+    "pamukkale_014",
+    "pamukkale_016",
+    "pamukkale_017"
+   ],
+   "say": "Day two started over breakfast, with two balloons drifting by. This isn't Cappadocia. It's Pamukkale.",
+   "place": "Pamukkale",
+   "chapter": "Day 2: Pamukkale barefoot, Antalya by boat"
+  },
+  {
+   "img": [
+    "pamukkale_025",
+    "pamukkale_037",
+    "pamukkale_041",
+    "pamukkale_047"
+   ],
+   "say": "First comes a Roman city most photos leave out: tombs, a paved street, and a theater for about twelve thousand people."
+  },
+  {
+   "img": [
+    "pamukkale_063",
+    "pamukkale_062",
+    "pamukkale_065"
+   ],
+   "say": "The white hill came at minute seventy-seven. It looks like snow. It's rock, left behind by hot springs."
+  },
+  {
+   "img": [
+    "pamukkale_066",
+    "pamukkale_068",
+    "pamukkale_059"
+   ],
+   "say": "And then the rule. Shoes off. In winter. Fourteen minutes, with warm water, a cold floor, and steam blowing across it."
+  },
+  {
+   "img": [
+    "pamukkale_061"
+   ],
+   "say": "Most of the pools were dry, and large parts were roped off. If you're coming for the blue pools on the posters, look at winter photos first.",
+   "card": {
+    "kind": "list",
+    "title": "Pamukkale in winter",
+    "rows": [
+     [
+      "Our whole visit",
+      "1 h 50"
+     ],
+     [
+      "Barefoot",
+      "14 min"
+     ],
+     [
+      "Pools with water",
+      "only a few",
+      false
+     ]
+    ],
+    "source": "Photo timestamps, group tour"
+   }
+  },
+  {
+   "img": [
+    "antalya_005",
+    "antalya_020",
+    "antalya_023"
+   ],
+   "say": "Then south. Four and a half hours with lunch, and we were on a boat in Antalya's old harbor.",
+   "place": "Antalya"
+  },
+  {
+   "img": [
+    "antalya_011",
+    "antalya_010",
+    "antalya_008"
+   ],
+   "say": "Forty-two minutes. A small waterfall drops off the city cliffs at minute eleven. Open sea at minute thirteen."
+  },
+  {
+   "img": [
+    "antalya_025",
+    "antalya_026"
+   ],
+   "say": "We never asked what the boat cost. That was our mistake. Ask for the price, the minutes and the route, before you step on."
+  },
+  {
+   "img": [
+    "antalya_045",
+    "antalya_046",
+    "antalya_032"
+   ],
+   "say": "We finished at Hadrian's Gate, after sunset over the bay. Don't plan on the archaeology museum. The building has been demolished."
+  },
+  {
+   "img": [
+    "antalya_012"
+   ],
+   "say": "Day three is the one we can't time for you. Antalya to Cappadocia: three hundred and eight miles. That's about Boston to Philadelphia.",
+   "place": "On the road",
+   "card": {
+    "kind": "route",
+    "title": "Turkey in six winter days",
+    "pts": [
+     [
+      "Ephesus",
+      27.0,
+      37.9,
+      0,
+      -44
+     ],
+     [
+      "Pamukkale",
+      29.3,
+      38.6,
+      0,
+      -44
+     ],
+     [
+      "Antalya",
+      30.9,
+      37.0,
+      0,
+      44
+     ],
+     [
+      "Cappadocia",
+      34.8,
+      38.7,
+      0,
+      44
+     ],
+     [
+      "Istanbul",
+      29.0,
+      41.0,
+      0,
+      -44
+     ]
+    ],
+    "legs": [
+     [
+      0,
+      1,
+      "3 h 40",
+      0,
+      34
+     ],
+     [
+      1,
+      2,
+      "4 h 30",
+      -60,
+      10
+     ],
+     [
+      2,
+      3,
+      "308 mi",
+      60,
+      30
+     ]
+    ],
+    "upto": 2,
+    "source": "Our times, stops included. Schematic: positions are approximate"
+   },
+   "chapter": "Day 3: the 308 miles we did not time"
+  },
+  {
+   "img": [
+    "cappadocia_002",
+    "cappadocia_000"
+   ],
+   "say": "We took no photos for most of it, so we have no honest number. Allow seven to eight hours. Or fly, by way of Istanbul."
+  },
+  {
+   "img": [
+    "cappadocia_010",
+    "cappadocia_016",
+    "cappadocia_017"
+   ],
+   "say": "Day four. Cappadocia, with snow on the rocks.",
+   "place": "Cappadocia",
+   "chapter": "Day 4: Cappadocia, no balloon"
+  },
+  {
+   "img": [
+    "cappadocia_028"
+   ],
+   "say": "No balloon for us. And that's normal. In February twenty twenty-six, balloons flew on eight days out of twenty-eight.",
+   "card": {
+    "kind": "days",
+    "title": "February 2026: 8 flying days",
+    "total": 28,
+    "lit": 8,
+    "source": "Turkish aviation authority data via Daily Sabah. Which days: illustrative"
+   }
+  },
+  {
+   "img": [
+    "cappadocia_024",
+    "cappadocia_023",
+    "cappadocia_027"
+   ],
+   "say": "So we stood at two viewpoints instead, twenty-six minutes in all, next to some very patient camels."
+  },
+  {
+   "img": [
+    "cappadocia_038",
+    "cappadocia_041",
+    "cappadocia_051",
+    "cappadocia_058"
+   ],
+   "say": "Then the Göreme Open Air Museum: chapels, kitchens and dining halls, cut into cones of soft rock. We had thirty-four minutes. Give it an hour and a half.",
+   "tts": "Then the Guh-reh-meh Open Air Museum: chapels, kitchens and dining halls, cut into cones of soft rock. We had thirty-four minutes. Give it an hour and a half."
+  },
+  {
+   "img": [
+    "cappadocia_064"
+   ],
+   "say": "One serious note. On October twenty-ninth, twenty twenty-six, rock fell near the museum entrance after heavy rain. Three people died, and five were hurt. We were there before that. The ministry lists the museum as open. Ask that morning, stay behind the tape, and skip it after heavy rain.",
+   "card": {
+    "kind": "list",
+    "title": "Göreme Open Air Museum",
+    "rows": [
+     [
+      "October 29, 2026",
+      "rockfall",
+      false
+     ],
+     [
+      "Listed by the ministry",
+      "open"
+     ],
+     [
+      "After heavy rain",
+      "skip it",
+      false
+     ]
+    ],
+    "source": "Greek Reporter; muze.gov.tr, checked December 2026"
+   }
+  },
+  {
+   "img": [
+    "cappadocia_066",
+    "cappadocia_059"
+   ],
+   "say": "Lunch was a stew, cooked in a clay pot. Then about two hours to the airport, and a flight to Istanbul."
+  },
+  {
+   "img": [
+    "istanbul_002",
+    "istanbul_004",
+    "istanbul_005"
+   ],
+   "say": "Day five. Istanbul, in the rain. All day.",
+   "place": "Istanbul",
+   "chapter": "Day 5: Istanbul in rain"
+  },
+  {
+   "img": [
+    "istanbul_009",
+    "istanbul_014",
+    "istanbul_028",
+    "istanbul_031"
+   ],
+   "say": "The Grand Bazaar, forty-one minutes, all of it under a roof. Topkapi Palace, about an hour."
+  },
+  {
+   "img": [
+    "istanbul_046",
+    "istanbul_049",
+    "istanbul_061"
+   ],
+   "say": "And the surprise of the trip: the Archaeological Museums next door. We went in wet, and stayed an hour. Twenty-three minutes of that went to one hall, with a stone coffin carved all over with battle scenes."
+  },
+  {
+   "img": [
+    "istanbul_115",
+    "istanbul_118",
+    "istanbul_120"
+   ],
+   "say": "Then down into the Basilica Cistern. Eighteen minutes, red light, black water, and two stone heads holding up columns."
+  },
+  {
+   "img": [
+    "istanbul_113"
+   ],
+   "say": "If you're looking at the hundred-and-thirteen-dollar museum pass: it covers Topkapi. It does not cover the cistern, Hagia Sophia, or Dolmabahçe Palace.",
+   "card": {
+    "kind": "list",
+    "title": "MuseumPass Istanbul, $113",
+    "rows": [
+     [
+      "Topkapi Palace",
+      "covered"
+     ],
+     [
+      "Basilica Cistern",
+      "not covered",
+      false
+     ],
+     [
+      "Hagia Sophia",
+      "not covered",
+      false
+     ],
+     [
+      "Dolmabahçe Palace",
+      "not covered",
+      false
+     ]
+    ],
+    "source": "muze.gov.tr, December 2026"
+   },
+   "tts": "If you're looking at the hundred-and-thirteen-dollar museum pass: it covers Topkapi. It does not cover the cistern, Hagia Sophia, or Dolma-bah-cheh Palace."
+  },
+  {
+   "img": [
+    "istanbul_168",
+    "istanbul_171",
+    "istanbul_164"
+   ],
+   "say": "Day six. We woke up to snow.",
+   "chapter": "Day 6: Istanbul in snow"
+  },
+  {
+   "img": [
+    "istanbul_159",
+    "istanbul_163",
+    "istanbul_172"
+   ],
+   "say": "Dolmabahçe Palace took ninety-one minutes, ticket line included. It's closed on Mondays. Topkapi is closed on Tuesdays. Plan around that.",
+   "tts": "Dolma-bah-cheh Palace took ninety-one minutes, ticket line included. It's closed on Mondays. Topkapi is closed on Tuesdays. Plan around that."
+  },
+  {
+   "img": [
+    "istanbul_174",
+    "istanbul_178",
+    "istanbul_223",
+    "istanbul_181"
+   ],
+   "say": "The Bosphorus boat was thirty-one minutes, somewhere between rain and snow. And it was lovely."
+  },
+  {
+   "img": [
+    "istanbul_011",
+    "istanbul_206"
+   ],
+   "say": "Last, Hagia Sophia. Visitors normally pay for the upper gallery, and that's the route to plan on. The dome is under repair now, so it won't look quite like this."
+  },
+  {
+   "img": [
+    "istanbul_225"
+   ],
+   "say": "Now the bill. These tickets are priced in euros, so a weak lira won't help you. These five come to a hundred and twenty-seven dollars today.",
+   "place": "Türkiye",
+   "card": {
+    "kind": "list",
+    "title": "Five sights, today: $127",
+    "rows": [
+     [
+      "Ephesus",
+      "$43"
+     ],
+     [
+      "Pamukkale",
+      "$32"
+     ],
+     [
+      "Göreme",
+      "$21.50"
+     ],
+     [
+      "One underground city",
+      "$14"
+     ],
+     [
+      "Istanbul Archaeology",
+      "$16"
+     ]
+    ],
+    "source": "muze.gov.tr, December 2026, at about $1.075 per euro. Rounded"
+   },
+   "chapter": "What five sights cost"
+  },
+  {
+   "img": [
+    "istanbul_225"
+   ],
+   "say": "From April first, twenty twenty-seven, the same five cost a hundred and forty-three.",
+   "card": {
+    "kind": "bars",
+    "title": "The same five tickets",
+    "rows": [
+     [
+      "Now",
+      127,
+      "$127"
+     ],
+     [
+      "From April 1, 2027",
+      143,
+      "$143",
+      1
+     ]
+    ],
+    "source": "Official 2027 tariff, reprinted by alomaliye.com"
+   }
+  },
+  {
+   "img": [
+    "istanbul_225"
+   ],
+   "say": "Americans don't need a visa for up to ninety days. Read the current State Department advisory, and stay away from the Syrian and Iraqi borders. This route is nowhere near them."
+  },
+  {
+   "img": [
+    "ephesus_007",
+    "pamukkale_066",
+    "istanbul_049"
+   ],
+   "say": "So, keep: the Terrace Houses, the barefoot walk, and that hall of stone coffins in Istanbul.",
+   "big": "Keep",
+   "hl": "Keep",
+   "chapter": "Keep, skip, ask first"
+  },
+  {
+   "img": [
+    "antalya_041",
+    "cappadocia_002"
+   ],
+   "say": "Skip: the long drive to Cappadocia. Fly it, and spend the day on a second morning there.",
+   "big": "Skip",
+   "hl": "Skip"
+  },
+  {
+   "img": [
+    "ephesus_039",
+    "antalya_026"
+   ],
+   "say": "And ask first: how many shopping stops, how long, and which extras. In writing, before you pay.",
+   "big": "Ask first",
+   "hl": "Ask"
+  },
+  {
+   "img": [
+    "antalya_031",
+    "cappadocia_060"
+   ],
+   "say": "The full cost table is in the guide, below this video. And if your tour had a fashion show too, we would love to hear about it."
+  },
+  {
+   "img": [
+    "istanbul_223",
+    "pamukkale_016"
+   ],
+   "say": "We would go again. Just slower.",
+   "pad": 1.2
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "s19-pamukkale-barefoot",
+ "format": "short",
+ "place": "Pamukkale, Türkiye",
+ "seed": 29,
+ "shots": [
+  {
+   "img": [
+    "pamukkale_068@.6,.5",
+    "pamukkale_065"
+   ],
+   "say": "Shoes off, please. Yes, in winter.",
+   "big": "Shoes off. In winter.",
+   "hl": "off"
+  },
+  {
+   "img": [
+    "pamukkale_062@.5,.6",
+    "pamukkale_061@.5,.5"
+   ],
+   "say": "This is Pamukkale. It looks like snow. It's rock, left behind by hot springs.",
+   "big": "Rock, not snow",
+   "hl": "Rock"
+  },
+  {
+   "img": [
+    "pamukkale_066@.4,.6",
+    "pamukkale_059@.4,.6"
+   ],
+   "say": "You carry your shoes, and wade. For us, fourteen minutes. Warm water, cold floor, and steam."
+  },
+  {
+   "img": [
+    "pamukkale_063"
+   ],
+   "say": "Most pools were dry, and a lot was roped off. The ticket is thirty-two dollars, then thirty-eight from April.",
+   "card": {
+    "kind": "list",
+    "title": "Pamukkale in winter",
+    "rows": [
+     [
+      "Barefoot stretch",
+      "14 min"
+     ],
+     [
+      "Pools with water",
+      "only a few",
+      false
+     ],
+     [
+      "Ticket now",
+      "$32"
+     ],
+     [
+      "From April 1, 2027",
+      "$38"
+     ]
+    ],
+    "source": "Our timing; muze.gov.tr; 2027 tariff"
+   }
+  },
+  {
+   "img": [
+    "pamukkale_047@.5,.5",
+    "pamukkale_041"
+   ],
+   "say": "The Roman city on top is in the same ticket."
+  },
+  {
+   "img": [
+    "pamukkale_073@.5,.5"
+   ],
+   "say": "So bring a small towel, because the rule is:",
+   "big": "Bring a towel",
+   "hl": "towel"
+  }
+ ]
+}

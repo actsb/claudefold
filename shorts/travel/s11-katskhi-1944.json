@@ -1,0 +1,69 @@
+{
+ "id": "s11-katskhi-1944",
+ "format": "short",
+ "place": "Katskhi Pillar, Georgia",
+ "seed": 21,
+ "shots": [
+  {
+   "img": [
+    "katskhi_002"
+   ],
+   "say": "First documented climb: nineteen forty-four. Church ruins were already up there.",
+   "big": "1944. And ruins.",
+   "hl": "1944"
+  },
+  {
+   "img": [
+    "katskhi_007",
+    "katskhi_003@.4,.3"
+   ],
+   "say": "This is Katskhi Pillar, in Georgia, the country. A hundred and thirty feet of rock, with thousand-year-old ruins on top."
+  },
+  {
+   "img": [
+    "katskhi_013",
+    "katskhi_001"
+   ],
+   "say": "There's an iron ladder. It isn't for you. Visitors aren't allowed to climb."
+  },
+  {
+   "img": [
+    "katskhi_025"
+   ],
+   "say": "Getting here cost us three and a half hours by road. We stayed twenty-five minutes.",
+   "card": {
+    "kind": "bars",
+    "title": "Is it worth the drive?",
+    "rows": [
+     [
+      "Road to the pillar",
+      210,
+      "3 h 30"
+     ],
+     [
+      "At the pillar",
+      25,
+      "25 min",
+      1
+     ]
+    ],
+    "source": "Our photo timestamps, winter, group tour"
+   }
+  },
+  {
+   "img": [
+    "katskhi_006",
+    "katskhi_005"
+   ],
+   "say": "It's free, but fog can hide it. Check the forecast first.",
+   "big": "Free. If you can see it.",
+   "hl": "Free"
+  },
+  {
+   "img": [
+    "katskhi_025@.6,.3"
+   ],
+   "say": "How did the builders get up? We only know:"
+  }
+ ]
+}

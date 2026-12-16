@@ -1,0 +1,76 @@
+{
+ "id": "s13-antalya-museum",
+ "format": "short",
+ "place": "Antalya, Türkiye",
+ "seed": 23,
+ "shots": [
+  {
+   "img": [
+    "antalya_020"
+   ],
+   "say": "This museum has a ticket price. It has no building.",
+   "card": {
+    "kind": "ticket",
+    "name": "Antalya Museum",
+    "price": "€15",
+    "stamp": "CLOSED",
+    "source": "Drawn ticket. Price and status: muze.gov.tr, December 2026"
+   }
+  },
+  {
+   "img": [
+    "antalya_030@.5,.5",
+    "antalya_041"
+   ],
+   "say": "Officials judged that the Antalya Museum might not survive an earthquake. Demolition began in September twenty twenty-five."
+  },
+  {
+   "img": [
+    "antalya_005@.5,.5",
+    "antalya_023"
+   ],
+   "say": "A replacement is planned on the same site."
+  },
+  {
+   "img": [
+    "antalya_029"
+   ],
+   "say": "And yet the official price list for twenty twenty-seven still gives it a ticket: sixteen euros.",
+   "card": {
+    "kind": "list",
+    "title": "On the official list",
+    "rows": [
+     [
+      "Antalya Museum, now",
+      "€15"
+     ],
+     [
+      "From April 1, 2027",
+      "€16"
+     ],
+     [
+      "The building",
+      "gone",
+      false
+     ]
+    ],
+    "source": "muze.gov.tr; 2027 tariff reprinted by alomaliye.com"
+   }
+  },
+  {
+   "img": [
+    "antalya_045@.5,.5",
+    "antalya_046@.5,.4"
+   ],
+   "say": "Go to Perge, or Hadrian's Gate, which is free.",
+   "big": "Go here instead",
+   "hl": "instead"
+  },
+  {
+   "img": [
+    "antalya_031@.6,.4"
+   ],
+   "say": "And check before you save an afternoon, because"
+  }
+ ]
+}

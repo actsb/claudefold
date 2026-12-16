@@ -1,0 +1,73 @@
+{
+ "id": "s08-prometheus-red",
+ "format": "short",
+ "place": "Prometheus Cave, Georgia",
+ "seed": 18,
+ "shots": [
+  {
+   "clip": {
+    "f": "v20",
+    "at": 28
+   },
+   "say": "Pitch dark. Then the cave turns red.",
+   "pad": 1.0
+  },
+  {
+   "clip": {
+    "f": "v21",
+    "at": 5
+   },
+   "say": "This is Prometheus Cave, in Georgia, the country. The lights change room by room."
+  },
+  {
+   "img": [
+    "kutaisi_020"
+   ],
+   "say": "Entry is fifteen dollars fifty, guide included. The boat is eleven sixty more.",
+   "card": {
+    "kind": "list",
+    "title": "What you pay",
+    "rows": [
+     [
+      "Entry with a guide",
+      "$15.50"
+     ],
+     [
+      "Boat, extra",
+      "$11.60",
+      false
+     ],
+     [
+      "Winter hours",
+      "10 to 5"
+     ]
+    ],
+    "source": "Prices: agency list, read by The Georgian Guide, October 2026. Boat season: nationalparks.ge"
+   }
+  },
+  {
+   "img": [
+    "kutaisi_027",
+    "kutaisi_028",
+    "kutaisi_032"
+   ],
+   "say": "But the park lists the boat for spring, summer and fall. Not winter. We walked, and didn't take it.",
+   "big": "Boat: ask first",
+   "hl": "ask"
+  },
+  {
+   "clip": {
+    "f": "v17",
+    "at": 8
+   },
+   "say": "It's fifty-seven degrees in here, all year."
+  },
+  {
+   "clip": {
+    "f": "v16",
+    "at": 1
+   },
+   "say": "So keep your phone ready, and wait for it:"
+  }
+ ]
+}

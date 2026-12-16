@@ -1,0 +1,117 @@
+{
+ "id": "s07-two-winters",
+ "publish_at": "2026-12-25T14:30:00-05:00",
+ "post": "hub",
+ "languages": [
+  "en",
+  "es",
+  "pt",
+  "fr",
+  "de",
+  "ja",
+  "ko",
+  "zh-Hans",
+  "hi",
+  "id",
+  "vi"
+ ],
+ "tags": [
+  "Georgia country",
+  "travel to Georgia country",
+  "Georgia in winter",
+  "Tbilisi in winter",
+  "Batumi in winter",
+  "Black Sea"
+ ],
+ "synthetic_voice": true,
+ "text": {
+  "en": {
+   "title": "Georgia (the Country) in Winter: Dry Tbilisi, Wet Batumi",
+   "about": "One small country, two very different winters: blue sky in the east, gray rain on the Black Sea coast.",
+   "guide": "Prices, hours, sources and our timings:",
+   "facts": "Tbilisi gets roughly 20 to 27 inches of rain and snow a year; Batumi gets about 96. Batumi's beach is pebbles.",
+   "chapters": "",
+   "end": "Our own photos, clips and timings from a winter group tour; faces are blurred. The narration is a synthetic AI voice (Google Gemini) and the music is made by our own script. Prices and rules checked in December 2026: check the official page before you go."
+  },
+  "es": {
+   "title": "Georgia (el país) en invierno: Tiflis seca, Batumi húmeda",
+   "about": "Un país pequeño, dos inviernos muy diferentes: cielo azul en el este, lluvia gris en la costa del Mar Negro.",
+   "guide": "Precios, horarios, fuentes y nuestros tiempos:",
+   "facts": "Tbilisi recibe aproximadamente de 20 a 27 pulgadas de lluvia y nieve al año; Batumi recibe unas 96. La playa de Batumi es de guijarros.",
+   "chapters": "",
+   "end": "Nuestras propias fotos, clips y tiempos de un viaje grupal de invierno; los rostros están borrosos. La narración es de una voz sintética de IA (Google Gemini) y la música está hecha por nuestro propio guion. Precios y reglas verificados en diciembre de 2026: revisa la página oficial antes de ir."
+  },
+  "pt": {
+   "title": "Geórgia (o país) no Inverno: Tbilisi Seca, Batumi Úmida",
+   "about": "Um país pequeno, dois invernos muito diferentes: céu azul no leste, chuva cinzenta na costa do Mar Negro.",
+   "guide": "Preços, horários, fontes e nossos tempos:",
+   "facts": "Tbilisi recebe aproximadamente 20 a 27 polegadas de chuva e neve por ano; Batumi recebe cerca de 96. A praia de Batumi é de pedrinhas.",
+   "chapters": "",
+   "end": "Nossas próprias fotos, clipes e tempos de uma excursão em grupo no inverno; os rostos estão desfocados. A narração é uma voz sintética de IA (Google Gemini) e a música é feita por nosso próprio script. Preços e regras verificados em dezembro de 2026: verifique a página oficial antes de ir."
+  },
+  "fr": {
+   "title": "Géorgie (le pays) en hiver : Tbilissi sèche, Batoumi humide",
+   "about": "Un petit pays, deux hivers très différents : ciel bleu à l'est, pluie grise sur la côte de la mer Noire.",
+   "guide": "Prix, horaires, sources et nos chronométrages :",
+   "facts": "Tbilisi reçoit environ 20 à 27 pouces de pluie et de neige par an ; Batumi en reçoit environ 96. La plage de Batumi est faite de galets.",
+   "chapters": "",
+   "end": "Nos propres photos, clips et chronométrages d'un voyage de groupe en hiver ; les visages sont floutés. La narration est une voix synthétique d'IA (Google Gemini) et la musique est créée par notre propre script. Prix et règles vérifiés en décembre 2026 : vérifiez la page officielle avant de partir."
+  },
+  "de": {
+   "title": "Georgien im Winter: Trockenes Tiflis, nasses Batumi",
+   "about": "Ein kleines Land, zwei sehr unterschiedliche Winter: blauer Himmel im Osten, grauer Regen an der Schwarzmeerküste.",
+   "guide": "Preise, Öffnungszeiten, Quellen und unsere Zeiten:",
+   "facts": "Tbilisi hat etwa 20 bis 27 Zoll Regen und Schnee pro Jahr; Batumi hat etwa 96. Der Strand von Batumi besteht aus Kieseln.",
+   "chapters": "",
+   "end": "Unsere eigenen Fotos, Clips und Zeiten von einer Wintergruppenreise; Gesichter sind unkenntlich gemacht. Die Erzählung ist eine synthetische KI-Stimme (Google Gemini) und die Musik wurde durch unser eigenes Skript erstellt. Preise und Regeln im Dezember 2026 überprüft: Überprüfen Sie die offizielle Seite, bevor Sie reisen."
+  },
+  "ja": {
+   "title": "冬のジョージア：乾燥したトビリシ、雨のバトゥミ",
+   "about": "1つの小さな国に2つの全く異なる冬。東部は青空、黒海沿岸は灰色の雨。",
+   "guide": "料金、営業時間、情報源、私たちのタイムスケジュール:",
+   "facts": "Tbilisiの年間の雨と雪の量は約20〜27インチ、Batumiは約96インチです。Batumiのビーチは小石です。",
+   "chapters": "",
+   "end": "冬のグループツアーでの私たち自身の写真、クリップ、タイムスケジュールです。顔はぼかしてあります。ナレーションは合成AI音声（Google Gemini）、音楽は自作のスクリプトによるものです。料金と規則は2026年12月に確認しました。出発前に公式ページを確認してください。"
+  },
+  "ko": {
+   "title": "겨울의 조지아: 건조한 트빌리시, 비 내리는 바투미",
+   "about": "하나의 작은 나라, 매우 다른 두 번의 겨울: 동쪽의 푸른 하늘, 흑해 연안의 잿빛 비.",
+   "guide": "가격, 시간, 출처 및 우리의 일정:",
+   "facts": "Tbilisi는 연간 약 20에서 27인치의 비와 눈이 내립니다. Batumi는 약 96인치입니다. Batumi의 해변은 자갈로 되어 있습니다.",
+   "chapters": "",
+   "end": "겨울 그룹 투어에서 직접 찍은 사진, 클립 및 일정입니다. 얼굴은 모자이크 처리되었습니다. 내레이션은 합성 AI 음성(Google Gemini)이며 음악은 자체 스크립트로 제작되었습니다. 가격 및 규정은 2026년 12월에 확인되었습니다. 가기 전에 공식 페이지를 확인하세요."
+  },
+  "zh-Hans": {
+   "title": "冬季的格鲁吉亚：干燥的第比利斯，多雨的巴统",
+   "about": "一个小国，两个截然不同的冬天：东部是蓝天，黑海沿岸是灰色的雨。",
+   "guide": "价格、营业时间、来源和我们的时间安排：",
+   "facts": "Tbilisi每年的降雨和降雪量大约为20到27英寸；Batumi大约为96英寸。Batumi的海滩是鹅卵石。",
+   "chapters": "",
+   "end": "我们在冬季团队游中的实拍照片、视频和时间安排；人脸已模糊处理。旁白是合成的AI语音（Google Gemini），音乐由我们自己的脚本制作。价格和规则于2026年12月核实：出发前请查看官方网页。"
+  },
+  "hi": {
+   "title": "सर्दियों में जॉर्जिया (देश): सूखा त्बिलिसी, गीला बातुमी",
+   "about": "एक छोटा देश, दो बहुत अलग सर्दियाँ: पूर्व में नीला आसमान, काला सागर तट पर भूरी बारिश।",
+   "guide": "कीमतें, घंटे, स्रोत और हमारा समय:",
+   "facts": "Tbilisi में साल भर में लगभग 20 से 27 इंच बारिश और बर्फबारी होती है; Batumi में लगभग 96। Batumi का समुद्र तट कंकड़ वाला है।",
+   "chapters": "",
+   "end": "शीतकालीन समूह यात्रा से हमारे अपने फोटो, क्लिप और समय; चेहरे धुंधले कर दिए गए हैं। वर्णन एक सिंथेटिक AI आवाज़ (Google Gemini) है और संगीत हमारी अपनी स्क्रिप्ट द्वारा बनाया गया है। कीमतें और नियम दिसंबर 2026 में जाँचे गए: जाने से पहले आधिकारिक पेज देखें।"
+  },
+  "id": {
+   "title": "Musim Dingin di Negara Georgia: Tbilisi Kering, Batumi Basah",
+   "about": "Satu negara kecil, dua musim dingin yang sangat berbeda: langit biru di timur, hujan abu-abu di pesisir Laut Hitam.",
+   "guide": "Harga, jam operasional, sumber, dan waktu kami:",
+   "facts": "Tbilisi mendapat sekitar 20 hingga 27 inci hujan dan salju setahun; Batumi mendapat sekitar 96. Pantai Batumi berkerikil.",
+   "chapters": "",
+   "end": "Foto, klip, dan waktu kami sendiri dari tur grup musim dingin; wajah disamarkan. Narasinya adalah suara AI sintetis (Google Gemini) dan musiknya dibuat oleh skrip kami sendiri. Harga dan aturan diperiksa pada bulan Desember 2026: periksa halaman resmi sebelum Anda pergi."
+  },
+  "vi": {
+   "title": "Đất nước Georgia mùa đông: Tbilisi khô ráo, Batumi ẩm ướt",
+   "about": "Một quốc gia nhỏ, hai mùa đông rất khác biệt: bầu trời trong xanh ở phía đông, mưa xám xịt trên bờ Biển Đen.",
+   "guide": "Giá cả, giờ giấc, nguồn thông tin và lịch trình của chúng tôi:",
+   "facts": "Tbilisi nhận lượng mưa và tuyết khoảng 20 đến 27 inch mỗi năm; Batumi nhận khoảng 96. Bãi biển của Batumi là sỏi.",
+   "chapters": "",
+   "end": "Ảnh, video và lịch trình của chính chúng tôi từ một chuyến tham quan nhóm vào mùa đông; các khuôn mặt đã được làm mờ. Lời thuyết minh là giọng nói AI tổng hợp (Google Gemini) và âm nhạc được tạo bởi kịch bản riêng của chúng tôi. Giá cả và quy định được kiểm tra vào tháng 12 năm 2026: hãy kiểm tra trang chính thức trước khi bạn đi."
+  }
+ }
+}

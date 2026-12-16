@@ -1,0 +1,117 @@
+{
+ "id": "s16-two-palaces",
+ "publish_at": "2027-01-04T14:30:00-05:00",
+ "post": "istanbul",
+ "languages": [
+  "en",
+  "es",
+  "pt",
+  "fr",
+  "de",
+  "ja",
+  "ko",
+  "zh-Hans",
+  "hi",
+  "id",
+  "vi"
+ ],
+ "tags": [
+  "Turkey travel",
+  "Türkiye travel",
+  "Topkapi Palace",
+  "Dolmabahce Palace",
+  "Topkapi or Dolmabahce",
+  "Istanbul itinerary"
+ ],
+ "synthetic_voice": true,
+ "text": {
+  "en": {
+   "title": "Topkapi or Dolmabahçe? Check the Weekday First",
+   "about": "Dolmabahçe Palace is closed on Mondays. Topkapi Palace is closed on Tuesdays. Both close on January 1.",
+   "guide": "Prices, hours, sources and our timings:",
+   "facts": "Topkapi is 2,750 TL ($54), Harem included. Dolmabahçe is 2,400 TL ($47) in the official online shop, while its price page says 2,000 TL; we could not find out why. Checked in December 2026.",
+   "chapters": "",
+   "end": "Our own photos, clips and timings from a winter group tour; faces are blurred. The narration is a synthetic AI voice (Google Gemini) and the music is made by our own script. Prices and rules checked in December 2026: check the official page before you go."
+  },
+  "es": {
+   "title": "¿Topkapi o Dolmabahçe? Revisa primero el día de la semana",
+   "about": "El Palacio de Dolmabahçe cierra los lunes. El Palacio de Topkapi cierra los martes. Ambos cierran el 1 de enero.",
+   "guide": "Precios, horarios, fuentes y nuestros tiempos:",
+   "facts": "Topkapi cuesta 2,750 TL ($54), Harén incluido. Dolmabahçe cuesta 2,400 TL ($47) en la tienda oficial en línea, mientras que su página de precios dice 2,000 TL; no pudimos averiguar por qué. Comprobado en diciembre de 2026.",
+   "chapters": "",
+   "end": "Nuestras propias fotos, clips y tiempos de un viaje en grupo de invierno; las caras están borrosas. La narración es una voz sintética de IA (Google Gemini) y la música está hecha por nuestro propio script. Precios y reglas comprobados en diciembre de 2026: revisa la página oficial antes de ir."
+  },
+  "pt": {
+   "title": "Topkapi ou Dolmabahçe? Olhe o Dia da Semana Primeiro",
+   "about": "O Palácio Dolmabahçe fecha às segundas-feiras. O Palácio Topkapi fecha às terças-feiras. Ambos fecham em 1 de janeiro.",
+   "guide": "Preços, horários, fontes e nossos tempos:",
+   "facts": "Topkapi custa 2,750 TL ($54), Harém incluído. Dolmabahçe custa 2,400 TL ($47) na loja oficial online, enquanto sua página de preços diz 2,000 TL; não conseguimos descobrir o porquê. Verificado em dezembro de 2026.",
+   "chapters": "",
+   "end": "Nossas próprias fotos, clipes e tempos de uma excursão em grupo no inverno; os rostos estão desfocados. A narração é uma voz de IA sintética (Google Gemini) e a música é feita pelo nosso próprio script. Preços e regras verificados em dezembro de 2026: verifique a página oficial antes de ir."
+  },
+  "fr": {
+   "title": "Topkapi ou Dolmabahçe ? Vérifiez d'abord le jour de la semaine",
+   "about": "Le palais de Dolmabahçe est fermé le lundi. Le palais de Topkapi est fermé le mardi. Les deux ferment le 1er janvier.",
+   "guide": "Prix, horaires, sources et nos chronométrages :",
+   "facts": "Topkapi coûte 2,750 TL ($54), Harem inclus. Dolmabahçe coûte 2,400 TL ($47) dans la boutique en ligne officielle, tandis que sa page des prix indique 2,000 TL ; nous n'avons pas pu savoir pourquoi. Vérifié en décembre 2026.",
+   "chapters": "",
+   "end": "Nos propres photos, vidéos et chronométrages d'un voyage de groupe en hiver ; les visages sont floutés. La narration est une voix d'IA synthétique (Google Gemini) et la musique est créée par notre propre script. Prix et règles vérifiés en décembre 2026 : consultez la page officielle avant de partir."
+  },
+  "de": {
+   "title": "Topkapi oder Dolmabahçe? Check zuerst den Wochentag",
+   "about": "Der Dolmabahçe-Palast ist montags geschlossen. Der Topkapi-Palast ist dienstags geschlossen. Beide schließen am 1. Januar.",
+   "guide": "Preise, Zeiten, Quellen und unsere Zeitplanung:",
+   "facts": "Topkapi kostet 2,750 TL ($54), Harem inbegriffen. Dolmabahçe kostet 2,400 TL ($47) im offiziellen Online-Shop, während auf der Preisseite 2,000 TL stehen; wir konnten nicht herausfinden, warum. Überprüft im Dezember 2026.",
+   "chapters": "",
+   "end": "Unsere eigenen Fotos, Clips und Zeitplanungen von einer Wintergruppenreise; Gesichter sind unkenntlich gemacht. Die Erzählung ist eine synthetische KI-Stimme (Google Gemini) und die Musik wird durch unser eigenes Skript erstellt. Preise und Regeln im Dezember 2026 überprüft: Prüfen Sie die offizielle Seite, bevor Sie reisen."
+  },
+  "ja": {
+   "title": "トプカプ宮殿かドルマバフチェ宮殿か？行く前に曜日を確認しよう",
+   "about": "ドルマバフチェ宮殿は月曜日が休みです。トプカプ宮殿は火曜日が休みです。どちらも1月1日は休館です。",
+   "guide": "料金、営業時間、情報源、および私たちの所要時間：",
+   "facts": "トプカプは2,750 TL ($54)で、ハレムが含まれます。ドルマバフチェは公式オンラインショップで2,400 TL ($47)ですが、料金ページには2,000 TLと記載されており、その理由はわかりませんでした。2026年12月に確認。",
+   "chapters": "",
+   "end": "冬のグループツアーでの私たち自身の写真、クリップ、所要時間です。顔はぼかしてあります。ナレーションは合成AI音声（Google Gemini）で、音楽は独自のスクリプトで作成されています。2026年12月に料金とルールを確認済み：行く前に公式ページを確認してください。"
+  },
+  "ko": {
+   "title": "톱카프 혹은 돌마바흐체? 요일부터 먼저 확인하세요",
+   "about": "돌마바흐체 궁전은 월요일에 휴관합니다. 톱카프 궁전은 화요일에 휴관합니다. 두 곳 모두 1월 1일에 휴관합니다.",
+   "guide": "가격, 시간, 출처 및 우리의 소요 시간:",
+   "facts": "톱카프는 2,750 TL ($54)이며 하렘이 포함되어 있습니다. 돌마바흐체는 공식 온라인 숍에서는 2,400 TL ($47)이지만, 가격 페이지에는 2,000 TL로 나와 있으며 그 이유는 알 수 없었습니다. 2026년 12월에 확인됨.",
+   "chapters": "",
+   "end": "겨울 단체 투어의 직접 찍은 사진, 클립 및 소요 시간입니다. 얼굴은 블러 처리되었습니다. 내레이션은 합성 AI 음성(Google Gemini)이며 음악은 자체 스크립트로 제작되었습니다. 2026년 12월 기준 가격 및 규칙 확인됨: 방문하기 전에 공식 페이지를 확인하세요."
+  },
+  "zh-Hans": {
+   "title": "托普卡帕宫还是多尔玛巴赫切宫？出发前先确认星期几",
+   "about": "多尔玛巴赫切宫星期一关闭。托普卡皮宫星期二关闭。两者都在1月1日关闭。",
+   "guide": "价格、时间、来源和我们的用时：",
+   "facts": "托普卡皮为 2,750 TL ($54)，包含后宫。多尔玛巴赫切在官方在线商店为 2,400 TL ($47)，而其价格页面上显示为 2,000 TL；我们无法查明原因。于2026年12月核实。",
+   "chapters": "",
+   "end": "我们在冬季团队游中的自有照片、片段和用时记录；面部已模糊处理。旁白是合成AI语音（Google Gemini），音乐由我们自己的脚本制作。价格和规定于2026年12月核实：出发前请查看官方页面。"
+  },
+  "hi": {
+   "title": "टोपकापी या डोलमाबाचे? पहले सप्ताह का दिन चेक करें",
+   "about": "डोलमाबाश पैलेस सोमवार को बंद रहता है। टोपकापी पैलेस मंगलवार को बंद रहता है। दोनों 1 जनवरी को बंद रहते हैं।",
+   "guide": "कीमतें, घंटे, स्रोत और हमारा समय:",
+   "facts": "टोपकापी 2,750 TL ($54) है, हरम शामिल है। डोलमाबाश आधिकारिक ऑनलाइन दुकान में 2,400 TL ($47) है, जबकि इसके मूल्य पृष्ठ पर 2,000 TL लिखा है; हम इसका कारण पता नहीं लगा सके। दिसंबर 2026 में जांचा गया।",
+   "chapters": "",
+   "end": "एक शीतकालीन समूह दौरे से हमारी खुद की तस्वीरें, क्लिप और समय; चेहरे धुंधले कर दिए गए हैं। कथन एक सिंथेटिक एआई वॉयस (Google Gemini) है और संगीत हमारी अपनी स्क्रिप्ट द्वारा बनाया गया है। कीमतें और नियम दिसंबर 2026 में जांचे गए: जाने से पहले आधिकारिक पृष्ठ की जांच करें।"
+  },
+  "id": {
+   "title": "Topkapi atau Dolmabahçe? Cek Dulu Harinya",
+   "about": "Istana Dolmabahçe tutup pada hari Senin. Istana Topkapi tutup pada hari Selasa. Keduanya tutup pada 1 Januari.",
+   "guide": "Harga, jam, sumber, dan waktu kami:",
+   "facts": "Topkapi adalah 2,750 TL ($54), termasuk Harem. Dolmabahçe adalah 2,400 TL ($47) di toko online resmi, sementara halaman harganya menyebutkan 2,000 TL; kami tidak tahu alasannya. Diperiksa pada Desember 2026.",
+   "chapters": "",
+   "end": "Foto, klip, dan waktu kami sendiri dari tur grup musim dingin; wajah telah disensor. Narasinya adalah suara AI sintetis (Google Gemini) dan musik dibuat oleh skrip kami sendiri. Harga dan aturan diperiksa pada Desember 2026: periksa halaman resmi sebelum Anda pergi."
+  },
+  "vi": {
+   "title": "Topkapi hay Dolmabahçe? Hãy xem lịch ngày trong tuần trước",
+   "about": "Cung điện Dolmabahçe đóng cửa vào các ngày thứ Hai. Cung điện Topkapi đóng cửa vào các ngày thứ Ba. Cả hai đều đóng cửa vào ngày 1 tháng 1.",
+   "guide": "Giá cả, giờ giấc, nguồn và thời gian của chúng tôi:",
+   "facts": "Topkapi là 2,750 TL ($54), đã bao gồm khu Harem. Dolmabahçe là 2,400 TL ($47) trên cửa hàng trực tuyến chính thức, trong khi trang giá ghi là 2,000 TL; chúng tôi không thể tìm ra lý do. Đã kiểm tra vào tháng 12 năm 2026.",
+   "chapters": "",
+   "end": "Hình ảnh, video clip và thời gian của riêng chúng tôi từ một chuyến tham quan theo nhóm vào mùa đông; các khuôn mặt đã được làm mờ. Lời thuyết minh là giọng nói AI tổng hợp (Google Gemini) và âm nhạc được tạo bởi tập lệnh của riêng chúng tôi. Giá cả và quy định đã được kiểm tra vào tháng 12 năm 2026: hãy kiểm tra trang web chính thức trước khi bạn đi."
+  }
+ }
+}

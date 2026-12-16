@@ -1,0 +1,82 @@
+{
+ "id": "s14-balloon-days",
+ "format": "short",
+ "place": "Cappadocia, Türkiye",
+ "seed": 24,
+ "shots": [
+  {
+   "img": [
+    "cappadocia_010@.55,.5",
+    "cappadocia_016"
+   ],
+   "say": "In February, Cappadocia's balloons flew just eight days.",
+   "big": "8 days out of 28",
+   "hl": "8"
+  },
+  {
+   "img": [
+    "cappadocia_028"
+   ],
+   "say": "That was February twenty twenty-six. Twenty-eight days. Eight with flights.",
+   "card": {
+    "kind": "days",
+    "title": "February 2026",
+    "total": 28,
+    "lit": 8,
+    "source": "Turkish aviation authority data via Daily Sabah. Which days: illustrative"
+   }
+  },
+  {
+   "img": [
+    "cappadocia_027"
+   ],
+   "say": "January had nine. June had twenty-five.",
+   "card": {
+    "kind": "bars",
+    "title": "Days with flights, 2026",
+    "rows": [
+     [
+      "January",
+      9,
+      "9"
+     ],
+     [
+      "February",
+      8,
+      "8",
+      1
+     ],
+     [
+      "June",
+      25,
+      "25"
+     ]
+    ],
+    "source": "Turkish aviation authority data via Daily Sabah"
+   }
+  },
+  {
+   "img": [
+    "cappadocia_038",
+    "cappadocia_050@.5,.5"
+   ],
+   "say": "The authority decides each morning, mostly on the wind. When it says no, no company flies."
+  },
+  {
+   "img": [
+    "cappadocia_023@.5,.6",
+    "cappadocia_060"
+   ],
+   "say": "We didn't fly. We got snow on the rocks, and camels.",
+   "big": "No flight. Still worth it.",
+   "hl": "worth"
+  },
+  {
+   "img": [
+    "cappadocia_017@.5,.5",
+    "cappadocia_015@.5,.4"
+   ],
+   "say": "So book your first morning, keep a spare, and don't come only for the balloon, because"
+  }
+ ]
+}

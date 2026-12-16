@@ -1,0 +1,77 @@
+{
+ "id": "s17-terrace-houses",
+ "format": "short",
+ "place": "Ephesus, Türkiye",
+ "seed": 27,
+ "shots": [
+  {
+   "img": [
+    "ephesus_009@.5,.5",
+    "ephesus_017@.5,.5"
+   ],
+   "say": "Sixteen dollars more for these Roman houses. Worth it?",
+   "big": "$16 more?",
+   "hl": "$16"
+  },
+  {
+   "img": [
+    "ephesus_004",
+    "ephesus_007@.5,.5"
+   ],
+   "say": "The Terrace Houses at Ephesus cost extra, on top of a forty-three-dollar ticket."
+  },
+  {
+   "img": [
+    "ephesus_013",
+    "ephesus_020@.5,.5",
+    "ephesus_023@.5,.5"
+   ],
+   "say": "Seven houses under one roof. Painted walls. Mosaic floors. Where rich Romans actually lived."
+  },
+  {
+   "img": [
+    "ephesus_005@.5,.5"
+   ],
+   "say": "We needed less than twenty minutes. The last ticket is four thirty, an hour before the main gate's.",
+   "card": {
+    "kind": "list",
+    "title": "Before you pay",
+    "rows": [
+     [
+      "Extra ticket",
+      "$16"
+     ],
+     [
+      "Our visit",
+      "under 20 min"
+     ],
+     [
+      "Last ticket",
+      "4:30 pm"
+     ],
+     [
+      "Stairs",
+      "all the way",
+      false
+     ]
+    ],
+    "source": "muze.gov.tr, December 2026"
+   }
+  },
+  {
+   "img": [
+    "ephesus_011@.4,.5",
+    "ephesus_024@.5,.5"
+   ],
+   "say": "So, yes. Unless stairs hurt, or you're short on time.",
+   "big": "Yes, unless stairs hurt",
+   "hl": "Yes"
+  },
+  {
+   "img": [
+    "ephesus_017@.6,.5"
+   ],
+   "say": "Now you're standing at the second ticket desk:"
+  }
+ ]
+}

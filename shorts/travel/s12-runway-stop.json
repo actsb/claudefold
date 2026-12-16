@@ -1,0 +1,83 @@
+{
+ "id": "s12-runway-stop",
+ "format": "short",
+ "place": "Ephesus, Türkiye",
+ "seed": 22,
+ "shots": [
+  {
+   "img": [
+    "ephesus_033@.35,.4",
+    "ephesus_050"
+   ],
+   "say": "Sixteen minutes after Ephesus, we were at a fashion show.",
+   "big": "Ruins. Then a runway.",
+   "hl": "runway"
+  },
+  {
+   "img": [
+    "ephesus_043",
+    "ephesus_002@.45,.5"
+   ],
+   "say": "We were on a group bus tour of Turkey. The show was inside a leather store."
+  },
+  {
+   "img": [
+    "ephesus_041"
+   ],
+   "say": "A runway. Guests dressed up and sent down it. Then the doors to the sales floor.",
+   "card": {
+    "kind": "title",
+    "kicker": "The stop, in order",
+    "title": "Runway. Guests. Sales floor.",
+    "note": "36 minutes between our first and last photo there"
+   }
+  },
+  {
+   "img": [
+    "ephesus_051",
+    "ephesus_038@.5,.6"
+   ],
+   "say": "It ran thirty-six minutes. We'd had about an hour at Ephesus.",
+   "card": {
+    "kind": "bars",
+    "title": "Same day",
+    "rows": [
+     [
+      "Ephesus",
+      60,
+      "about 1 h"
+     ],
+     [
+      "Leather store",
+      36,
+      "36 min",
+      1
+     ]
+    ],
+    "source": "Our photo timestamps, winter, group tour"
+   }
+  },
+  {
+   "img": [
+    "pamukkale_041@.5,.5",
+    "cappadocia_060@.5,.5"
+   ],
+   "say": "A jewelry store and a rose shop were on the trip, too. Buying was never required.",
+   "place": "Türkiye"
+  },
+  {
+   "img": [
+    "cappadocia_021@.5,.5"
+   ],
+   "say": "So before you book, ask how many shops, and how long.",
+   "big": "Ask: how many shops?",
+   "hl": "Ask"
+  },
+  {
+   "img": [
+    "ephesus_040"
+   ],
+   "say": "Ours came early:"
+  }
+ ]
+}

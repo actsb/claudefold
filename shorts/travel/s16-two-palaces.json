@@ -1,0 +1,94 @@
+{
+ "id": "s16-two-palaces",
+ "format": "short",
+ "place": "Istanbul, Türkiye",
+ "seed": 26,
+ "shots": [
+  {
+   "img": [
+    "istanbul_159@.5,.4",
+    "istanbul_031@.6,.5"
+   ],
+   "say": "Two Istanbul palaces. Each closes on a different day.",
+   "big": "Monday or Tuesday?",
+   "hl": "Tuesday?"
+  },
+  {
+   "img": [
+    "istanbul_163"
+   ],
+   "say": "Dolmabahçe is closed on Monday. Topkapi is closed on Tuesday. Both close on New Year's Day.",
+   "tts": "Dolma-bah-cheh is closed on Monday. Topkapi is closed on Tuesday. Both close on New Year's Day.",
+   "card": {
+    "kind": "list",
+    "title": "Closed on",
+    "rows": [
+     [
+      "Dolmabahçe",
+      "Monday",
+      false
+     ],
+     [
+      "Topkapi",
+      "Tuesday",
+      false
+     ],
+     [
+      "Both",
+      "January 1",
+      false
+     ]
+    ],
+    "source": "millisaraylar.gov.tr, December 2026"
+   }
+  },
+  {
+   "img": [
+    "istanbul_033@.5,.5",
+    "istanbul_161@.5,.5"
+   ],
+   "say": "Topkapi is fifty-four dollars, Harem included. Dolmabahçe is forty-seven online.",
+   "tts": "Topkapi is fifty-four dollars, Harem included. Dolma-bah-cheh is forty-seven online."
+  },
+  {
+   "img": [
+    "istanbul_168@.5,.5"
+   ],
+   "say": "We timed both. About an hour at Topkapi. An hour and a half at Dolmabahçe, with the ticket line.",
+   "tts": "We timed both. About an hour at Topkapi. An hour and a half at Dolma-bah-cheh, with the ticket line.",
+   "card": {
+    "kind": "bars",
+    "title": "Our time at each palace",
+    "rows": [
+     [
+      "Topkapi",
+      64,
+      "64 min"
+     ],
+     [
+      "Dolmabahçe, with the line",
+      91,
+      "91 min",
+      1
+     ]
+    ],
+    "source": "Our photo timestamps, winter, group tour"
+   }
+  },
+  {
+   "img": [
+    "istanbul_179@.6,.5",
+    "istanbul_158@.5,.4"
+   ],
+   "say": "One day for both? Make it Wednesday to Sunday.",
+   "big": "Both: Wed to Sun",
+   "hl": "Wed Sun"
+  },
+  {
+   "img": [
+    "istanbul_171@.5,.4"
+   ],
+   "say": "So check the weekday before you buy a ticket:"
+  }
+ ]
+}

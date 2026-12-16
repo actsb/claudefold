@@ -1,0 +1,74 @@
+{
+ "id": "s21-antalya-boat",
+ "format": "short",
+ "place": "Antalya, Türkiye",
+ "seed": 31,
+ "shots": [
+  {
+   "img": [
+    "antalya_011@.65,.5",
+    "antalya_004@.6,.5"
+   ],
+   "say": "We never asked what this boat cost. Ask first.",
+   "big": "Ask first",
+   "hl": "first"
+  },
+  {
+   "img": [
+    "antalya_020@.6,.5",
+    "antalya_023@.5,.5"
+   ],
+   "say": "The old harbor in Antalya, Turkey. The ride took forty-two minutes."
+  },
+  {
+   "img": [
+    "antalya_011@.55,.5",
+    "antalya_010@.6,.5"
+   ],
+   "say": "Minute eleven: a small waterfall, dropping off the city cliffs."
+  },
+  {
+   "img": [
+    "antalya_008@.6,.5",
+    "antalya_013@.5,.5"
+   ],
+   "say": "Minute thirteen: open sea. Then back."
+  },
+  {
+   "img": [
+    "antalya_020"
+   ],
+   "say": "On Korean package tours, a boat ride here was listed at sixty-five dollars. Full-day tours with a boat started at twenty-seven.",
+   "card": {
+    "kind": "list",
+    "title": "What others charge",
+    "rows": [
+     [
+      "Boat, package extra",
+      "$65",
+      false
+     ],
+     [
+      "Day tour with a boat",
+      "$27 to $49"
+     ],
+     [
+      "What we paid",
+      "never asked",
+      false
+     ]
+    ],
+    "source": "Korean package list and booking sites, 2026"
+   }
+  },
+  {
+   "img": [
+    "antalya_026@.5,.6",
+    "antalya_025@.4,.5"
+   ],
+   "say": "So: how much, how many minutes, and how far? Learn from us:",
+   "big": "Price. Minutes. Route.",
+   "hl": "Price Minutes Route"
+  }
+ ]
+}

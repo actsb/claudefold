@@ -1,0 +1,708 @@
+{
+ "id": "long1-georgia",
+ "format": "long",
+ "place": "Prometheus Cave",
+ "seed": 41,
+ "shots": [
+  {
+   "clip": {
+    "f": "v20",
+    "at": 28.5
+   },
+   "say": "Pitch dark. Then, this.",
+   "chapter": "Pitch dark, then this",
+   "place": "Prometheus Cave",
+   "pad": 1.2
+  },
+  {
+   "img": [
+    "kutaisi_031",
+    "kutaisi_028"
+   ],
+   "say": "The cave took us eighty-two minutes. The drive to the beach took two hours and forty."
+  },
+  {
+   "clip": {
+    "f": "v7",
+    "at": 1,
+    "slow": 1.15
+   },
+   "say": "Six winter days in Georgia, the country. We took the times from our own photos, so you can see where the hours really go.",
+   "place": "Georgia, the country"
+  },
+  {
+   "img": [
+    "mtskheta_004"
+   ],
+   "say": "Here's the loop. Tbilisi. Mtskheta, just up the road. The cave town of Uplistsikhe. Then west to Kutaisi, and down to Batumi on the Black Sea.",
+   "card": {
+    "kind": "route",
+    "title": "Georgia in six winter days",
+    "pts": [
+     [
+      "Tbilisi",
+      44.95,
+      41.45,
+      0,
+      44
+     ],
+     [
+      "Mtskheta",
+      44.8,
+      41.95,
+      0,
+      -44
+     ],
+     [
+      "Uplistsikhe",
+      44.1,
+      41.8,
+      0,
+      48
+     ],
+     [
+      "Kutaisi",
+      42.7,
+      42.1,
+      0,
+      48
+     ],
+     [
+      "Batumi",
+      41.64,
+      41.5,
+      0,
+      44
+     ],
+     [
+      "Katskhi Pillar",
+      43.15,
+      42.75,
+      0,
+      -44
+     ]
+    ],
+    "legs": [
+     [
+      0,
+      1,
+      "30 min"
+     ],
+     [
+      1,
+      2,
+      ""
+     ],
+     [
+      2,
+      3,
+      "3 h",
+      0,
+      8
+     ],
+     [
+      3,
+      4,
+      ""
+     ]
+    ],
+    "upto": 0,
+    "source": "Our leg times, stops included. Schematic: positions are approximate"
+   },
+   "chapter": "The route",
+   "tts": "Here's the loop. Tbilisi. Mtskheta, just up the road. The cave town of Ooplis-tsee-kheh. Then west to Kutaisi, and down to Batumi on the Black Sea."
+  },
+  {
+   "img": [
+    "mtskheta_004"
+   ],
+   "say": "The last day runs all the way back, by way of a church on top of a rock.",
+   "card": {
+    "kind": "route",
+    "title": "Georgia in six winter days",
+    "pts": [
+     [
+      "Tbilisi",
+      44.95,
+      41.45,
+      0,
+      44
+     ],
+     [
+      "Mtskheta",
+      44.8,
+      41.95,
+      0,
+      -44
+     ],
+     [
+      "Uplistsikhe",
+      44.1,
+      41.8,
+      0,
+      48
+     ],
+     [
+      "Kutaisi",
+      42.7,
+      42.1,
+      0,
+      48
+     ],
+     [
+      "Batumi",
+      41.64,
+      41.5,
+      0,
+      44
+     ],
+     [
+      "Katskhi Pillar",
+      43.15,
+      42.75,
+      0,
+      -44
+     ]
+    ],
+    "legs": [
+     [
+      0,
+      1,
+      "30 min"
+     ],
+     [
+      1,
+      2,
+      ""
+     ],
+     [
+      2,
+      3,
+      "3 h",
+      0,
+      8
+     ],
+     [
+      3,
+      4,
+      ""
+     ],
+     [
+      4,
+      5,
+      "3 h 30",
+      -60,
+      -20
+     ],
+     [
+      5,
+      0,
+      "4 h",
+      30,
+      -20
+     ]
+    ],
+    "upto": 4,
+    "source": "Our leg times, stops included. Schematic: positions are approximate"
+   }
+  },
+  {
+   "img": [
+    "uplistsikhe_035",
+    "batumi_066@.5,.5"
+   ],
+   "say": "This was a group tour, by road, in winter. A tour moves fast. So treat every time you hear as the minimum, and add your own coffee."
+  },
+  {
+   "clip": {
+    "f": "v0",
+    "at": 1
+   },
+   "say": "Tbilisi, the capital.",
+   "place": "Tbilisi",
+   "chapter": "Day 1: Tbilisi, 1 h 55 of 4 h 51"
+  },
+  {
+   "img": [
+    "tbilisi_022",
+    "tbilisi_020",
+    "tbilisi_018"
+   ],
+   "say": "We started with flowers. In the middle of winter, the market was full of mimosa, tulips and roses. Twenty-five minutes."
+  },
+  {
+   "img": [
+    "tbilisi_032",
+    "tbilisi_040"
+   ],
+   "say": "Then out to the edge of the city, for the Chronicle of Georgia: giant carved pillars on a windy hill. Thirty-three minutes there. Forty-two to reach it."
+  },
+  {
+   "img": [
+    "tbilisi_059@.35,.6",
+    "tbilisi_059@.7,.6"
+   ],
+   "say": "And the Dry Bridge flea market. Old badges, old books and paintings, on blankets. That one held us for fifty-seven minutes."
+  },
+  {
+   "img": [
+    "tbilisi_069"
+   ],
+   "say": "Add it up. One hour fifty-five at the sights. Two hours fifty-six between them, lunch included.",
+   "card": {
+    "kind": "bars",
+    "title": "One outing in Tbilisi",
+    "rows": [
+     [
+      "At three sights",
+      115,
+      "1 h 55"
+     ],
+     [
+      "Getting around, and lunch",
+      176,
+      "2 h 56",
+      1
+     ]
+    ],
+    "source": "Our photo timestamps, winter, group tour"
+   }
+  },
+  {
+   "img": [
+    "tbilisi_062",
+    "tbilisi_023"
+   ],
+   "say": "So if you only have a day, drop the far one, and stay in the middle."
+  },
+  {
+   "img": [
+    "tbilisi_068",
+    "tbilisi_071",
+    "tbilisi_067"
+   ],
+   "say": "For the evening, climb to the ridge beside Narikala Fortress. The fortress itself is fenced off for repairs. The ridge is open, and free."
+  },
+  {
+   "clip": {
+    "f": "v5",
+    "at": 1
+   },
+   "say": "We got there twenty-five minutes before sunset, and watched the roofs go from gray to pink."
+  },
+  {
+   "img": [
+    "mtskheta_026",
+    "mtskheta_005"
+   ],
+   "say": "Day two. Jvari Monastery, on a hill above Mtskheta, the old capital.",
+   "place": "Mtskheta",
+   "chapter": "Day 2: Jvari, 21 minutes"
+  },
+  {
+   "clip": {
+    "f": "v7",
+    "at": 2
+   },
+   "say": "Below it, two rivers meet. One was turquoise, one was muddy, and for a while they run side by side."
+  },
+  {
+   "img": [
+    "mtskheta_006"
+   ],
+   "say": "We had twenty-one minutes up here. Fifteen went to that view. The other six, to a church from around the year six hundred.",
+   "card": {
+    "kind": "bars",
+    "title": "Jvari: 21 minutes",
+    "rows": [
+     [
+      "The view",
+      15,
+      "15 min",
+      1
+     ],
+     [
+      "Everything else",
+      6,
+      "6 min"
+     ]
+    ],
+    "source": "Our photo timestamps, winter, group tour"
+   }
+  },
+  {
+   "img": [
+    "mtskheta_064",
+    "mtskheta_063"
+   ],
+   "say": "One warning. The minibus from Tbilisi costs seventy-seven cents, and stops in the town below. It doesn't climb the hill. Book a car up, and ride the bus home."
+  },
+  {
+   "img": [
+    "mtskheta_082",
+    "mtskheta_094",
+    "mtskheta_109"
+   ],
+   "say": "The town deserves the rest of your day. A cathedral behind a wall, a walk along the river, and a smaller church between cypress trees."
+  },
+  {
+   "img": [
+    "mtskheta_078",
+    "mtskheta_086",
+    "mtskheta_080"
+   ],
+   "say": "At lunch, look down. Those glass circles are the mouths of clay jars, called qvevri. The wine is sealed in, underground, for five to six months.",
+   "tts": "At lunch, look down. Those glass circles are the mouths of clay jars, called kvevri. The wine is sealed in, underground, for five to six months."
+  },
+  {
+   "img": [
+    "uplistsikhe_005",
+    "uplistsikhe_000"
+   ],
+   "say": "Day three. Blue sky again, and a lot of road.",
+   "place": "Uplistsikhe",
+   "chapter": "Day 3: Uplistsikhe, 50 minutes"
+  },
+  {
+   "img": [
+    "uplistsikhe_010",
+    "uplistsikhe_007"
+   ],
+   "say": "Uplistsikhe. Nobody built this town. They carved it. Halls, steps and columns, cut out of one hill.",
+   "tts": "Ooplis-tsee-kheh. Nobody built this town. They carved it. Halls, steps and columns, cut out of one hill."
+  },
+  {
+   "img": [
+    "uplistsikhe_018",
+    "uplistsikhe_027",
+    "uplistsikhe_041"
+   ],
+   "say": "It took us fifty minutes, gate to gate. The big hall is only seven minutes in. After that comes an open ridge, with long stretches of no railing at all."
+  },
+  {
+   "img": [
+    "uplistsikhe_035"
+   ],
+   "say": "Those fifty minutes cost almost five hours of driving that day.",
+   "card": {
+    "kind": "bars",
+    "title": "Day three",
+    "rows": [
+     [
+      "At the cave town",
+      50,
+      "50 min",
+      1
+     ],
+     [
+      "On the road",
+      300,
+      "about 5 h"
+     ]
+    ],
+    "source": "Two hours to the site, 40 minutes to Gori, 2 h 20 to Kutaisi. Photo timestamps"
+   }
+  },
+  {
+   "img": [
+    "uplistsikhe_047",
+    "uplistsikhe_052",
+    "uplistsikhe_054"
+   ],
+   "say": "Lunch was in Gori: long breads, dumplings, a pan baked with cheese, and tomato soup. Then west, in the dark, to Kutaisi."
+  },
+  {
+   "clip": {
+    "f": "v16",
+    "at": 1
+   },
+   "say": "Day four. Prometheus Cave.",
+   "place": "Prometheus Cave",
+   "chapter": "Day 4: the cave and the Black Sea"
+  },
+  {
+   "clip": {
+    "f": "v14",
+    "at": 3
+   },
+   "say": "Forty-one minutes inside, behind a guide, with lights that change from room to room."
+  },
+  {
+   "img": [
+    "kutaisi_020"
+   ],
+   "say": "The ticket is fifteen dollars fifty. There's a boat for eleven sixty more, but the park only lists it for spring, summer and fall. We walked.",
+   "card": {
+    "kind": "list",
+    "title": "Prometheus Cave",
+    "rows": [
+     [
+      "Entry, guide included",
+      "$15.50"
+     ],
+     [
+      "Boat, not listed for winter",
+      "$11.60",
+      false
+     ],
+     [
+      "Our walk inside",
+      "41 min"
+     ]
+    ],
+    "source": "Prices: agency list, read by The Georgian Guide, October 2026. Boat season: nationalparks.ge"
+   }
+  },
+  {
+   "img": [
+    "kutaisi_023",
+    "kutaisi_032",
+    "kutaisi_041"
+   ],
+   "say": "And you don't come out where you went in. A long tunnel lets you out at the parking lot, next to people pressing pomegranate juice."
+  },
+  {
+   "clip": {
+    "f": "v22",
+    "at": 2
+   },
+   "say": "Two hours and forty minutes later: the Black Sea. The blue sky was gone. Batumi gets about ninety-six inches of rain a year. Tbilisi gets under thirty.",
+   "place": "Black Sea coast"
+  },
+  {
+   "img": [
+    "batumi_032",
+    "batumi_045"
+   ],
+   "say": "Batumi lights up at night. A Ferris wheel, a lighthouse, and an almost empty boulevard.",
+   "place": "Batumi",
+   "chapter": "Day 5: Batumi, the 41-minute fish"
+  },
+  {
+   "img": [
+    "batumi_066",
+    "batumi_068",
+    "batumi_073"
+   ],
+   "say": "In daylight, it's a pebble beach, with towers behind it. Bring shoes, not flip-flops."
+  },
+  {
+   "img": [
+    "batumi_109@.5,.3",
+    "batumi_109@.5,.7"
+   ],
+   "say": "Lunch is the thing to do here. At the fish market you choose downstairs, and eat upstairs."
+  },
+  {
+   "img": [
+    "batumi_109"
+   ],
+   "say": "It took sixteen minutes to choose, and twenty-five to cook. First plate, minute forty-one. Ask three things before you say yes: the weight, the cleaning and the cooking.",
+   "card": {
+    "kind": "bars",
+    "title": "41 minutes to the first plate",
+    "rows": [
+     [
+      "Choosing downstairs",
+      16,
+      "16 min"
+     ],
+     [
+      "Waiting upstairs",
+      25,
+      "25 min",
+      1
+     ]
+    ],
+    "source": "Our photo timestamps, winter, group tour"
+   }
+  },
+  {
+   "img": [
+    "batumi_102",
+    "batumi_093",
+    "batumi_100"
+   ],
+   "say": "The old town is a pleasant half hour, with one large dog asleep in the middle of the square."
+  },
+  {
+   "img": [
+    "batumi_144",
+    "batumi_138",
+    "batumi_139"
+   ],
+   "say": "And up the coast, a path runs through bamboo, down to the water."
+  },
+  {
+   "img": [
+    "katskhi_006",
+    "katskhi_001"
+   ],
+   "say": "Day six. Rain, then fog.",
+   "place": "Katskhi Pillar",
+   "chapter": "Day 6: Katskhi Pillar, 25 minutes"
+  },
+  {
+   "img": [
+    "katskhi_002",
+    "katskhi_007"
+   ],
+   "say": "This is Katskhi Pillar. A hundred and thirty feet of rock, with a church on top. The first documented climb was in nineteen forty-four, and the ruins were already there."
+  },
+  {
+   "img": [
+    "katskhi_013",
+    "katskhi_010",
+    "katskhi_005"
+   ],
+   "say": "Visitors aren't allowed up. You walk around the base: a stone church, a bell frame, an iron ladder that isn't for you."
+  },
+  {
+   "img": [
+    "katskhi_025"
+   ],
+   "say": "Three and a half hours to get here. Twenty-five minutes at the rock. Four hours back to Tbilisi, with a meal on the way.",
+   "card": {
+    "kind": "bars",
+    "title": "The last day",
+    "rows": [
+     [
+      "Road to the pillar",
+      210,
+      "3 h 30"
+     ],
+     [
+      "At the pillar",
+      25,
+      "25 min",
+      1
+     ],
+     [
+      "Road to Tbilisi",
+      240,
+      "4 h"
+     ]
+    ],
+    "source": "Photo timestamps. The way back includes a meal"
+   }
+  },
+  {
+   "img": [
+    "katskhi_003",
+    "katskhi_009"
+   ],
+   "say": "Was it worth it? In clear weather, probably. In fog, it's a gamble. For us, it came and went, and that was its own kind of show."
+  },
+  {
+   "img": [
+    "tbilisi_075"
+   ],
+   "say": "Before you book, the paperwork. Americans can stay three hundred sixty-five days without a visa.",
+   "place": "Georgia, the country",
+   "card": {
+    "kind": "stat",
+    "big": "365 days",
+    "note": "without a visa, US passport",
+    "source": "travel.state.gov",
+    "title": ""
+   },
+   "chapter": "Insurance, prices, closures"
+  },
+  {
+   "img": [
+    "tbilisi_075"
+   ],
+   "say": "But since January, twenty twenty-six, every visitor needs health and accident insurance. At least thirty thousand lari, about eleven thousand six hundred dollars, for every day of the stay. The airline may ask to see it.",
+   "card": {
+    "kind": "list",
+    "title": "What you need",
+    "rows": [
+     [
+      "Health and accident coverage",
+      "$11,600+"
+     ],
+     [
+      "For",
+      "every day"
+     ],
+     [
+      "Who may ask",
+      "airline, border"
+     ]
+    ],
+    "source": "30,000 GEL. Georgian foreign ministry and US Embassy"
+   }
+  },
+  {
+   "img": [
+    "tbilisi_075"
+   ],
+   "say": "Two things to double-check: Monday openings, at the cave and the cave town, because the official pages and the guides disagree. And South Ossetia and Abkhazia: the State Department says don't go. This loop doesn't.",
+   "card": {
+    "kind": "list",
+    "title": "Check before you go",
+    "rows": [
+     [
+      "Prometheus Cave, Monday",
+      "unclear",
+      false
+     ],
+     [
+      "Uplistsikhe, Monday",
+      "unclear",
+      false
+     ],
+     [
+      "Narikala Fortress, inside",
+      "closed",
+      false
+     ]
+    ],
+    "source": "Checked December 2026"
+   }
+  },
+  {
+   "img": [
+    "mtskheta_014",
+    "tbilisi_066"
+   ],
+   "say": "So, what would we keep? The ridge in Tbilisi. The two rivers. And the cave.",
+   "big": "Keep",
+   "hl": "Keep",
+   "chapter": "Keep, skip, swap"
+  },
+  {
+   "img": [
+    "tbilisi_040",
+    "batumi_074"
+   ],
+   "say": "What would we skip? The far monument, if you have one day. And Batumi, if what you want is a beach.",
+   "big": "Skip",
+   "hl": "Skip"
+  },
+  {
+   "img": [
+    "katskhi_025",
+    "kutaisi_009"
+   ],
+   "say": "And what would we swap? The pillar. Don't do it from the Black Sea on your last day. Do it from Kutaisi, with a driver, on a clear morning.",
+   "big": "Swap",
+   "hl": "Swap"
+  },
+  {
+   "img": [
+    "batumi_008",
+    "mtskheta_013"
+   ],
+   "say": "Every price and link is in the guide, below this video. If you've done this loop another way, tell us how long it took you."
+  },
+  {
+   "clip": {
+    "f": "v24",
+    "at": 0
+   },
+   "say": "We'd still do it in winter.",
+   "pad": 1.2
+  }
+ ]
+}

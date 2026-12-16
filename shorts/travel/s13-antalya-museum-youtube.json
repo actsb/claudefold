@@ -1,0 +1,118 @@
+{
+ "id": "s13-antalya-museum",
+ "publish_at": "2027-01-01T14:30:00-05:00",
+ "post": "turkey",
+ "languages": [
+  "en",
+  "es",
+  "pt",
+  "fr",
+  "de",
+  "ja",
+  "ko",
+  "zh-Hans",
+  "hi",
+  "id",
+  "vi"
+ ],
+ "tags": [
+  "Turkey travel",
+  "Türkiye travel",
+  "Antalya Museum",
+  "is Antalya Museum open",
+  "Antalya things to do",
+  "Perge",
+  "Hadrian's Gate"
+ ],
+ "synthetic_voice": true,
+ "text": {
+  "en": {
+   "title": "Antalya Museum Is Gone. Its Ticket Price Isn't",
+   "about": "The Antalya Archaeological Museum building has been demolished, yet it still has a ticket price on the official list.",
+   "guide": "Prices, hours, sources and our timings:",
+   "facts": "The ministry's page lists €15 and marks it closed; the 2027 tariff lists €16. Demolition began in September 2025 and a replacement is planned. Checked in December 2026. The ticket is our own drawing.",
+   "chapters": "",
+   "end": "Our own photos, clips and timings from a winter group tour; faces are blurred. The narration is a synthetic AI voice (Google Gemini) and the music is made by our own script. Prices and rules checked in December 2026: check the official page before you go."
+  },
+  "es": {
+   "title": "El Museo de Antalya no tiene edificio, pero aún cobran entrada",
+   "about": "El edificio del Museo Arqueológico de Antalya ha sido demolido, pero aún tiene un precio de entrada en la lista oficial.",
+   "guide": "Precios, horarios, fuentes y nuestros tiempos:",
+   "facts": "La página del ministerio indica €15 y lo marca como cerrado; la tarifa de 2027 indica €16. La demolición comenzó en septiembre 2025 y se planea un reemplazo. Revisado en diciembre 2026. El boleto es nuestro propio dibujo.",
+   "chapters": "",
+   "end": "Nuestras propias fotos, clips y tiempos de un viaje grupal de invierno; las caras están desenfocadas. La narración es una voz de IA sintética (Google Gemini) y la música está hecha por nuestro propio script. Precios y reglas revisados en diciembre 2026: revisa la página oficial antes de ir."
+  },
+  "pt": {
+   "title": "O Prédio do Museu de Antalya Sumiu, Mas Ainda Cobram Ingresso",
+   "about": "O prédio do Museu Arqueológico de Antalya foi demolido, mas ainda tem um preço de ingresso na lista oficial.",
+   "guide": "Preços, horários, fontes e nossos tempos:",
+   "facts": "A página do ministério lista €15 e o marca como fechado; a tarifa de 2027 lista €16. A demolição começou em setembro de 2025 e uma substituição está planejada. Verificado em dezembro de 2026. O ingresso é nosso próprio desenho.",
+   "chapters": "",
+   "end": "Nossas próprias fotos, clipes e tempos de uma excursão em grupo no inverno; os rostos estão desfocados. A narração é uma voz sintética de IA (Google Gemini) e a música é feita por nosso próprio script. Preços e regras verificados em dezembro de 2026: verifique a página oficial antes de ir."
+  },
+  "fr": {
+   "title": "Musée d'Antalya : Bâtiment disparu, mais toujours un prix de billet",
+   "about": "Le bâtiment du musée archéologique d'Antalya a été démoli, mais le prix de son billet figure toujours sur la liste officielle.",
+   "guide": "Prix, horaires, sources et nos chronométrages :",
+   "facts": "La page du ministère indique €15 et le signale comme fermé ; le tarif de 2027 indique €16. La démolition a commencé en septembre 2025 et un remplacement est prévu. Vérifié en décembre 2026. Le billet est notre propre dessin.",
+   "chapters": "",
+   "end": "Nos propres photos, vidéos et chronométrages d'une visite de groupe en hiver ; les visages sont floutés. La narration est une voix d'IA synthétique (Google Gemini) et la musique est créée par notre propre script. Prix et règles vérifiés en décembre 2026 : consultez la page officielle avant de partir."
+  },
+  "de": {
+   "title": "Antalya-Museum: Gebäude ist weg, aber es kostet noch Eintritt",
+   "about": "Das Gebäude des Archäologischen Museums Antalya wurde abgerissen, dennoch steht auf der offiziellen Liste immer noch ein Ticketpreis.",
+   "guide": "Preise, Öffnungszeiten, Quellen und unsere Zeiten:",
+   "facts": "Die Seite des Ministeriums gibt €15 an und markiert es als geschlossen; der Tarif für 2027 gibt €16 an. Der Abriss begann im September 2025 und ein Ersatzbau ist geplant. Überprüft im Dezember 2026. Das Ticket ist unsere eigene Zeichnung.",
+   "chapters": "",
+   "end": "Unsere eigenen Fotos, Clips und Zeiten von einer Wintergruppentour; Gesichter sind unkenntlich gemacht. Die Erzählung ist eine synthetische KI-Stimme (Google Gemini) und die Musik wurde durch unser eigenes Skript erstellt. Preise und Regeln im Dezember 2026 überprüft: Überprüfen Sie die offizielle Seite, bevor Sie gehen."
+  },
+  "ja": {
+   "title": "アンタルヤ博物館の建物はなくなったのに、まだチケット代がかかる",
+   "about": "アンタルヤ考古学博物館の建物は取り壊されましたが、公式リストにはまだチケットの価格が記載されています。",
+   "guide": "価格、営業時間、情報源、および私たちの所要時間：",
+   "facts": "省のページには€15と記載され、閉館とマークされています。2027年の料金表には€16と記載されています。取り壊しは2025年9月に始まり、建て替えが計画されています。2026年12月に確認済み。チケットは私たちが描いたものです。",
+   "chapters": "",
+   "end": "冬のグループツアーでの私たち自身の写真、動画、所要時間です。顔にはぼかしを入れています。ナレーションは合成AI音声（Google Gemini）で、音楽は私たち独自のスクリプトで作成されています。価格とルールは2026年12月に確認済み：行く前に公式ページを確認してください。"
+  },
+  "ko": {
+   "title": "안탈리아 박물관 건물은 사라졌지만 입장료는 여전히 있습니다",
+   "about": "안탈리아 고고학 박물관 건물은 철거되었지만 공식 목록에는 여전히 티켓 가격이 나와 있습니다.",
+   "guide": "가격, 운영 시간, 출처 및 우리의 소요 시간:",
+   "facts": "부처 페이지에는 €15로 나와 있으며 폐쇄된 것으로 표시되어 있습니다. 2027년 요금표에는 €16로 나와 있습니다. 철거는 2025년 9월에 시작되었으며 대체 건물이 계획되어 있습니다. 2026년 12월에 확인됨. 티켓은 우리가 직접 그린 그림입니다.",
+   "chapters": "",
+   "end": "겨울 그룹 투어에서 직접 찍은 사진, 영상 및 소요 시간입니다. 얼굴은 모자이크 처리되었습니다. 내레이션은 합성 AI 음성(Google Gemini)이며 음악은 자체 스크립트로 제작되었습니다. 가격 및 규정은 2026년 12월에 확인되었습니다. 가기 전에 공식 페이지를 확인하세요."
+  },
+  "zh-Hans": {
+   "title": "安塔利亚博物馆的建筑没了，但依然收门票",
+   "about": "安塔利亚考古博物馆大楼已被拆除，但官方名单上仍然有其门票价格。",
+   "guide": "价格、营业时间、来源和我们的用时：",
+   "facts": "该部网页上列出的是€15，并标注已关闭；2027年价目表上列出的是€16。拆除工作于2025年9月开始，目前正在计划重建。于2026年12月核实。门票是我们自己画的。",
+   "chapters": "",
+   "end": "冬季跟团游中我们自己的照片、视频和用时记录；人脸已模糊处理。旁白使用的是合成AI语音（Google Gemini），音乐由我们自己的脚本制作。价格和规则于2026年12月核实：去之前请查看官方网页。"
+  },
+  "hi": {
+   "title": "अंताल्या म्यूजियम की बिल्डिंग नहीं है, पर टिकट का पैसा लगता है",
+   "about": "Antalya Archaeological Museum की इमारत को ध्वस्त कर दिया गया है, फिर भी आधिकारिक सूची में इसके टिकट की कीमत मौजूद है।",
+   "guide": "कीमतें, घंटे, स्रोत और हमारा समय:",
+   "facts": "मंत्रालय के पेज पर €15 सूचीबद्ध है और इसे बंद बताया गया है; 2027 के टैरिफ में €16 सूचीबद्ध है। सितंबर 2025 में ध्वस्तीकरण शुरू हुआ और एक नए निर्माण की योजना है। दिसंबर 2026 में चेक किया गया। टिकट हमारी अपनी ड्राइंग है।",
+   "chapters": "",
+   "end": "सर्दियों के ग्रुप टूर से हमारी अपनी तस्वीरें, क्लिप और समय; चेहरे धुंधले कर दिए गए हैं। नरेशन एक सिंथेटिक AI आवाज़ (Google Gemini) है और संगीत हमारी अपनी स्क्रिप्ट द्वारा बनाया गया है। कीमतें और नियम दिसंबर 2026 में जांचे गए: जाने से पहले आधिकारिक पेज देखें।"
+  },
+  "id": {
+   "title": "Gedung Museum Antalya Hilang, Tapi Tiket Tetap Bayar",
+   "about": "Gedung Museum Arkeologi Antalya telah dibongkar, namun harga tiketnya masih ada di daftar resmi.",
+   "guide": "Harga, jam operasional, sumber, dan waktu kami:",
+   "facts": "Halaman kementerian mencantumkan €15 dan menandainya tutup; tarif 2027 mencantumkan €16. Pembongkaran dimulai pada September 2025 dan penggantinya sedang direncanakan. Diperiksa pada Desember 2026. Gambar tiket adalah buatan kami sendiri.",
+   "chapters": "",
+   "end": "Foto, klip, dan catatan waktu kami sendiri dari tur grup musim dingin; wajah disamarkan. Narasi menggunakan suara AI sintetis (Google Gemini) dan musik dibuat dengan skrip kami sendiri. Harga dan aturan diperiksa pada Desember 2026: periksa halaman resmi sebelum Anda pergi."
+  },
+  "vi": {
+   "title": "Tòa nhà bảo tàng Antalya không còn, nhưng vẫn tính tiền vé",
+   "about": "Tòa nhà Bảo tàng Khảo cổ học Antalya đã bị phá dỡ, nhưng nó vẫn có giá vé trên danh sách chính thức.",
+   "guide": "Giá cả, giờ giấc, nguồn thông tin và thời gian của chúng tôi:",
+   "facts": "Trang web của bộ niêm yết €15 và đánh dấu là đã đóng cửa; bảng giá năm 2027 niêm yết €16. Việc phá dỡ bắt đầu vào tháng 9 năm 2025 và một tòa nhà thay thế đang được lên kế hoạch. Đã kiểm tra vào tháng 12 năm 2026. Tấm vé là do chúng tôi tự vẽ.",
+   "chapters": "",
+   "end": "Hình ảnh, video và thời gian của chính chúng tôi từ một chuyến du lịch theo nhóm vào mùa đông; các khuôn mặt đã được làm mờ. Lời thuyết minh là giọng nói AI tổng hợp (Google Gemini) và âm nhạc được tạo bởi tập lệnh riêng của chúng tôi. Giá và quy định đã được kiểm tra vào tháng 12 năm 2026: hãy kiểm tra trang web chính thức trước khi bạn đi."
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "id": "s03-narikala-view",
+ "format": "short",
+ "place": "Tbilisi, Georgia",
+ "seed": 13,
+ "shots": [
+  {
+   "clip": {
+    "f": "v5",
+    "at": 1
+   },
+   "say": "Tbilisi's fortress is closed inside. Go up there anyway.",
+   "big": "Closed. Go anyway.",
+   "hl": "anyway"
+  },
+  {
+   "img": [
+    "tbilisi_074",
+    "tbilisi_068"
+   ],
+   "say": "The walls of Narikala are fenced off for repairs, with no reopening date we could find."
+  },
+  {
+   "img": [
+    "tbilisi_066",
+    "tbilisi_071@.7,.5",
+    "tbilisi_067"
+   ],
+   "say": "But the ridge beside them is open, and it's free. Come about twenty-five minutes before sunset.",
+   "big": "Ridge path: free",
+   "hl": "free"
+  },
+  {
+   "clip": {
+    "f": "v5",
+    "at": 22
+   },
+   "say": "We watched the roofs go pink."
+  },
+  {
+   "img": [
+    "tbilisi_069"
+   ],
+   "say": "A cable car costs ninety-seven cents each way.",
+   "card": {
+    "kind": "list",
+    "title": "Narikala, right now",
+    "rows": [
+     [
+      "Inside the walls",
+      "closed",
+      false
+     ],
+     [
+      "Ridge and viewpoints",
+      "open"
+     ],
+     [
+      "Cable car, one way",
+      "$0.97"
+     ]
+    ],
+    "source": "mytbilisi.ge and The Georgian Guide, 2026"
+   }
+  },
+  {
+   "img": [
+    "tbilisi_077"
+   ],
+   "say": "Stay on the path, don't cross the fences, and wait for the lights."
+  },
+  {
+   "img": [
+    "tbilisi_074@.5,.5"
+   ],
+   "say": "So when your guidebook says visit the fortress:"
+  }
+ ]
+}

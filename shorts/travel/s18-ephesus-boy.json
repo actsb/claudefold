@@ -1,0 +1,65 @@
+{
+ "id": "s18-ephesus-boy",
+ "format": "short",
+ "place": "Ephesus, Türkiye",
+ "seed": 28,
+ "shots": [
+  {
+   "img": [
+    "ephesus_041@.5,.5",
+    "ephesus_034"
+   ],
+   "say": "Cleopatra's sister? The DNA says it was a boy.",
+   "big": "Cleopatra's sister?",
+   "hl": "sister?"
+  },
+  {
+   "img": [
+    "ephesus_035@.5,.5",
+    "ephesus_002@.45,.5"
+   ],
+   "say": "On this street in Ephesus, there's an eight-sided tomb."
+  },
+  {
+   "img": [
+    "ephesus_032"
+   ],
+   "say": "For decades, a skull found in it was said to belong to Arsinoë, Cleopatra's half sister.",
+   "tts": "For decades, a skull found in it was said to belong to Ar-sin-oh-ee, Cleopatra's half sister.",
+   "card": {
+    "kind": "octagon",
+    "title": "The Octagon tomb",
+    "note": "whose?",
+    "source": "Schematic plan, not to scale"
+   }
+  },
+  {
+   "img": [
+    "ephesus_038@.5,.5"
+   ],
+   "say": "Then researchers led from Vienna tested it. A boy, between eleven and fourteen.",
+   "card": {
+    "kind": "stat",
+    "big": "11 to 14",
+    "note": "years old, and male",
+    "source": "University of Vienna, Scientific Reports, January 2025",
+    "title": "What the DNA showed"
+   }
+  },
+  {
+   "img": [
+    "ephesus_030@.45,.4",
+    "ephesus_050@.6,.5"
+   ],
+   "say": "So where is she buried? Nobody knows.",
+   "big": "Nobody knows",
+   "hl": "Nobody"
+  },
+  {
+   "img": [
+    "ephesus_041@.6,.5"
+   ],
+   "say": "You may still hear the old story on this street:"
+  }
+ ]
+}

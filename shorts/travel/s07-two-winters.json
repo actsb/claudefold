@@ -1,0 +1,80 @@
+{
+ "id": "s07-two-winters",
+ "format": "short",
+ "place": "Georgia, the country",
+ "seed": 17,
+ "shots": [
+  {
+   "clip": {
+    "f": "v7",
+    "at": 1
+   },
+   "say": "One small country. Two completely different winters.",
+   "big": "One country, two winters",
+   "hl": "two"
+  },
+  {
+   "img": [
+    "uplistsikhe_035@.6,.5",
+    "mtskheta_013"
+   ],
+   "say": "In eastern Georgia, the country, we had hard blue sky and snow on the far peaks.",
+   "place": "Eastern Georgia"
+  },
+  {
+   "clip": {
+    "f": "v23",
+    "at": 4
+   },
+   "say": "A few hours west, this. The Black Sea, gray and loud.",
+   "place": "Black Sea coast, Georgia"
+  },
+  {
+   "img": [
+    "batumi_066"
+   ],
+   "say": "Tbilisi gets under thirty inches of rain and snow a year. Batumi gets about ninety-six.",
+   "card": {
+    "kind": "bars",
+    "title": "Rain and snow in a year",
+    "rows": [
+     [
+      "Tbilisi, in the east",
+      24,
+      "20 to 27 in"
+     ],
+     [
+      "Batumi, on the coast",
+      96,
+      "96 in",
+      1
+     ]
+    ],
+    "source": "Wikipedia climate tables, rounded"
+   }
+  },
+  {
+   "img": [
+    "batumi_068",
+    "batumi_072"
+   ],
+   "say": "And that beach is pebbles, not sand."
+  },
+  {
+   "clip": {
+    "f": "v24",
+    "at": 0
+   },
+   "say": "Still, at night, the lights come on."
+  },
+  {
+   "clip": {
+    "f": "v22",
+    "at": 6
+   },
+   "say": "So pack a warm coat and a raincoat:",
+   "big": "Coat + raincoat",
+   "hl": "+"
+  }
+ ]
+}

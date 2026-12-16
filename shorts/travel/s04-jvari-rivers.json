@@ -1,0 +1,72 @@
+{
+ "id": "s04-jvari-rivers",
+ "format": "short",
+ "place": "Mtskheta, Georgia",
+ "seed": 14,
+ "shots": [
+  {
+   "clip": {
+    "f": "v8",
+    "at": 0.3
+   },
+   "say": "Two rivers meet here, and at first they don't mix.",
+   "big": "Two rivers. Two colors.",
+   "hl": "Two"
+  },
+  {
+   "img": [
+    "mtskheta_011",
+    "mtskheta_004@.35,.6"
+   ],
+   "say": "One is turquoise. The other is the color of coffee with milk."
+  },
+  {
+   "img": [
+    "mtskheta_026",
+    "mtskheta_005",
+    "mtskheta_014"
+   ],
+   "say": "This is the view from Jvari Monastery, above Mtskheta, the old capital of Georgia, the country."
+  },
+  {
+   "img": [
+    "mtskheta_006"
+   ],
+   "say": "We had twenty-one minutes up here. Fifteen of them went to this view.",
+   "card": {
+    "kind": "bars",
+    "title": "Jvari: our 21 minutes",
+    "rows": [
+     [
+      "The view",
+      15,
+      "15 min",
+      1
+     ],
+     [
+      "Everything else",
+      6,
+      "6 min"
+     ]
+    ],
+    "source": "Our photo timestamps, winter, group tour"
+   }
+  },
+  {
+   "img": [
+    "mtskheta_043@.5,.35",
+    "mtskheta_063@.6,.4"
+   ],
+   "say": "The seventy-seven-cent minibus goes to the town below, not up here. You need a taxi or a driver.",
+   "big": "The bus stops below",
+   "hl": "below"
+  },
+  {
+   "clip": {
+    "f": "v7",
+    "at": 1
+   },
+   "say": "It's windy on top. So hide behind the wall, and look down:"
+  }
+ ]
+}

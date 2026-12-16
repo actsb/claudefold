@@ -1,0 +1,117 @@
+{
+ "id": "s20-pamukkale-balloons",
+ "publish_at": "2027-01-08T14:30:00-05:00",
+ "post": "pamukkale",
+ "languages": [
+  "en",
+  "es",
+  "pt",
+  "fr",
+  "de",
+  "ja",
+  "ko",
+  "zh-Hans",
+  "hi",
+  "id",
+  "vi"
+ ],
+ "tags": [
+  "Turkey travel",
+  "Türkiye travel",
+  "Pamukkale balloon",
+  "Cappadocia balloon",
+  "hot air balloon Turkey",
+  "Pamukkale"
+ ],
+ "synthetic_voice": true,
+ "text": {
+  "en": {
+   "title": "Pamukkale Has Balloons Too",
+   "about": "These hot-air balloons are in Pamukkale, not Cappadocia. We saw them over breakfast.",
+   "guide": "Prices, hours, sources and our timings:",
+   "facts": "We did not fly. As extras on Korean package tours, the flight was listed at €260 ($280) in Pamukkale and €320 ($344) in Cappadocia, December 2026.",
+   "chapters": "",
+   "end": "Our own photos, clips and timings from a winter group tour; faces are blurred. The narration is a synthetic AI voice (Google Gemini) and the music is made by our own script. Prices and rules checked in December 2026: check the official page before you go."
+  },
+  "es": {
+   "title": "Pamukkale también tiene globos",
+   "about": "Estos globos aerostáticos están en Pamukkale, no en Cappadocia. Los vimos durante el desayuno.",
+   "guide": "Precios, horarios, fuentes y nuestros tiempos:",
+   "facts": "No volamos. Como extras en viajes combinados coreanos, el vuelo figuraba a €260 ($280) en Pamukkale y €320 ($344) en Cappadocia, diciembre de 2026.",
+   "chapters": "",
+   "end": "Nuestras propias fotos, videos y tiempos de un viaje en grupo en invierno; las caras están borrosas. La narración es una voz sintética de IA (Google Gemini) y la música está hecha por nuestro propio script. Precios y reglas verificados en diciembre de 2026: consulte la página oficial antes de ir."
+  },
+  "pt": {
+   "title": "Pamukkale Também Tem Balões",
+   "about": "Estes balões de ar quente estão em Pamukkale, não na Cappadocia. Nós os vimos durante o café da manhã.",
+   "guide": "Preços, horários, fontes e nossos cronogramas:",
+   "facts": "Nós não voamos. Como extras em pacotes de turismo coreanos, o voo estava listado a €260 ($280) em Pamukkale e €320 ($344) na Cappadocia, dezembro de 2026.",
+   "chapters": "",
+   "end": "Nossas próprias fotos, clipes e cronogramas de uma excursão em grupo no inverno; os rostos estão desfocados. A narração é uma voz sintética de IA (Google Gemini) e a música é feita por nosso próprio script. Preços e regras verificados em dezembro de 2026: verifique a página oficial antes de ir."
+  },
+  "fr": {
+   "title": "Pamukkale a aussi des montgolfières",
+   "about": "Ces montgolfières sont à Pamukkale, pas en Cappadocia. Nous les avons vues au petit-déjeuner.",
+   "guide": "Prix, horaires, sources et nos chronométrages :",
+   "facts": "Nous n'avons pas volé. En tant que suppléments sur les voyages organisés coréens, le vol était affiché à €260 ($280) à Pamukkale et €320 ($344) en Cappadocia, décembre 2026.",
+   "chapters": "",
+   "end": "Nos propres photos, vidéos et chronométrages d'un voyage de groupe en hiver ; les visages sont floutés. La narration est une voix d'IA synthétique (Google Gemini) et la musique est créée par notre propre script. Prix et règles vérifiés en décembre 2026 : consultez la page officielle avant de partir."
+  },
+  "de": {
+   "title": "Pamukkale hat auch Ballons",
+   "about": "Diese Heißluftballons sind in Pamukkale, nicht in Cappadocia. Wir haben sie beim Frühstück gesehen.",
+   "guide": "Preise, Öffnungszeiten, Quellen und unsere Zeiten:",
+   "facts": "Wir sind nicht geflogen. Als Extras auf koreanischen Pauschalreisen wurde der Flug im Dezember 2026 mit €260 ($280) in Pamukkale und €320 ($344) in Cappadocia angegeben.",
+   "chapters": "",
+   "end": "Unsere eigenen Fotos, Clips und Zeiten von einer Wintergruppenreise; Gesichter sind unkenntlich gemacht. Die Erzählung ist eine synthetische KI-Stimme (Google Gemini) und die Musik wurde durch unser eigenes Skript erstellt. Preise und Regeln im Dezember 2026 überprüft: Überprüfen Sie die offizielle Seite, bevor Sie gehen."
+  },
+  "ja": {
+   "title": "パムッカレにも気球があります",
+   "about": "これらの熱気球はCappadociaではなくPamukkaleにあります。私たちは朝食中にそれらを見ました。",
+   "guide": "料金、営業時間、情報源、私たちのタイムスケジュール:",
+   "facts": "私たちは飛行しませんでした。韓国のパッケージツアーのオプションとして、2026年12月時点でPamukkaleでの飛行は€260 ($280)、Cappadociaでは€320 ($344)と記載されていました。",
+   "chapters": "",
+   "end": "冬のグループツアーでの私たち自身の写真、クリップ、タイムスケジュールです。顔にはぼかしを入れています。ナレーションは合成AI音声（Google Gemini）であり、音楽は独自のスクリプトで作成されています。2026年12月に料金とルールを確認済み：行く前に公式ページを確認してください。"
+  },
+  "ko": {
+   "title": "파묵칼레에도 열기구가 있습니다",
+   "about": "이 열기구들은 Cappadocia가 아니라 Pamukkale에 있습니다. 우리는 아침 식사 중에 그것들을 보았습니다.",
+   "guide": "가격, 영업시간, 출처 및 우리의 일정:",
+   "facts": "우리는 비행하지 않았습니다. 한국 패키지 투어의 선택 관광으로 비행 비용은 2026년 12월 기준 Pamukkale에서 €260 ($280), Cappadocia에서 €320 ($344)로 기재되어 있었습니다.",
+   "chapters": "",
+   "end": "겨울 그룹 투어에서 우리가 직접 찍은 사진, 영상 및 일정입니다. 얼굴은 모자이크 처리되었습니다. 내레이션은 합성 AI 음성(Google Gemini)이며, 음악은 저희의 자체 스크립트로 제작되었습니다. 2026년 12월에 가격과 규정을 확인했습니다: 가기 전에 공식 페이지를 확인하세요."
+  },
+  "zh-Hans": {
+   "title": "棉花堡也有热气球",
+   "about": "这些热气球在Pamukkale，而不是在Cappadocia。我们在吃早餐时看到了它们。",
+   "guide": "价格、时间、来源和我们的行程时间：",
+   "facts": "我们没有乘坐。作为韩国跟团游的自费项目，2026年12月，Pamukkale的飞行标价为€260 ($280)，Cappadocia为€320 ($344)。",
+   "chapters": "",
+   "end": "我们在冬季团队游中拍摄的照片、视频和记录的时间；面部已模糊处理。旁白使用的是合成AI语音（Google Gemini），音乐由我们自己的脚本制作。价格和规则于2026年12月核实：出发前请查看官方页面。"
+  },
+  "hi": {
+   "title": "पामुकले में भी हॉट एयर बैलून हैं",
+   "about": "ये हॉट-एयर बैलून Pamukkale में हैं, Cappadocia में नहीं। हमने उन्हें नाश्ते के दौरान देखा था।",
+   "guide": "कीमतें, घंटे, स्रोत और हमारा समय:",
+   "facts": "हमने उड़ान नहीं भरी। कोरियाई पैकेज टूर पर अतिरिक्त के रूप में, उड़ान की कीमत दिसंबर 2026 में Pamukkale में €260 ($280) और Cappadocia में €320 ($344) सूचीबद्ध थी।",
+   "chapters": "",
+   "end": "सर्दियों के ग्रुप टूर से हमारी अपनी तस्वीरें, क्लिप और समय; चेहरों को धुंधला कर दिया गया है। नरेशन एक सिंथेटिक एआई वॉयस (Google Gemini) है और संगीत हमारी अपनी स्क्रिप्ट द्वारा बनाया गया है। कीमतें और नियम दिसंबर 2026 में जांचे गए: जाने से पहले आधिकारिक पृष्ठ देखें।"
+  },
+  "id": {
+   "title": "Pamukkale Juga Punya Balon Udara",
+   "about": "Balon udara panas ini ada di Pamukkale, bukan Cappadocia. Kami melihatnya saat sarapan.",
+   "guide": "Harga, jam operasi, sumber, dan waktu kami:",
+   "facts": "Kami tidak terbang. Sebagai tambahan pada tur paket Korea, penerbangan tersebut terdaftar dengan harga €260 ($280) di Pamukkale dan €320 ($344) di Cappadocia, pada bulan Desember 2026.",
+   "chapters": "",
+   "end": "Foto, klip, dan catatan waktu kami sendiri dari tur grup musim dingin; wajah disamarkan. Narasi menggunakan suara AI sintetis (Google Gemini) dan musik dibuat dengan skrip kami sendiri. Harga dan aturan diperiksa pada Desember 2026: periksa halaman resmi sebelum Anda pergi."
+  },
+  "vi": {
+   "title": "Pamukkale cũng có khinh khí cầu",
+   "about": "Những chiếc khinh khí cầu này ở Pamukkale, không phải Cappadocia. Chúng tôi đã thấy chúng vào lúc ăn sáng.",
+   "guide": "Giá cả, giờ giấc, nguồn thông tin và lịch trình của chúng tôi:",
+   "facts": "Chúng tôi đã không bay. Là các dịch vụ bổ sung trong các chuyến du lịch trọn gói của Hàn Quốc, chuyến bay được niêm yết với giá €260 ($280) ở Pamukkale và €320 ($344) ở Cappadocia, vào tháng 12 năm 2026.",
+   "chapters": "",
+   "end": "Ảnh, video và lịch trình của chính chúng tôi từ một chuyến du lịch theo nhóm vào mùa đông; các khuôn mặt đã được làm mờ. Lời dẫn là giọng nói AI tổng hợp (Google Gemini) và âm nhạc được tạo bởi kịch bản riêng của chúng tôi. Giá cả và các quy định được kiểm tra vào tháng 12 năm 2026: hãy kiểm tra trang chính thức trước khi bạn đi."
+  }
+ }
+}

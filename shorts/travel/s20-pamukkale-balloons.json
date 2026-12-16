@@ -1,0 +1,104 @@
+{
+ "id": "s20-pamukkale-balloons",
+ "format": "short",
+ "place": "Pamukkale, Türkiye",
+ "seed": 30,
+ "shots": [
+  {
+   "img": [
+    "pamukkale_014",
+    "pamukkale_017"
+   ],
+   "say": "These balloons are not in Cappadocia.",
+   "big": "Not Cappadocia",
+   "hl": "Not"
+  },
+  {
+   "img": [
+    "pamukkale_016",
+    "pamukkale_013@.5,.5"
+   ],
+   "say": "They're in Pamukkale, the white hill on the other side of Turkey. We saw them over breakfast."
+  },
+  {
+   "img": [
+    "pamukkale_063"
+   ],
+   "say": "Same country, about three hundred miles apart, as the crow flies.",
+   "card": {
+    "kind": "route",
+    "title": "Two balloon towns",
+    "pts": [
+     [
+      "Pamukkale",
+      29.12,
+      37.92,
+      0,
+      44
+     ],
+     [
+      "Cappadocia",
+      34.83,
+      38.64,
+      0,
+      -44
+     ],
+     [
+      "Istanbul",
+      28.98,
+      41.01,
+      0,
+      -44
+     ]
+    ],
+    "legs": [
+     [
+      0,
+      1,
+      ""
+     ]
+    ],
+    "source": "Schematic, not a road map"
+   }
+  },
+  {
+   "img": [
+    "pamukkale_015"
+   ],
+   "say": "We didn't fly. On Korean package tours, a flight here was listed at two hundred eighty dollars. In Cappadocia, three forty-four.",
+   "card": {
+    "kind": "bars",
+    "title": "Balloon as a tour extra",
+    "rows": [
+     [
+      "Pamukkale",
+      280,
+      "$280",
+      1
+     ],
+     [
+      "Cappadocia",
+      344,
+      "$344"
+     ]
+    ],
+    "source": "Korean package tours, €260 and €320, December 2026"
+   }
+  },
+  {
+   "img": [
+    "pamukkale_019",
+    "pamukkale_068@.4,.5"
+   ],
+   "say": "Wind cancels flights here, too. So ask about the refund.",
+   "big": "Ask about refunds",
+   "hl": "refunds"
+  },
+  {
+   "img": [
+    "pamukkale_017@.5,.5"
+   ],
+   "say": "And the next time someone shows you a Turkey balloon photo, ask where."
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "s15-istanbul-pass",
+ "format": "short",
+ "place": "Istanbul, Türkiye",
+ "seed": 25,
+ "shots": [
+  {
+   "img": [
+    "istanbul_011@.45,.4",
+    "istanbul_011@.6,.4"
+   ],
+   "say": "This hundred-and-thirteen-dollar Istanbul pass skips Hagia Sophia.",
+   "big": "$113. No Hagia Sophia.",
+   "hl": "No"
+  },
+  {
+   "img": [
+    "istanbul_118",
+    "istanbul_117@.4,.5"
+   ],
+   "say": "It skips the Basilica Cistern, too. And Dolmabahçe Palace.",
+   "tts": "It skips the Basilica Cistern, too. And Dolma-bah-cheh Palace."
+  },
+  {
+   "img": [
+    "istanbul_114"
+   ],
+   "say": "What it does cover: Topkapi, fifty-four dollars. The Archaeological Museums, sixteen. Galata Tower, thirty-two.",
+   "card": {
+    "kind": "list",
+    "title": "MuseumPass Istanbul",
+    "rows": [
+     [
+      "Topkapi Palace",
+      "$54"
+     ],
+     [
+      "Archaeology",
+      "$16"
+     ],
+     [
+      "Galata Tower",
+      "$32"
+     ],
+     [
+      "Hagia Sophia",
+      "not covered",
+      false
+     ]
+    ],
+    "source": "muze.gov.tr and millisaraylar.gov.tr, December 2026"
+   }
+  },
+  {
+   "img": [
+    "istanbul_033@.5,.5",
+    "istanbul_106@.5,.5"
+   ],
+   "say": "That's a hundred and two. Still less than the pass.",
+   "big": "$102 < $113",
+   "hl": "$102"
+  },
+  {
+   "img": [
+    "istanbul_223@.5,.5",
+    "istanbul_178@.5,.5"
+   ],
+   "say": "A fourth museum usually tips it. With two days in the city, skip the pass.",
+   "big": "Under 4 museums? Skip it",
+   "hl": "Skip"
+  },
+  {
+   "img": [
+    "istanbul_206@.5,.4"
+   ],
+   "say": "Add up your own list before you buy, because"
+  }
+ ]
+}

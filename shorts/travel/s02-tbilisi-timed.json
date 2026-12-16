@@ -1,0 +1,79 @@
+{
+ "id": "s02-tbilisi-timed",
+ "format": "short",
+ "place": "Tbilisi, Georgia",
+ "seed": 12,
+ "shots": [
+  {
+   "clip": {
+    "f": "v0",
+    "at": 2
+   },
+   "say": "Under two hours of sights. It took us nearly five.",
+   "big": "2 hours of sights took 5",
+   "hl": "5"
+  },
+  {
+   "img": [
+    "tbilisi_022@.5,.5",
+    "tbilisi_020",
+    "tbilisi_013"
+   ],
+   "say": "One winter day in Tbilisi. First, a flower market."
+  },
+  {
+   "img": [
+    "tbilisi_019"
+   ],
+   "say": "Twenty-five minutes there. Thirty-three at the Chronicle of Georgia. Fifty-seven at the Dry Bridge flea market.",
+   "card": {
+    "kind": "bars",
+    "title": "The sights: 1 h 55",
+    "rows": [
+     [
+      "Flower market",
+      25,
+      "25 min"
+     ],
+     [
+      "Chronicle of Georgia",
+      33,
+      "33 min"
+     ],
+     [
+      "Dry Bridge market",
+      57,
+      "57 min",
+      1
+     ]
+    ],
+    "source": "Our photo timestamps, winter, group tour"
+   }
+  },
+  {
+   "img": [
+    "tbilisi_062",
+    "tbilisi_023",
+    "tbilisi_040@.6,.5"
+   ],
+   "say": "The other two hours fifty-six? Getting across the city, and lunch.",
+   "big": "+ 2 h 56 in between",
+   "hl": "2 h 56"
+  },
+  {
+   "img": [
+    "tbilisi_066",
+    "tbilisi_077",
+    "tbilisi_075@.6,.5"
+   ],
+   "say": "We were with a tour group. On your own, pick one side of the city and stay there until dark."
+  },
+  {
+   "img": [
+    "tbilisi_092@.72,.5",
+    "tbilisi_086"
+   ],
+   "say": "Because if you plan just one day in Tbilisi:"
+  }
+ ]
+}

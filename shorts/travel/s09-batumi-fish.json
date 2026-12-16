@@ -1,0 +1,95 @@
+{
+ "id": "s09-batumi-fish",
+ "format": "short",
+ "place": "Batumi, Georgia",
+ "seed": 19,
+ "shots": [
+  {
+   "img": [
+    "batumi_109",
+    "batumi_109@.5,.3"
+   ],
+   "say": "Cooked on the spot? That took twenty-five minutes.",
+   "move": [
+    "in",
+    "up"
+   ],
+   "big": "\"Cooked on the spot\"",
+   "hl": "spot"
+  },
+  {
+   "img": [
+    "batumi_074@.5,.6",
+    "batumi_032"
+   ],
+   "say": "At the fish market in Batumi, Georgia, you choose downstairs and eat upstairs."
+  },
+  {
+   "img": [
+    "batumi_109"
+   ],
+   "say": "Sixteen minutes to choose. Twenty-five to cook. First plate: minute forty-one.",
+   "card": {
+    "kind": "bars",
+    "title": "41 minutes to lunch",
+    "rows": [
+     [
+      "Choosing downstairs",
+      16,
+      "16 min"
+     ],
+     [
+      "Waiting upstairs",
+      25,
+      "25 min",
+      1
+     ]
+    ],
+    "source": "Our photo timestamps, winter, group tour"
+   }
+  },
+  {
+   "img": [
+    "batumi_066@.6,.5"
+   ],
+   "say": "Before you say yes, ask three things. The weight. The cleaning fee. The cooking fee.",
+   "card": {
+    "kind": "list",
+    "title": "Ask before you buy",
+    "rows": [
+     [
+      "1. The weight",
+      "on the scale"
+     ],
+     [
+      "2. Cleaning",
+      "per kilo?"
+     ],
+     [
+      "3. Cooking",
+      "per kilo?"
+     ]
+    ],
+    "source": ""
+   }
+  },
+  {
+   "clip": {
+    "f": "v23",
+    "at": 20
+   },
+   "say": "We kept no receipt. That was our mistake."
+  },
+  {
+   "img": [
+    "batumi_109@.5,.7",
+    "batumi_100"
+   ],
+   "say": "It was worth the wait. Just order before you're hungry.",
+   "move": [
+    "in",
+    "right"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "id": "s10-cave-exit",
+ "format": "short",
+ "place": "Prometheus Cave, Georgia",
+ "seed": 20,
+ "shots": [
+  {
+   "clip": {
+    "f": "v17",
+    "at": 2
+   },
+   "say": "You don't leave this cave the way you came in.",
+   "big": "A different way out",
+   "hl": "different"
+  },
+  {
+   "img": [
+    "kutaisi_023",
+    "kutaisi_026"
+   ],
+   "say": "Prometheus Cave, Georgia, the country. We spent forty-one minutes inside."
+  },
+  {
+   "clip": {
+    "f": "v18",
+    "at": 6
+   },
+   "say": "You follow the guide one way only, down wet stairs."
+  },
+  {
+   "img": [
+    "kutaisi_020"
+   ],
+   "say": "Then a long concrete tunnel lets you out at the parking lot, not at the ticket desk.",
+   "card": {
+    "kind": "route",
+    "title": "One way only",
+    "pts": [
+     [
+      "Visitor center",
+      0,
+      1.2,
+      70,
+      -44
+     ],
+     [
+      "Cave, 41 min",
+      1.6,
+      0.75,
+      40,
+      -50
+     ],
+     [
+      "Exit tunnel",
+      2.2,
+      0,
+      0,
+      44
+     ],
+     [
+      "Parking lot",
+      0.5,
+      0,
+      0,
+      44
+     ]
+    ],
+    "legs": [
+     [
+      0,
+      1,
+      ""
+     ],
+     [
+      1,
+      2,
+      ""
+     ],
+     [
+      2,
+      3,
+      ""
+     ]
+    ],
+    "source": "Not to scale. Minutes from our photo timestamps"
+   }
+  },
+  {
+   "img": [
+    "kutaisi_031",
+    "kutaisi_041"
+   ],
+   "say": "So don't leave a bag, or a tired friend, at the entrance.",
+   "big": "Take your bag",
+   "hl": "Take"
+  },
+  {
+   "clip": {
+    "f": "v19",
+    "at": 9
+   },
+   "say": "Bring small bills, too. People sell fresh pomegranate juice outside. And remember:"
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "id": "s02-tbilisi-timed",
+ "publish_at": "2026-12-20T14:30:00-05:00",
+ "post": "tbilisi",
+ "languages": [
+  "en",
+  "es",
+  "pt",
+  "fr",
+  "de",
+  "ja",
+  "ko",
+  "zh-Hans",
+  "hi",
+  "id",
+  "vi"
+ ],
+ "tags": [
+  "Georgia country",
+  "travel to Georgia country",
+  "Tbilisi in one day",
+  "Tbilisi itinerary",
+  "things to do in Tbilisi",
+  "Dry Bridge market"
+ ],
+ "synthetic_voice": true,
+ "text": {
+  "en": {
+   "title": "Tbilisi in One Day: 1 h 55 of Sights Took 4 h 51",
+   "about": "We timed one winter day in Tbilisi. The flower market, the Chronicle of Georgia and the Dry Bridge market took under two hours. Getting between them, with lunch, took longer.",
+   "guide": "Prices, hours, sources and our timings:",
+   "facts": "Flower market 25 min, Chronicle of Georgia 33 min, Dry Bridge market 57 min, travel and lunch 2 h 56 min.",
+   "chapters": "",
+   "end": "Our own photos, clips and timings from a winter group tour; faces are blurred. The narration is a synthetic AI voice (Google Gemini) and the music is made by our own script. Prices and rules checked in December 2026: check the official page before you go."
+  },
+  "es": {
+   "title": "Tiflis en un día: 1 hora 55 minutos de vistas tomaron 4 horas 51 minutos",
+   "about": "Cronometramos un día de invierno en Tiflis. El mercado de flores, la Crónica de Georgia y el mercado del Puente Seco tomaron menos de dos horas. Ir de uno a otro, con el almuerzo, tomó más tiempo.",
+   "guide": "Precios, horarios, fuentes y nuestros tiempos:",
+   "facts": "Mercado de flores 25 min, Crónica de Georgia 33 min, mercado del Puente Seco 57 min, viajes y almuerzo 2 h 56 min.",
+   "chapters": "",
+   "end": "Nuestras propias fotos, clips y tiempos de un viaje grupal en invierno; las caras están difuminadas. La narración es una voz sintética de IA (Google Gemini) y la música está hecha por nuestro propio script. Precios y reglas comprobados en diciembre 2026: consulte la página oficial antes de ir."
+  },
+  "pt": {
+   "title": "Tbilisi em 1 dia: 1h55 de atrações levaram 4 horas e 51 minutos",
+   "about": "Cronometramos um dia de inverno em Tbilisi. O mercado de flores, a Crônica da Geórgia e o mercado da Ponte Seca levaram menos de duas horas. O deslocamento entre eles, com o almoço, levou mais tempo.",
+   "guide": "Preços, horários, fontes e nossos tempos:",
+   "facts": "Mercado de flores 25 min, Crônica da Geórgia 33 min, mercado da Ponte Seca 57 min, viagens e almoço 2 h 56 min.",
+   "chapters": "",
+   "end": "Nossas próprias fotos, clipes e tempos de uma excursão em grupo no inverno; os rostos estão desfocados. A narração é uma voz sintética de IA (Google Gemini) e a música é feita pelo nosso próprio script. Preços e regras verificados em dezembro 2026: verifique a página oficial antes de ir."
+  },
+  "fr": {
+   "title": "Tbilissi en 1 jour : 1h55 de visites ont pris 4h51",
+   "about": "Nous avons chronométré une journée d'hiver à Tbilissi. Le marché aux fleurs, la Chronique de la Géorgie et le marché du Pont Sec ont pris moins de deux heures. Les trajets entre eux, avec le déjeuner, ont pris plus de temps.",
+   "guide": "Prix, horaires, sources et nos temps :",
+   "facts": "Marché aux fleurs 25 min, Chronique de la Géorgie 33 min, marché du Pont Sec 57 min, trajets et déjeuner 2 h 56 min.",
+   "chapters": "",
+   "end": "Nos propres photos, clips et temps d'une visite de groupe en hiver ; les visages sont floutés. La narration est une voix de synthèse IA (Google Gemini) et la musique est créée par notre propre script. Prix et règles vérifiés en décembre 2026 : consultez la page officielle avant de partir."
+  },
+  "de": {
+   "title": "Tiflis an 1 Tag: 1 Std. 55 Min. Sightseeing dauerten 4 Std. 51 Min.",
+   "about": "Wir haben einen Wintertag in Tiflis gestoppt. Der Blumenmarkt, die Chronik von Georgien und der Flohmarkt an der Trockenen Brücke dauerten unter zwei Stunden. Die Fahrt dazwischen mit Mittagessen dauerte länger.",
+   "guide": "Preise, Zeiten, Quellen und unsere Zeiten:",
+   "facts": "Blumenmarkt 25 min, Chronik von Georgien 33 min, Flohmarkt Trockene Brücke 57 min, Fahrt und Mittagessen 2 h 56 min.",
+   "chapters": "",
+   "end": "Unsere eigenen Fotos, Clips und Zeiten von einer Gruppenreise im Winter; Gesichter sind unkenntlich gemacht. Die Erzählung ist eine synthetische KI-Stimme (Google Gemini) und die Musik wird durch unser eigenes Skript erstellt. Preise und Regeln im Dezember 2026 überprüft: Prüfen Sie die offizielle Seite, bevor Sie reisen."
+  },
+  "ja": {
+   "title": "1日で巡るトビリシ：1時間55分の観光スポットに4時間51分かかった",
+   "about": "トビリシでの冬の1日を計ってみました。フラワーマーケット、ジョージア年代記、ドライブリッジマーケットは2時間未満で終わりました。移動と昼食にはもっと時間がかかりました。",
+   "guide": "価格、営業時間、情報源、および私たちの所要時間：",
+   "facts": "フラワーマーケット 25 min、ジョージア年代記 33 min、ドライブリッジマーケット 57 min、移動と昼食 2 h 56 min。",
+   "chapters": "",
+   "end": "冬のグループツアーからの私たち自身の写真、動画、時間記録です。顔にはぼかしを入れています。ナレーションは合成AI音声（Google Gemini）で、音楽は私たち独自のスクリプトで作成されています。価格とルールは2026年12月に確認済みです。行く前に公式ページを確認してください。"
+  },
+  "ko": {
+   "title": "트빌리시 하루 여행: 명소 1시간 55분에 총 4시간 51분",
+   "about": "트빌리시에서의 겨울 하루를 측정해 보았습니다. 꽃 시장, 조지아 연대기, 드라이 브리지 시장을 둘러보는 데는 2시간도 채 걸리지 않았습니다. 점심 식사와 함께 이동하는 데 시간이 더 걸렸습니다.",
+   "guide": "가격, 시간, 출처 및 우리의 소요 시간:",
+   "facts": "꽃 시장 25 min, 조지아 연대기 33 min, 드라이 브리지 시장 57 min, 이동 및 점심 식사 2 h 56 min.",
+   "chapters": "",
+   "end": "겨울 그룹 투어의 직접 찍은 사진, 영상 및 소요 시간입니다. 얼굴은 모자이크 처리되었습니다. 내레이션은 합성 AI 음성(Google Gemini)이며, 음악은 저희 자체 스크립트로 제작되었습니다. 가격 및 규정은 2026년 12월에 확인되었습니다. 가기 전에 공식 페이지를 확인하세요."
+  },
+  "zh-Hans": {
+   "title": "第比利斯1日游：看景点1小时55分钟，实际耗时4小时51分钟",
+   "about": "我们记录了第比利斯冬日的一天。花卉市场、格鲁吉亚编年史和旱桥市场花费了不到两个小时。而景点之间的交通和午餐花的时间更长。",
+   "guide": "价格、营业时间、来源和我们的用时：",
+   "facts": "花卉市场 25 min，格鲁吉亚编年史 33 min，旱桥市场 57 min，交通和午餐 2 h 56 min。",
+   "chapters": "",
+   "end": "我们自己在冬季跟团游中拍摄的照片、片段和记录的时间；人脸已模糊处理。旁白使用的是合成AI语音（Google Gemini），音乐由我们自己的脚本制作。价格和规则于2026年12月核实：请在出发前查看官方页面。"
+  },
+  "hi": {
+   "title": "एक दिन में त्बिलिसी: 1 घंटे 55 मिनट के स्थलों में 4 घंटे 51 मिनट लगे",
+   "about": "हमने तिब्लिसी में सर्दियों के एक दिन का समय नोट किया। फूल बाजार, क्रॉनिकल ऑफ जॉर्जिया और ड्राई ब्रिज बाजार में दो घंटे से कम समय लगा। उनके बीच यात्रा करने और दोपहर के भोजन में अधिक समय लगा।",
+   "guide": "कीमतें, घंटे, स्रोत और हमारा समय:",
+   "facts": "फूल बाजार 25 min, क्रॉनिकल ऑफ जॉर्जिया 33 min, ड्राई ब्रिज बाजार 57 min, यात्रा और दोपहर का भोजन 2 h 56 min।",
+   "chapters": "",
+   "end": "सर्दियों के ग्रुप टूर से हमारी अपनी तस्वीरें, क्लिप और समय; चेहरों को धुंधला कर दिया गया है। नरेशन एक सिंथेटिक एआई वॉयस (Google Gemini) है और संगीत हमारी खुद की स्क्रिप्ट द्वारा बनाया गया है। कीमतें और नियम दिसंबर 2026 में जांचे गए: जाने से पहले आधिकारिक पेज देखें।"
+  },
+  "id": {
+   "title": "Tbilisi Seharian: Wisata 1 Jam 55 Menit Butuh 4 Jam 51 Menit",
+   "about": "Kami menghitung waktu satu hari musim dingin di Tbilisi. Pasar bunga, Chronicle of Georgia, dan pasar Dry Bridge memakan waktu kurang dari dua jam. Perjalanan di antara ketiganya, bersama dengan makan siang, memakan waktu lebih lama.",
+   "guide": "Harga, jam operasi, sumber, dan catatan waktu kami:",
+   "facts": "Pasar bunga 25 min, Chronicle of Georgia 33 min, pasar Dry Bridge 57 min, perjalanan dan makan siang 2 h 56 min.",
+   "chapters": "",
+   "end": "Foto, klip, dan catatan waktu kami sendiri dari tur grup musim dingin; wajah disamarkan. Narasi menggunakan suara AI sintetis (Google Gemini) dan musik dibuat oleh skrip kami sendiri. Harga dan aturan diperiksa pada Desember 2026: periksa halaman resmi sebelum Anda pergi."
+  },
+  "vi": {
+   "title": "Tbilisi trong 1 ngày: 1 giờ 55 phút tham quan tốn 4 giờ 51 phút",
+   "about": "Chúng tôi đã tính thời gian cho một ngày mùa đông ở Tbilisi. Chợ hoa, Biên niên sử Georgia và chợ Dry Bridge mất chưa đầy hai giờ. Việc di chuyển giữa các địa điểm, cùng với bữa trưa, mất nhiều thời gian hơn.",
+   "guide": "Giá cả, giờ giấc, nguồn và thời gian của chúng tôi:",
+   "facts": "Chợ hoa 25 min, Biên niên sử Georgia 33 min, chợ Dry Bridge 57 min, di chuyển và ăn trưa 2 h 56 min.",
+   "chapters": "",
+   "end": "Ảnh, clip và thời gian của chính chúng tôi từ một chuyến du lịch theo nhóm vào mùa đông; các khuôn mặt đã được làm mờ. Lời thuyết minh là giọng nói AI tổng hợp (Google Gemini) và âm nhạc được tạo bởi kịch bản riêng của chúng tôi. Giá và các quy định được kiểm tra vào tháng 12 năm 2026: hãy kiểm tra trang chính thức trước khi bạn đi."
+  }
+ }
+}

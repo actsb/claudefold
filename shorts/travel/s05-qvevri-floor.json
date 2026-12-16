@@ -1,0 +1,82 @@
+{
+ "id": "s05-qvevri-floor",
+ "format": "short",
+ "place": "Mtskheta, Georgia",
+ "seed": 15,
+ "shots": [
+  {
+   "img": [
+    "mtskheta_078@.7,.7",
+    "mtskheta_078@.3,.35"
+   ],
+   "say": "That glass circle in the floor? It's a wine jar.",
+   "move": [
+    "in",
+    "right"
+   ],
+   "big": "Wine under the floor",
+   "hl": "under"
+  },
+  {
+   "img": [
+    "mtskheta_086@.5,.75",
+    "mtskheta_086@.5,.35"
+   ],
+   "say": "Georgians bury big clay jars, called qvevri, right up to the neck.",
+   "tts": "Georgians bury big clay jars, called kvevri, right up to the neck."
+  },
+  {
+   "img": [
+    "mtskheta_078"
+   ],
+   "say": "Grape juice goes in. The jar is sealed and left underground for five to six months.",
+   "card": {
+    "kind": "jar",
+    "title": "Sealed 5 to 6 months",
+    "labels": [
+     [
+      "lid",
+      -0.02,
+      1
+     ],
+     [
+      "clay jar",
+      0.45,
+      1
+     ],
+     [
+      "wine",
+      0.6,
+      -1
+     ]
+    ],
+    "source": "Method: UNESCO intangible heritage list. Drawing not to scale"
+   }
+  },
+  {
+   "img": [
+    "mtskheta_079@.4,.5",
+    "mtskheta_086@.5,.7"
+   ],
+   "say": "This winery by the river has steel tanks too."
+  },
+  {
+   "img": [
+    "mtskheta_080",
+    "mtskheta_082"
+   ],
+   "say": "We had dumplings and coffee at the table, with the jars beneath us."
+  },
+  {
+   "img": [
+    "mtskheta_113",
+    "mtskheta_078@.5,.6"
+   ],
+   "say": "So at lunch in Georgia, the country, look down:",
+   "move": [
+    "up",
+    "out"
+   ]
+  }
+ ]
+}
