@@ -10,6 +10,14 @@ Blogger uses this text for each post's `<meta name="description">` and its share
 
 Every description is 150 characters or fewer (Blogger's limit). Newest first; the daily Routine adds each new post at the top of the list.
 
+## Winter Wiper Blades 2026: Bosch ICON vs Rain-X vs PIAA, Cost per Year
+
+https://acts39.blogspot.com/2026/12/winter-wiper-blades-2026.html
+
+```text
+Winter wiper blades, Dec 2026: Rain-X twice a year about $63, Bosch ICON once $69, PIAA silicone $44-$88; what fails first and the frozen-blade trap.
+```
+
 ## Levoit Core 300-P Review 2026: Still Worth About $90? The Filter Is the Real Price
 
 https://acts39.blogspot.com/2026/09/levoit-core-300p-review-2026.html

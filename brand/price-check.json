@@ -4524,9 +4524,140 @@
      "seen": "25 lb listed online; 40 lb in warehouses $32.69-$36.99 (tracker), Dec 11, 2026"
     }
    ]
+  },
+  {
+   "key": "bosch-icon-wiper",
+   "category": "car",
+   "name": "Bosch ICON beam wiper blade (22A / 26A)",
+   "guide": "winter-wiper-blades",
+   "card": [
+    "posts/2026-12-winter-wiper-blades-how-long-they-last",
+    "bosch-icon"
+   ],
+   "model": "ICON, one blade per box; part number = length + A or OE (22A, 26A). Not Bosch Clear Advantage, Evolution or Focus.",
+   "street": "22 in. $32.99 at AutoZone, Advance and O'Reilly (partsmatchup.com, Nov 2-5, 2026); 26 in. $36.49 at CarParts.com (list $51.99), Dec 16, 2026",
+   "good": "$33 or less a blade",
+   "great": "$28 or less a blade",
+   "verdict": "ok",
+   "why": "Fair at $33 to $36 a blade; the sales we found were 10-20% codes and buy-two rewards, not deep cuts, so no reason to wait in a snow month.",
+   "sources": "CarParts.com and Advance pages, Dec 16, 2026; partsmatchup.com store check, Nov 2-5, 2026",
+   "checked": "2026-12-16",
+   "stores": [
+    {
+     "name": "Advance Auto Parts",
+     "url": "https://shop.advanceautoparts.com/p/bosch/5070107-P",
+     "seen": "22 in. $32.99 (Nov 2026); free install with purchase"
+    },
+    {
+     "name": "O'Reilly",
+     "url": "https://www.oreillyauto.com/detail/c/icon/bosch-icon-26-inch-wiper-blade/bose/26a",
+     "seen": "22 in. $32.99 (Nov 2026); free install with purchase"
+    },
+    {
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/33616430",
+     "seen": "22OE $41.31 (search result, Dec 16, 2026)"
+    }
+   ]
+  },
+  {
+   "key": "rainx-latitude-water-repellency",
+   "category": "car",
+   "name": "Rain-X Latitude Water Repellency 2-in-1 beam wiper blade (5079279-2 / 5079281-2)",
+   "guide": "winter-wiper-blades",
+   "card": [
+    "posts/2026-12-winter-wiper-blades-how-long-they-last",
+    "rainx-latitude-wr"
+   ],
+   "model": "Latitude Water Repellency 2-in-1 (part numbers end in -2). Plain Latitude has no coating.",
+   "street": "Walmart 22 in. $15.98 (was $22.00), 26 in. $15.55; Advance and O'Reilly 22 in. $29.99 (search results Dec 16, 2026; chains Nov 2026)",
+   "good": "$18 or less a blade",
+   "great": "$15 or less a blade",
+   "verdict": "buy",
+   "why": "At about $16 a blade at Walmart it costs half the auto-chain price for the same blade.",
+   "sources": "Walmart listings in search results, Dec 16, 2026; partsmatchup.com, Nov 2-5, 2026",
+   "checked": "2026-12-16",
+   "stores": [
+    {
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/46543690",
+     "seen": "26 in. $15.55; 22 in. $15.98 (search results, Dec 16, 2026)"
+    },
+    {
+     "name": "O'Reilly",
+     "url": "https://oreillyauto.com/detail/c/latitude-water-repellency/rain-x-latitude-water-repellency-22-inch-wiper-blade/rnxb/50792792",
+     "seen": "22 in. $29.99 (Nov 2026)"
+    },
+    {
+     "name": "Home Depot",
+     "url": "https://homedepot.com/p/Rain-X-26-in-Latitude-Wiper-Blades-5079281-1/204986604",
+     "seen": "26 in. listed; price not shown (Dec 16, 2026)"
+    }
+   ]
+  },
+  {
+   "key": "piaa-si-tech",
+   "category": "car",
+   "name": "PIAA Si-Tech silicone wiper blade (97055 / 97065)",
+   "guide": "winter-wiper-blades",
+   "card": [
+    "posts/2026-12-winter-wiper-blades-how-long-they-last",
+    "piaa-si-tech"
+   ],
+   "model": "Si-Tech, 97-series (97055 = 22 in., 97065 = 26 in.). Not Super Silicone (95-series, refillable).",
+   "street": "Walmart 22 in. $44.03, 26 in. $43.72 (was $53.99) (search results, Dec 16, 2026); piaa.com shows no price",
+   "good": "$40 or less a blade",
+   "great": "$35 or less a blade",
+   "verdict": "ok",
+   "why": "About $44 a blade is a fair street price; it pays off only if you keep the blades two years.",
+   "sources": "Walmart listings in search results; piaa.com store page, Dec 16, 2026",
+   "checked": "2026-12-16",
+   "stores": [
+    {
+     "name": "PIAA",
+     "url": "https://www.piaa.com/store/p/121-22-550Mm-Si-Tech-Silicone-Wiper-Blade.aspx",
+     "seen": "22 in. listed, no price shown (Dec 16, 2026)"
+    },
+    {
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/PIAA-97065-Si-Tech-Silicone-Wiper-Blade-26-650mm/37664689",
+     "seen": "26 in. $43.72 (search result, Dec 16, 2026)"
+    }
+   ]
+  },
+  {
+   "key": "trico-ice",
+   "category": "car",
+   "name": "TRICO Ice winter beam wiper blade (35-220 / 35-260)",
+   "guide": "winter-wiper-blades",
+   "card": [
+    "posts/2026-12-winter-wiper-blades-how-long-they-last",
+    "trico-ice"
+   ],
+   "model": "TRICO Ice, 35-series (35-220 = 22 in., 35-260 = 26 in.). Relaunched by Premium Guard from November 2026; packaging may change.",
+   "street": "22 in. $13.40-$14.49, 26 in. $8.99-$12.49 (CARiD, TruckID, finditparts, AutoNation Parts; search results, Dec 16, 2026); finditparts lists MSRP $28.26",
+   "good": "$15 or less a blade",
+   "great": "$11 or less a blade",
+   "verdict": "buy",
+   "why": "About $25 a pair is far below its list price and the season is now.",
+   "sources": "Parts-store listings in search results, Dec 16, 2026",
+   "checked": "2026-12-16",
+   "stores": [
+    {
+     "name": "NAPA",
+     "url": "https://www.napaonline.com/en/p/WIP35220",
+     "seen": "22 in. listed (Dec 16, 2026)"
+    },
+    {
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/48858672",
+     "seen": "20 in. listed; 26 in. from $11.88 (search result, Dec 16, 2026)"
+    }
+   ]
   }
  ],
  "changelog": [
+  "Dec 16, 2026: winter wiper blades. Added the Bosch ICON ($32.99 22 in. at the auto chains, $36.49 26 in. at CarParts.com; ok), Rain-X Latitude Water Repellency ($15.98 and $15.55 at Walmart; buy), PIAA Si-Tech ($44.03 and $43.72 at Walmart; ok) and TRICO Ice ($8.99-$14.49 at parts stores; buy). No open recall on any blade (NHTSA; only TRICO recalls from 1982 and 1986).",
   "Dec 15, 2026: Levoit Core 300-P. Re-checked the Core 300-P ($84.99 at Levoit, $4 above its $80.99 Black Friday price; $99.99 at Target and Best Buy; now buy, was wait) and added the genuine Core 300 filter ($25.99 at Target, $29.99 at Levoit, 2-pack $54.99; buy). No CPSC recall for Levoit or VeSync.",
   "Dec 13, 2026: dog essentials. Re-checked KONG Classic Large ($13.96 at KONG, Chewy and Walmart, $13.99 at Petco and PetSmart; PetSmart's 4th toy free through Dec 17; buy) and added the Rabbitgoo No-Pull Harness ($25.99–$26.99 at Rabbitgoo, $20.98 Large at Walmart; buy) and Earth Rated 270 bags ($14.99 at Earth Rated and Chewy; ok). No CPSC recall on any of them.",
   "Week of Dec 12: weekly refresh. Re-checked the five oldest entries: Suncast SCS4506PK car shovel ($22.65–$23.49 at Zoro, $11.49 each in a six-pack at WebstaurantStore; lines lowered, ok), MAXSA Escaper Buddy 20333 ($129.95 list at MAXSA; the Coyote Brown 20333-CB about $98 at Home Depot hits the great line; now ok), Black Diamond Astro 300 ($19.95 at REI; Black Diamond's $18.71 sale sold out; ok), Rothco wool blanket (from $54.99, no sale; ok) and NOCO GB50 (still $149.95–$149.99 list after Black Friday; ok). Recall Check: three new CPSC recalls since Dec 5 (Nutribullet 600 and 900 series blenders, about 31.5 million; HALO lipstick power banks; StreamerBrightz lighted tassels), none on a model we recommend.",

@@ -1,0 +1,142 @@
+{
+  "category": "generic",
+  "buy_title": "The wiper blades to order, by size, and what to check on the listing",
+  "buy_total": "The buttons are paid links: as an Amazon Associate we earn from qualifying purchases, and it never changes what you pay. Prices in this guide come from Walmart, AutoZone, Advance, O'Reilly, CarParts.com, CARiD and etrailer, seen December 16, 2026 (some from store listings in search results), and move with sales; the buttons show today's price. Look up your car's two sizes first: driver and passenger blades are usually different lengths.",
+  "cards": [
+    {
+      "id": "bosch-icon",
+      "category": "generic",
+      "name": "Bosch ICON beam wiper blade (sold one blade per size, e.g. 22A, 26A)",
+      "short": "Bosch ICON",
+      "badge": "Our top pick · won the only independent one-year wiper test we found",
+      "chip": "Beam blade · no exposed frame · one blade per box",
+      "art": {
+        "shape": "tile",
+        "label": "Bosch ICON"
+      },
+      "price": "About $33 to $37 a blade: 22 in. $32.99 at AutoZone, Advance and O'Reilly (Nov 2026); 26 in. $36.49 at CarParts.com (Dec 16, 2026)",
+      "buy_if": "you want one pair that does rain, sleet and snow all year and you replace blades once a year: about $69 for a 22 + 26 in. front pair, the same yearly cost as a cheap pair bought twice (our math, December 2026 prices).",
+      "skip_if": "your car is due to go before next winter, or you replace blades every fall anyway: the Rain-X Latitude Water Repellency costs about half as much at Walmart.",
+      "owners": "Canadian Tire's listing for the Canadian ICON FX version shows 4.4 of 5 with about 81 to 82% of some 1,210 reviewers recommending it (search results, Dec 16, 2026). Forum owners report anywhere from about 6 months to 3 to 4 years before streaking (BobIsTheOilGuy); the recurring complaints are early chatter on some cars and adapter mix-ups.",
+      "cta": "https://www.amazon.com/s?k=Bosch+ICON+wiper+blade&tag=verdictpicks-20",
+      "video": "zi8NkCqb1_o",
+      "video_title": "Hook Connection - How to Install Bosch ICON Wiper Blades",
+      "video_channel": "Bosch Mobility Aftermarket North America",
+      "video_why": "Bosch's own two-minute fit on the J-hook arm most cars use: the step where people snap the adapter on the wrong way round is in it.",
+      "buy": {
+        "tier": "Top pick",
+        "pick": "Bosch ICON in your car's two sizes (one box per blade; the part number is the length plus A or OE, e.g. 22A and 26A)",
+        "check": "\"ICON\" and the part number on the box, sold and shipped by the store itself; two separate boxes for two sizes. A \"Bosch\" two-pack far below a single ICON is a different Bosch line",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "rainx-latitude-wr",
+      "category": "generic",
+      "name": "Rain-X Latitude Water Repellency 2-in-1 beam wiper blade (e.g. 5079279-2, 22 in.)",
+      "short": "Rain-X Latitude Water Repellency",
+      "badge": "The budget beam · about half the price of the ICON",
+      "chip": "Beam blade · water-repellent coating · no refills",
+      "art": {
+        "shape": "tile",
+        "label": "Rain-X Latitude WR"
+      },
+      "price": "About $16 a blade at Walmart: 22 in. $15.98 (was $22.00), 26 in. $15.55; $29.99 for 22 in. at Advance and O'Reilly (Dec 16, 2026)",
+      "buy_if": "you replace blades every fall or every six months anyway: a Walmart pair is about $32, and Project Farm's one-year test said the Rain-X \"seemed to do very well\" (Nov 2020).",
+      "skip_if": "you hate haze: the repellent coating smears at first and some owners never get rid of it. Skip it at the auto-parts chains too, where the 22 in. blade was nearly twice Walmart's price.",
+      "owners": "Tractor Supply's 24 in. listing shows 4.8 of 5 from about 508 reviews and Canadian Tire's 4.3 from about 418 (search results, Dec 16, 2026). Typical owner life is 5 to 8 months before streaking (PartReview, Meguiar's forum); Rain-X's own reviews from Nov to Dec 2025 include streaking within two weeks on two Honda CR-Vs.",
+      "cta": "https://www.amazon.com/s?k=Rain-X+Latitude+Water+Repellency+wiper+blade&tag=verdictpicks-20",
+      "video": "8P5nzsNgjvE",
+      "video_title": "Rain-X Latitude Wiper Blade Installation - Small J-Hook",
+      "video_channel": "Official Rain-X",
+      "video_why": "Rain-X's own fit video for the small J-hook arm: its adapter is the part owners call tricky the first time.",
+      "buy": {
+        "tier": "Budget pick",
+        "pick": "Rain-X Latitude Water Repellency 2-in-1 in your two sizes (part numbers end in -2, e.g. 5079279-2 for 22 in., 5079281-2 for 26 in.)",
+        "check": "\"Latitude Water Repellency\" or \"2-in-1\" on the box (plain Latitude has no coating), sold by the store itself; run the wipers 3 to 4 minutes on clean wet glass before judging the haze",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "piaa-si-tech",
+      "category": "generic",
+      "name": "PIAA Si-Tech silicone beam wiper blade (e.g. 97055 22 in., 97065 26 in.)",
+      "short": "PIAA Si-Tech",
+      "badge": "The silicone pick · pays off only if it lasts two years",
+      "chip": "Silicone rubber · beam · coats the glass",
+      "art": {
+        "shape": "tile",
+        "label": "PIAA Si-Tech"
+      },
+      "price": "About $44 a blade at Walmart: 22 in. $44.03, 26 in. $43.72 (search results, Dec 16, 2026)",
+      "buy_if": "you keep the car for years in hard sun or hard winters and will leave the blades on for two years: PIAA says its silicone lasts \"at least 2x longer\", which would bring the pair to about $44 a year.",
+      "skip_if": "you replace blades every year anyway: at one year it is the most expensive pair here, about $88. PIAA's warranty also excludes the silicone itself as a consumable.",
+      "owners": "The Drive named it best for snow and ice (Hank O'Hop, updated July 2024). The three-year owner reports at Tire Rack are for PIAA's Super Silicone line, not the Si-Tech; the common silicone complaint is squeak or chatter as it ages (The Drive; Explorer Forum).",
+      "cta": "https://www.amazon.com/s?k=PIAA+Si-Tech+silicone+wiper+blade&tag=verdictpicks-20",
+      "video": "1UvyjrUcSiQ",
+      "video_title": "PIAA Si-Tech Silicone Wiper Blades",
+      "video_channel": "PIAAusa",
+      "video_why": "PIAA's own clip shows the coating effect on the glass, which is the whole case for paying twice the price.",
+      "buy": {
+        "tier": "If you keep the blades two years",
+        "pick": "PIAA Si-Tech in your two sizes (97 + length in cm, e.g. 97055 for 22 in., 97065 for 26 in.)",
+        "check": "\"Si-Tech\" and the 97-series part number; it is not the Super Silicone (95-series), which takes refills and is a different blade",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "trico-ice",
+      "category": "generic",
+      "name": "TRICO Ice winter beam wiper blade (e.g. 35-220 22 in., 35-260 26 in.)",
+      "short": "TRICO Ice",
+      "badge": "Winter-only set · a booted beam for heavy snow",
+      "chip": "Winter beam · sealed against ice · swap in spring",
+      "art": {
+        "shape": "tile",
+        "label": "TRICO Ice"
+      },
+      "price": "About $9 to $15 a blade: 22 in. $13.40 to $14.49, 26 in. $8.99 to $12.49 (CARiD, NAPA-network and dealer parts sites, search results, Dec 16, 2026)",
+      "buy_if": "you drive in real snow belts and want a second, cheap set for December to March: about $25 a pair a winter, on top of your all-season blades (our math).",
+      "skip_if": "you live where it rarely freezes: NAPA says a winter blade's boot can crack in summer heat, so it is a second set to store, not a year-round blade.",
+      "owners": "Walmart's 21 in. listing shows 4.1 of 5 from 207 ratings (search result, Dec 16, 2026). Owners are split: a Buffalo, NY driver got several salty winters out of a 26 in., a Jeep owner found the driver blade torn in its second season (BobIsTheOilGuy).",
+      "cta": "https://www.amazon.com/s?k=TRICO+Ice+winter+wiper+blade&tag=verdictpicks-20",
+      "video": "hhCmJP1DUVc",
+      "video_title": "TRICO Ice - 9mm Small Hook Arm - Wiper Blade Installation Video",
+      "video_channel": "TRICO Wiper Blades",
+      "video_why": "TRICO's own fit video for the small hook arm, the one you will use twice a year when you swap the winter set on and off.",
+      "buy": {
+        "tier": "Winter set",
+        "pick": "TRICO Ice in your two sizes (35- plus the length, e.g. 35-220 for 22 in., 35-260 for 26 in.)",
+        "check": "\"Ice\" and the 35-series number; Premium Guard took over the TRICO brand in 2026 and began relaunching TRICO Ice in November, so the box may look new",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "michelin-stealth-ultra",
+      "category": "generic",
+      "name": "Michelin Stealth Ultra hybrid wiper blade (e.g. 8526, 26 in.)",
+      "short": "Michelin Stealth Ultra",
+      "badge": "The hybrid option · frame under a hard cover",
+      "chip": "Hybrid blade · made by Pylon · no refills",
+      "art": {
+        "shape": "tile",
+        "label": "Michelin Stealth Ultra"
+      },
+      "price": "26 in. $18.83 at etrailer; Walmart's 22 + 18 in. twin pack $66.98 (search results, Dec 16, 2026)",
+      "buy_if": "your car came with hybrid blades or a very curved windshield where a pure beam does not hug the glass, and you find it near the etrailer price.",
+      "skip_if": "you want the brand name to mean Michelin made it: Pylon Manufacturing makes and sells Michelin wipers under license (SlashGear, June 2026). Several owners also report it did not fit despite the fit chart.",
+      "owners": "etrailer shows about 4.7 of 5 from roughly 250 to 320 reviews (search results, Dec 16, 2026), and Reviewed called the Stealth Ultra \"indeed good blades\" (Feb 2025). Complaints: fit, and early chatter on Costco-sold Michelin blades (Slickdeals, BobIsTheOilGuy).",
+      "cta": "https://www.amazon.com/s?k=Michelin+Stealth+Ultra+wiper+blade&tag=verdictpicks-20",
+      "video": "DUI08r6qH1g",
+      "video_title": "etrailer | How to Set Up Your Michelin Stealth Ultra Windshield Wiper Blade on a 2024 Hyundai Kona",
+      "video_channel": "etrailer",
+      "video_why": "A retailer's step-by-step fit on a real car, useful because the Stealth's several adapters are what slow people down.",
+      "buy": {
+        "tier": "Hybrid option",
+        "pick": "Michelin Stealth Ultra in your two sizes (85 + length, e.g. 8522 and 8526)",
+        "check": "\"Stealth Ultra\" and the 85-series number; check the fit chart for your exact arm type before you open the package",
+        "label": "See today's price"
+      }
+    }
+  ]
+}

@@ -315,5 +315,25 @@
   ],
   "checked": "December 15, 2026",
   "anchor": "specs"
+ },
+ "2026-12-winter-wiper-blades-how-long-they-last": {
+  "pick": "Bosch ICON beam blades, once a year (Rain-X Latitude Water Repellency from Walmart on a budget)",
+  "why": "the winner of Project Farm's one-year outdoor wiper test, and a yearly pair costs about what a cheap pair bought twice does.",
+  "lines": [
+   [
+    "Price line",
+    "Bosch ICON 22 in. $32.99 at AutoZone, Advance and O'Reilly (Nov 2026), 26 in. $36.49 at CarParts.com; Rain-X Latitude WR $15.98 and $15.55 at Walmart (December 16, 2026)."
+   ],
+   [
+    "Cost per year",
+    "A 22 + 26 in. pair: about $32 Rain-X yearly, $63 Rain-X every 6 months, $69 ICON yearly, $44 to $88 PIAA Si-Tech (our math; 6 to 12 months per AAA, Bosch, Rain-X)."
+   ],
+   [
+    "Frozen-blade trap",
+    "Never pull frozen wipers free or wipe ice: defrost first (AAA, January 2026). TRICO recalled 225,000 blades in 1982 over exactly that force (NHTSA)."
+   ]
+  ],
+  "checked": "December 16, 2026",
+  "anchor": "cost"
  }
 }

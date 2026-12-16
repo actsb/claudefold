@@ -407,6 +407,12 @@ POSTS = {
         "slug_title": "Dog Food Price per Pound 2026",
         "labels": ["Pets", "Dog Food", "Price Check", "Comparison", "Save Money", "Amazon Finds"],
     },
+    "winter-wiper-blades": {
+        "dir": "posts/2026-12-winter-wiper-blades-how-long-they-last",
+        "title": "Winter Wiper Blades 2026: Bosch ICON vs Rain-X vs PIAA, Cost per Year",
+        "slug_title": "Winter Wiper Blades 2026",
+        "labels": ["Car", "Wiper Blades", "Winter", "Running Cost", "Comparison", "Amazon Finds"],
+    },
 }
 PAGES = [
     ("About Verdict Picks", "brand/pages/about.html"),

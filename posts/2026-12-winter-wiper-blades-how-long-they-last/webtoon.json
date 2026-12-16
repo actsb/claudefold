@@ -1,0 +1,419 @@
+{
+  "id": "ep26",
+  "series": "Verdict Picks Toon",
+  "episode": "Episode 26 · Winter wiper blades: what fails first and the cost per year",
+  "ai_art": true,
+  "title": "Grandma June and the Frozen Wipers",
+  "subtitle": "An iced-over car, a two-minute plan, and one blade yanked off the glass. Vera brings a scraper and the cost per year.",
+  "end": "The cost per year of beam, silicone and winter blades at Walmart, AutoZone, Advance and O'Reilly, and what fails first on each, is below.",
+  "panels": [
+    {
+      "gap": 120,
+      "full": true,
+      "art": {
+        "size": "1024x1536",
+        "cast": [
+          "jo",
+          "june"
+        ],
+        "prompt": "Early winter morning in a quiet suburban driveway after an ice storm. A plain generic silver compact car with no logo is glazed with ice, icicles on the mirrors, the windshield frosted white. Jo (fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan under an open winter coat, exactly as in her character sheet) walks toward the car jingling a plain key ring, confident. Grandma June in a puffy winter coat and knitted hat stands on the porch steps holding a plain mug, watching skeptically. Pale pink dawn sky. Medium-wide shot. The upper third of the frame is calm and plain (sky, wall or ceiling) with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+      },
+      "items": [
+        {
+          "t": "say",
+          "who": "jo",
+          "text": "Two minutes, Grandma. The wipers will clear it.",
+          "x": 420,
+          "y": 40,
+          "w": 520,
+          "size": 28
+        },
+        {
+          "t": "say",
+          "who": "june",
+          "text": "On ice?",
+          "x": 60,
+          "y": 420,
+          "w": 240,
+          "size": 26
+        }
+      ]
+    },
+    {
+      "gap": 220,
+      "full": true,
+      "art": {
+        "size": "1536x1024",
+        "cast": [
+          "jo"
+        ],
+        "prompt": "Inside the plain generic car, view from the passenger seat: Jo (fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan under an open winter coat, exactly as in her character sheet) in the driver's seat wincing as the two plain black wiper blades judder and skip across a thick sheet of ice on the windshield, little ice shards flying. Cold blue light through the frosted glass. The upper part is the frosted white windshield. The upper third of the frame is calm and plain (sky, wall or ceiling) with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+      },
+      "items": [
+        {
+          "t": "sfx",
+          "text": "SKREEEK",
+          "x": 560,
+          "y": 200,
+          "size": 72,
+          "rot": -6
+        },
+        {
+          "t": "say",
+          "who": "jo",
+          "text": "That sounded expensive.",
+          "x": 40,
+          "y": 40,
+          "w": 380,
+          "size": 26
+        }
+      ]
+    },
+    {
+      "gap": 220,
+      "full": true,
+      "art": {
+        "size": "1024x1024",
+        "cast": [
+          "jo"
+        ],
+        "prompt": "Outside the plain generic car on the icy driveway: Jo (fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan under an open winter coat, exactly as in her character sheet) leans over the hood gripping one plain black wiper blade that is frozen to the iced windshield with both hands, pulling hard, teeth gritted, one boot braced. Frosty morning light. Medium shot, her whole face visible. The upper third of the frame is calm and plain (sky, wall or ceiling) with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+      },
+      "items": [
+        {
+          "t": "narr",
+          "text": "The move that ruins more blades than any brand.",
+          "x": 24,
+          "y": 24,
+          "w": 440,
+          "size": 22
+        }
+      ]
+    },
+    {
+      "gap": 540,
+      "full": true,
+      "art": {
+        "size": "1024x1024",
+        "cast": [
+          "vera"
+        ],
+        "prompt": "Dynamic impact panel, square: Vera seen from the waist up in a warm winter coat, leaning in with a playful but firm face, one hand raised like a stop sign toward the viewer, the other holding a plain unbranded ice scraper. The radiating burst of light lines in icy blue and cream with little snowflakes starts at the very top edge of the image and fills every corner; there is no pale strip, no sky band and no border at the top. Heroic, funny energy. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+      },
+      "items": [
+        {
+          "t": "say",
+          "who": "vera",
+          "kind": "shout",
+          "text": "Don't yank it! Defrost first!",
+          "x": 540,
+          "y": 40,
+          "w": 460,
+          "size": 34
+        },
+        {
+          "t": "sfx",
+          "text": "!!",
+          "x": 90,
+          "y": 620,
+          "size": 100,
+          "rot": -8
+        }
+      ]
+    },
+    {
+      "gap": 160,
+      "h": 560,
+      "bg": "board",
+      "items": [
+        {
+          "t": "card",
+          "x": 40,
+          "y": 40,
+          "w": 640,
+          "size": 23,
+          "title": "Frozen-morning rules",
+          "color": "#1B2A41",
+          "rows": [
+            [
+              "Defroster first",
+              "until the ice melts",
+              "#1E8E5A"
+            ],
+            [
+              "Then",
+              "a scraper, not the wipers",
+              "#1E8E5A"
+            ],
+            [
+              "Never",
+              "pull frozen blades free",
+              "#C9781B"
+            ],
+            [
+              "1982 recall",
+              "225,000 blades",
+              "#C9781B"
+            ]
+          ]
+        },
+        {
+          "t": "text",
+          "text": "AAA Oregon/Idaho and AAA Club Alliance (Jan 10, 2026). NHTSA recall 82E004000: TRICO adaptors could give way when owners forced frozen blades.",
+          "x": 360,
+          "y": 460,
+          "w": 640,
+          "size": 19,
+          "color": "#555"
+        }
+      ]
+    },
+    {
+      "gap": 220,
+      "full": true,
+      "art": {
+        "size": "1536x1024",
+        "cast": [
+          "jo",
+          "june",
+          "vera"
+        ],
+        "prompt": "The same driveway a little later, the ice on the windshield now melting into water with the engine running and the defroster on. Jo (fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan under an open winter coat, exactly as in her character sheet) holds up one plain black wiper blade close to her face, frowning at a small torn flap of rubber on its edge. Grandma June, holding her plain mug, peers at it over her glasses. Vera stands beside them with a gentle half-smile, plain ice scraper in hand. Soft morning light. The upper third of the frame is calm and plain (sky, wall or ceiling) with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+      },
+      "items": [
+        {
+          "t": "say",
+          "who": "jo",
+          "text": "Too late for this one. The edge is torn.",
+          "x": 20,
+          "y": 14,
+          "w": 420,
+          "size": 24
+        },
+        {
+          "t": "say",
+          "who": "june",
+          "text": "So we buy new ones. The cheap ones?",
+          "x": 700,
+          "y": 14,
+          "w": 310,
+          "size": 24
+        }
+      ]
+    },
+    {
+      "gap": 160,
+      "h": 560,
+      "bg": "board",
+      "items": [
+        {
+          "t": "card",
+          "x": 40,
+          "y": 40,
+          "w": 640,
+          "size": 23,
+          "title": "One front pair (22 + 26 in.) a year",
+          "color": "#1B2A41",
+          "rows": [
+            [
+              "Rain-X Latitude WR, yearly",
+              "$31.53",
+              "#1E8E5A"
+            ],
+            [
+              "Same, every 6 months",
+              "$63.06",
+              "#1B2A41"
+            ],
+            [
+              "Bosch ICON, yearly",
+              "$69.48",
+              "#1B2A41"
+            ],
+            [
+              "PIAA Si-Tech, yearly",
+              "$87.75",
+              "#C9781B"
+            ]
+          ]
+        },
+        {
+          "t": "text",
+          "text": "Walmart and CarParts.com, Dec 16, 2026; ICON 22 in. at AutoZone, Advance and O'Reilly (Nov 2026). 6 to 12 months: AAA, Bosch, Rain-X. Our math.",
+          "x": 360,
+          "y": 460,
+          "w": 640,
+          "size": 19,
+          "color": "#555"
+        }
+      ]
+    },
+    {
+      "gap": 540,
+      "full": true,
+      "art": {
+        "size": "1024x1024",
+        "cast": [
+          "jo"
+        ],
+        "prompt": "Comedic super-deformed chibi version of Jo (auburn bob, round tortoiseshell glasses, teal cardigan, exactly as in her character sheet) in shock, eyes as huge white circles behind her glasses, mouth wide open, both hands on her cheeks, a tiny plain wiper blade flying out of her hand. Plain bright pastel blue background with a few comic shock lines and snowflakes, filling the whole frame from the very top edge. The upper third of the frame is calm and plain (sky, wall or ceiling) with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+      },
+      "items": [
+        {
+          "t": "say",
+          "who": "jo",
+          "kind": "shout",
+          "text": "Cheap twice costs the same as good once?!",
+          "x": 500,
+          "y": 40,
+          "w": 480,
+          "size": 31
+        }
+      ]
+    },
+    {
+      "gap": 220,
+      "full": true,
+      "art": {
+        "size": "1536x1024",
+        "cast": [
+          "june",
+          "vera",
+          "jo"
+        ],
+        "prompt": "Inside a bright generic auto-parts store at the counter, shelves of plain unlabeled boxes in soft colors behind. Grandma June proudly holds up a small handwritten paper note (scribbles only, no readable text) and two long plain boxes with no logos and no words. Vera points at the note approvingly. Jo (fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan under an open winter coat, exactly as in her character sheet) leans on the counter, amused. Warm store light. Medium shot, faces clearly visible. The upper third of the frame is calm and plain (sky, wall or ceiling) with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+      },
+      "items": [
+        {
+          "t": "say",
+          "who": "vera",
+          "text": "Both sizes! Driver and passenger usually differ.",
+          "x": 20,
+          "y": 14,
+          "w": 420,
+          "size": 24
+        },
+        {
+          "t": "say",
+          "who": "june",
+          "text": "Twenty-two and twenty-six. I wrote it down.",
+          "x": 690,
+          "y": 14,
+          "w": 320,
+          "size": 24
+        }
+      ]
+    },
+    {
+      "gap": 160,
+      "h": 560,
+      "bg": "board",
+      "items": [
+        {
+          "t": "card",
+          "x": 40,
+          "y": 40,
+          "w": 640,
+          "size": 23,
+          "title": "Snow belt? A winter set",
+          "color": "#1B2A41",
+          "rows": [
+            [
+              "TRICO Ice pair, CARiD",
+              "about $24.53",
+              "#1B2A41"
+            ],
+            [
+              "On in December",
+              "off in spring",
+              "#1E8E5A"
+            ],
+            [
+              "Why off",
+              "boot cracks in heat",
+              "#C9781B"
+            ],
+            [
+              "Replace every",
+              "6 to 12 months",
+              "#1B2A41"
+            ]
+          ]
+        },
+        {
+          "t": "text",
+          "text": "CARiD listings in search results, Dec 16, 2026; NAPA Know How; AAA Club Alliance (Jan 10, 2026). Free fitting: O'Reilly and Advance store pages.",
+          "x": 360,
+          "y": 460,
+          "w": 640,
+          "size": 19,
+          "color": "#555"
+        }
+      ]
+    },
+    {
+      "gap": 600,
+      "full": true,
+      "art": {
+        "size": "1536x1024",
+        "cast": [
+          "jo",
+          "june"
+        ],
+        "prompt": "The next snowy morning in the same driveway, gentle snow falling. The plain generic silver car's engine is running, its windshield clearing from the bottom up in a wide wet arc. Jo (fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan under an open winter coat, exactly as in her character sheet) stands calmly beside the car scraping the side window with a plain ice scraper, relaxed and smiling. Grandma June sits warm in the passenger seat holding her mug, giving a thumbs-up through the glass. Soft blue-white light. The upper third of the frame is calm and plain (sky, wall or ceiling) with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+      },
+      "items": [
+        {
+          "t": "narr",
+          "text": "The next snowfall.",
+          "x": 24,
+          "y": 24,
+          "w": 300,
+          "size": 22
+        },
+        {
+          "t": "say",
+          "who": "jo",
+          "text": "Defroster first. Then the scraper.",
+          "x": 640,
+          "y": 24,
+          "w": 360,
+          "size": 25
+        }
+      ]
+    },
+    {
+      "gap": 200,
+      "full": true,
+      "art": {
+        "size": "1536x1024",
+        "cast": [
+          "vera",
+          "jo",
+          "june"
+        ],
+        "prompt": "Snowy driveway, the car ready to go with a clean windshield. Vera waves goodbye from the sidewalk, smiling, ice scraper tucked under her arm. Jo (fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan under an open winter coat, exactly as in her character sheet) waves back from the driver's door; Grandma June waves from the passenger window. Warm morning sun breaking through the clouds. The upper third of the frame is calm and plain (sky, wall or ceiling) with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+      },
+      "items": [
+        {
+          "t": "say",
+          "who": "vera",
+          "text": "Send this to whoever drives you on snowy mornings!",
+          "x": 20,
+          "y": 14,
+          "w": 420,
+          "size": 24
+        },
+        {
+          "t": "say",
+          "who": "june",
+          "text": "Streaks on clean glass? New blades.",
+          "x": 700,
+          "y": 14,
+          "w": 310,
+          "size": 24
+        }
+      ]
+    }
+  ]
+}

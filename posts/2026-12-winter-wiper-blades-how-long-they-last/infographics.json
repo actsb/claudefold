@@ -1,0 +1,255 @@
+[
+  {
+    "type": "matrix",
+    "name": "peryear",
+    "title": "One front pair (22 + 26 in.), per year",
+    "sub": "Store prices seen Dec 16, 2026; replaced every 12 or every 6 months",
+    "footer": "Prices: Walmart (search results, Dec 16, 2026); Bosch ICON 22 in. at AutoZone, Advance and O'Reilly (partsmatchup.com, Nov 2-5, 2026) and 26 in. at CarParts.com (read Dec 16, 2026); TRICO Ice at CARiD (search results). 3-year cost = yearly cost x 3. PIAA's '2x longer' is the maker's claim. Our arithmetic.",
+    "columns": [
+      {
+        "head": "Blade and store",
+        "w": 300
+      },
+      {
+        "head": "Pair",
+        "w": 110
+      },
+      {
+        "head": "Every 12 mo",
+        "w": 160
+      },
+      {
+        "head": "Every 6 mo",
+        "w": 150
+      },
+      {
+        "head": "3 years",
+        "w": 180
+      }
+    ],
+    "rows": [
+      {
+        "verdict": "win",
+        "cells": [
+          "Rain-X Latitude WR, Walmart",
+          "$31.53",
+          "$31.53",
+          "$63.06",
+          "$95-$189"
+        ]
+      },
+      {
+        "verdict": "win",
+        "cells": [
+          "Bosch ICON, auto chains",
+          "$69.48",
+          "$69.48",
+          "$138.96",
+          "$208"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "PIAA Si-Tech, Walmart",
+          "$87.75",
+          "$87.75",
+          "-",
+          "$263"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "PIAA Si-Tech, if it lasts 2 years",
+          "$87.75",
+          "$43.88 a year",
+          "-",
+          "$132"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "TRICO Ice winter set, CARiD",
+          "$24.53",
+          "+ $24.53 a winter",
+          "-",
+          "+ $74"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "Bosch ICON twice a year",
+          "$69.48",
+          "-",
+          "$138.96",
+          "$417"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "matrix",
+    "name": "fails",
+    "title": "What fails first, by blade type",
+    "sub": "What owners and makers report, and the fix",
+    "footer": "Owner reports: BobIsTheOilGuy, MBWorld, Tire Rack, PartReview, Rain-X's own reviews (2013-2026); NAPA Know How; AAA Club Alliance (Jan 10, 2026); NHTSA recall 82E004000 (Trico, 1982); The Drive (July 2024). Patterns, not test results.",
+    "columns": [
+      {
+        "head": "Blade type",
+        "w": 200
+      },
+      {
+        "head": "Fails first",
+        "w": 320
+      },
+      {
+        "head": "Typical owner life",
+        "w": 180
+      },
+      {
+        "head": "Fix",
+        "w": 220
+      }
+    ],
+    "rows": [
+      {
+        "verdict": "no",
+        "cells": [
+          "Conventional frame",
+          "Frame and hinges pack with ice",
+          "6-12 months",
+          "Beam or winter blade"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "Beam (ICON, Latitude)",
+          "Edge streaks or chatters",
+          "6 months to 2+ years",
+          "Clean glass; replace pair"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "Silicone (Si-Tech)",
+          "Squeak or chatter as it ages",
+          "Maker: 2x rubber",
+          "Clean edge with alcohol"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "Winter boot (TRICO Ice)",
+          "Boot tears; cracks in summer heat",
+          "One to several winters",
+          "Swap off in spring"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "Any blade, yanked off ice",
+          "Torn edge, broken adapter",
+          "Ends that morning",
+          "Defrost first"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "steps",
+    "name": "howto",
+    "title": "New blades in five minutes, and through the winter",
+    "sub": "Step 1 is the one people skip",
+    "footer": "Bosch, Rain-X and TRICO install videos and fit guides; Rain-X help center; AAA Club Alliance (Jan 10, 2026) and AAA Oregon/Idaho; NHTSA Winter Driving Tips; O'Reilly and Advance store-service pages (Dec 2026).",
+    "items": [
+      {
+        "head": "Find both sizes",
+        "body": "Owner's manual or a maker's finder. Driver and passenger lengths differ."
+      },
+      {
+        "head": "Match the arm",
+        "body": "Most cars use a J-hook. Pick the adapter for your arm before you open it."
+      },
+      {
+        "head": "Or get them fitted",
+        "body": "O'Reilly and Advance install wipers free with purchase."
+      },
+      {
+        "head": "Break them in",
+        "body": "Clean the glass, then run 3-4 minutes on wet glass (Rain-X)."
+      },
+      {
+        "head": "Frozen? Defrost",
+        "body": "Never wipe ice or yank a frozen blade free (AAA)."
+      },
+      {
+        "head": "Streaks = replace",
+        "body": "On clean glass, streaks mean new blades. Both at once."
+      }
+    ]
+  },
+  {
+    "type": "stores",
+    "name": "stores",
+    "title": "Where we found each blade",
+    "sub": "What each store showed on Dec 16, 2026",
+    "footer": "CarParts.com and Advance pages read Dec 16, 2026; other prices from store listings in search results the same day; AutoZone, Advance and O'Reilly ICON prices from partsmatchup.com (Nov 2-5, 2026). The buttons show today's price.",
+    "rows": [
+      {
+        "store": "Walmart",
+        "price": "Latitude WR 22 in. $15.98, 26 in. $15.55; Si-Tech $44",
+        "ship": "Per Walmart",
+        "returns": "90 days",
+        "note": "Cheapest Rain-X we saw",
+        "verdict": "win"
+      },
+      {
+        "store": "O'Reilly",
+        "price": "ICON 22 in. $32.99; Latitude WR $29.99",
+        "ship": "In store",
+        "returns": "Per O'Reilly",
+        "note": "Free wiper install with purchase",
+        "verdict": "win"
+      },
+      {
+        "store": "Advance",
+        "price": "ICON 22 in. $32.99; Latitude WR $29.99",
+        "ship": "In store or online",
+        "returns": "45 days",
+        "note": "Free install; WINTER10 online code",
+        "verdict": "ok"
+      },
+      {
+        "store": "AutoZone",
+        "price": "ICON 22 in. $32.99; Duralast Flex $22.99",
+        "ship": "In store or online",
+        "returns": "90 days",
+        "note": "Ask at the counter about fitting",
+        "verdict": "ok"
+      },
+      {
+        "store": "CarParts.com",
+        "price": "ICON 26 in. $36.49 (list $51.99)",
+        "ship": "Online",
+        "returns": "Per CarParts",
+        "note": "Bosch warranty shown as 30 days",
+        "verdict": "ok"
+      },
+      {
+        "store": "Amazon",
+        "price": "See today's price (button)",
+        "ship": "Free with Prime",
+        "returns": "Per Amazon's policy",
+        "note": "Check part number and \"sold by\"",
+        "verdict": "ok"
+      }
+    ]
+  }
+]

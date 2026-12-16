@@ -1672,8 +1672,8 @@
   {
    "key": "winter-wiper-blades",
    "slug": "winter-wiper-blades-how-long-they-last",
-   "date": "2026-12-14",
-   "status": "queued",
+   "date": "2026-12-16",
+   "status": "writing",
    "format": "roundup",
    "model": "posts/2026-10-best-bidet-2026",
    "name": "Winter wiper blades: beam vs winter vs silicone",
@@ -1684,7 +1684,7 @@
     "label": "winter wiper blades"
    },
    "search": "winter wiper blades",
-   "title": "Beam vs Winter vs Silicone Wiper Blades 2026: What Fails First and the Real Cost per Year (Bosch, Rain-X, Michelin, PIAA)",
+   "title": "Winter Wiper Blades 2026: Bosch ICON vs Rain-X vs PIAA, Cost per Year",
    "slug_title": "Winter Wiper Blades 2026",
    "labels": [
     "Car",
@@ -1697,7 +1697,9 @@
    "hook": "Consumer Reports no longer tests wipers (category archived; its 2008-09 tests said replace about every six months), so 'how long do wiper blades last' has no current authority; Automotive pays 4.5%; snow season Dec-Feb",
    "picks": "Bosch Icon, Rain-X Latitude, Michelin Stealth or Winter, PIAA Si-Tech silicone, a Walmart or AutoZone house brand: blade type, refill availability, what fails first (edge tearing, frame icing, connector breaking) from dated AutoZone, Advance, O'Reilly and Walmart owner reviews with counts, warranty, cost per year at 6- vs 12-month replacement with dated store prices; how to find your size; link winter car kit, jump starter and car battery posts.",
    "cluster": "car",
-   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)",
+   "url": "https://acts39.blogspot.com/2026/12/winter-wiper-blades-2026.html",
+   "dir": "posts/2026-12-winter-wiper-blades-how-long-they-last"
   },
   {
    "key": "car-battery-costco-walmart",

@@ -1,0 +1,38 @@
+{
+  "strips": [
+    {
+      "id": "in-real-life",
+      "card": "bosch-icon",
+      "title": "Wiper blades through one winter: in real life",
+      "panels": [
+        {
+          "glyph": "clock",
+          "head": "Before the first snow",
+          "text": "Look up both sizes: driver and passenger blades usually differ (owner's manual or a maker's finder).",
+          "host": {
+            "pose": "present"
+          }
+        },
+        {
+          "glyph": "check",
+          "product": true,
+          "head": "At the store",
+          "text": "Ask O'Reilly or Advance to fit them: both install wipers free with purchase."
+        },
+        {
+          "glyph": "warning",
+          "head": "Frozen morning",
+          "text": "Defrost first. Never yank a frozen blade or wipe ice: that is how edges tear (AAA)."
+        },
+        {
+          "glyph": "sun",
+          "head": "Streaks on clean glass",
+          "text": "That is the replace signal (Rain-X). For most owners it comes in 6 to 12 months.",
+          "host": {
+            "pose": "thumbsup"
+          }
+        }
+      ]
+    }
+  ]
+}
