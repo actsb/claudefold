@@ -409,6 +409,7 @@ POSTS = {
     },
     "winter-wiper-blades": {
         "dir": "posts/2026-12-winter-wiper-blades-how-long-they-last",
+        "url": "https://acts39.blogspot.com/2026/12/winter-wiper-blades-2026.html",
         "title": "Winter Wiper Blades 2026: Bosch ICON vs Rain-X vs PIAA, Cost per Year",
         "slug_title": "Winter Wiper Blades 2026",
         "labels": ["Car", "Wiper Blades", "Winter", "Running Cost", "Comparison", "Amazon Finds"],
