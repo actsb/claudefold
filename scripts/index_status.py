@@ -62,7 +62,7 @@ def take(gsc_token):
 def save(snap):
     OUT.mkdir(parents=True, exist_ok=True)
     f = OUT / f"index-status-{snap['taken']}.json"
-    f.write_text(json.dumps(snap, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    f.write_text(json.dumps(snap, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     return f
 
 def baseline(day):

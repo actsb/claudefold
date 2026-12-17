@@ -155,8 +155,8 @@ def main():
     index, index_text = index_report(token)
     OUT.mkdir(parents=True, exist_ok=True)
     data = OUT / f"search-console-{end}.json"
-    data.write_text(json.dumps({"site": SITE, "incomplete_from": incomplete, "this_week": cur, "last_week": prev}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    (OUT / "search-console.md").write_text(report(cur, prev, weeks, incomplete, index), encoding="utf-8")
+    data.write_text(json.dumps({"site": SITE, "incomplete_from": incomplete, "this_week": cur, "last_week": prev}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    (OUT / "search-console.md").write_text(report(cur, prev, weeks, incomplete, index), encoding="utf-8", newline="\n")
     print(summary(cur, prev) + f"\n\ndaily/metrics/search-console.md and {data.name} written" + (f" (provisional from {incomplete})" if incomplete else "") + "\n\n" + index_text)
 
 if __name__ == "__main__":
