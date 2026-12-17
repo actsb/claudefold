@@ -8,7 +8,7 @@
         {
           "glyph": "clock",
           "head": "6 p.m. — first cold snap",
-          "text": "The thermostat stays put. Vera drapes the throw over her knees on the sofa and presses Preheat.",
+          "text": "The thermostat stays put. Vera drapes the throw flat over her knees on the sofa and presses Preheat.",
           "host": {
             "pose": "present"
           }
@@ -16,8 +16,8 @@
         {
           "glyph": "check",
           "product": true,
-          "head": "About 30 minutes later",
-          "text": "A third-party review site reports full warmth in about half an hour on preheat. Level 3 or 4 is plenty for a sofa."
+          "head": "About 10 minutes later",
+          "text": "Bedsure's guidebook says 10 to 15 minutes to warm. At 100 W the evening costs about 1.8 cents an hour."
         },
         {
           "glyph": "warning",
@@ -27,7 +27,7 @@
         {
           "glyph": "sun",
           "head": "10 p.m. — unplugged",
-          "text": "Switched off and unplugged before bed. ESFI advises against leaving a heated blanket on unattended.",
+          "text": "Switched off before bed, whatever the timer says: NFPA's advice, quoted by NBC Select.",
           "host": {
             "pose": "thumbsup"
           }

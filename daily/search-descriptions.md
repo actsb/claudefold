@@ -10,6 +10,14 @@ Blogger uses this text for each post's `<meta name="description">` and its share
 
 Every description is 150 characters or fewer (Blogger's limit). Newest first; the daily Routine adds each new post at the top of the list.
 
+## Bedsure Heated Throw Review 2026: The Recall Check, Running Cost and Who It Suits
+
+https://acts39.blogspot.com/2026/10/bedsure-heated-throw-review-2026.html
+
+```text
+Bedsure heated throw 50x60: the 2023 recall model to check (BS-HB5060), about 1.8 cents an hour to run, December prices and who should skip it.
+```
+
 ## Winter Wiper Blades 2026: Bosch ICON vs Rain-X vs PIAA, Cost per Year
 
 https://acts39.blogspot.com/2026/12/winter-wiper-blades-2026.html
@@ -351,14 +359,6 @@ https://acts39.blogspot.com/2026/10/o-cedar-easywring-spin-mop-review-2026.html
 
 ```text
 O-Cedar EasyWring spin mop review: what owners and test kitchens say, the handle problem, refill-head costs and when to buy.
-```
-
-## Bedsure Heated Throw Review 2026: The Recall Check, Running Cost and Who It Suits
-
-https://acts39.blogspot.com/2026/10/bedsure-heated-throw-review-2026.html
-
-```text
-Bedsure heated throw review: the 2023 recall model to check, a cent or two an hour to run, who it suits, safe use and where else to buy it.
 ```
 
 ## Claude + Higgsfield MCP: From One Photo to an AI Product Video (2026 Setup, Credits, 13 Uses, US Rules)

@@ -1,0 +1,426 @@
+{
+ "id": "ep27",
+ "series": "Verdict Picks Toon",
+ "episode": "Episode 27 · The heated throw label check",
+ "ai_art": true,
+ "title": "Grandma June's 2022 Throw",
+ "subtitle": "An old heated throw from the closet, a label nobody read, and a cheaper winter than the space heater.",
+ "end": "The Bedsure heated throw compared below: the 2023 recall check, the cost per hour, December prices at Target, Walmart and Bedsure, and what owners report.",
+ "panels": [
+  {
+   "gap": 120,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "cast": [
+     "june",
+     "jo"
+    ],
+    "prompt": "A snowy winter evening in a cozy small living room with a lamp and a window showing falling snow. Grandma June (exactly as in her character sheet, in a cozy knitted cardigan) stands by an open hall closet, proudly lifting a folded plain gray fleece heated throw with a thin cord and a small plain white controller dangling from it out of a dusty plain cardboard box, beaming. Jo (fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan, exactly as in her character sheet) sits on the sofa with a laptop, glancing up. Warm lamp light. Medium-wide shot. The upper third of the frame is calm and plain (wall or ceiling) with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Found my heated throw! Bought it back in 2022.",
+     "x": 420,
+     "y": 30,
+     "w": 520,
+     "size": 28
+    },
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "From the closet?",
+     "x": 80,
+     "y": 1000,
+     "w": 300,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "june",
+     "jo"
+    ],
+    "prompt": "Close-up in the same living room: Grandma June (exactly as in her character sheet, in a cozy knitted cardigan) sits in an armchair with the plain gray heated throw bunched up and folded in a thick lump on her lap, about to push its plain plug into a wall outlet beside the chair, happy. Jo (fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan, exactly as in her character sheet) on the sofa leans forward, one hand raised, alarmed. Warm lamp light, both faces visible. The upper third of the frame is calm and plain (wall or ceiling) with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Folded nice and thick. Extra warm!",
+     "x": 40,
+     "y": 20,
+     "w": 440,
+     "size": 26
+    },
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "Grandma, wait!",
+     "x": 760,
+     "y": 20,
+     "w": 300,
+     "size": 28,
+     "kind": "shout"
+    }
+   ]
+  },
+  {
+   "gap": 540,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "vera"
+    ],
+    "prompt": "Dynamic impact panel, square: Vera seen from the waist up in a cozy sweater, leaning in with a playful but firm face, one hand raised like a stop sign toward the viewer, the other holding up a plain small white fabric tag between two fingers. The radiating burst of light lines in warm orange and cream starts at the very top edge of the image and fills every corner; there is no pale strip and no border at the top. Heroic, funny energy. The upper third of the frame is calm and plain (wall or ceiling) with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Read the label before you plug it in!",
+     "x": 520,
+     "y": 40,
+     "w": 470,
+     "size": 32,
+     "kind": "shout"
+    },
+    {
+     "t": "sfx",
+     "text": "!!",
+     "x": 90,
+     "y": 620,
+     "size": 100,
+     "rot": -8
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "The 2023 Bedsure recall",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "CPSC recall 23-735",
+       "March 9, 2023",
+       "#C9781B"
+      ],
+      [
+       "Units",
+       "about 350,000",
+       "#C9781B"
+      ],
+      [
+       "Sold",
+       "Aug to Nov 2022",
+       "#1B2A41"
+      ],
+      [
+       "Throw model on the list",
+       "BS-HB5060",
+       "#C9781B"
+      ],
+      [
+       "Remedy",
+       "full refund",
+       "#1E8E5A"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "CPSC recall notice 23-735 (March 9, 2023): the controller can malfunction, a fire and burn hazard; 137 reports, 17 burns.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "jo",
+     "june"
+    ],
+    "prompt": "Jo (fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan, exactly as in her character sheet) kneels on the rug holding a corner of the plain gray throw up to the light of her phone's flashlight, squinting at a small plain white sewn-in fabric tag with no readable writing. Grandma June (exactly as in her character sheet, in a cozy knitted cardigan) peers over her shoulder through her glasses, holding the small plain white controller. Warm lamp light, both faces visible, curious tension. The room continues all the way to the very top edge of the image: the top quarter shows the softly lit wall and ceiling of the same room in the same colors, with no band, strip, border or blank area. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "BS-HB5060... It's on the list.",
+     "x": 40,
+     "y": 20,
+     "w": 440,
+     "size": 27
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "My cozy blanket?!",
+     "x": 780,
+     "y": 20,
+     "w": 300,
+     "size": 28,
+     "kind": "shout"
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "vera",
+     "june",
+     "jo"
+    ],
+    "prompt": "The same living room: Vera sits on the sofa arm, smiling kindly, pointing at a laptop screen that shows only plain colored blocks (no readable text). Grandma June (exactly as in her character sheet, in a cozy knitted cardigan) sits beside her, now relieved and amused, the old plain gray throw unplugged and folded aside in its box. Jo (fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan, exactly as in her character sheet) stands behind with the phone, giving a thumbs-up. Warm light, all three faces visible. The room continues all the way to the very top edge of the image: the top quarter shows the softly lit wall and ceiling of the same room in the same colors, with no band, strip, border or blank area. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Unplug it for good. The refund form is on the recall notice.",
+     "x": 20,
+     "y": 20,
+     "w": 430,
+     "size": 24
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Refund AND a new one?",
+     "x": 720,
+     "y": 20,
+     "w": 250,
+     "size": 24
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "A throw vs. a space heater",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Bedsure throw",
+       "100 W",
+       "#1B2A41"
+      ],
+      [
+       "One hour on",
+       "about 1.8 cents",
+       "#1E8E5A"
+      ],
+      [
+       "An 8-hour night",
+       "about 15 cents",
+       "#1E8E5A"
+      ],
+      [
+       "1,500 W space heater, same night",
+       "about $2.18",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Bedsure's rating (bedsurehome.com, Dec 17, 2026); EIA US residential average 18.17 cents per kWh (September 2026). Our math.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 600,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "june",
+     "jo"
+    ],
+    "prompt": "A week later, the same snowy living room in the evening. Grandma June (exactly as in her character sheet, in a cozy knitted cardigan) sits on the sofa under a new plain cream-colored fleece throw spread out flat over her legs, a small plain white controller with a lit dot in her hand, sipping from a plain mug, blissful. Jo (fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan, exactly as in her character sheet) sits beside her reading the plain small manual booklet (no readable text). Snow outside the window, warm lamp light. The room continues all the way to the very top edge of the image: the top quarter shows the softly lit wall and ceiling of the same room in the same colors, with no band, strip, border or blank area. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "A week later.",
+     "x": 30,
+     "y": 20,
+     "w": 260
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Flat, not folded. Nothing piled on top.",
+     "x": 640,
+     "y": 20,
+     "w": 420,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "jo"
+    ],
+    "prompt": "Close-up of Jo (fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan, exactly as in her character sheet) on the sofa holding up a small plain white blanket control box (a tiny rectangular box with one round dial and a thin cord, not a game controller) in one hand and her phone in the other, comparing them with a raised eyebrow, a little knowing smile. Cozy warm background of a living room with a lamp. The room continues all the way to the very top edge of the image: the top quarter shows the softly lit wall and ceiling of the same room in the same colors, with no band, strip, border or blank area. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "Check the auto-off on YOUR listing. Some stop at 3 hours, some at 8 or 10.",
+     "x": 30,
+     "y": 20,
+     "w": 640,
+     "size": 24
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Before you buy one",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Bedsure 50x60 flannel throw",
+       "$40.99 at Target",
+       "#1E8E5A"
+      ],
+      [
+       "Sunbeam Royal Luxe",
+       "$42.99, 5-yr warranty",
+       "#1B2A41"
+      ],
+      [
+       "Bedsure warranty",
+       "1 year",
+       "#C9781B"
+      ],
+      [
+       "NBC Select, Sept 2026",
+       "Bedsure: best overall",
+       "#1E8E5A"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Target, December 17, 2026; Bedsure FAQ (Dec 17, 2026); NBC Select, updated Sept 30, 2026.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "june"
+    ],
+    "prompt": "Late evening, the living room lamps dimmed. Grandma June (exactly as in her character sheet, in a cozy knitted cardigan) in a robe, yawning, presses the button on the small plain white controller to switch the plain cream throw off, the throw lying flat on the sofa, a cat-shaped plain slipper on her foot. Through the doorway a cozy bedroom with a normal quilt waits. Soft night light, peaceful and funny. The room continues all the way to the very top edge of the image: the top quarter shows the softly lit wall and ceiling of the same room in the same colors, with no band, strip, border or blank area. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Off before bed. The quilt does the night shift.",
+     "x": 40,
+     "y": 20,
+     "w": 520,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "vera",
+     "jo",
+     "june"
+    ],
+    "prompt": "Bright snowy morning at the front door: Vera waves goodbye from the snowy front step, smiling. Jo (fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan, exactly as in her character sheet) waves back from the doorway; Grandma June (exactly as in her character sheet, in a cozy knitted cardigan) stands beside her wrapped in the plain cream throw like a cape, grinning and waving. Warm sunlight on snow. The upper third of the frame is calm and plain (wall or ceiling) with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Send this to whoever has a heated blanket from 2022!",
+     "x": 20,
+     "y": 14,
+     "w": 430,
+     "size": 24
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Label first. Then cozy.",
+     "x": 720,
+     "y": 14,
+     "w": 320,
+     "size": 25
+    }
+   ]
+  }
+ ]
+}

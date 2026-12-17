@@ -335,5 +335,25 @@
   ],
   "checked": "December 16, 2026",
   "anchor": "cost"
+ },
+ "2026-10-bedsure-heated-blanket-throw": {
+  "pick": "Bedsure 50x60 flannel heated throw (for one person on a sofa)",
+  "why": "100 W, six heat levels and Preheat; NBC Select's best overall heated blanket (Sept 30, 2026).",
+  "lines": [
+   [
+    "Price line",
+    "$40.99 at Target (Ash); $60.99 and up at Bedsure's store (December 17, 2026)."
+   ],
+   [
+    "Running cost",
+    "About 1.8 cents an hour, 15 cents an 8-hour evening, about $11 a winter at 4 hours a day (100 W at EIA's 18.17 cents per kWh, September 2026; our math)."
+   ],
+   [
+    "Model-number trap",
+    "BS-HB5060 is the 50x60 throw in CPSC recall 23-735 (March 9, 2023); the auto-off is 3, 8 or 10 hours depending on the version."
+   ]
+  ],
+  "checked": "December 17, 2026",
+  "anchor": "cost"
  }
 }

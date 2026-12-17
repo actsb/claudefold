@@ -609,14 +609,31 @@
     "posts/2026-10-bedsure-heated-blanket-throw",
     "bedsure-throw"
    ],
-   "model": "50 x 60 in throw with the 8-hour auto-off; check the label against the March 2023 CPSC recall before first use.",
-   "street": "Heated throws run about $20–$80; Walmart about $32 (Oct 1, 2026)",
+   "model": "Bedsure 50 x 60 in flannel throw, 100 W; auto-off 3, 8 or 10 hours depending on the version. Check the label against the March 2023 CPSC recall (BS-HB5060) before first use.",
+   "street": "$40.99 at Target (Ash, reg $49.99), $60.99-$83.99 at Bedsure's store (Dec 17, 2026); Walmart U by Bedsure $22.99-$28.99 in search snippets (unconfirmed)",
    "good": "under $35",
-   "great": "under $28",
+   "great": "under $25",
    "verdict": "ok",
-   "why": "Sales take 30–45% off, but the everyday price is already low; buy now if cold and under about $45, else wait for Black Friday (Nov 27). No Black Friday 2026 price announced as of Nov 5; Walmart U by Bedsure was $23.99 on Black Friday 2025.",
-   "sources": "Walmart listing, Oct 1, 2026; Fox News Oct 2026 (percent off only)",
-   "checked": "2026-11-05"
+   "why": "Dec 17, 2026: the lowest confirmed price is $40.99 at Target, above the good line; buy now if cold, because January clearance has saved only a few dollars on heated throws. Walmart's U by Bedsure line is the one to watch (Black Friday 2025: $23.99).",
+   "sources": "Target product pages and Bedsure store data, Dec 17, 2026; Walmart and Kohl's search results, Dec 17, 2026; Bedsure PR Newswire release, Nov 12, 2026",
+   "checked": "2026-12-17",
+   "stores": [
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/heating-electric-blanket-solid-flannel-throw-size-grey-bedsure/-/A-1000052369",
+     "seen": "$40.99 (reg $49.99), Dec 17, 2026"
+    },
+    {
+     "name": "Bedsure",
+     "url": "https://bedsurehome.com/products/solid-flannel-heated-blanket",
+     "seen": "Throw $60.99-$83.99 by color, Dec 17, 2026"
+    },
+    {
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/Cozy-Comfort-Heated-Blanket-Electric-Blanket-Soft-Flannel-Electric-Throw-4-Time-Settings-6-Heat-Settings-3-hrs-Timer-Auto-Shut-Off-50x60-inches-Grey/17150512569",
+     "seen": "$22.99-$28.99 in a search snippet, Dec 17, 2026 (unconfirmed)"
+    }
+   ]
   },
   {
    "key": "beckham-pillows",
@@ -4657,6 +4674,7 @@
   }
  ],
  "changelog": [
+  "Dec 17, 2026: Bedsure heated throw. Re-checked the 50x60 flannel throw: $40.99 at Target (Ash), $60.99-$83.99 at Bedsure, Walmart U by Bedsure $22.99-$28.99 in snippets (unconfirmed); great line lowered to under $25, verdict ok. No Bedsure recall since 2023 in CPSC's database (through Dec 10, 2026).",
   "Dec 16, 2026: winter wiper blades. Added the Bosch ICON ($32.99 22 in. at the auto chains, $36.49 26 in. at CarParts.com; ok), Rain-X Latitude Water Repellency ($15.98 and $15.55 at Walmart; buy), PIAA Si-Tech ($44.03 and $43.72 at Walmart; ok) and TRICO Ice ($8.99-$14.49 at parts stores; buy). No open recall on any blade (NHTSA; only TRICO recalls from 1982 and 1986).",
   "Dec 15, 2026: Levoit Core 300-P. Re-checked the Core 300-P ($84.99 at Levoit, $4 above its $80.99 Black Friday price; $99.99 at Target and Best Buy; now buy, was wait) and added the genuine Core 300 filter ($25.99 at Target, $29.99 at Levoit, 2-pack $54.99; buy). No CPSC recall for Levoit or VeSync.",
   "Dec 13, 2026: dog essentials. Re-checked KONG Classic Large ($13.96 at KONG, Chewy and Walmart, $13.99 at Petco and PetSmart; PetSmart's 4th toy free through Dec 17; buy) and added the Rabbitgoo No-Pull Harness ($25.99–$26.99 at Rabbitgoo, $20.98 Large at Walmart; buy) and Earth Rated 270 bags ($14.99 at Earth Rated and Chewy; ok). No CPSC recall on any of them.",
