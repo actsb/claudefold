@@ -29,7 +29,7 @@ The owner reads reports in Korean. Write code, posts and commit messages in Engl
   - Post comments: `youtube_comment.py`.
   - Check posts: `check_post.py`.
   - Track numbers: `metrics_snapshot.py`.
-  - Weekly Google Search comparison: `gsc_report.py` (writes `daily/metrics/search-console.md`, every Saturday).
+  - Weekly Google Search comparison and index status: `gsc_report.py` (writes `daily/metrics/search-console.md`, every Saturday).
 - `research/`: briefs and reports, including `research/expert-review-2026-12/` and `research/before-after-2026-12-12.md`.
 
 ## Never
