@@ -1,0 +1,348 @@
+1
+00:00:00,300 --> 00:00:16,666
+Con số to nhất trên hộp chính là cú lừa! Tuần này, chúng ta có 3 bẫy mua sắm. Bẫy số 1: diện tích phòng trên hộp máy lọc không khí. Bẫy số 2: so sánh thức ăn cho chó theo pound. Và bẫy số 3: chọn yếm cho chó theo trọng lượng.
+
+2
+00:00:17,016 --> 00:00:27,149
+Bẫy số 1. Sai lầm là mua theo diện tích. Cái hộp ghi là lên đến 1.066 feet vuông, thế là Sam đặt ngay cái máy lọc bé tí vào căn phòng to nhất.
+
+3
+00:00:27,299 --> 00:00:28,794
+Và Biscuit thì hắt xì liên tục!
+
+4
+00:00:29,144 --> 00:00:32,137
+Cái hộp hứa hẹn là nó cân được cả cái phòng này cơ mà!
+
+5
+00:00:32,287 --> 00:00:34,163
+Cảnh báo tiết lộ nội dung: nó không làm được đâu.
+
+6
+00:00:34,513 --> 00:00:39,390
+Ghi là lên đến 1.066 feet vuông. Thế quái nào mình vẫn hắt xì nhỉ?
+
+7
+00:00:39,540 --> 00:00:41,425
+Sức mạnh của marketing thật là đáng sợ.
+
+8
+00:00:41,775 --> 00:00:44,806
+Con số đó có nghĩa là nó chỉ lọc khí được MỘT lần một giờ thôi!
+
+9
+00:00:44,956 --> 00:00:46,834
+Vẫn còn để lại cả đống bụi.
+
+10
+00:00:47,184 --> 00:01:02,938
+EPA cho biết tốc độ phân phối không khí sạch, hay CADR, ít nhất phải bằng 2/3 diện tích sàn nhà bạn. Chiếc Levoit Core 300-P này có CADR là 143 CFM, nên nó thực sự chỉ hợp với khoảng 222 feet vuông với 4,8 lần lọc khí một giờ.
+
+11
+00:01:03,288 --> 00:01:06,293
+Một phòng. Cách tường 15 inch. Đóng kín cửa.
+
+12
+00:01:06,443 --> 00:01:08,222
+Vậy là... phòng ngủ.
+
+13
+00:01:08,572 --> 00:01:22,461
+Chuẩn luôn! Vào tháng 2 năm 2026, HouseFresh cho biết nó đã làm sạch phòng thử nghiệm trong 54 phút. TechGearLab thấy nó loại bỏ 99 phần trăm khói trong 46 phút. Còn khách hàng trên Best Buy đánh giá 4,8/5 sao từ 548 lượt nhận xét.
+
+14
+00:01:22,811 --> 00:01:28,442
+Ở chế độ ngủ, họ đo được 28 đến 37 decibel. Còn êm hơn cả tiếng ngáy của Biscuit.
+
+15
+00:01:28,792 --> 00:01:29,918
+Bảy tháng sau.
+
+16
+00:01:30,068 --> 00:01:31,571
+Đèn đỏ! Nó hỏng rồi!
+
+17
+00:01:31,920 --> 00:01:38,277
+Đó là bộ đếm thời gian, không phải cảm biến đâu. Lắp lõi lọc mới vào, rồi nhấn giữ 3 giây là được.
+
+18
+00:01:38,627 --> 00:01:52,133
+Cái bẫy thực sự nằm ở tiền lõi lọc. Một hộp chính hãng có giá 25,99 đô ở Target, đắt hơn chút xíu tại Levoit, cần thay sau mỗi 6 đến 8 tháng. Trong 3 năm, bạn sẽ tiêu tốn tất tần tật khoảng 330 đến 405 đô.
+
+19
+00:01:52,483 --> 00:01:55,117
+Một phòng. Đóng kín cửa. Thay lõi đúng hạn.
+
+20
+00:01:55,467 --> 00:01:59,203
+Gửi ngay video này cho đứa nào lỡ mua máy này để ở phòng khách đi!
+
+21
+00:01:59,353 --> 00:02:02,356
+Mẹo nhỏ: hãy xem chỉ số CADR, đừng nhìn vỏ hộp.
+
+22
+00:02:02,706 --> 00:02:12,465
+Lên đến 1.066 feet vuông chỉ có nghĩa là lọc khí một lần một giờ thôi! Thay vào đó hãy nhìn mức CADR 143 CFM, mức này phù hợp với khoảng 222 feet vuông.
+
+23
+00:02:12,615 --> 00:02:17,866
+EPA và trang web ngày 15 tháng 12 năm 2026 của Levoit đều đồng ý rằng, marketing chỉ là những con số ảo ma!
+
+24
+00:02:18,216 --> 00:02:29,098
+TechGearLab đã chọn nó là sản phẩm đáng mua trên Best Buy vào tháng 5 năm 2026, và người dùng Best Buy đánh giá 4,8/5 từ 548 lượt nhận xét. Lời phàn nàn chính chỉ là hóa đơn tiền lõi lọc.
+
+25
+00:02:29,248 --> 00:02:32,262
+Đổi lấy không khí sạch là phải đóng "thuế lõi lọc mới"!
+
+26
+00:02:32,612 --> 00:02:43,053
+Chiếc máy này có giá 84,99 đô tại Levoit, tổng chi phí khoảng 330 đến 405 đô trong 3 năm. Bỏ qua đi nếu bạn cần một chiếc máy cho không gian mở.
+
+27
+00:02:43,203 --> 00:02:48,175
+Hoặc nếu việc nhấn giữ nút đỏ nhấp nháy trong 3 giây làm hỏng cả ngày của bạn.
+
+28
+00:02:48,525 --> 00:02:55,494
+Bẫy số 2! Sai lầm là đi so sánh những bao thức ăn khổng lồ theo số pound. Sam nghĩ rằng đó giống như trò tung đồng xu.
+
+29
+00:02:55,644 --> 00:02:57,535
+Biscuit nạp calo, không nạp pound!
+
+30
+00:02:57,885 --> 00:03:00,128
+Cùng mức giá trên mỗi pound. Tung đồng xu thôi!
+
+31
+00:03:00,278 --> 00:03:02,157
+Đồng xu là kẻ dối trá.
+
+32
+00:03:02,507 --> 00:03:05,865
+Sam mua khoảng 7 bao như này một năm.
+
+33
+00:03:06,015 --> 00:03:08,270
+Biscuit thì bỏ phiếu cho... tất cả luôn.
+
+34
+00:03:08,620 --> 00:03:10,882
+Tính theo pound là con số sai bét!
+
+35
+00:03:11,032 --> 00:03:13,354
+Vì mật độ hạt thức ăn sẽ thay đổi tất cả.
+
+36
+00:03:13,704 --> 00:03:18,760
+Hãy đọc lượng calo. Cậu chàng ăn đến khi no, chứ không phải ăn cho hết một pound.
+
+37
+00:03:18,910 --> 00:03:21,165
+Lượng calo có ghi trên bao bì hả?
+
+38
+00:03:21,515 --> 00:03:33,523
+Trang web nhà sản xuất cho thấy Purina Pro Plan Complete Essentials tốn 1,19 đô cho mỗi 1.000 calo tại Chewy và PetSmart. Blue Buffalo Life Protection đắt hơn, vì nó ít hơn 5 phần trăm calo trong mỗi pound!
+
+39
+00:03:33,873 --> 00:03:36,949
+Vậy là nó sẽ ăn NHIỀU HƠN nếu mua bao màu xanh?!
+
+40
+00:03:37,099 --> 00:03:38,603
+Thêm muỗng là thêm tiền.
+
+41
+00:03:38,953 --> 00:03:51,709
+Với một chú chó nạp 1.100 calo một ngày, thức ăn Kirkland tại siêu thị Costco tốn khoảng 202 đô một năm. Một bao Pro Plan 47 pound trên Autoship có giá đắt hơn gấp đôi, và Blue Buffalo thì còn cao hơn nữa!
+
+42
+00:03:52,059 --> 00:03:56,541
+Thức ăn ở chuỗi siêu thị bán buôn rẻ chưa tới một nửa số đó. Nếu bạn có thẻ thành viên.
+
+43
+00:03:56,691 --> 00:03:58,934
+Tôi không có cái thẻ đó.
+
+44
+00:03:59,284 --> 00:04:12,043
+Thẻ thành viên Costco Gold Star là 65 đô một năm. Cộng thêm thức ăn cho chó Kirkland thì sẽ tốn khoảng 258 đến 283 đô mỗi năm. Tính ra vẫn rẻ hơn Pro Plan khoảng 170 đến 240 đô một năm đó!
+
+45
+00:04:12,393 --> 00:04:18,847
+Còn mức giảm 35 phần trăm cho lần đăng ký Autoship đầu tiên ư? Tối đa có 20 đô. Sau đó nó rớt xuống còn 5 phần trăm.
+
+46
+00:04:18,997 --> 00:04:20,553
+Hai mươi đô. Nhận được một lần.
+
+47
+00:04:20,903 --> 00:04:24,386
+Một tuần trộn thức ăn cũ và mới qua đi.
+
+48
+00:04:24,536 --> 00:04:27,162
+Ngày thứ bảy. 100% thức ăn mới. Bụng êm ru.
+
+49
+00:04:27,512 --> 00:04:30,501
+Gửi ngay cho người chuyên mua thức ăn cho chó ở nhà đi!
+
+50
+00:04:30,651 --> 00:04:32,538
+Tính theo calo. Không theo pound.
+
+51
+00:04:32,888 --> 00:04:40,388
+Luôn so sánh theo mức calo! Pro Plan Complete Essentials là 1,19 đô cho mỗi nghìn calo, và Blue Buffalo đắt hơn một chút.
+
+52
+00:04:40,538 --> 00:04:45,422
+Giá trên Chewy và PetSmart từ ngày 11 tháng 12 năm 2026 chứng minh rằng toán học theo calo mới là chân lý!
+
+53
+00:04:45,772 --> 00:04:55,530
+Chó nhà bạn ăn 1.100 calo một ngày ư? Mua Kirkland ở siêu thị Costco tốn khoảng 202 đô cho cả năm, chưa bằng một nửa chi phí của Pro Plan!
+
+54
+00:04:55,680 --> 00:04:59,436
+Ngay cả khi cộng thêm 65 đô thẻ thành viên Costco thì ví tiền của bạn vẫn "no nê".
+
+55
+00:04:59,786 --> 00:05:07,668
+Khách hàng Chewy đánh giá Pro Plan 4,6/5 từ 16.623 lượt bình chọn! Lời phàn nàn phổ biến nhất là hạt thức ăn không đồng đều giữa các bao.
+
+56
+00:05:07,818 --> 00:05:13,455
+Hãy hỏi bác sĩ thú y và đổi thức ăn từ từ trong vòng một tuần để tránh một thảm họa cho cái thảm trải sàn.
+
+57
+00:05:13,805 --> 00:05:18,693
+Bẫy số 3! Sai lầm là mua dây yếm dựa trên trọng lượng chú chó của bạn.
+
+58
+00:05:18,843 --> 00:05:21,023
+Biscuit đã tìm ra được số lùi rồi!
+
+59
+00:05:21,373 --> 00:05:24,009
+Biscuit, đi dạo thôi chứ có phải đi đua đâu!
+
+60
+00:05:24,159 --> 00:05:26,417
+Con sóc thì lại có ý kiến khác.
+
+61
+00:05:26,767 --> 00:05:29,774
+Khoan... làm thế quái nào nó đi lùi lọt qua cái yếm hay vậy?!
+
+62
+00:05:29,924 --> 00:05:31,810
+Một Houdini nhiều lông đang hành động.
+
+63
+00:05:32,160 --> 00:05:34,030
+Hai ngón tay. Không phải cả nắm tay!
+
+64
+00:05:34,180 --> 00:05:36,442
+Vừa vặn chuẩn xác có nghĩa là ít cơ hội tẩu thoát hơn.
+
+65
+00:05:36,792 --> 00:05:46,547
+Bảng hướng dẫn chọn size của Rabbitgoo khuyên bạn nên đo vòng ngực phía sau hai chân trước và đảm bảo đút vừa hai ngón tay dưới mỗi dây đai. Chiếc yếm Rabbitgoo No-Pull size Large này có giá 26,99 đô.
+
+66
+00:05:46,897 --> 00:05:51,668
+Đo vòng ngực, chứ không phải trọng lượng. Móc vào vòng phía trước vào những ngày ẻm hay lôi kéo.
+
+67
+00:05:51,818 --> 00:05:54,826
+Cậu chàng quay về phía mình thay vì con sóc kìa!
+
+68
+00:05:55,176 --> 00:05:57,841
+Thứ Hai, 8:58 sáng. Có cuộc họp lúc 9 giờ.
+
+69
+00:05:57,991 --> 00:05:59,506
+Không phải lúc này, bạn nhỏ... xin đấy.
+
+70
+00:05:59,856 --> 00:06:02,863
+Được nhồi từ tối qua, đông đá cứng ngắc. Cuộc họp của mày đó.
+
+71
+00:06:03,013 --> 00:06:04,902
+Một món đồ chơi từ ngăn đá tủ lạnh á?
+
+72
+00:06:05,252 --> 00:06:16,141
+Một chiếc KONG đông đá mang lại sự yên tĩnh rẻ nhất! Đồ chơi KONG Classic size Large có giá 13,96 đô tại KONG và Chewy, vừa với những chú chó từ 30 đến 65 pound. Nếu lỡ cỡ giữa các size? Hãy chọn size lớn hơn, đừng bao giờ giảm size.
+
+73
+00:06:16,491 --> 00:06:18,738
+Không được dùng cái túi ni lông rẻ tiền đâu. Không phải tối nay.
+
+74
+00:06:18,888 --> 00:06:21,516
+Chẳng ai muốn đánh cược với thảm họa đó đâu.
+
+75
+00:06:21,866 --> 00:06:32,373
+Một chú chó dùng khoảng 730 túi mỗi năm. Hộp túi Earth Rated có giá khoảng 5,6 xu một túi, tính ra cả một năm chỉ tốn từ 32 đến 41 đô, theo Chewy.
+
+76
+00:06:32,723 --> 00:06:33,856
+Một tuần sau.
+
+77
+00:06:34,006 --> 00:06:36,701
+Dây dắt lỏng. Cuộn túi đầy. Sáng thứ Hai yên ắng.
+
+78
+00:06:37,051 --> 00:06:39,975
+Gửi ngay video này cho ai mới rước một bé cún về nhà đi!
+
+79
+00:06:40,125 --> 00:06:41,639
+Mẹo nhỏ: đóng đá hẳn hai cái nha.
+
+80
+00:06:41,989 --> 00:06:50,996
+Hãy đo vòng ngực ngay sau hai chân trước, chừa lại không gian vừa hai ngón tay dưới mỗi dây đai. Một chiếc KONG Classic size Large vừa vặn với những chú chó từ 30 đến 65 pound.
+
+81
+00:06:51,146 --> 00:06:58,282
+Và bảng size KONG ngày 13 tháng 12 năm 2026 nói rằng nếu kẹt ở giữa hai size, hãy luôn nhảy lên size lớn hơn để tránh bị kẹt hàm!
+
+82
+00:06:58,632 --> 00:07:10,646
+Chiếc yếm Rabbitgoo No-Pull size Large có giá 26,99 đô, và người dùng trên Walmart chấm 4,5/5 sao từ 748 lượt nhận xét! Thêm vào đó, túi Earth Rated là loại bền nhất trong số 8 loại ở bài kiểm tra của CNN Underscored.
+
+83
+00:07:10,796 --> 00:07:14,920
+Vì chẳng ai muốn ngón tay mình chọc thủng một cái túi dỏm cả!
+
+84
+00:07:15,270 --> 00:07:25,031
+Sắm đủ cả ba món dùng trong 3 năm chỉ tốn tổng cộng khoảng 163 đô. Với chiếc dây yếm, lời phàn nàn chính là các size nhỏ thường bị ngắn và chật đối với những chú chó có vòng ngực sâu.
+
+85
+00:07:25,181 --> 00:07:30,814
+Các chủ nuôi cũng cảnh báo rằng dây yếm có làm giảm lực kéo, nhưng bạn vẫn phải làm công tác huấn luyện đấy!
+
+86
+00:07:31,164 --> 00:07:35,273
+Đọc các hướng dẫn đầy đủ để biết mọi chi tiết trên Verdict Picks nha!
+
+87
+00:07:35,423 --> 00:07:38,436
+Mọi con số trong video này đều có nguồn đàng hoàng đấy.
+

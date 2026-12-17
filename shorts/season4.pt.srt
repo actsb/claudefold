@@ -1,0 +1,348 @@
+1
+00:00:00,300 --> 00:00:16,666
+O maior número na caixa é o que te engana! Esta semana, três armadilhas de compra. Armadilha um: a metragem em pés quadrados na caixa de um purificador de ar. Armadilha dois: ração comparada por libra. E armadilha três: um peitoral para cães medido pelo peso.
+
+2
+00:00:17,016 --> 00:00:27,149
+Armadilha um. O erro é comprar por pés quadrados. A caixa diz até 1.066 pés quadrados, então Sam coloca o pequeno purificador no maior cômodo.
+
+3
+00:00:27,299 --> 00:00:28,794
+E o Biscuit não para de espirrar!
+
+4
+00:00:29,144 --> 00:00:32,137
+A caixa prometeu que cobria essa sala toda!
+
+5
+00:00:32,287 --> 00:00:34,163
+Alerta de spoiler: não cobre.
+
+6
+00:00:34,513 --> 00:00:39,390
+Até 1.066 pés quadrados, diz a caixa. Então por que ainda estou espirrando?
+
+7
+00:00:39,540 --> 00:00:41,425
+O marketing é uma coisa poderosa.
+
+8
+00:00:41,775 --> 00:00:44,806
+Esse número significa UMA troca de ar por hora!
+
+9
+00:00:44,956 --> 00:00:46,834
+Deixando um monte de poeira para trás.
+
+10
+00:00:47,184 --> 00:01:02,938
+A EPA diz que a taxa de ar limpo, ou CADR, deve ser pelo menos dois terços da área do cômodo. Este Levoit Core 300-P tem um CADR de 143 CFM, então ele serve para uns 222 pés quadrados com 4,8 trocas de ar por hora.
+
+11
+00:01:03,288 --> 00:01:06,293
+Um cômodo. Quinze polegadas de espaço. Porta fechada.
+
+12
+00:01:06,443 --> 00:01:08,222
+Então... o quarto.
+
+13
+00:01:08,572 --> 00:01:22,461
+Exato! Em fevereiro de 2026, segundo a HouseFresh, ele limpou a sala de testes deles em 54 minutos. O TechGearLab viu remover 99% da fumaça em 46 minutos. E clientes da Best Buy dão nota 4,8 de 5, com 548 avaliações.
+
+14
+00:01:22,811 --> 00:01:28,442
+No modo noturno, mediram de 28 a 37 decibéis. Isso é mais silencioso que o ronco do Biscuit.
+
+15
+00:01:28,792 --> 00:01:29,918
+Sete meses depois.
+
+16
+00:01:30,068 --> 00:01:31,571
+Luz vermelha! Quebrou!
+
+17
+00:01:31,920 --> 00:01:38,277
+É um cronômetro, não um sensor. Coloque um filtro novo e segure por três segundos.
+
+18
+00:01:38,627 --> 00:01:52,133
+A verdadeira armadilha é o custo do filtro. Um pacote original custa $25.99 na Target, um pouco mais na Levoit, e precisa ser trocado a cada 6 a 8 meses. Em três anos, você vai gastar no total cerca de $330 a $405.
+
+19
+00:01:52,483 --> 00:01:55,117
+Um cômodo. Porta fechada. Filtro no prazo.
+
+20
+00:01:55,467 --> 00:01:59,203
+Mande isso para quem comprou um pra sala de estar!
+
+21
+00:01:59,353 --> 00:02:02,356
+Dica de ouro: leia o CADR, não a caixa.
+
+22
+00:02:02,706 --> 00:02:12,465
+Até 1.066 pés quadrados significa apenas uma troca de ar por hora! Em vez disso, procure pelo CADR de 143 CFM, que atende bem a 222 pés quadrados.
+
+23
+00:02:12,615 --> 00:02:17,866
+A EPA e a página da Levoit de 15 de dezembro de 2026 concordam: o marketing é só matemática mágica!
+
+24
+00:02:18,216 --> 00:02:29,098
+O TechGearLab o nomeou uma escolha Best Buy em maio de 2026, e clientes da Best Buy dão nota 4,8 de 5 em 548 avaliações. A principal reclamação é a conta dos filtros.
+
+25
+00:02:29,248 --> 00:02:32,262
+Ar limpo significa pagar a taxa do filtro novo!
+
+26
+00:02:32,612 --> 00:02:43,053
+O aparelho sai por $84.99 na Levoit, somando uns $330 a $405 no total em três anos. Pule esse se você precisar de uma unidade para um ambiente aberto.
+
+27
+00:02:43,203 --> 00:02:48,175
+Ou se segurar um botão vermelho piscando por três segundos acaba com o seu dia.
+
+28
+00:02:48,525 --> 00:02:55,494
+Armadilha dois! O erro é comparar sacos gigantes de ração pelo peso em libras. Sam acha que é jogar cara ou coroa.
+
+29
+00:02:55,644 --> 00:02:57,535
+Biscuit come calorias, não libras!
+
+30
+00:02:57,885 --> 00:03:00,128
+Mesmo preço por libra. Cara ou coroa!
+
+31
+00:03:00,278 --> 00:03:02,157
+A moeda é mentirosa.
+
+32
+00:03:02,507 --> 00:03:05,865
+Sam compra uns sete sacos desses por ano.
+
+33
+00:03:06,015 --> 00:03:08,270
+Biscuit vota em... todos eles.
+
+34
+00:03:08,620 --> 00:03:10,882
+Por libra é o número errado!
+
+35
+00:03:11,032 --> 00:03:13,354
+Porque a densidade da ração muda tudo.
+
+36
+00:03:13,704 --> 00:03:18,760
+Leia as calorias. Ele come até ficar satisfeito, não até acabar uma libra.
+
+37
+00:03:18,910 --> 00:03:21,165
+As calorias estão no saco?
+
+38
+00:03:21,515 --> 00:03:33,523
+As páginas das fabricantes mostram que a Purina Pro Plan Complete Essentials custa $1.19 por 1.000 calorias na Chewy e PetSmart. A Blue Buffalo Life Protection custa mais caro, porque tem 5% menos calorias por libra!
+
+39
+00:03:33,873 --> 00:03:36,949
+Então ele come MAIS do saco azul?!
+
+40
+00:03:37,099 --> 00:03:38,603
+Mais porções, mais dinheiro.
+
+41
+00:03:38,953 --> 00:03:51,709
+Para um cão que come 1.100 calorias por dia, a Kirkland na loja física da Costco sai por uns $202 ao ano. Uma Pro Plan de 47 libras no Autoship custa mais que o dobro, e a Blue Buffalo é ainda mais cara!
+
+42
+00:03:52,059 --> 00:03:56,541
+A ração de clube de compras sai por menos da metade. Se você tiver o cartão.
+
+43
+00:03:56,691 --> 00:03:58,934
+Eu não tenho o cartão.
+
+44
+00:03:59,284 --> 00:04:12,043
+A assinatura Gold Star da Costco custa $65 por ano. Adicione a ração Kirkland, e fica entre $258 e $283 por ano. Isso ainda é de $170 a $240 mais barato que a Pro Plan ao ano!
+
+45
+00:04:12,393 --> 00:04:18,847
+E aqueles 35% de desconto no seu primeiro Autoship? O limite é $20. Depois cai para 5%.
+
+46
+00:04:18,997 --> 00:04:20,553
+Vinte dólares. Só uma vez.
+
+47
+00:04:20,903 --> 00:04:24,386
+Uma semana depois, misturando a ração velha e a nova.
+
+48
+00:04:24,536 --> 00:04:27,162
+Dia sete. Só ração nova. Barriguinha feliz.
+
+49
+00:04:27,512 --> 00:04:30,501
+Mande isso pra quem compra a ração dos cachorros!
+
+50
+00:04:30,651 --> 00:04:32,538
+Por caloria. Não por libra.
+
+51
+00:04:32,888 --> 00:04:40,388
+Sempre compare por caloria! A Pro Plan Complete Essentials custa $1.19 por mil calorias, e a Blue Buffalo é um pouco mais cara.
+
+52
+00:04:40,538 --> 00:04:45,422
+Os preços da Chewy e PetSmart de 11 de dezembro de 2026 provam que a matemática das calorias é a que manda!
+
+53
+00:04:45,772 --> 00:04:55,530
+Alimenta um cachorro com 1.100 calorias por dia? A Kirkland na Costco física custa uns $202 ao ano, menos da metade do preço da Pro Plan!
+
+54
+00:04:55,680 --> 00:04:59,436
+Mesmo somando a anuidade de $65 da Costco, sua carteira continua bem alimentada.
+
+55
+00:04:59,786 --> 00:05:07,668
+Clientes da Chewy dão nota 4,6 de 5 à Pro Plan em 16.623 avaliações! A queixa mais comum é que os grãos mudam de um saco para o outro.
+
+56
+00:05:07,818 --> 00:05:13,455
+Fale com seu veterinário e troque a ração aos poucos durante uma semana para evitar um desastre no tapete.
+
+57
+00:05:13,805 --> 00:05:18,693
+Armadilha três! O erro é comprar o peitoral baseado no peso do seu cachorro.
+
+58
+00:05:18,843 --> 00:05:21,023
+O Biscuit achou a marcha à ré!
+
+59
+00:05:21,373 --> 00:05:24,009
+Biscuit, é um passeio, não uma corrida!
+
+60
+00:05:24,159 --> 00:05:26,417
+O esquilo conta uma história diferente.
+
+61
+00:05:26,767 --> 00:05:29,774
+Peraí... como ele tá dando ré e saindo do peitoral?!
+
+62
+00:05:29,924 --> 00:05:31,810
+Um Houdini peludo em ação.
+
+63
+00:05:32,160 --> 00:05:34,030
+Dois dedos. Não a mão fechada!
+
+64
+00:05:34,180 --> 00:05:36,442
+Um ajuste correto significa menos fugas.
+
+65
+00:05:36,792 --> 00:05:46,547
+O guia de tamanhos da Rabbitgoo diz para medir o peito atrás das patas dianteiras e caber dois dedos sob cada tira. Este Rabbitgoo No-Pull Large custa $26.99.
+
+66
+00:05:46,897 --> 00:05:51,668
+Meça pelo peito, não pelo peso. Prenda na argola da frente em dias de puxões.
+
+67
+00:05:51,818 --> 00:05:54,826
+Ele virou pra mim em vez do esquilo!
+
+68
+00:05:55,176 --> 00:05:57,841
+Segunda, 8:58 da manhã. Reunião às nove.
+
+69
+00:05:57,991 --> 00:05:59,506
+Agora não, amigão... por favor.
+
+70
+00:05:59,856 --> 00:06:02,863
+Recheado ontem à noite, super congelado. Essa é a sua reunião.
+
+71
+00:06:03,013 --> 00:06:04,902
+Um brinquedo do congelador?
+
+72
+00:06:05,252 --> 00:06:16,141
+Um KONG congelado traz o sossego mais barato! Um KONG Classic Large custa $13.96 na KONG e na Chewy, servindo em cães de 30 a 65 libras. Ficou entre dois tamanhos? Escolha o maior, nunca o menor.
+
+73
+00:06:16,491 --> 00:06:18,738
+O saquinho barato não. Não esta noite.
+
+74
+00:06:18,888 --> 00:06:21,516
+Ninguém quer arriscar esse desastre.
+
+75
+00:06:21,866 --> 00:06:32,373
+Um cachorro usa uns 730 saquinhos por ano. As caixas da Earth Rated custam 5,6 centavos por saquinho, o que dá só $32 a $41 por um ano inteiro, segundo a Chewy.
+
+76
+00:06:32,723 --> 00:06:33,856
+Uma semana depois.
+
+77
+00:06:34,006 --> 00:06:36,701
+Guia frouxa. Rolo cheio. Segundas tranquilas.
+
+78
+00:06:37,051 --> 00:06:39,975
+Mande isso pra quem acabou de adotar um filhote!
+
+79
+00:06:40,125 --> 00:06:41,639
+Dica de ouro: congele dois.
+
+80
+00:06:41,989 --> 00:06:50,996
+Meça o peito logo atrás das patas da frente, deixando dois dedos sob cada fita. Um KONG Classic Large serve para cães de 30 a 65 libras.
+
+81
+00:06:51,146 --> 00:06:58,282
+E a tabela de medidas da KONG de 13 de dezembro de 2026 diz: se ficar entre tamanhos, compre sempre o maior para evitar que a mandíbula fique presa!
+
+82
+00:06:58,632 --> 00:07:10,646
+O Rabbitgoo No-Pull Large sai por $26.99, e os clientes do Walmart dão nota 4,5 de 5, com 748 avaliações! Além disso, os saquinhos da Earth Rated foram os mais duráveis entre oito testados no CNN Underscored.
+
+83
+00:07:10,796 --> 00:07:14,920
+Porque ninguém quer furar um saquinho barato com o polegar!
+
+84
+00:07:15,270 --> 00:07:25,031
+Comprar os três para três anos dá uns $163 no total. Sobre o peitoral, a principal queixa é que tamanhos pequenos ficam curtos e apertados em peitos mais fundos.
+
+85
+00:07:25,181 --> 00:07:30,814
+E os donos avisam: um peitoral reduz os puxões, mas você ainda tem que treinar o cão!
+
+86
+00:07:31,164 --> 00:07:35,273
+Leia os guias completos para todos os detalhes no Verdict Picks!
+
+87
+00:07:35,423 --> 00:07:38,436
+Cada número neste vídeo tem uma fonte.
+

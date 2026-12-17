@@ -1,0 +1,331 @@
+{
+ "id": "season4",
+ "orient": "landscape",
+ "music_seed": 17,
+ "label": "Season 4",
+ "words": 1000,
+ "hook_type": "trap",
+ "hook": "The biggest number on the box is the one that fools you!",
+ "brief": "6-to-8-minute landscape YouTube video, \"This week's 3 buying traps\" (owner rules, 2026-12-12 and 2026-12-14): the three episodes with the most views since Season 3, the strongest cold open first. The first 30 seconds name all three traps: the square footage on an air purifier box, dog food compared per pound, and a dog harness sized by weight. Each episode: its trap in the cold open, the comic story, then about 140 words on Vera's whiteboard: the standout specs, the value (one or two sourced prices at most, the rest as differences) and what owners say at non-Amazon stores, with one line for the main complaint.",
+ "title": "3 Buying Traps: Air Purifier Square Feet, Dog Food Per Pound, Harness by Weight | Verdict Picks Toon Season 4",
+ "intro": {
+  "art": "A cozy winter living room in the evening, warm lamps, snow outside the window: Vera stands in the center facing the viewer with a mischievous knowing smile, holding up three fingers; on the left Sam peers suspiciously at a large blank white cardboard box with no printing, Biscuit the beagle puppy sitting on top of a big plain unlabeled paper sack of dog food, a loose plain red dog harness dangling from the sack. Friendly ensemble key art, no logos, no signs, no text. Wide cinematic 16:9 composition, one single continuous scene.",
+  "cast": [
+   "vera",
+   "sam",
+   "biscuit"
+  ],
+  "card": [
+   "This week's 3 buying traps."
+  ],
+  "sub": [
+   "Trap 1: the square feet on an air purifier box. Trap 2: dog food compared per pound. Trap 3: a dog harness sized by weight.",
+   "Three stories, then the facts behind them."
+  ]
+ },
+ "outro": {
+  "card": [
+   "Read the full guides"
+  ],
+  "sub": [
+   "Every number in this video has a source.",
+   "Links in the description."
+  ]
+ },
+ "description": "This week's 3 buying traps, each as a short webtoon story and then the facts on Vera's whiteboard: the \"up to 1,066 sq ft\" on an air purifier box, dog food compared per pound instead of per calorie, and a dog harness sized by weight instead of the chest. The three episodes are the ones you watched most since Season 3.\n\nChapters\n{chapters}\n\nThe full guides, with every source:\nEpisode 25, Levoit Core 300-P: https://acts39.blogspot.com/2026/09/levoit-core-300p-review-2026.html\nEpisode 23, dog food price per pound vs per calorie: https://acts39.blogspot.com/2026/12/dog-food-price-per-pound-2026.html\nEpisode 24, best-value dog essentials: https://acts39.blogspot.com/2026/09/best-value-dog-essentials-on-amazon-2026.html\n\nPrices in this video are dated: they were seen on the days shown and may have changed. Check today's price in each guide.\n\nCharacters and scenes are fictional. Art and voices generated with Google Gemini (AI); story, lettering and facts by Verdict Picks. Not sponsored by any brand. Our guides contain affiliate links: as an Amazon Associate we earn from qualifying purchases.\n\n#BuyingTraps #AirPurifier #DogFood #DogHarness #Webtoon",
+ "thumb": {
+  "art": "Explosive comic key art. All characters are in the RIGHT 55 percent of the frame: Vera in front holding up three fingers with a confident grin, Sam behind her holding a big blank white cardboard box and looking shocked, Biscuit the beagle puppy wriggling backwards out of a loose plain red harness next to a big plain unlabeled sack of dog food. The LEFT 45 percent of the frame is only a bold radial burst background in yellow and teal with no people and no objects. No logos.",
+  "cast": [
+   "vera",
+   "sam",
+   "biscuit"
+  ],
+  "lines": [
+   "3 BUYING",
+   "TRAPS",
+   "THIS WEEK"
+  ],
+  "accent": "#FFD23F",
+  "badge": "SEASON 4",
+  "align": "left"
+ },
+ "tags": [
+  "buying traps",
+  "webtoon",
+  "buying guide",
+  "Levoit Core 300-P",
+  "air purifier room size",
+  "CADR",
+  "dog food cost per calorie",
+  "Purina Pro Plan",
+  "Kirkland dog food",
+  "dog harness fit",
+  "Rabbitgoo harness",
+  "KONG Classic",
+  "Verdict Picks",
+  "웹툰",
+  "ウェブトゥーン",
+  "historieta",
+  "bande dessinée",
+  "Webcomic",
+  "quadrinhos",
+  "条漫"
+ ],
+ "episodes": [
+  {
+   "dir": "posts/2026-09-levoit-core-300p-air-purifier",
+   "open": {
+    "art": "A huge open-plan living room with a kitchen behind, winter light, windows shut: Sam stands in the middle triumphantly pointing at a tiny plain white cylindrical air purifier with no logo that looks comically small, lost in the far corner of the enormous room, while Biscuit the beagle puppy beside him sneezes, a little puff of dust and fur around his nose. Funny, cozy. No logos, no text. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "caption": "Trap 1. The box says up to 1,066 square feet, so Sam puts the little purifier in the biggest room. Biscuit keeps sneezing."
+   },
+   "board": {
+    "art": "Vera stands at the left third of a bright cozy bedroom-style studio beside a large blank whiteboard that fills the right 60 percent of the frame, a small plain white cylindrical air purifier with no logo on the floor near her feet, gesturing toward the board with an open hand, confident friendly smile. No logos, no words anywhere. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "vera"
+    ]
+   },
+   "slides": [
+    {
+     "title": "The number on the box vs. the room",
+     "rows": [
+      [
+       "\"Up to 1,066 sq ft\"",
+       "1 air change an hour"
+      ],
+      [
+       "Clean-air rate (CADR)",
+       "143 CFM"
+      ],
+      [
+       "Real fit at 4.8 changes an hour",
+       "about 222 sq ft"
+      ],
+      [
+       "Where it works",
+       "one bedroom, door shut"
+      ]
+     ],
+     "source": "Levoit Core 300-P product page, December 15, 2026; US EPA indoor air filtration factsheet"
+    },
+    {
+     "title": "What testers and owners say",
+     "rows": [
+      [
+       "HouseFresh test room (728 cu ft)",
+       "cleared in 54 minutes"
+      ],
+      [
+       "TechGearLab",
+       "Best Buy pick (May 2026)"
+      ],
+      [
+       "Best Buy owners",
+       "4.8 of 5 from 548 reviews"
+      ],
+      [
+       "Main complaint",
+       "the filter bill"
+      ]
+     ],
+     "source": "HouseFresh (Feb 2026), TechGearLab (May 2026), Best Buy (December 15, 2026), as summarized in our guide"
+    },
+    {
+     "title": "The value, and who should skip it",
+     "rows": [
+      [
+       "Price at Levoit",
+       "$84.99 (Dec 15, 2026)"
+      ],
+      [
+       "Three years, all in",
+       "about $330 to $405"
+      ],
+      [
+       "Red filter light",
+       "a timer: new filter, hold 3 seconds"
+      ],
+      [
+       "Skip it if",
+       "you need one unit for an open-plan room"
+      ]
+     ],
+     "source": "Levoit and Target, December 15, 2026; our math with EIA electricity prices (September 2026); Levoit manual"
+    }
+   ]
+  },
+  {
+   "dir": "posts/2026-12-dog-food-price-per-pound-chewy-walmart-target-costco",
+   "open": {
+    "art": "A pet store aisle drawn plainly: Sam stands between two giant plain unlabeled dog food sacks, one in each hand like a weighing scale, squinting at them in total confusion, while Biscuit the beagle puppy sits between his feet looking up hungrily, tongue out. Funny, bright. No logos, no labels, no text. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "caption": "Trap 2. Two giant bags, the same price per pound. Sam thinks it's a coin flip. Biscuit eats calories, not pounds."
+   },
+   "board": {
+    "art": "Vera stands at the left third of a bright kitchen studio beside a large blank whiteboard that fills the right 60 percent of the frame, a plain unlabeled dog food sack and a dog bowl on the floor near her feet, holding a plain calculator up in one hand and gesturing toward the board with the other, confident friendly smile. No logos, no words anywhere. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "vera"
+    ]
+   },
+   "slides": [
+    {
+     "title": "Compare per calorie, not per pound",
+     "rows": [
+      [
+       "Purina Pro Plan Complete Essentials",
+       "3,790 kcal/kg"
+      ],
+      [
+       "Blue Buffalo Life Protection",
+       "3,613 kcal/kg"
+      ],
+      [
+       "Per 1,000 kcal: Pro Plan",
+       "$1.19"
+      ],
+      [
+       "Per 1,000 kcal: Blue Buffalo",
+       "$1.35"
+      ]
+     ],
+     "source": "Tufts Petfoodology (Cailin R. Heinze, DACVIM Nutrition); maker pages; Chewy and PetSmart prices, December 11, 2026; our math"
+    },
+    {
+     "title": "One dog, one year (1,100 kcal a day)",
+     "rows": [
+      [
+       "Kirkland at a Costco warehouse",
+       "about $202"
+      ],
+      [
+       "Purina Pro Plan",
+       "about $455 to $497"
+      ],
+      [
+       "Blue Buffalo",
+       "about $513 to $540"
+      ],
+      [
+       "Costco membership",
+       "$65 a year"
+      ]
+     ],
+     "source": "Our math from December 11, 2026 prices at Chewy, PetSmart, Walmart, Target and Costco"
+    },
+    {
+     "title": "What owners say, and the catch",
+     "rows": [
+      [
+       "Chewy owners, Pro Plan",
+       "4.6 of 5 from 16,623 ratings"
+      ],
+      [
+       "Most common gripe",
+       "kibble that changes between bags"
+      ],
+      [
+       "First Autoship discount",
+       "35% off, capped at $20, then 5%"
+      ],
+      [
+       "Switching foods",
+       "ask your vet, change over about a week"
+      ]
+     ],
+     "source": "Chewy search result, December 11, 2026; Chewy and PetSmart Autoship terms; our guide"
+    }
+   ]
+  },
+  {
+   "dir": "posts/2026-09-dog-essentials-on-amazon",
+   "open": {
+    "art": "A snowy front gate at a suburban house: Biscuit the beagle puppy wriggles backwards out of a loose plain red dog harness with a sly grin, the empty harness hanging from the leash in Sam's hand while Sam, in a coat over his hoodie, stares at the empty harness with his jaw dropped. Funny, crisp winter light. No logos, no text. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "caption": "Trap 3. Sam bought the harness by Biscuit's weight. Biscuit has found the reverse gear."
+   },
+   "board": {
+    "art": "Vera stands at the left third of a bright mudroom studio beside a large blank whiteboard that fills the right 60 percent of the frame, holding a plain soft measuring tape stretched between her hands, a plain red dog harness and a plain red rubber chew toy on a bench near her, confident friendly smile. No logos, no words anywhere. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "vera"
+    ]
+   },
+   "slides": [
+    {
+     "title": "Fit by the chest, not the weight",
+     "rows": [
+      [
+       "Measure",
+       "the chest, just behind the front legs"
+      ],
+      [
+       "Every strap",
+       "two fingers underneath"
+      ],
+      [
+       "KONG Classic Large",
+       "for 30 to 65 lb dogs"
+      ],
+      [
+       "Between sizes",
+       "go up, never down"
+      ]
+     ],
+     "source": "Rabbitgoo size guide; American Kennel Club; KONG size chart (December 13, 2026)"
+    },
+    {
+     "title": "Three jobs, three picks",
+     "rows": [
+      [
+       "Rabbitgoo No-Pull Harness, Large",
+       "$26.99, lifetime warranty"
+      ],
+      [
+       "Walmart owners, Rabbitgoo",
+       "4.5 of 5 from 748 reviews"
+      ],
+      [
+       "KONG Classic Large",
+       "about half the harness price"
+      ],
+      [
+       "Earth Rated bags",
+       "most durable of 8 (CNN Underscored)"
+      ]
+     ],
+     "source": "Rabbitgoo, KONG and Chewy, December 13, 2026; Walmart, December 13, 2026; CNN Underscored 2026 poop-bag test"
+    },
+    {
+     "title": "Three years for one dog",
+     "rows": [
+      [
+       "All three, three years",
+       "about $163"
+      ],
+      [
+       "Most of that",
+       "bags, about 5.6 cents each"
+      ],
+      [
+       "Main complaint",
+       "small sizes run short, tight on deep chests"
+      ],
+      [
+       "Owners warn",
+       "it reduces pulling, it does not train it away"
+      ]
+     ],
+     "source": "Our math at two bags a day from the makers' prices, December 13, 2026; Rabbitgoo owner reviews as summarized in our guide"
+    }
+   ]
+  }
+ ]
+}

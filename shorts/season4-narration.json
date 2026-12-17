@@ -1,0 +1,450 @@
+[
+ [
+  {
+   "who": "narrator",
+   "text": "The biggest number on the box is the one that fools you! This week, three buying traps. Trap one: the square footage on an air purifier box. Trap two: dog food compared per pound. And trap three: a dog harness sized by weight."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "Trap one. The mistake is buying by square feet. The box says up to 1,066 square feet, so Sam puts the little purifier in the biggest room."
+  },
+  {
+   "who": "sam",
+   "text": "And Biscuit keeps sneezing!"
+  }
+ ],
+ [
+  {
+   "who": "sam",
+   "text": "The box promised it covers this whole room!"
+  },
+  {
+   "who": "narrator",
+   "text": "Spoiler alert: it does not."
+  }
+ ],
+ [
+  {
+   "who": "sam",
+   "text": "Up to 1,066 square feet, it says. So why am I still sneezing?"
+  },
+  {
+   "who": "narrator",
+   "text": "Marketing is a powerful thing."
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "That number means ONE air change an hour!"
+  },
+  {
+   "who": "narrator",
+   "text": "Leaving plenty of dust behind."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "The EPA says a clean-air rate, or CADR, should be at least two thirds of your floor space. This Levoit Core 300-P has a CADR of 143 CFM, so it really fits about 222 square feet at 4.8 air changes an hour."
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "One room. Fifteen inches of space. Door shut."
+  },
+  {
+   "who": "sam",
+   "text": "So... the bedroom."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "Exactly! In February 2026, says HouseFresh, it cleared their test room in 54 minutes. TechGearLab saw it remove 99 percent of smoke in 46 minutes. And Best Buy owners give it 4.8 of 5 from 548 reviews."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "In sleep mode, they measured 28 to 37 decibels. That is quieter than Biscuit's snoring."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "Seven months later."
+  },
+  {
+   "who": "sam",
+   "text": "Red light! It's broken!"
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "It's a timer, not a sensor. Pop in a new filter, then hold it for three seconds."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "The real trap is the filter cost. A genuine 1-pack is $25.99 at Target, slightly more at Levoit, needed every 6 to 8 months. Over three years, you are all in for about $330 to $405."
+  }
+ ],
+ [
+  {
+   "who": "sam",
+   "text": "One room. Door shut. Filter on time."
+  }
+ ],
+ [
+  {
+   "who": "sam",
+   "text": "Send this to whoever bought one for the living room!"
+  },
+  {
+   "who": "vera",
+   "text": "Pro tip: read the CADR, not the box."
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "Up to 1,066 square feet just means one air change an hour! Look for the CADR of 143 CFM instead, which fits about 222 square feet."
+  },
+  {
+   "who": "narrator",
+   "text": "The EPA and Levoit's December 15, 2026 page agree, marketing is just magic math!"
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "TechGearLab made it a Best Buy pick in May 2026, and Best Buy owners rate it 4.8 of 5 from 548 reviews. The main complaint is the filter bill."
+  },
+  {
+   "who": "narrator",
+   "text": "Clean air means paying the fresh filter tax!"
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "The unit is $84.99 at Levoit, making it about $330 to $405 total over three years. Skip it if you need one unit for an open-plan room."
+  },
+  {
+   "who": "narrator",
+   "text": "Or if holding a flashing red button for three seconds ruins your day."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "Trap two! The mistake is comparing giant bags of food by the pound. Sam thinks it's a coin flip."
+  },
+  {
+   "who": "sam",
+   "text": "Biscuit eats calories, not pounds!"
+  }
+ ],
+ [
+  {
+   "who": "sam",
+   "text": "Same price per pound. Coin flip!"
+  },
+  {
+   "who": "narrator",
+   "text": "The coin is a liar."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "Sam buys about seven of these bags a year."
+  },
+  {
+   "who": "sam",
+   "text": "Biscuit votes for... all of them."
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "Per pound is the wrong number!"
+  },
+  {
+   "who": "narrator",
+   "text": "Because kibble density changes everything."
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "Read the calories. He eats until he's full, not until a pound is gone."
+  },
+  {
+   "who": "sam",
+   "text": "The calories are on the bag?"
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "Maker pages show Purina Pro Plan Complete Essentials costs $1.19 per 1,000 calories at Chewy and PetSmart. Blue Buffalo Life Protection costs more, because it has 5 percent fewer calories a pound!"
+  }
+ ],
+ [
+  {
+   "who": "sam",
+   "text": "So he eats MORE of the blue bag?!"
+  },
+  {
+   "who": "narrator",
+   "text": "More scoops, more money."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "For a dog eating 1,100 calories a day, Kirkland at a Costco warehouse is about $202 a year. A 47-pound Pro Plan on Autoship costs over double that, and Blue Buffalo is even higher!"
+  }
+ ],
+ [
+  {
+   "who": "jo",
+   "text": "Warehouse-club food is less than half that. If you have the card."
+  },
+  {
+   "who": "sam",
+   "text": "I do not have the card."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "A Costco Gold Star membership is $65 a year. Add Kirkland dog food, and it's $258 to $283 a year. That is still less than Pro Plan by about $170 to $240 a year!"
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "And that 35 percent off your first Autoship? Capped at $20. Then it drops to 5 percent."
+  },
+  {
+   "who": "sam",
+   "text": "Twenty dollars. Once."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "A week of mixing old and new food later."
+  },
+  {
+   "who": "sam",
+   "text": "Day seven. All new food. Happy tummy."
+  }
+ ],
+ [
+  {
+   "who": "sam",
+   "text": "Send this to whoever buys the dog food!"
+  },
+  {
+   "who": "vera",
+   "text": "Per calorie. Not per pound."
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "Always compare per calorie! Pro Plan Complete Essentials is $1.19 per thousand calories, and Blue Buffalo is a bit higher."
+  },
+  {
+   "who": "narrator",
+   "text": "Chewy and PetSmart prices from December 11, 2026 prove calorie math is king!"
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "Feeding one dog 1,100 calories a day? Kirkland at a Costco warehouse is about $202 for the year, less than half the cost of Pro Plan!"
+  },
+  {
+   "who": "narrator",
+   "text": "Even adding a $65 Costco membership keeps your wallet well-fed."
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "Chewy owners give Pro Plan 4.6 of 5 from 16,623 ratings! The most common gripe is kibble that changes between bags."
+  },
+  {
+   "who": "narrator",
+   "text": "Ask your vet and switch foods slowly over a week to avoid a carpet disaster."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "Trap three! The mistake is buying a harness based on your dog's weight."
+  },
+  {
+   "who": "sam",
+   "text": "Biscuit has found the reverse gear!"
+  }
+ ],
+ [
+  {
+   "who": "sam",
+   "text": "Biscuit, it's a walk, not a race!"
+  },
+  {
+   "who": "narrator",
+   "text": "The squirrel tells a different story."
+  }
+ ],
+ [
+  {
+   "who": "sam",
+   "text": "Wait... how is he reversing out of it?!"
+  },
+  {
+   "who": "narrator",
+   "text": "A fluffy Houdini in action."
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "Two fingers. Not a fist!"
+  },
+  {
+   "who": "narrator",
+   "text": "A proper fit means fewer escapes."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "The Rabbitgoo size guide says to measure the chest behind the front legs and fit two fingers under every strap. This Rabbitgoo No-Pull Large is $26.99."
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "Measure the chest, not the weight. Clip the front ring on pulling days."
+  },
+  {
+   "who": "sam",
+   "text": "He turned toward me instead of the squirrel!"
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "Monday, 8:58 a.m. Meeting at nine."
+  },
+  {
+   "who": "sam",
+   "text": "Not now, buddy... please."
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "Stuffed last night, frozen solid. That's your meeting."
+  },
+  {
+   "who": "sam",
+   "text": "A toy from the freezer?"
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "A frozen KONG brings the cheapest quiet! A KONG Classic Large is $13.96 at KONG and Chewy, fitting dogs 30 to 65 pounds. Between sizes? Go up, never down."
+  }
+ ],
+ [
+  {
+   "who": "sam",
+   "text": "Not the cheap bag. Not tonight."
+  },
+  {
+   "who": "narrator",
+   "text": "No one wants to risk that disaster."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "One dog uses about 730 bags a year. Earth Rated boxes run 5.6 cents a bag, making a whole year of bags only $32 to $41, says Chewy."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "One week later."
+  },
+  {
+   "who": "sam",
+   "text": "Loose leash. Full roll. Quiet Mondays."
+  }
+ ],
+ [
+  {
+   "who": "sam",
+   "text": "Send this to whoever just got a puppy!"
+  },
+  {
+   "who": "vera",
+   "text": "Pro tip: freeze two."
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "Measure the chest just behind the front legs, leaving two fingers underneath every strap. A KONG Classic Large fits 30 to 65 pound dogs."
+  },
+  {
+   "who": "narrator",
+   "text": "And the December 13, 2026 KONG size chart says between sizes, always go up to avoid a sticky jaw!"
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "The Rabbitgoo No-Pull Large is $26.99, and Walmart owners give it 4.5 of 5 from 748 reviews! Plus, Earth Rated bags were the most durable of eight in a CNN Underscored test."
+  },
+  {
+   "who": "narrator",
+   "text": "Because nobody wants to lose a thumb through a cheap bag!"
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "Getting all three for three years is about $163 total. For the harness, the main complaint is small sizes run short and tight on deep chests."
+  },
+  {
+   "who": "narrator",
+   "text": "And owners warn a harness reduces pulling, but you still have to do the training!"
+  }
+ ],
+ [
+  {
+   "who": "vera",
+   "text": "Read the full guides for all the details on Verdict Picks!"
+  },
+  {
+   "who": "narrator",
+   "text": "Every number in this video has a source."
+  }
+ ]
+]

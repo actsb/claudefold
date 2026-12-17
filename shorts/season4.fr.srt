@@ -1,0 +1,348 @@
+1
+00:00:00,300 --> 00:00:16,666
+Le plus gros chiffre sur la boîte, c'est celui qui vous trompe ! Cette semaine, trois pièges d'achat. Piège un : la surface sur une boîte de purificateur d'air. Piège deux : comparer les croquettes au kilo. Et piège trois : un harnais pour chien choisi selon le poids.
+
+2
+00:00:17,016 --> 00:00:27,149
+Piège numéro un. L'erreur, c'est d'acheter en fonction de la surface. La boîte indique jusqu'à 1 066 pieds carrés, alors Sam met le petit purificateur dans la plus grande pièce.
+
+3
+00:00:27,299 --> 00:00:28,794
+Et Biscuit n'arrête pas d'éternuer !
+
+4
+00:00:29,144 --> 00:00:32,137
+La boîte promettait de couvrir toute la pièce !
+
+5
+00:00:32,287 --> 00:00:34,163
+Alerte spoiler : pas du tout.
+
+6
+00:00:34,513 --> 00:00:39,390
+« Jusqu'à 1 066 pieds carrés », qu'ils disent. Alors pourquoi j'éternue encore ?
+
+7
+00:00:39,540 --> 00:00:41,425
+Le marketing est d'une efficacité redoutable.
+
+8
+00:00:41,775 --> 00:00:44,806
+Ce chiffre signifie UN SEUL renouvellement d'air par heure !
+
+9
+00:00:44,956 --> 00:00:46,834
+Ce qui laisse pas mal de poussière au passage.
+
+10
+00:00:47,184 --> 00:01:02,938
+L'EPA indique qu'un débit d'air pur, ou CADR, devrait faire au moins les deux tiers de votre surface. Ce Levoit Core 300-P a un CADR de 143 CFM, donc il convient en fait à environ 222 pieds carrés avec 4,8 renouvellements d'air par heure.
+
+11
+00:01:03,288 --> 00:01:06,293
+Une seule pièce. Quinze pouces d'espace autour. Et la porte fermée.
+
+12
+00:01:06,443 --> 00:01:08,222
+Donc... la chambre.
+
+13
+00:01:08,572 --> 00:01:22,461
+Exactement ! En février 2026, selon HouseFresh, il a purifié leur pièce test en 54 minutes. TechGearLab l'a vu éliminer 99 % de la fumée en 46 minutes. Et les clients Best Buy lui donnent 4,8 sur 5 sur 548 avis.
+
+14
+00:01:22,811 --> 00:01:28,442
+En mode nuit, ils ont mesuré entre 28 et 37 décibels. C'est plus silencieux que les ronflements de Biscuit.
+
+15
+00:01:28,792 --> 00:01:29,918
+Sept mois plus tard.
+
+16
+00:01:30,068 --> 00:01:31,571
+Lumière rouge ! Il est cassé !
+
+17
+00:01:31,920 --> 00:01:38,277
+C'est un minuteur, pas un capteur. Mets un nouveau filtre, puis maintiens le bouton pendant trois secondes.
+
+18
+00:01:38,627 --> 00:01:52,133
+Le vrai piège, c'est le coût des filtres. Un pack d'origine coûte 25,99 $ chez Target, un peu plus chez Levoit, et il faut le changer tous les 6 à 8 mois. Sur trois ans, vous en avez pour 330 à 405 $ au total.
+
+19
+00:01:52,483 --> 00:01:55,117
+Une pièce. Porte fermée. Filtre changé à temps.
+
+20
+00:01:55,467 --> 00:01:59,203
+Envoyez ça à la personne qui en a acheté un pour le salon !
+
+21
+00:01:59,353 --> 00:02:02,356
+Astuce de pro : lisez le CADR, pas la boîte.
+
+22
+00:02:02,706 --> 00:02:12,465
+« Jusqu'à 1 066 pieds carrés » signifie juste un renouvellement d'air par heure ! Cherchez plutôt le CADR de 143 CFM, ce qui correspond à environ 222 pieds carrés.
+
+23
+00:02:12,615 --> 00:02:17,866
+L'EPA et la page Levoit du 15 décembre 2026 sont d'accord, le marketing c'est juste des maths magiques !
+
+24
+00:02:18,216 --> 00:02:29,098
+TechGearLab en a fait un choix Best Buy en mai 2026, et les clients Best Buy le notent 4,8 sur 5 sur 548 avis. Le reproche principal, c'est la facture des filtres.
+
+25
+00:02:29,248 --> 00:02:32,262
+Avoir de l'air pur, c'est payer la taxe du nouveau filtre !
+
+26
+00:02:32,612 --> 00:02:43,053
+L'appareil coûte 84,99 $ chez Levoit, ce qui fait un total de 330 à 405 $ sur trois ans. Oubliez-le si vous avez besoin d'un seul appareil pour un grand espace ouvert.
+
+27
+00:02:43,203 --> 00:02:48,175
+Ou si maintenir un bouton rouge clignotant pendant trois secondes gâche votre journée.
+
+28
+00:02:48,525 --> 00:02:55,494
+Piège deux ! L'erreur, c'est de comparer les gros sacs de croquettes au kilo. Sam pense que ça se joue à pile ou face.
+
+29
+00:02:55,644 --> 00:02:57,535
+Biscuit mange des calories, pas des kilos !
+
+30
+00:02:57,885 --> 00:03:00,128
+Même prix au kilo. Pile ou face !
+
+31
+00:03:00,278 --> 00:03:02,157
+La pièce est une menteuse.
+
+32
+00:03:02,507 --> 00:03:05,865
+Sam achète environ sept de ces sacs par an.
+
+33
+00:03:06,015 --> 00:03:08,270
+Biscuit vote pour... tout manger.
+
+34
+00:03:08,620 --> 00:03:10,882
+Le prix au kilo n'est pas le bon indicateur !
+
+35
+00:03:11,032 --> 00:03:13,354
+Parce que la densité des croquettes change tout.
+
+36
+00:03:13,704 --> 00:03:18,760
+Lisez les calories. Il mange jusqu'à ce qu'il n'ait plus faim, pas jusqu'à finir un kilo.
+
+37
+00:03:18,910 --> 00:03:21,165
+Les calories sont sur le sac ?
+
+38
+00:03:21,515 --> 00:03:33,523
+Les sites des fabricants montrent que les Purina Pro Plan Complete Essentials coûtent 1,19 $ pour 1 000 calories chez Chewy et PetSmart. Les Blue Buffalo Life Protection coûtent plus cher, car elles ont 5 % de calories en moins au kilo !
+
+39
+00:03:33,873 --> 00:03:36,949
+Donc il mange PLUS avec le sac bleu ?!
+
+40
+00:03:37,099 --> 00:03:38,603
+Plus de rations, plus d'argent dépensé.
+
+41
+00:03:38,953 --> 00:03:51,709
+Pour un chien qui mange 1 100 calories par jour, les Kirkland en magasin Costco reviennent à environ 202 $ par an. Un sac de 47 livres de Pro Plan en Autoship coûte plus du double, et les Blue Buffalo c'est encore pire !
+
+42
+00:03:52,059 --> 00:03:56,541
+La nourriture en club-entrepôt revient à moins de la moitié. Si on a la carte.
+
+43
+00:03:56,691 --> 00:03:58,934
+Je n'ai pas la carte.
+
+44
+00:03:59,284 --> 00:04:12,043
+L'abonnement Costco Gold Star est à 65 $ par an. Ajoutez les croquettes Kirkland, et ça fait 258 à 283 $ par an. Ça reste moins cher que les Pro Plan d'environ 170 à 240 $ par an !
+
+45
+00:04:12,393 --> 00:04:18,847
+Et ces 35 % de réduction sur le premier Autoship ? Plafonnés à 20 $. Ensuite, ça tombe à 5 %.
+
+46
+00:04:18,997 --> 00:04:20,553
+Vingt dollars. Une seule fois.
+
+47
+00:04:20,903 --> 00:04:24,386
+Une semaine de mélange d'anciennes et de nouvelles croquettes plus tard.
+
+48
+00:04:24,536 --> 00:04:27,162
+Jour sept. Que des nouvelles croquettes. Petit ventre heureux.
+
+49
+00:04:27,512 --> 00:04:30,501
+Envoyez ça à la personne qui achète les croquettes !
+
+50
+00:04:30,651 --> 00:04:32,538
+À la calorie. Pas au kilo.
+
+51
+00:04:32,888 --> 00:04:40,388
+Comparez toujours à la calorie ! Les Pro Plan Complete Essentials sont à 1,19 $ pour mille calories, et les Blue Buffalo sont un peu plus chères.
+
+52
+00:04:40,538 --> 00:04:45,422
+Les prix de Chewy et PetSmart du 11 décembre 2026 prouvent que le calcul des calories est le roi !
+
+53
+00:04:45,772 --> 00:04:55,530
+Vous donnez 1 100 calories par jour à un chien ? Les Kirkland chez Costco reviennent à environ 202 $ l'année, moins de la moitié du prix des Pro Plan !
+
+54
+00:04:55,680 --> 00:04:59,436
+Même en ajoutant un abonnement Costco à 65 $, votre portefeuille reste bien nourri.
+
+55
+00:04:59,786 --> 00:05:07,668
+Les clients Chewy donnent 4,6 sur 5 aux Pro Plan sur 16 623 avis ! Le reproche le plus courant est que les croquettes changent entre les sacs.
+
+56
+00:05:07,818 --> 00:05:13,455
+Demandez à votre vétérinaire et changez d'alimentation progressivement sur une semaine pour éviter un désastre sur le tapis.
+
+57
+00:05:13,805 --> 00:05:18,693
+Piège trois ! L'erreur, c'est d'acheter un harnais en fonction du poids de votre chien.
+
+58
+00:05:18,843 --> 00:05:21,023
+Biscuit a trouvé la marche arrière !
+
+59
+00:05:21,373 --> 00:05:24,009
+Biscuit, c'est une balade, pas une course !
+
+60
+00:05:24,159 --> 00:05:26,417
+L'écureuil raconte une autre histoire.
+
+61
+00:05:26,767 --> 00:05:29,774
+Attends... comment il fait pour l'enlever en reculant ?!
+
+62
+00:05:29,924 --> 00:05:31,810
+Un Houdini tout touffu en pleine action.
+
+63
+00:05:32,160 --> 00:05:34,030
+Deux doigts d'écart. Pas tout le poing !
+
+64
+00:05:34,180 --> 00:05:36,442
+Un harnais bien ajusté, c'est moins d'évasions.
+
+65
+00:05:36,792 --> 00:05:46,547
+Le guide des tailles Rabbitgoo conseille de mesurer le poitrail derrière les pattes avant et de passer deux doigts sous chaque sangle. Ce Rabbitgoo Anti-Traction taille L coûte 26,99 $.
+
+66
+00:05:46,897 --> 00:05:51,668
+Mesurez le poitrail, pas le poids. Accrochez l'anneau avant les jours où il tire.
+
+67
+00:05:51,818 --> 00:05:54,826
+Il s'est tourné vers moi au lieu de l'écureuil !
+
+68
+00:05:55,176 --> 00:05:57,841
+Lundi, 8h58. Réunion à 9 heures.
+
+69
+00:05:57,991 --> 00:05:59,506
+Pas maintenant, mon grand... s'il te plaît.
+
+70
+00:05:59,856 --> 00:06:02,863
+Rempli hier soir, complètement congelé. Ça, c'est ta réunion à toi.
+
+71
+00:06:03,013 --> 00:06:04,902
+Un jouet qui sort du congélateur ?
+
+72
+00:06:05,252 --> 00:06:16,141
+Un KONG congelé, c'est la paix au meilleur prix ! Un KONG Classic Large coûte 13,96 $ chez KONG et Chewy, pour les chiens de 30 à 65 livres. Entre deux tailles ? Prenez la plus grande, jamais la plus petite.
+
+73
+00:06:16,491 --> 00:06:18,738
+Pas le sac bas de gamme. Pas ce soir.
+
+74
+00:06:18,888 --> 00:06:21,516
+Personne ne veut risquer un tel désastre.
+
+75
+00:06:21,866 --> 00:06:32,373
+Un chien utilise environ 730 sacs par an. Les boîtes Earth Rated reviennent à 5,6 centimes le sac, soit une année entière pour seulement 32 à 41 $, selon Chewy.
+
+76
+00:06:32,723 --> 00:06:33,856
+Une semaine plus tard.
+
+77
+00:06:34,006 --> 00:06:36,701
+Laisse détendue. Rouleau plein. Lundis tranquilles.
+
+78
+00:06:37,051 --> 00:06:39,975
+Envoyez ça à quiconque vient d'adopter un chiot !
+
+79
+00:06:40,125 --> 00:06:41,639
+Astuce de pro : congelez-en deux.
+
+80
+00:06:41,989 --> 00:06:50,996
+Mesurez le poitrail juste derrière les pattes avant, en laissant deux doigts sous chaque sangle. Un KONG Classic Large convient aux chiens de 30 à 65 livres.
+
+81
+00:06:51,146 --> 00:06:58,282
+Et le guide des tailles KONG du 13 décembre 2026 dit qu'entre deux tailles, prenez toujours la plus grande pour éviter qu'il se coince la mâchoire !
+
+82
+00:06:58,632 --> 00:07:10,646
+Le Rabbitgoo Anti-Traction taille L est à 26,99 $, et les clients Walmart lui donnent 4,5 sur 5 sur 748 avis ! De plus, les sacs Earth Rated étaient les plus résistants sur huit dans un test CNN Underscored.
+
+83
+00:07:10,796 --> 00:07:14,920
+Parce que personne ne veut passer le pouce à travers un sac bas de gamme !
+
+84
+00:07:15,270 --> 00:07:25,031
+Acheter les trois pour trois ans revient à environ 163 $ au total. Pour le harnais, le principal reproche est que les petites tailles sont courtes et serrées sur les gros poitrails.
+
+85
+00:07:25,181 --> 00:07:30,814
+Et les propriétaires préviennent qu'un harnais réduit la traction, mais il faut quand même faire l'éducation !
+
+86
+00:07:31,164 --> 00:07:35,273
+Lisez les guides complets pour tous les détails sur Verdict Picks !
+
+87
+00:07:35,423 --> 00:07:38,436
+Chaque chiffre dans cette vidéo a une source.
+
