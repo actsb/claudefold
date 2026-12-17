@@ -113,7 +113,7 @@ def build(folder, preview=False):
         elif first:
             first = False
             out.append(f'<p style="font-size:1.25em;line-height:1.5;color:#1B2A41;font-weight:600;">{inline(l)}</p>\n<!--more-->\n{STYLE}\n'
-                       f'<p style="font-size:15px;color:#555;"><em>Prices and hours checked {m["checked"]} · {author.BYLINE} · From our own winter trip on a group package tour; "we" means Prof. H and the tour group. Stop times come from our photo timestamps. Prices are current ones we looked up, not what we paid. An AI workflow helped draft the text from Prof. H&#39;s notes and checked sources. Faces are blurred. This post has no affiliate links; the site shows ads.</em></p>')
+                       f'<p style="font-size:15px;color:#555;"><em>Prices and hours checked {m["checked"]} · {author.BYLINE} · From our own winter trip on a group package tour, self-paid with no sponsor; "we" means Prof. H and the tour group. Stop times come from our photo timestamps. Prices are current ones we looked up, not what we paid. An AI workflow helped draft the text from Prof. H&#39;s notes and checked sources. Faces are blurred. This post has no affiliate links; the site shows ads.</em></p>')
         else: out.append(f"{P}{inline(l)}</p>")
     iso = m.get("iso", "2026-12-16")
     art = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": m["title"], "description": m["desc"], "image": [x for x in imgs if not preview][:3], "dateModified": iso, "author": author.PERSON,

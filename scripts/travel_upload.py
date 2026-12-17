@@ -5,6 +5,7 @@
   python scripts/travel_upload.py --upload [id ...]      # upload as private with publishAt; skips a video already recorded
   python scripts/travel_upload.py --status               # what YouTube has: privacy, time, processing, captions
   python scripts/travel_upload.py --meta [id ...]        # send the current title, description and translations again
+  python scripts/travel_upload.py --meta-pending         # the same for videos marked "meta_pending" in the record; stops cleanly when the day's quota is used up
 
 Subtitle tracks: scripts/travel_subs.py. Kept apart from youtube_schedule.py: IDs and times go to shorts/travel-ids.json, so the daily routine never picks these up.
 Videos stay in .local/travel/video (the owner's own photos are not committed). Narration is synthetic, so containsSyntheticMedia is true.
@@ -14,7 +15,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import toon_voice as V, youtube_upload as Y
 ROOT = pathlib.Path(__file__).resolve().parent.parent; T = ROOT / "shorts" / "travel"; VID = ROOT / ".local" / "travel" / "video"; REC = ROOT / "shorts" / "travel-ids.json"
 LANGS = {"es": "Spanish", "pt": "Portuguese (Brazil)", "fr": "French", "de": "German", "ja": "Japanese", "ko": "Korean", "zh-Hans": "Chinese (Simplified)", "hi": "Hindi", "id": "Indonesian", "vi": "Vietnamese"}
-END = ("Our own photos, clips and timings from a winter group tour; faces are blurred. The narration is a synthetic AI voice (Google Gemini) and the music is made by our own script. "
+END = ("Self-paid trip, no sponsor. Our own photos, clips and timings from a winter group tour; faces are blurred. The narration is a synthetic AI voice (Google Gemini) and the music is made by our own script. "
        "Prices and rules checked in December 2026: check the official page before you go.")
 
 def meta(): return json.loads((T / "meta.json").read_text(encoding="utf-8"))
@@ -101,6 +102,17 @@ def remeta(ids):
     for i in ids or r:
         sn, loc = body(i, M[i]); Y.call(tok, "PUT", f"{Y.API}/videos?part=snippet,localizations", json.dumps({"id": r[i]["video"], "snippet": sn, "localizations": loc}).encode()); r[i]["title"] = M[i]["title"]; save(r); print("updated", i)
 
+def pending():
+    M = meta(); tok = Y.token(); todo = sorted((i for i, x in rec().items() if x.get("meta_pending")), key=lambda i: M[i]["at"])
+    for i in todo:
+        r = rec(); sn, loc = body(i, M[i])
+        try: Y.call(tok, "PUT", f"{Y.API}/videos?part=snippet,localizations", json.dumps({"id": r[i]["video"], "snippet": sn, "localizations": loc}).encode())
+        except SystemExit as e:
+            if "quota" in str(e).lower(): print("the day's quota is used up: the rest goes up after 17:00 Korea time"); break
+            raise
+        r[i].pop("meta_pending"); r[i]["title"] = M[i]["title"]; save(r); print("updated", i)
+    print(sum(1 for x in rec().values() if x.get("meta_pending")), "descriptions to go")
+
 def status():
     r = rec(); tok = Y.token(); ids = [x["video"] for x in r.values()]; by = {}
     for k in range(0, len(ids), 50):
@@ -117,4 +129,5 @@ if __name__ == "__main__":
     elif a[0] == "--titles": titles(a[1:])
     elif a[0] == "--upload": upload(a[1:])
     elif a[0] == "--meta": remeta(a[1:])
+    elif a[0] == "--meta-pending": pending()
     else: status()
