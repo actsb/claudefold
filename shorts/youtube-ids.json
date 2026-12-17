@@ -212,7 +212,7 @@
    "plan": "content rules 2026-12-06"
   },
   "season4": {
-   "id": null,
+   "id": "rFk8XLUMJWU",
    "episodes": [
     "ep25",
     "ep23",
@@ -221,7 +221,11 @@
    "built": "2026-12-17",
    "seconds": 459,
    "note": "five days after season3's upload (Dec 12); 'This week's 3 buying traps': the three most-viewed episodes since Season 3 on Dec 17, 2026 (ep25 298 views, ep23 81, ep24 3; ep26 was still private), strongest cold open first",
-   "plan": "owner rules 2026-12-12 and 2026-12-14 (6-8 minutes, trap hook)"
+   "plan": "owner rules 2026-12-12 and 2026-12-14 (6-8 minutes, trap hook)",
+   "url": "https://youtu.be/rFk8XLUMJWU",
+   "uploaded": "2026-12-18",
+   "publish_at": "2026-12-18T15:00:00Z",
+   "finished": false
   }
  },
  "ep16": {
@@ -346,7 +350,8 @@
   "hook_type": "trap",
   "url": "https://youtube.com/shorts/MgPJGjbJ8RM",
   "uploaded": "2026-12-16",
-  "publish_at": "2026-12-16T16:00:00Z"
+  "publish_at": "2026-12-16T16:00:00Z",
+  "comment": "UgxkWAldZ84uvE-v8ex4AaABAg"
  },
  "ep25": {
   "id": "L9TaMXT8F5E",
@@ -359,7 +364,8 @@
   "hook_type": "trap",
   "url": "https://youtube.com/shorts/L9TaMXT8F5E",
   "uploaded": "2026-12-16",
-  "publish_at": "2026-12-16T23:00:00Z"
+  "publish_at": "2026-12-16T23:00:00Z",
+  "comment": "UgxDyuRR2OIQ1FK48bd4AaABAg"
  },
  "ep26": {
   "id": "DbTwSCpJy6M",

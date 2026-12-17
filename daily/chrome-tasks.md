@@ -220,3 +220,14 @@ YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ →
 
 ## Pin the Prof H Lab comment (2026-12-15)
 YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep20 (https://youtu.be/31UPv9zpH_Y), ep21 (https://youtu.be/At9B0xbg7L0), ep22 (https://youtu.be/GKubfVeCeQo), ep23 (https://youtu.be/z2ABCB084lA)
+
+
+## Pin the Prof H Lab comment (2026-12-17)
+YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep24 (https://youtu.be/MgPJGjbJ8RM), ep25 (https://youtu.be/L9TaMXT8F5E)
+
+## 26. YouTube Studio items for the scheduled upload of 2026-12-17 (no API for these)
+The scheduler uploaded Season 4 private with a scheduled publish time (Dec 18, 2026 10:00 New York), but setting its metadata failed: the English title was 109 characters (YouTube allows 100). The title is fixed in shorts/season4-youtube.json and the next run (Dec 18, 09:53 UTC) finishes the titles, translations, subtitles and thumbnail before it goes public. Do not upload it again. Short ep27 was not uploaded today; the next run uploads it.
+* **season4** https://youtu.be/rFk8XLUMJWU, "3 Buying Traps: Air Purifier Sq Ft, Dog Food Per Pound, Harness by Weight | Verdict Picks Toon S4", publishes Dec 18, 2026 10:00 New York.
+  * Playlist: Verdict Picks Toon.
+  * Set it as the related video of ep25 (https://youtu.be/L9TaMXT8F5E), ep23 (https://youtu.be/z2ABCB084lA), ep24 (https://youtu.be/MgPJGjbJ8RM) and ep26 (https://youtu.be/DbTwSCpJy6M).
+  * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public.
