@@ -17,7 +17,7 @@
 | Hub first, new label, both prices, pace line, six-part format, no FAQ markup | 02 | Adopted |
 | Two posts a week instead of four | 02 | **Not adopted.** The owner asked for something every day. Four a week keeps each video behind its post. The gate is kept: check indexing after post 7 (December 29) and move the Türkiye posts back if none is crawled |
 | Two public Shorts a day at most (the routine already posts two) | 03 | **For the owner.** The routine is not ours to change. Travel Shorts sit 3.5 hours from the nearest slot |
-| "Prof. H paid for this tour, no sponsor" | 04 | Not stated: the owner has not confirmed it. Posts say it was a group package tour and that the page has no paid links |
+| "Prof. H paid for this tour, no sponsor" | 04 | Confirmed on December 17, 2026: asked about sponsorship, the owner answered that they traveled with their own money. Not stated in the posts or video descriptions yet; whether to add the sentence is the owner's decision. Posts say it was a group package tour and that the page has no paid links |
 | Medicine rules, heater CO, bootleg alcohol, stray dogs, January 1 closures, Ramadan | 01 | Added to the hubs and the Istanbul post with sources |
 | Re-check dates: January 1 (Göreme), January 6 (Antalya Museum) | 01 | Listed as follow-ups |
 
