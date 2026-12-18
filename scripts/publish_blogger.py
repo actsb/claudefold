@@ -416,6 +416,7 @@ POSTS = {
     },
     "car-battery-costco-walmart": {
         "dir": "posts/2026-12-car-battery-costco-vs-walmart-vs-sams-club",
+        "url": "https://acts39.blogspot.com/2026/12/costco-vs-walmart-car-battery-2026.html",
         "title": "Costco vs Walmart vs Sam's Club Car Batteries 2026: Price per Month of Free Replacement",
         "slug_title": "Costco vs Walmart Car Battery 2026",
         "labels": ["Car", "Car Batteries", "Comparison", "Save Money", "Winter", "Amazon Finds"],

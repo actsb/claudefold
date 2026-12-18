@@ -10,6 +10,12 @@ Blogger uses this text for each post's `<meta name="description">` and its share
 
 Every description is 150 characters or fewer (Blogger's limit). Newest first; the daily Routine adds each new post at the top of the list.
 
+## Costco vs Walmart vs Sam's Club Car Batteries 2026: Price per Month of Free Replacement
+https://acts39.blogspot.com/2026/12/costco-vs-walmart-car-battery-2026.html
+```text
+Costco's 36-month battery warranty is a prorated refund; Sam's Club and Walmart cost about $3.90 per free-replacement month, installed free (Dec 2026)
+```
+
 ## Bedsure Heated Throw Review 2026: The Recall Check, Running Cost and Who It Suits
 
 https://acts39.blogspot.com/2026/10/bedsure-heated-throw-review-2026.html
