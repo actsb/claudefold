@@ -231,3 +231,14 @@ The scheduler uploaded Season 4 private with a scheduled publish time (Dec 18, 2
   * Playlist: Verdict Picks Toon.
   * Set it as the related video of ep25 (https://youtu.be/L9TaMXT8F5E), ep23 (https://youtu.be/z2ABCB084lA), ep24 (https://youtu.be/MgPJGjbJ8RM) and ep26 (https://youtu.be/DbTwSCpJy6M).
   * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public.
+
+
+## Pin the Prof H Lab comment (2026-12-18)
+YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep26 (https://youtu.be/DbTwSCpJy6M)
+
+## 27. YouTube Studio items for the scheduled uploads of 2026-12-18 (no API for these)
+Season 4's titles, 11 translations, subtitles and thumbnail were finished today; it goes public Dec 18, 2026 10:00 New York. Short ep27 was uploaded private and publishes Dec 19, 2026 11:00 New York. Short ep28 (car batteries) is built and waits for the next run's upload.
+* **ep27** https://youtu.be/CPY9mFKWiX8, "Bedsure Heated Throw: Read the Label Before You Plug It In 🔥", publishes Dec 19, 2026 11:00 New York.
+  * Playlist: Verdict Picks Toon.
+  * Related video: Season 4 (https://youtu.be/rFk8XLUMJWU).
+  * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.
