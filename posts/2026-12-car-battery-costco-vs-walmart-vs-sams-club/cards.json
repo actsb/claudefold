@@ -1,0 +1,73 @@
+{
+  "category": "generic",
+  "buy_title": "Before and after the battery: the tester and the jump starter to keep in the car",
+  "buy_total": "The buttons are paid links: as an Amazon Associate we earn from qualifying purchases, and it never changes what you pay. The batteries themselves are bought at Costco, Walmart, Sam's Club or a parts store (prices in the guide, seen on the dates shown); these two tools are what we would add. Prices here come from TOPDON's own store, Walmart, Home Depot, Best Buy and NOCO, seen December 18, 2026 (some from store listings in search results); the buttons show today's price.",
+  "cards": [
+    {
+      "id": "topdon-bt100",
+      "category": "generic",
+      "name": "TOPDON BT100 12V car battery tester (100–2000 CCA)",
+      "short": "TOPDON BT100",
+      "badge": "Test before you buy · the warranty claim starts with a test",
+      "chip": "12V · reads CCA, health and charging voltage · no battery needed",
+      "art": {
+        "shape": "tile",
+        "label": "TOPDON BT100"
+      },
+      "price": "About $51 to $59: $50.58 on sale (regular $58.99, sold out) at TOPDON's US store; $50.78 at Walmart (December 18, 2026)",
+      "buy_if": "you want to know whether the battery, the alternator or something draining it overnight is the problem before you pay $125 to $260 for a new battery: it reads cranking amps, health and charging voltage in about a minute.",
+      "skip_if": "you only need one test: AutoZone tests batteries free at the counter, and every free-replacement claim starts with the store's own test anyway.",
+      "owners": "AutoGuide named the BT100 its Editor's Pick among battery testers (updated February 5, 2026), and The Drive gave the step-up BT200 8 of 10 after its voltage matched a multimeter (February 2025). The recurring caveat from mechanics' forums (BadCaps, Fleet Equipment): a pocket conductance tester is a screen, not a load test, and can read a good battery low.",
+      "cta": "https://www.amazon.com/dp/B07Z67MMGC?tag=verdictpicks-20",
+      "video": "yRvlS6EC15U",
+      "video_title": "This Simple Tool Just Exposed Bad Car Batteries (and Good Ones)!",
+      "video_channel": "Project Farm",
+      "video_why": "Project Farm's handheld-tester shoot-out: the TOPDON BT100 was one of four testers TorqueNews reported as performing well in every test (May 2025).",
+      "buy": {
+        "tier": "Test first",
+        "pick": "TOPDON BT100 (the plain BT100 with clamps, not the Bluetooth BT100W)",
+        "check": "\"BT100\" on the listing and the box, sold by TOPDON or the store itself; the BT100W is a different, app-based model",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "noco-gb40",
+      "category": "generic",
+      "name": "NOCO Boost Plus GB40 jump starter (1000 A, lithium)",
+      "short": "NOCO GB40",
+      "badge": "Gets you to the store · our jump-starter pick",
+      "chip": "1000 A · gas engines to 6.0 L · 2.4 lb",
+      "art": {
+        "shape": "tile",
+        "label": "NOCO GB40"
+      },
+      "price": "$99.95 list at NOCO, Walmart, Home Depot and Best Buy (December 18, 2026; Home Depot showed a $74.95 card offer in November)",
+      "buy_if": "the battery dies on a cold morning and you need to drive to the store that holds its warranty: Costco, Sam's Club and Walmart all want the old battery back, and a jump starter gets the car there without a second car.",
+      "skip_if": "you drive a big V8 or a diesel over 3.0 liters: NOCO rates the GB40 for gas engines up to 6.0 L and diesels up to 3.0 L; look at the GB50 or GB70 in our jump-starter sizing guide.",
+      "owners": "TacomaWorld owners report GB40s still starting trucks after two and about six years when topped up a few times a year; the recurring complaint is that it loses charge in a trunk, about one bar in four months, so it needs a charge every three to six months.",
+      "cta": "https://www.amazon.com/dp/B015TKUPIC?tag=verdictpicks-20",
+      "video": "ZhVpxYlyLto",
+      "video_title": "How to jump start using your NOCO Boost GB40",
+      "video_channel": "NOCO",
+      "video_why": "NOCO's own three-step jump: clamps on, press the button, start the car. Short enough to watch in a cold parking lot.",
+      "buy": {
+        "tier": "Keep in the car",
+        "pick": "NOCO Boost Plus GB40 (1000 A). Charge it the day it arrives, then every three to six months.",
+        "check": "\"GB40\" on the listing, sold by NOCO or the store itself; avoid unbranded \"peak amp\" look-alikes: CPSC told owners to stop using Hererod PW40 and EW40 jump starters on September 17, 2026 (fire risk)",
+        "label": "See today's price"
+      },
+      "photo": {
+        "file": "brand/photos/noco-boost-plus-gb40.jpg",
+        "kind": "brand",
+        "credit": "Photo: Tony Webster, CC BY 2.0, Wikimedia Commons (earlier label)",
+        "source": "https://commons.wikimedia.org/wiki/File:NOCO_Genius_Boost_GB40_-_Car_Battery_Booster_Jump_Starter_(27189494027).jpg",
+        "terms": "https://creativecommons.org/licenses/by/2.0/",
+        "uses": [
+          "web",
+          "social"
+        ],
+        "checked": "2026-11-01"
+      }
+    }
+  ]
+}

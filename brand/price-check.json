@@ -700,13 +700,13 @@
     "noco-gb40"
    ],
    "model": "GB40, 1000A, for gas engines up to 6.0 liters (the GB50 is the bigger one).",
-   "street": "List $99.95 at NOCO's store; Home Depot listing $99.95 (card offer $74.95), Nov 10, 2026",
+   "street": "$99.95 at Walmart and Best Buy (Best Buy 'was $114.99'), Dec 18, 2026; NOCO list $99.95; Home Depot $99.95 with a $74.95 card offer, Nov 10, 2026",
    "good": "about $75 to $80",
    "great": "under $75",
    "verdict": "buy",
-   "why": "Black Friday is Nov 27; we found no confirmed 2026 GB40 sale, and past deals sat near $75 to $80 (Slickdeals threads). Buy now if you need it; wait only for under $75",
+   "why": "Dec 18, 2026: Black Friday is over and the big-box stores are back at the $99.95 list; past deals sat near $75 to $80 (Slickdeals). Buy now if your battery is weak this winter; wait only for under $75",
    "sources": "NOCO list price; Slickdeals, Aug 26, 2025",
-   "checked": "2026-11-10",
+   "checked": "2026-12-18",
    "stores": [
     {
      "name": "NOCO",
@@ -717,8 +717,9 @@
      "url": "https://www.homedepot.com/p/NOCO-GB40-1000-Amp-12-Volt-UltraSafe-Lithium-Jump-Starter-For-Up-To-6-Liter-Gasoline-And-3-Liter-Diesel-Engines-GB40/311961298"
     },
     {
-     "name": "Best Buy",
-     "url": "https://www.bestbuy.com/product/noco-boost-gb40-1000a-ultrasafe-jump-starter-12v-portable-lithium-battery-booster-pack-6-0l-gas-3-0l-diesel/J7GRLJ2QJ7"
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/NOCO-Boost-Plus-GB40-1000A-12V-UltraSafe-Portable-Lithium-Jump-Starter/46605770",
+     "seen": "$99.95, Dec 2026"
     }
    ]
   },
@@ -4671,9 +4672,44 @@
      "seen": "20 in. listed; 26 in. from $11.88 (search result, Dec 16, 2026)"
     }
    ]
+  },
+  {
+   "key": "topdon-bt100",
+   "category": "car",
+   "name": "TOPDON BT100 battery tester",
+   "guide": "car-battery-costco-walmart",
+   "card": [
+    "posts/2026-12-car-battery-costco-vs-walmart-vs-sams-club",
+    "topdon-bt100"
+   ],
+   "model": "BT100, 12V conductance tester, 100-2000 CCA (not the Bluetooth BT100W).",
+   "street": "$50.58 on sale (regular $58.99, sold out) at TOPDON's US store; $50.78 at Walmart, Dec 18, 2026",
+   "good": "about $50 to $55",
+   "great": "under $45",
+   "verdict": "ok",
+   "why": "Dec 18, 2026: the maker's own sale price and Walmart sit within 20 cents of each other, and we found no deeper dated cut. Fair price now if a weak battery worries you",
+   "sources": "TOPDON US store (read Dec 18, 2026); Walmart listing in search results",
+   "checked": "2026-12-18",
+   "stores": [
+    {
+     "name": "TOPDON",
+     "url": "https://www.topdon.us/products/bt-100",
+     "seen": "$50.58 sale, Dec 2026"
+    },
+    {
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/3740479487",
+     "seen": "$50.78, Dec 2026"
+    },
+    {
+     "name": "NAPA",
+     "url": "https://www.napaonline.com/en/p/TDQBT100"
+    }
+   ]
   }
  ],
  "changelog": [
+  "Dec 18, 2026: car batteries at Costco, Walmart and Sam's Club. Added the TOPDON BT100 tester ($50.58 sale at TOPDON, $50.78 at Walmart; ok) and re-checked the NOCO GB40 ($99.95 at Walmart and Best Buy; buy). No recall of either in CPSC data; CPSC warned about Hererod PW40/EW40 jump starters on Sep 17, 2026.",
   "Dec 17, 2026: Bedsure heated throw. Re-checked the 50x60 flannel throw: $40.99 at Target (Ash), $60.99-$83.99 at Bedsure, Walmart U by Bedsure $22.99-$28.99 in snippets (unconfirmed); great line lowered to under $25, verdict ok. No Bedsure recall since 2023 in CPSC's database (through Dec 10, 2026).",
   "Dec 16, 2026: winter wiper blades. Added the Bosch ICON ($32.99 22 in. at the auto chains, $36.49 26 in. at CarParts.com; ok), Rain-X Latitude Water Repellency ($15.98 and $15.55 at Walmart; buy), PIAA Si-Tech ($44.03 and $43.72 at Walmart; ok) and TRICO Ice ($8.99-$14.49 at parts stores; buy). No open recall on any blade (NHTSA; only TRICO recalls from 1982 and 1986).",
   "Dec 15, 2026: Levoit Core 300-P. Re-checked the Core 300-P ($84.99 at Levoit, $4 above its $80.99 Black Friday price; $99.99 at Target and Best Buy; now buy, was wait) and added the genuine Core 300 filter ($25.99 at Target, $29.99 at Levoit, 2-pack $54.99; buy). No CPSC recall for Levoit or VeSync.",

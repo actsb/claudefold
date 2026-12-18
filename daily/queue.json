@@ -1704,8 +1704,8 @@
   {
    "key": "car-battery-costco-walmart",
    "slug": "car-battery-costco-vs-walmart-vs-sams-club",
-   "date": "2026-12-16",
-   "status": "queued",
+   "date": "2026-12-18",
+   "status": "writing",
    "format": "roundup",
    "model": "posts/2026-10-best-bidet-2026",
    "name": "Car batteries at Costco vs Walmart vs Sam's Club",
@@ -1716,7 +1716,7 @@
     "label": "car battery prices"
    },
    "search": "car battery tester",
-   "title": "Costco vs Walmart vs Sam's Club Car Batteries 2026: Price and Warranty Compared (Interstate, EverStart, Duralast)",
+   "title": "Costco vs Walmart vs Sam's Club Car Batteries 2026: Price per Month of Free Replacement",
    "slug_title": "Costco vs Walmart Car Battery 2026",
    "labels": [
     "Car",
@@ -1729,7 +1729,9 @@
    "hook": "winter battery failures; r/Frugal store-choice threads (Costco/Sam's 436-845 comments); complements our jump starter and winter car kit posts",
    "picks": "Interstate (Costco), EverStart (Walmart), Duralast (AutoZone), Sam's Club (Energizer/Duracell): group sizes, CCA, free-replacement period, install and core charge, dated prices; products to link on Amazon: a battery tester and a jump starter (no battery prices from Amazon)",
    "cluster": "car",
-   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
+   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)",
+   "url": "https://acts39.blogspot.com/2026/12/costco-vs-walmart-car-battery-2026.html",
+   "dir": "posts/2026-12-car-battery-costco-vs-walmart-vs-sams-club"
   },
   {
    "key": "air-fryer-recalls-2026",

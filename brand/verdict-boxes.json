@@ -355,5 +355,25 @@
   ],
   "checked": "December 17, 2026",
   "anchor": "cost"
+ },
+ "2026-12-car-battery-costco-vs-walmart-vs-sams-club": {
+  "pick": "a free-replacement battery (Sam's Club Duracell for members, Walmart EverStart Maxx or Platinum AGM for everyone else), tested first with a TOPDON BT100",
+  "why": "about $3.90 per month of free replacement with free installation, against a prorated refund and no installation at Costco.",
+  "lines": [
+   [
+    "Price line",
+    "Sam's Club Duracell $139.88 (36 months), Walmart EverStart Platinum AGM $189 (4 years) on December 18, 2026; Walmart EverStart Maxx $139.84 to $149.84 (3 years)."
+   ],
+   [
+    "Cost per free month",
+    "$3.88 to $4.16 Walmart Maxx, $3.89 Sam's Club, $3.94 Walmart Platinum AGM, $5.97 AutoZone Duralast Gold (Axis Intelligence, October 1, 2026; our math)."
+   ],
+   [
+    "Warranty trap",
+    "Costco's page says \"36 Month Prorated Warranty\": a refund that shrinks each month, no free swap since July 2023, and no installation."
+   ]
+  ],
+  "checked": "December 18, 2026",
+  "anchor": "cost"
  }
 }

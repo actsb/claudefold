@@ -1,0 +1,207 @@
+[
+  {
+    "type": "matrix",
+    "name": "permonth",
+    "title": "Price per month of free replacement",
+    "sub": "Shelf price / months of free replacement; core charge and tax excluded",
+    "footer": "Walmart and Sam's Club listings (search results, Dec 18, 2026); Walmart Maxx and AutoZone checked by Axis Intelligence (Oct 1, 2026); Costco: SlashGear (Jan 30, 2026) and an owner report (about Aug 2026). Fees: Sam's Club $60 (since May 1, 2026), Costco $65. Our arithmetic.",
+    "columns": [
+      {
+        "head": "Store and battery",
+        "w": 300
+      },
+      {
+        "head": "Price",
+        "w": 150
+      },
+      {
+        "head": "Free months",
+        "w": 130
+      },
+      {
+        "head": "Per free month",
+        "w": 160
+      },
+      {
+        "head": "With fee",
+        "w": 160
+      }
+    ],
+    "rows": [
+      {
+        "verdict": "win",
+        "cells": [
+          "Walmart EverStart Maxx",
+          "$139.84-$149.84",
+          "36",
+          "$3.88-$4.16",
+          "no fee"
+        ]
+      },
+      {
+        "verdict": "win",
+        "cells": [
+          "Sam's Club Duracell",
+          "$139.88",
+          "36",
+          "$3.89",
+          "$5.55"
+        ]
+      },
+      {
+        "verdict": "win",
+        "cells": [
+          "Walmart Platinum AGM",
+          "$189.00",
+          "48",
+          "$3.94",
+          "no fee"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "AutoZone Duralast Platinum",
+          "$259.99",
+          "48",
+          "$5.42",
+          "no fee"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "AutoZone Duralast Gold",
+          "$214.99",
+          "36",
+          "$5.97",
+          "no fee"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "Walmart EverStart Value",
+          "$79.00",
+          "12",
+          "$6.58",
+          "no fee"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "Costco Interstate",
+          "about $125",
+          "0 (prorated)",
+          "none free",
+          "+ $65 fee"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "matrix",
+    "name": "terms",
+    "title": "What each store adds to the price",
+    "sub": "Installation, core charge, membership and warranty type",
+    "footer": "Costco's battery page (read Dec 18, 2026); Walmart, Sam's Club and AutoZone pages (search results, Dec 18, 2026); SlashGear (Dec 12, 2026) for Costco's core; NBC New York (Apr 1, 2026) for Sam's Club's fee. Terms vary by store and state.",
+    "columns": [
+      {
+        "head": "Store",
+        "w": 170
+      },
+      {
+        "head": "Warranty type",
+        "w": 230
+      },
+      {
+        "head": "Install",
+        "w": 170
+      },
+      {
+        "head": "Core",
+        "w": 120
+      },
+      {
+        "head": "Membership",
+        "w": 210
+      }
+    ],
+    "rows": [
+      {
+        "verdict": "win",
+        "cells": [
+          "Walmart",
+          "Free swap, 1-4 years",
+          "Free if bought there",
+          "By state",
+          "None"
+        ]
+      },
+      {
+        "verdict": "win",
+        "cells": [
+          "Sam's Club",
+          "Free swap, 36 months",
+          "Free if bought there",
+          "By state",
+          "$60 a year"
+        ]
+      },
+      {
+        "verdict": "ok",
+        "cells": [
+          "AutoZone",
+          "Free swap, any store",
+          "Free at most stores",
+          "$22",
+          "None"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "Costco",
+          "Prorated refund, 36 mo",
+          "None",
+          "About $15",
+          "$65 a year"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "steps",
+    "name": "howto",
+    "title": "Before you buy a car battery",
+    "sub": "Six checks that save a wasted trip or a wasted battery",
+    "footer": "AAA battery basics; Battery Council International resting-voltage table and glossary (Dec 2024); Interstate's date-code FAQ; Consumer Reports; TOPDON BT100 manual.",
+    "items": [
+      {
+        "head": "Resting voltage",
+        "body": "12.6 V full, 12.4 V about 75%, 12.2 V about 50% (BCI)."
+      },
+      {
+        "head": "Cranking amps",
+        "body": "Compare the tester's CCA with the label; CCA is 30 s at 0°F."
+      },
+      {
+        "head": "Charging system",
+        "body": "Engine running: check the alternator before blaming the battery."
+      },
+      {
+        "head": "Group size and type",
+        "body": "Same group size; AGM if the car came with AGM (AAA)."
+      },
+      {
+        "head": "Date code",
+        "body": "Interstate: letter = month, digit = year (B1 = Feb 2021); under 6 months (CR)."
+      },
+      {
+        "head": "Receipt and core",
+        "body": "Proof of purchase for the swap; the old battery returns the core."
+      }
+    ]
+  }
+]

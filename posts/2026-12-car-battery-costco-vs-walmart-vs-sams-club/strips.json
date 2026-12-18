@@ -1,0 +1,38 @@
+{
+  "strips": [
+    {
+      "id": "in-real-life",
+      "card": "topdon-bt100",
+      "title": "One dead battery, start to finish: in real life",
+      "panels": [
+        {
+          "glyph": "clock",
+          "head": "Cold morning, no start",
+          "text": "Jump it to get to the store, then test the battery and the charging (AAA: test yearly from year 3).",
+          "host": {
+            "pose": "present"
+          }
+        },
+        {
+          "glyph": "check",
+          "product": true,
+          "head": "Before you pay",
+          "text": "Same group size, AGM if it came with AGM, and a date code under six months old (CR)."
+        },
+        {
+          "glyph": "warning",
+          "head": "Read the warranty word",
+          "text": "Free replacement or prorated? Costco's 36 months are a prorated refund since July 2023."
+        },
+        {
+          "glyph": "sun",
+          "head": "Keep the receipt",
+          "text": "Walmart and Sam's Club install free; bring the old battery back for the core refund.",
+          "host": {
+            "pose": "thumbsup"
+          }
+        }
+      ]
+    }
+  ]
+}

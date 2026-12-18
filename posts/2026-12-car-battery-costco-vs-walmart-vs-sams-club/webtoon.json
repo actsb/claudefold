@@ -1,0 +1,433 @@
+{
+  "id": "ep28",
+  "series": "Verdict Picks Toon",
+  "episode": "Episode 28 · Car batteries: what the warranty buys",
+  "ai_art": true,
+  "title": "Sam and the 36-Month Surprise",
+  "subtitle": "A dead battery, a $125 bargain and one word on the warranty.",
+  "end": "The price per month of free replacement at Costco, Walmart, Sam's Club and AutoZone, and what to check before you pay, is below.",
+  "panels": [
+    {
+      "gap": 120,
+      "full": true,
+      "art": {
+        "size": "1024x1536",
+        "cast": [
+          "sam",
+          "biscuit"
+        ],
+        "prompt": "Frosty winter morning, a suburban driveway, frost on the lawn. A plain generic grey hatchback with no logo. Inside, seen through the open driver's door from outside, Sam (warm brown skin, short dark curly hair, mustard-yellow hoodie under an open winter jacket, exactly as in his character sheet) turns the key with a hopeful face; Biscuit the beagle sits in the passenger seat wearing a little scarf. Pale blue dawn sky, breath visible in the cold air. Medium-wide shot. The upper third of the frame is calm and plain (sky, wall or ceiling) with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+      },
+      "items": [
+        {
+          "t": "say",
+          "who": "sam",
+          "text": "Come on, buddy. Not today.",
+          "x": 420,
+          "y": 40,
+          "w": 480,
+          "size": 28
+        },
+        {
+          "t": "sfx",
+          "text": "click click click",
+          "x": 420,
+          "y": 980,
+          "size": 56,
+          "rot": -6
+        }
+      ]
+    },
+    {
+      "gap": 220,
+      "full": true,
+      "art": {
+        "size": "1536x1024",
+        "cast": [
+          "sam",
+          "biscuit"
+        ],
+        "prompt": "Warm kitchen, morning. Sam (warm brown skin, short dark curly hair, mustard-yellow hoodie under an open winter jacket, exactly as in his character sheet) sits at the table looking at a plain phone with no logo and a big grin, a mug of coffee beside him. Biscuit the beagle sits on the chair next to him, head tilted, one ear up, skeptical. Window with frost behind them. Medium shot, both faces fully visible. The upper third of the frame is calm and plain (sky, wall or ceiling) with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+      },
+      "items": [
+        {
+          "t": "say",
+          "who": "sam",
+          "text": "The warehouse club has one for about $125. With a 36-month warranty!",
+          "x": 20,
+          "y": 14,
+          "w": 460,
+          "size": 24
+        },
+        {
+          "t": "say",
+          "who": "sam",
+          "text": "Three years of free batteries.",
+          "x": 700,
+          "y": 14,
+          "w": 310,
+          "size": 24
+        }
+      ]
+    },
+    {
+      "gap": 220,
+      "full": true,
+      "art": {
+        "size": "1024x1024",
+        "cast": [
+          "sam"
+        ],
+        "prompt": "Close-up of Sam (warm brown skin, short dark curly hair, mustard-yellow hoodie under an open winter jacket, exactly as in his character sheet) smugly holding up a plain phone screen toward the viewer (the screen shows only an abstract glowing rectangle, no text), eyebrows raised, very pleased with himself. Plain pale yellow kitchen wall behind him. The upper third of the frame is calm and plain (sky, wall or ceiling) with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+      },
+      "items": [
+        {
+          "t": "narr",
+          "text": "The 36 months are real. The word in front of them matters.",
+          "x": 24,
+          "y": 24,
+          "w": 460,
+          "size": 22
+        }
+      ]
+    },
+    {
+      "gap": 540,
+      "full": true,
+      "art": {
+        "size": "1024x1024",
+        "cast": [
+          "vera"
+        ],
+        "prompt": "Dynamic impact panel, square: Vera seen from the waist up in a warm winter coat, leaning in with a playful but firm face, pointing straight at the viewer with one finger, the other hand holding a plain unbranded clipboard. The radiating burst of light lines in amber and cream fills every corner, starting at the very top edge of the image; there is no pale strip, no sky band and no border at the top. Heroic, funny energy. The upper third of the frame is calm and plain (sky, wall or ceiling) with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+      },
+      "items": [
+        {
+          "t": "say",
+          "who": "vera",
+          "text": "Read the word next to 36 months!",
+          "x": 540,
+          "y": 40,
+          "w": 460,
+          "size": 34,
+          "kind": "shout"
+        },
+        {
+          "t": "sfx",
+          "text": "!!",
+          "x": 90,
+          "y": 620,
+          "size": 100,
+          "rot": -8
+        }
+      ]
+    },
+    {
+      "gap": 160,
+      "h": 560,
+      "bg": "board",
+      "items": [
+        {
+          "t": "card",
+          "x": 40,
+          "y": 40,
+          "w": 640,
+          "size": 23,
+          "title": "Costco's battery warranty, Dec 2026",
+          "color": "#1B2A41",
+          "rows": [
+            [
+              "36 months",
+              "prorated refund",
+              "#C9781B"
+            ],
+            [
+              "Free swap",
+              "not since July 2023",
+              "#C9781B"
+            ],
+            [
+              "Installation",
+              "none: do it yourself",
+              "#C9781B"
+            ],
+            [
+              "Core charge",
+              "about $15 (Texas)",
+              "#1B2A41"
+            ]
+          ]
+        },
+        {
+          "t": "text",
+          "text": "Costco.com battery page (read Dec 18, 2026); SlashGear (Apr 2025, Dec 12, 2026); owner reports on Bob Is The Oil Guy (July 2023).",
+          "x": 360,
+          "y": 460,
+          "w": 640,
+          "size": 19,
+          "color": "#555"
+        }
+      ]
+    },
+    {
+      "gap": 220,
+      "full": true,
+      "art": {
+        "size": "1536x1024",
+        "cast": [
+          "sam",
+          "vera",
+          "biscuit"
+        ],
+        "prompt": "Kitchen table. Sam (warm brown skin, short dark curly hair, mustard-yellow hoodie under an open winter jacket, exactly as in his character sheet) looks deflated, chin on his hand, while Vera sits across from him calmly explaining with an open hand, a plain notepad on the table. Biscuit the beagle rests his head on the table edge between them. Soft morning light. Medium-wide shot, all three faces visible. The upper third of the frame is calm and plain (sky, wall or ceiling) with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+      },
+      "items": [
+        {
+          "t": "say",
+          "who": "sam",
+          "text": "Prorated? So if it dies at two years...",
+          "x": 20,
+          "y": 14,
+          "w": 420,
+          "size": 24
+        },
+        {
+          "t": "say",
+          "who": "vera",
+          "text": "You get about a third of the price back. No new battery.",
+          "x": 680,
+          "y": 14,
+          "w": 330,
+          "size": 24
+        }
+      ]
+    },
+    {
+      "gap": 160,
+      "h": 560,
+      "bg": "board",
+      "items": [
+        {
+          "t": "card",
+          "x": 40,
+          "y": 40,
+          "w": 640,
+          "size": 23,
+          "title": "Price per month of FREE replacement",
+          "color": "#1B2A41",
+          "rows": [
+            [
+              "Walmart EverStart Maxx",
+              "$3.88-$4.16",
+              "#1E8E5A"
+            ],
+            [
+              "Sam's Club Duracell",
+              "$3.89 + $60 fee",
+              "#1E8E5A"
+            ],
+            [
+              "Walmart Platinum AGM",
+              "$3.94",
+              "#1E8E5A"
+            ],
+            [
+              "AutoZone Duralast Gold",
+              "$5.97",
+              "#1B2A41"
+            ],
+            [
+              "Costco Interstate",
+              "0 free months",
+              "#C9781B"
+            ]
+          ]
+        },
+        {
+          "t": "text",
+          "text": "Shelf price / free-replacement months. Walmart and Sam's Club pages (Dec 18, 2026); Walmart Maxx and AutoZone checked by Axis Intelligence (Oct 1, 2026). Our math.",
+          "x": 360,
+          "y": 460,
+          "w": 640,
+          "size": 19,
+          "color": "#555"
+        }
+      ]
+    },
+    {
+      "gap": 540,
+      "full": true,
+      "art": {
+        "size": "1024x1024",
+        "cast": [
+          "sam"
+        ],
+        "prompt": "Comedic super-deformed chibi version of Sam (warm brown skin, short dark curly hair, mustard-yellow hoodie under an open winter jacket, exactly as in his character sheet) in shock, eyes as huge white circles, mouth wide open, both hands on his cheeks, a tiny plain phone flying out of his hand. Plain bright pastel orange background with a few comic shock lines, filling the whole frame from the very top edge. The upper third of the frame is calm and plain (sky, wall or ceiling) with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+      },
+      "items": [
+        {
+          "t": "say",
+          "who": "sam",
+          "text": "The cheapest sticker isn't the cheapest warranty?!",
+          "x": 500,
+          "y": 40,
+          "w": 480,
+          "size": 31,
+          "kind": "shout"
+        }
+      ]
+    },
+    {
+      "gap": 220,
+      "full": true,
+      "art": {
+        "size": "1536x1024",
+        "cast": [
+          "vera",
+          "sam"
+        ],
+        "prompt": "A generic big-box store auto service counter with plain unlabeled shelves of black car batteries behind it and no signs or logos. Vera stands beside Sam (warm brown skin, short dark curly hair, mustard-yellow hoodie under an open winter jacket, exactly as in his character sheet), counting on her fingers with a helpful smile; Sam holds a plain notepad and pen, listening closely. Bright store lighting. Medium-wide shot, both faces visible. The upper third of the frame is calm and plain (sky, wall or ceiling) with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+      },
+      "items": [
+        {
+          "t": "say",
+          "who": "vera",
+          "text": "Walmart and Sam's Club install it free if you buy it there.",
+          "x": 20,
+          "y": 14,
+          "w": 430,
+          "size": 24
+        },
+        {
+          "t": "say",
+          "who": "sam",
+          "text": "And the warehouse club?",
+          "x": 700,
+          "y": 14,
+          "w": 300,
+          "size": 24
+        },
+        {
+          "t": "say",
+          "who": "vera",
+          "text": "You, a wrench and the parking lot.",
+          "x": 600,
+          "y": 380,
+          "w": 330,
+          "size": 24
+        }
+      ]
+    },
+    {
+      "gap": 160,
+      "h": 560,
+      "bg": "board",
+      "items": [
+        {
+          "t": "card",
+          "x": 40,
+          "y": 40,
+          "w": 640,
+          "size": 23,
+          "title": "Before you pay at any store",
+          "color": "#1B2A41",
+          "rows": [
+            [
+              "Test it first",
+              "free at the counter",
+              "#1E8E5A"
+            ],
+            [
+              "Same group size",
+              "and AGM if it came with AGM",
+              "#1E8E5A"
+            ],
+            [
+              "Date code",
+              "letter = month, digit = year",
+              "#1B2A41"
+            ],
+            [
+              "Keep the receipt",
+              "the warranty is the buyer's",
+              "#1B2A41"
+            ]
+          ]
+        },
+        {
+          "t": "text",
+          "text": "AAA (battery basics; test yearly from year 3); Interstate's FAQ (B1 = February 2021); Sam's Club listings (warranty for the purchasing member only).",
+          "x": 360,
+          "y": 460,
+          "w": 640,
+          "size": 19,
+          "color": "#555"
+        }
+      ]
+    },
+    {
+      "gap": 600,
+      "full": true,
+      "art": {
+        "size": "1536x1024",
+        "cast": [
+          "sam",
+          "biscuit"
+        ],
+        "prompt": "Same driveway in the late afternoon, golden light, snow melting. Sam (warm brown skin, short dark curly hair, mustard-yellow hoodie under an open winter jacket, exactly as in his character sheet) sits in the driver's seat of the plain generic grey hatchback with the door open, beaming, the engine running with a small puff of exhaust; Biscuit the beagle stands on the passenger seat wagging his tail. A plain black jump-starter box with no logo sits on the dashboard. Medium-wide shot. The upper third of the frame is calm and plain (sky, wall or ceiling) with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+      },
+      "items": [
+        {
+          "t": "narr",
+          "text": "That afternoon.",
+          "x": 24,
+          "y": 24,
+          "w": 260,
+          "size": 22
+        },
+        {
+          "t": "say",
+          "who": "sam",
+          "text": "This time I read the warranty word.",
+          "x": 640,
+          "y": 24,
+          "w": 360,
+          "size": 25
+        }
+      ]
+    },
+    {
+      "gap": 200,
+      "full": true,
+      "art": {
+        "size": "1536x1024",
+        "cast": [
+          "vera",
+          "sam",
+          "biscuit"
+        ],
+        "prompt": "Sunny driveway. Vera waves goodbye from the sidewalk, smiling, a plain clipboard under her arm. Sam (warm brown skin, short dark curly hair, mustard-yellow hoodie under an open winter jacket, exactly as in his character sheet) waves back from the open driver's door of the plain generic grey hatchback; Biscuit the beagle pokes his head out of the passenger window, tongue out. Warm afternoon light. Wide shot. The upper third of the frame is calm and plain (sky, wall or ceiling) with no line, band or blank strip. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+      },
+      "items": [
+        {
+          "t": "say",
+          "who": "vera",
+          "text": "Send this to whoever's car won't start on cold mornings!",
+          "x": 20,
+          "y": 14,
+          "w": 430,
+          "size": 24
+        },
+        {
+          "t": "say",
+          "who": "sam",
+          "text": "Free swap, free install. Then the price.",
+          "x": 690,
+          "y": 14,
+          "w": 320,
+          "size": 24
+        }
+      ]
+    }
+  ]
+}
