@@ -6,7 +6,17 @@
   "at": "2026-12-21T14:30:00-05:00",
   "post": "tbilisi",
   "captions": [
-   "en"
+   "ar",
+   "de",
+   "en",
+   "es",
+   "fr",
+   "hi",
+   "id",
+   "it",
+   "pt",
+   "ru",
+   "tr"
   ],
   "en_word_groups": true
  },
@@ -19,8 +29,7 @@
   "captions": [
    "en"
   ],
-  "en_word_groups": true,
-  "meta_pending": true
+  "en_word_groups": true
  },
  "s11-katskhi-1944": {
   "video": "mtfc_flQH7I",
@@ -31,8 +40,7 @@
   "captions": [
    "en"
   ],
-  "en_word_groups": true,
-  "meta_pending": true
+  "en_word_groups": true
  },
  "s17-terrace-houses": {
   "video": "RaApWgsvPV8",
@@ -43,8 +51,7 @@
   "captions": [
    "en"
   ],
-  "en_word_groups": true,
-  "meta_pending": true
+  "en_word_groups": true
  },
  "s01-georgia-insurance": {
   "video": "tJRAfse410c",
@@ -74,12 +81,17 @@
   "at": "2026-12-20T14:30:00-05:00",
   "post": "tbilisi",
   "captions": [
+   "ar",
+   "de",
    "en",
    "es",
-   "pt",
    "fr",
-   "de",
-   "ar"
+   "hi",
+   "id",
+   "it",
+   "pt",
+   "ru",
+   "tr"
   ],
   "en_word_groups": true
  },
@@ -90,7 +102,17 @@
   "at": "2026-12-22T14:30:00-05:00",
   "post": "mtskheta",
   "captions": [
-   "en"
+   "en",
+   "es",
+   "pt",
+   "fr",
+   "de",
+   "ar",
+   "ru",
+   "id",
+   "tr",
+   "it",
+   "hi"
   ],
   "en_word_groups": true
  },
@@ -103,8 +125,7 @@
   "captions": [
    "en"
   ],
-  "en_word_groups": true,
-  "meta_pending": true
+  "en_word_groups": true
  },
  "s07-two-winters": {
   "video": "M4vdq2bBHLE",
@@ -115,8 +136,7 @@
   "captions": [
    "en"
   ],
-  "en_word_groups": true,
-  "meta_pending": true
+  "en_word_groups": true
  },
  "s08-prometheus-red": {
   "video": "p_OtScoL-So",
@@ -127,8 +147,7 @@
   "captions": [
    "en"
   ],
-  "en_word_groups": true,
-  "meta_pending": true
+  "en_word_groups": true
  },
  "s09-batumi-fish": {
   "video": "6XxilRe0xPg",
@@ -139,8 +158,7 @@
   "captions": [
    "en"
   ],
-  "en_word_groups": true,
-  "meta_pending": true
+  "en_word_groups": true
  },
  "s10-cave-exit": {
   "video": "D0us_qZV78s",
@@ -148,8 +166,7 @@
   "title": "Prometheus Cave: The Exit Is Not the Entrance",
   "at": "2026-12-28T14:30:00-05:00",
   "post": "prometheus",
-  "captions": [],
-  "meta_pending": true
+  "captions": []
  },
  "s12-runway-stop": {
   "video": "x6UEeETB_XE",
@@ -157,8 +174,7 @@
   "title": "Turkey Bus Tours: Ask About Shopping Stops",
   "at": "2026-12-31T14:30:00-05:00",
   "post": "turkey",
-  "captions": [],
-  "meta_pending": true
+  "captions": []
  },
  "s13-antalya-museum": {
   "video": "mtT1dI3WnNY",
@@ -166,8 +182,7 @@
   "title": "Antalya Museum Is Gone. Its Ticket Price Isn't",
   "at": "2027-01-01T14:30:00-05:00",
   "post": "turkey",
-  "captions": [],
-  "meta_pending": true
+  "captions": []
  },
  "s14-balloon-days": {
   "video": "-tB3rIjqEF4",
@@ -175,8 +190,7 @@
   "title": "Cappadocia Balloons: 8 Flying Days in February 2026",
   "at": "2027-01-02T14:30:00-05:00",
   "post": "cappadocia",
-  "captions": [],
-  "meta_pending": true
+  "captions": []
  },
  "s15-istanbul-pass": {
   "video": "Fg8VlB1CFVs",
@@ -184,8 +198,7 @@
   "title": "Istanbul MuseumPass: $113, and What It Skips",
   "at": "2027-01-03T14:30:00-05:00",
   "post": "istanbul",
-  "captions": [],
-  "meta_pending": true
+  "captions": []
  },
  "s16-two-palaces": {
   "video": "cPfRGy5wXwo",
@@ -193,8 +206,7 @@
   "title": "Topkapi or Dolmabahçe? Check the Weekday First",
   "at": "2027-01-04T14:30:00-05:00",
   "post": "istanbul",
-  "captions": [],
-  "meta_pending": true
+  "captions": []
  },
  "s18-ephesus-boy": {
   "video": "LUgl328PYqo",
@@ -202,8 +214,7 @@
   "title": "Ephesus: \"Cleopatra's Sister\" Was a Boy",
   "at": "2027-01-06T14:30:00-05:00",
   "post": "ephesus",
-  "captions": [],
-  "meta_pending": true
+  "captions": []
  },
  "s19-pamukkale-barefoot": {
   "video": "DitcGUma3gg",
@@ -211,8 +222,7 @@
   "title": "Pamukkale in Winter: 14 Minutes Barefoot",
   "at": "2027-01-07T14:30:00-05:00",
   "post": "pamukkale",
-  "captions": [],
-  "meta_pending": true
+  "captions": []
  },
  "s20-pamukkale-balloons": {
   "video": "wo6shIgKeAk",
@@ -220,8 +230,7 @@
   "title": "Pamukkale Has Balloons Too",
   "at": "2027-01-08T14:30:00-05:00",
   "post": "pamukkale",
-  "captions": [],
-  "meta_pending": true
+  "captions": []
  },
  "s21-antalya-boat": {
   "video": "ayHDiYDwfro",
@@ -229,8 +238,7 @@
   "title": "Antalya Boat Tour: Ask These 3 Things First",
   "at": "2027-01-09T14:30:00-05:00",
   "post": "antalya",
-  "captions": [],
-  "meta_pending": true
+  "captions": []
  },
  "long1-georgia": {
   "video": "a8U013e7YgE",
@@ -238,8 +246,7 @@
   "title": "Georgia (the Country) in 6 Winter Days: Where the Hours Went",
   "at": "2026-12-30T12:30:00-05:00",
   "post": "hub",
-  "captions": [],
-  "meta_pending": true
+  "captions": []
  },
  "long2-turkey": {
   "video": "4VETUzVf5p0",
@@ -247,7 +254,6 @@
   "title": "Turkey in 6 Winter Days by Bus: We Timed the Tour",
   "at": "2027-01-10T12:30:00-05:00",
   "post": "turkey",
-  "captions": [],
-  "meta_pending": true
+  "captions": []
  }
 }
