@@ -154,14 +154,14 @@ def main(day, out):
     pre = plain(lead) + (" Inside: " + ", ".join(x for x in rest if x) + "." if any(rest) else "")
     pre = pre if len(pre) <= 140 else plain(lead)
 
-    parts = [p(f'Verdict Picks · Saturday Buy or Wait · {sat:%B %-d, %Y}', f"font-size:13px;color:{GREY};")]
+    parts = [p(f'Verdict Picks · Saturday Buy or Wait · {sat:%B} {sat.day}, {sat.year}', f"font-size:13px;color:{GREY};")]
     if top:
         g = guide(top) or pc_anchor(top)
         change = f" (was {LAB[was].lower()})" if moves[0][0] == 0 else ""
         parts += [h2("This week's one call"),
                   p(f'<strong>{html.escape(plain(top["name"]))}: {LAB[top["verdict"]]}{change}.</strong> '
                     f'{html.escape(plain(first_sentence(top["why"], 240)))} Our good price: {html.escape(top["good"])}; '
-                    f'seen: {html.escape(store_fact(top["street"]))} (checked {datetime.date.fromisoformat(top["checked"]):%b %-d}).'),
+                    f'seen: {html.escape(store_fact(top["street"]))} (checked {datetime.date.fromisoformat(top["checked"]):%b} {datetime.date.fromisoformat(top["checked"]).day}).'),
                   p(f'{a(g, "Why, and which model to get")} · {a(pc_anchor(top), "Its price line", bold=False)}')]
     if len(moves) > 1:
         parts.append(h2("Other price lines that moved"))

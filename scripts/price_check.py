@@ -38,7 +38,7 @@ def load():
 
 
 def day(iso):
-    return datetime.date.fromisoformat(iso).strftime("%b %-d, %Y")
+    d = datetime.date.fromisoformat(iso); return f"{d:%b} {d.day}, {d.year}"   # %-d does not exist on Windows
 
 
 def guide_url(key):

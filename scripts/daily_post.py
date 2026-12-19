@@ -90,7 +90,7 @@ def cmd_new(key):
                        {"store": "Brand store", "price": "WRITE", "ship": "WRITE", "returns": "WRITE", "note": "WRITE", "verdict": "ok"},
                        {"store": "Temu / look-alikes", "price": "WRITE", "ship": "WRITE", "returns": "WRITE", "note": "WRITE", "verdict": "no"}]}]
     (d / "infographics.json").write_text(json.dumps(infos, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    long_date = datetime.date.fromisoformat(date).strftime("%B %-d, %Y")
+    _d = datetime.date.fromisoformat(date); long_date = f"{_d:%B} {_d.day}, {_d.year}"   # %-d does not exist on Windows
     tpl = (ROOT / "daily" / "template-00-easy.html").read_text(encoding="utf-8")
     for k, v in {"{{NAME}}": e["name"], "{{SHORT}}": e["short"], "{{DATE}}": long_date, "{{URL}}": url, "{{KEY}}": key, "{{DIR}}": d.name, "{{SEARCH}}": e["search"]}.items():
         tpl = tpl.replace(k, v)

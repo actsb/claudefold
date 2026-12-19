@@ -112,7 +112,7 @@ def card(r, label, covered):
     rows = ((f"<p><b>Models:</b> {esc(first_sentence(models, 160))}</p>" if models else "")
             + (f"<p><b>Units:</b> {esc(units)}</p>" if units else "")
             + (f"<p><b>What to do:</b> {esc(remedy)}</p>" if remedy else ""))
-    meta = f"Recalled {date.strftime('%b %-d, %Y')}" + (f" · Sold at {esc(where)}" if where else "")
+    meta = f"Recalled {date:%b} {date.day}, {date.year}" + (f" · Sold at {esc(where)}" if where else "")
     guide = (f'<p class="g">We cover {esc(covered[0].title())} in <a href="{esc(covered[1])}">{esc(covered[2])}</a></p>' if covered else "")
     return (f'<div class="rc" data-q="{search}"><span class="pl">{esc(label)}</span><b class="n">{esc(name)}</b>'
             + (f'<p class="h">{esc(hazard)}</p>' if hazard and hazard != "None reported." else "")
@@ -170,7 +170,7 @@ def page(recalls, today):
 <h2 style="color:#1B2A41;font-size:1.35em;margin:1.4em 0 .3em;">About this page</h2>
 <ul style="font-size:16px;">
 <li><strong>Source:</strong> the CPSC's recall database (SaferProducts.gov API), the official US record. We sort recalls into our categories by their titles and leave out toys and children's products, which the CPSC lists at <a href="https://www.cpsc.gov/Recalls" rel="nofollow noopener" target="_blank">cpsc.gov/Recalls</a>.</li>
-<li><strong>Updated:</strong> {today.strftime("%B %-d, %Y")}. We refresh it every week; a recall can be announced any day, so the CPSC notice is the final word.</li>
+<li><strong>Updated:</strong> {today:%B} {today.day}, {today.year}. We refresh it every week; a recall can be announced any day, so the CPSC notice is the final word.</li>
 <li>"Sold at" names the stores the CPSC lists; we leave out the prices. Where a recall names a brand we cover, the card links our guide.</li>
 <li>No affiliate links on this page. <a href="/p/how-we-rank-products.html">How we rank</a> · <a href="/p/affiliate-disclosure.html">Disclosure</a></li>
 </ul>
