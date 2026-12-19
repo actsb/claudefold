@@ -28,6 +28,8 @@ export FFMPEG=<printed path>
 
 ## 2. Pick today's product
 
+**Pause on new guides (owner decision, 2026-12-19; `research/index-diagnosis-2026-12-17.md`): no new guide from December 19, 2026 through January 9, 2027 (UTC dates).** Google reads our posts and declines to index them, and 13 travel posts go out in the same three weeks. Every run in that window is an improve day (section 2a; Saturday the weekly refresh), Monday, Wednesday and Friday included. This overrides the Monday/Wednesday/Friday rule in the routine prompt. Leave `daily/queue.json` as it is (do not move dates, do not refill). The Monday/Wednesday/Friday cadence below returns on January 10, 2027 unless the owner says otherwise.
+
 **Cadence (October 17, 2026 diagnosis: zero pages indexed, Google "not convinced" by a new site that adds an AI-assisted guide every day).** A new guide goes out at most **three days a week: Monday, Wednesday and Friday** (UTC date of the run). On the other four days the run is an **improve day** (section 2a) and publishes no new post. Quality per page, not page count, is what moves a new site out of "Discovered – currently not indexed".
 
 **What to write (October 29, 2026 research: `daily/strategy-2026-10-29.md`, `research/reader-demand-2026-10.md`).** The five formats a research-based site can still win, each built on data nobody else put together:
@@ -40,6 +42,8 @@ export FFMPEG=<printed path>
 Long-tail queries a new site can win (`"X vs Y"`, `"is X worth it"`, `"X cost per month"`, `"is my X recalled"`, a problem a product solves). Not head terms owned by big publishers (`"best robot vacuum"`, `"gifts for dad"`), not templated "best X" lists (the 2026 updates hit them hardest), and no post whose value ends on a sale date. Gift guides at most one a week in November and December. Every post says plainly that we compared published data and owner reports and did not test the products ourselves, until we do.
 
 ### 2a. Improve day (Tuesday, Thursday, Saturday, Sunday)
+
+**Index test, hands off until January 16, 2027 (owner decision, 2026-12-19; `research/index-test-2026-12.md`).** Ten posts are frozen: do not improve, rebuild or republish them, and skip them in the rotation, even to add a Short to the page. Test (rewritten shorter on Dec 19): `smart-tv-privacy`, `doorbell-no-subscription`, `heating-cost-per-night`, `humidifier-distilled-water-cost`, `kitchenaid-mixers`. Control (left as they were): `ninja-creami-models`, `sad-lamps-10000-lux`, `spot-cleaner-vs`, `power-bank-recalls-flying`, `hand-warmer-recalls`. The Saturday `gsc_report.py` table shows whether they get indexed; quote their states in the report.
 
 Pick one live post from `daily/improve-log.md`'s order (the oldest "last improved" first; core clusters before seasonal posts) and make it measurably better, then publish only that post (`--posts-only --only <key>`):
 * Put a 40–60 word answer under the title's question first; make every H2 a question with a one-sentence answer.
