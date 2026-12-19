@@ -2197,7 +2197,7 @@
    "street": "$119.99 at Target; $169.99 at eufy.com (Nov 11, 2026)",
    "good": "$120 or less",
    "great": "$100 or less",
-   "why": "Home Depot sold it for $99.99 on July 3, 2026 (Slickdeals), and eufy's main Black Friday sale runs Nov 19 to 30 (eufy.com, Nov 11, 2026).",
+   "why": "Home Depot sold it for $99.99 on July 3, 2026 (Slickdeals).",
    "sources": "Target and eufy.com, Nov 11, 2026; Slickdeals (Home Depot), Jul 3, 2026",
    "stores": [
     {
@@ -2232,7 +2232,7 @@
    "street": "$119.99 in Reolink's store data; $109.99 at Best Buy (snippet), Nov 2026",
    "good": "under $95",
    "great": "$85 or less",
-   "why": "Reolink's own store sold it for $82.49 with a code on May 18, 2026 (Slickdeals), and its store showed a Black Friday banner on Nov 11, 2026.",
+   "why": "Reolink's own store sold it for $82.49 with a code on May 18, 2026 (Slickdeals).",
    "sources": "reolink.com, Nov 11, 2026; Best Buy search snippet; Slickdeals, May 18, 2026",
    "stores": [
     {
@@ -2262,7 +2262,7 @@
    "street": "$144.99 at Aqara's US store, no sale (Nov 11, 2026)",
    "good": "under $125",
    "great": "$110 or less",
-   "why": "Past events cut it about 20% (Oct 2025, 9to5Toys) and about 27% (late 2025, Slickdeals); it is at full price before Black Friday.",
+   "why": "Past events cut it about 20% (Oct 2025, 9to5Toys) and about 27% (late 2025, Slickdeals).",
    "sources": "us.aqara.com, Nov 11, 2026; 9to5Toys; Slickdeals",
    "stores": [
     {
@@ -2312,7 +2312,7 @@
    "street": "$39.99 at ring.com and Target, reg $99.99 (Nov 11, 2026)",
    "good": "under $50",
    "great": "$40 or less",
-   "why": "60% off at ring.com and Target on Nov 11, 2026; the same $39.99 was reported Sept 24 and Oct 2, 2026, so Black Friday is unlikely to beat it. Saved video needs Ring Solo ($49.99 a year).",
+   "why": "60% off at ring.com and Target on Nov 11, 2026; the same $39.99 was reported Sept 24 and Oct 2, 2026. Saved video needs Ring Solo ($49.99 a year).",
    "sources": "ring.com and Target, Nov 11, 2026; The Krazy Coupon Lady, Sep 24 and Oct 2, 2026",
    "stores": [
     {
@@ -3434,7 +3434,7 @@
   {
    "key": "kitchenaid-artisan-nov27-2026",
    "category": "kitchen",
-   "name": "KitchenAid Artisan 5-Quart Stand Mixer (KSM150PS, Black Friday check)",
+   "name": "KitchenAid Artisan 5-Quart Stand Mixer (KSM150PS)",
    "guide": "kitchenaid-mixers",
    "card": [
     "posts/2026-11-kitchenaid-classic-vs-artisan-vs-artisan-mini",
