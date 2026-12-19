@@ -1,0 +1,68 @@
+{
+ "site": "https://acts39.blogspot.com/",
+ "incomplete_from": null,
+ "this_week": {
+  "window": [
+   "2026-12-10",
+   "2026-12-16"
+  ],
+  "total": {
+   "clicks": 0,
+   "impressions": 14,
+   "position": 32.2
+  },
+  "us": {
+   "clicks": 0,
+   "impressions": 10,
+   "position": 35.6
+  },
+  "queries": {
+   "kira smart glasses review": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 64.0
+   },
+   "site:blogspot.com \"meijer\" \"gift card\" -site:meijer.com": {
+    "clicks": 0,
+    "impressions": 4,
+    "position": 81.0
+   }
+  },
+  "pages": {
+   "/p/recall-check.html": {
+    "clicks": 0,
+    "impressions": 10,
+    "position": 37.4
+   },
+   "/p/smart-glasses.html": {
+    "clicks": 0,
+    "impressions": 4,
+    "position": 19.2
+   }
+  }
+ },
+ "last_week": {
+  "window": [
+   "2026-12-03",
+   "2026-12-09"
+  ],
+  "total": {
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9.0
+  },
+  "us": {
+   "clicks": 0,
+   "impressions": 1,
+   "position": 9.0
+  },
+  "queries": {},
+  "pages": {
+   "/p/smart-glasses.html": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 9.0
+   }
+  }
+ }
+}

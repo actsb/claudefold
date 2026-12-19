@@ -20,18 +20,18 @@
     "thermopop"
    ],
    "model": "ThermoPop 2 (not the original ThermoPop or the Thermapen ONE).",
-   "street": "About $39 list at ThermoWorks",
-   "good": "under $35",
-   "great": "about $31",
+   "street": "$20 at ThermoWorks (12 Days of Deals, list $39; seen Dec 19, 2026)",
+   "good": "under $31",
+   "great": "about $20",
    "verdict": "buy",
-   "why": "Thanksgiving is November 26 and you want time to test it in ice water. ThermoWorks ran it at $31 (20% off) on July 1, 2026, so 20–30% off happens, but not reliably before the holiday.",
-   "sources": "ThermoWorks via America's Test Kitchen, July 1, 2026; ThermoWorks list price, October 2026",
-   "checked": "2026-10-31",
+   "why": "ThermoWorks had it at $20 on Dec 19, 2026, 49% off the $39 list and level with the lowest price we have seen this year ($19.50, Slickdeals, Mar 17, 2026); the store says it arrives by Christmas. The 8-inch version is $49 and not on sale.",
+   "sources": "ThermoWorks product page, fetched Dec 19, 2026; Slickdeals, Mar 17, 2026",
+   "checked": "2026-12-19",
    "stores": [
     {
      "name": "ThermoWorks",
      "url": "https://www.thermoworks.com/products/thermopop-2",
-     "seen": "$39 list, Oct 2026"
+     "seen": "$20 sale (list $39), Dec 19, 2026"
     }
    ]
   },
@@ -74,21 +74,27 @@
     "ninja-af101"
    ],
    "model": "AF101, 4 quarts; check the model number, Ninja sells several similar baskets.",
-   "street": "List $119.99; $89.99 at Best Buy, Target and Home Depot (Apr 1, 2026)",
-   "good": "under $80",
-   "great": "$75 or less",
+   "street": "List $119.99; Macy's $79.99 through Dec 5, 2026 (ended); Best Buy $89.99 and Target $79.99 in undated snippets",
+   "good": "under $90",
+   "great": "about $80",
    "verdict": "wait",
-   "why": "Home Depot took 32% off Ninja kitchen appliances on Black Friday 2025, which would put it near $82; a few dollars lower is our buy line.",
-   "sources": "Slickdeals price tracker, Apr 1, 2026; NBC Select Black Friday 2025",
-   "checked": "2026-10-31",
+   "why": "Macy's $79.99 holiday price ended Dec 5, 2026 and the list is back at $119.99 at most stores; it has dropped to $80–$90 several times this year (Target $89.99, Aug 2026), so wait for $90 or less.",
+   "sources": "Macy's listing, through Dec 5, 2026; pennlive, Aug 2026; Best Buy and Target search snippets, Dec 19, 2026",
+   "checked": "2026-12-19",
    "stores": [
+    {
+     "name": "Best Buy",
+     "url": "https://www.bestbuy.com/product/ninja-air-fryer-black-gray/JXJVXGK9G5",
+     "seen": "$89.99, undated snippet"
+    },
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/ninja-4qt-air-fryer-black-af101/-/A-53649826",
+     "seen": "$79.99, undated snippet"
+    },
     {
      "name": "The Home Depot",
      "url": "https://www.homedepot.com/p/NINJA-Basket-Electric-Air-Fryer-4-qt-Black-And-Gray-Digital-Temperature-Controls-to-Dehydrate-Roast-and-Reheat-AF101/307348719"
-    },
-    {
-     "name": "Best Buy",
-     "url": "https://www.bestbuy.com/product/ninja-air-fryer-black-gray/JXJVXGK9G5"
     }
    ]
   },
@@ -102,21 +108,28 @@
     "kitchenaid-artisan"
    ],
    "model": "Artisan KSM150, 5-quart tilt-head; colours differ in price, so compare the same colour.",
-   "street": "List $499.99; $349 at Target and $242.29 at Lowe's (Oct 6, 2025)",
+   "street": "List $499.99; $349.99 at KitchenAid on Black Friday and Cyber Monday 2026; Target $349.99 and Walmart $329.98–$329.99 (some colours) in undated snippets",
    "good": "under $350",
-   "great": "$260 or less",
-   "verdict": "wait",
-   "why": "It sells 25–30% below list in most big sales, and Lowe's went near half off in October 2025.",
-   "sources": "TechRadar (list); Slickdeals, Oct 6, 2025; Walmart listing (undated)",
-   "checked": "2026-10-31",
+   "great": "$330 or less",
+   "verdict": "ok",
+   "why": "This holiday season's floor was about $330–$350 (KitchenAid $349.99 on Nov 26 and Nov 30, 2026; Walmart $349 until Dec 2), level with 2025. Around $350 there is little reason to wait; $330 or less is a buy. Compare the same colour.",
+   "sources": "standmixerrepair.com sale summary (KitchenAid, Nov 26 and 30, 2026); Walmart and Target search snippets, Dec 19, 2026; Target regular $499.99",
+   "checked": "2026-12-19",
    "stores": [
     {
      "name": "KitchenAid",
-     "url": "https://www.kitchenaid.com/countertop-appliances/stand-mixers/tilt-head-stand-mixers/p.ksm150ps.KSM150PSWH.html"
+     "url": "https://www.kitchenaid.com/countertop-appliances/stand-mixers/tilt-head-stand-mixers/p.artisan-series-5-quart-tilt-head-stand-mixer.KSM150PSWH.html",
+     "seen": "list $499.99, Dec 2026"
+    },
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/kitchenaid-artisan-series-5qt-tilt-head-stand-mixer-matte-black-ksm150/-/A-53021309",
+     "seen": "$349.99, undated snippet"
     },
     {
      "name": "Walmart",
-     "url": "https://www.walmart.com/ip/KitchenAid-Artisan-Series-5-Quart-Tilt-Head-Stand-Mixer-White-KSM150PS/15173450"
+     "url": "https://www.walmart.com/ip/KitchenAid-Artisan-Series-5-Quart-Tilt-Head-Stand-Mixer-KSM150PS/15173448",
+     "seen": "$329.98 Empire Red, undated snippet"
     }
    ]
   },
@@ -1629,28 +1642,28 @@
     "gb70"
    ],
    "model": "GB70, 2000A, gas up to 8.0 liters and diesel up to 6.0 liters.",
-   "street": "About $199.95 at Home Depot and Walmart, $199.99 at O'Reilly",
+   "street": "$199.99 at O'Reilly and AutoZone, $199.95 at NOCO and Walmart (search results, Dec 19, 2026); Home Depot snippets $187.22–$196.50 (undated)",
    "good": "under $170",
    "great": "about $160",
    "verdict": "ok",
-   "why": "Three stores showed $199.95 to $199.99 in October 2026; our lines are 15% and 20% off that. Buy it for a big diesel when you need it; there is no sourced sale history to wait for.",
-   "sources": "Home Depot, Walmart and O'Reilly listings in search results, Oct 30, 2026",
-   "checked": "2026-10-30",
+   "why": "On Dec 19, 2026 every US store we could see was at about $187–$200 and we found no dated non-Amazon sale this season. Buy it when a big diesel needs it; our lines stay at 15% and 20% under $199.95.",
+   "sources": "O'Reilly, AutoZone, NOCO, Walmart and Home Depot listings in search results, Dec 19, 2026 (store pages blocked our fetch)",
+   "checked": "2026-12-19",
    "stores": [
+    {
+     "name": "NOCO",
+     "url": "https://no.co/gb70",
+     "seen": "$199.95 in search results, Dec 2026"
+    },
     {
      "name": "The Home Depot",
      "url": "https://www.homedepot.com/p/NOCO-GB70-2000-Amp-12-Volt-UltraSafe-Lithium-Jump-Starter-For-Up-To-8-Liter-Gasoline-And-6-Liter-Diesel-Engines-GB70/312000044",
-     "seen": "$199.95, Oct 2026"
+     "seen": "$187.22–$199.95, undated snippets, Dec 2026"
     },
     {
      "name": "O'Reilly Auto Parts",
      "url": "https://www.oreillyauto.com/detail/c/the-noco-company/the-noco-company-2000-amp-jump-starter/noc0/gb70",
-     "seen": "$199.99, Oct 2026"
-    },
-    {
-     "name": "NOCO",
-     "url": "https://no.co/gb70",
-     "seen": "price not confirmed, Oct 2026"
+     "seen": "$199.99, Dec 2026"
     }
    ]
   },
@@ -1664,23 +1677,23 @@
     "gp4000"
    ],
    "model": "GP4000, 4000A peak, the base unit (not the Pro, Plus or inflator bundle).",
-   "street": "Best Buy official-store listing $119.99 (date unclear); GOOLOO store bundle with inflator $149.99",
-   "good": "about $120",
-   "great": "$100 or less",
+   "street": "$99.99 at GOOLOO's US store (compare-at $189.99, seen Dec 19, 2026); Best Buy marketplace $77.99–$119.99 and Walmart $63.99–$76.99 in undated snippets",
+   "good": "under $90",
+   "great": "about $78",
    "verdict": "wait",
-   "why": "Prices ranged from $119.99 to $149.99 and listings carry crossed-out reference prices that are not real; buy from GOOLOO's own store or Best Buy's official-store listing, and wait for $120 or less on the bare unit.",
-   "sources": "GOOLOO store and Best Buy listing in search results, Oct 2026; 9to5Toys, Aug 6, 2026 (warranty)",
-   "checked": "2026-10-30",
+   "why": "GOOLOO's own store was at $99.99 on Dec 19, 2026, while Best Buy and Walmart listings have shown $64–$78 (undated). Wait for $90 or less from GOOLOO or Best Buy's official-store listing; the crossed-out $189.99 is not a real reference price.",
+   "sources": "GOOLOO US store, fetched Dec 19, 2026; Best Buy and Walmart search-result snippets, undated",
+   "checked": "2026-12-19",
    "stores": [
     {
      "name": "GOOLOO",
-     "url": "https://us.gooloo.com/products/gooloo-gp4000-jump-starter-with-gt160-dual-tire-inflator",
-     "seen": "$149.99 for the GP4000 with inflator, Oct 2026"
+     "url": "https://us.gooloo.com/products/gp4000",
+     "seen": "$99.99, Dec 19, 2026"
     },
     {
      "name": "Best Buy",
-     "url": "https://www.bestbuy.com/product/gooloo-gp4000-4000a-peak-car-jump-starter-portable-12v-lithium-battery-booster-for-all-gas-up-to-10l-diesel-engines/JX59F7XXTX",
-     "seen": "$119.99, date unclear, official-store listing"
+     "url": "https://www.bestbuy.com/product/gooloo-gp4000-4000a-jump-starter-for-all-gas-10-0l-diesel-12v-supersafe-auto-booster-pack-power-bank-with-usb-type-c/JXQJ8K2H7Q",
+     "seen": "$119.99, official-store listing, undated"
     }
    ]
   },
@@ -4709,6 +4722,7 @@
   }
  ],
  "changelog": [
+  "Week of Dec 19, 2026: re-checked the five oldest entries. ThermoPop 2 is $20 at ThermoWorks (49% off, buy); GOOLOO GP4000 $99.99 at GOOLOO, lines lowered to under $90 / about $78 (wait); Ninja AF101 back near $119.99 after Macy's $79.99 ended Dec 5 (wait); KitchenAid Artisan's holiday floor was $330–$350 (now ok); NOCO GB70 still $187–$200 (ok). Recall Check: seven new recalls on Dec 17, including CLAM rechargeable hand warmers; none on a model we recommend.",
   "Dec 18, 2026: car batteries at Costco, Walmart and Sam's Club. Added the TOPDON BT100 tester ($50.58 sale at TOPDON, $50.78 at Walmart; ok) and re-checked the NOCO GB40 ($99.95 at Walmart and Best Buy; buy). No recall of either in CPSC data; CPSC warned about Hererod PW40/EW40 jump starters on Sep 17, 2026.",
   "Dec 17, 2026: Bedsure heated throw. Re-checked the 50x60 flannel throw: $40.99 at Target (Ash), $60.99-$83.99 at Bedsure, Walmart U by Bedsure $22.99-$28.99 in snippets (unconfirmed); great line lowered to under $25, verdict ok. No Bedsure recall since 2023 in CPSC's database (through Dec 10, 2026).",
   "Dec 16, 2026: winter wiper blades. Added the Bosch ICON ($32.99 22 in. at the auto chains, $36.49 26 in. at CarParts.com; ok), Rain-X Latitude Water Repellency ($15.98 and $15.55 at Walmart; buy), PIAA Si-Tech ($44.03 and $43.72 at Walmart; ok) and TRICO Ice ($8.99-$14.49 at parts stores; buy). No open recall on any blade (NHTSA; only TRICO recalls from 1982 and 1986).",
