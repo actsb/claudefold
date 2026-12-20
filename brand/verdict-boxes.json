@@ -375,5 +375,25 @@
   ],
   "checked": "December 18, 2026",
   "anchor": "cost"
+ },
+ "2026-10-o-cedar-easywring-spin-mop": {
+  "pick": "O-Cedar EasyWring Spin Mop and Bucket System, model 148473 (for sealed hard floors)",
+  "why": "America's Test Kitchen's best mop and bucket set (June 24, 2025); a washable head and no pads to buy.",
+  "lines": [
+   [
+    "Price line",
+    "$39.99 at Target, or $50.81 with a 2-pack of extra heads (December 20, 2026); good under $35, great under $30."
+   ],
+   [
+    "3-year cost",
+    "About $114 with a new head every 3 months: 73 cents a weekly mopping (Target prices, December 20, 2026; our math)."
+   ],
+   [
+    "Model-number trap",
+    "RinseClean heads do not fit the EasyWring (O-Cedar); the handle collapses unless each section is twisted right to lock."
+   ]
+  ],
+  "checked": "December 20, 2026",
+  "anchor": "cost"
  }
 }

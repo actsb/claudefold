@@ -1,0 +1,408 @@
+{
+ "id": "ep29",
+ "series": "Verdict Picks Toon",
+ "episode": "Episode 29 · The spin mop handle check",
+ "ai_art": true,
+ "title": "Biscuit and the Shrinking Mop",
+ "subtitle": "Muddy paw prints, a mop handle that folds mid-swipe, and the twist and the pedal count that fix it.",
+ "end": "The O-Cedar EasyWring compared below: what Target owners report, what fails first, December prices at Target, Walmart and Home Depot, and the cost of refill heads.",
+ "panels": [
+  {
+   "gap": 120,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "A snowy winter afternoon in a bright small kitchen with a light wood-look floor and a back door with snow outside. Biscuit the small beagle (exactly as in his character sheet, red collar) has just trotted in from the snow and left a long trail of muddy paw prints across the clean floor, looking proud, tail up. Sam (exactly as in his character sheet) stands by the counter holding a plain unbranded spin mop with a plain gray telescoping pole and a round white microfiber head, and a plain light-gray plastic bucket with a small plain foot pedal, staring at the trail, jaw dropped. Medium-wide shot, warm daylight. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall, cabinets or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Paw prints. All the way to the fridge.",
+     "x": 420,
+     "y": 30,
+     "w": 520,
+     "size": 28
+    },
+    {
+     "t": "sfx",
+     "text": "pat pat pat",
+     "x": 300,
+     "y": 1160,
+     "size": 46,
+     "rot": -6
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Same kitchen. Sam (exactly as in his character sheet) leans his weight on the mop pole and the telescoping pole has slid down and collapsed to half its length, so Sam stumbles forward, bent over, eyes wide, comically off balance. Biscuit the small beagle (exactly as in his character sheet, red collar) jumps back startled, ears flying. The plain gray bucket with a foot pedal beside them. Both faces visible. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall, cabinets or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Whoa! The handle just shrank!",
+     "x": 40,
+     "y": 20,
+     "w": 440,
+     "size": 27
+    },
+    {
+     "t": "sfx",
+     "text": "CLUNK!",
+     "x": 1000,
+     "y": 60,
+     "size": 72,
+     "rot": 8
+    }
+   ]
+  },
+  {
+   "gap": 540,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "vera"
+    ],
+    "prompt": "Dynamic impact panel, square: Vera seen from the waist up in a cozy sweater, leaning in with a playful but firm face, both hands mimicking a twisting motion on an invisible pole, like wringing a towel. Behind her one single uninterrupted radial burst of mint-green and cream light lines spreading from the center to every edge, including the very top edge. Heroic, funny energy. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall, cabinets or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Twist every section tight, or it folds!",
+     "x": 520,
+     "y": 40,
+     "w": 470,
+     "size": 32,
+     "kind": "shout"
+    },
+    {
+     "t": "sfx",
+     "text": "!!",
+     "x": 90,
+     "y": 620,
+     "size": 100,
+     "rot": -8
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "What Target owners report",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Handle loosens or breaks",
+       "4 of 20",
+       "#C9781B"
+      ],
+      [
+       "Head pops off",
+       "3 of 20",
+       "#C9781B"
+      ],
+      [
+       "Head left too wet",
+       "2 of 20",
+       "#C9781B"
+      ],
+      [
+       "Cleans better than old mop",
+       "5 of 20",
+       "#1E8E5A"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Our count of the 20 newest Target reviews of the O-Cedar EasyWring (Oct 11 to Dec 20, 2026). TODAY (Apr 17, 2026): the handle collapses unless twisted tight.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Close-up in the kitchen: Sam (exactly as in his character sheet) grips the extended plain gray mop pole with both hands and twists the joint firmly, concentrating, tongue poking out. Biscuit the small beagle (exactly as in his character sheet, red collar) sits right beside him watching the pole with his head tilted. Warm daylight, both faces visible. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall, cabinets or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Left to adjust. Right to lock. Tight.",
+     "x": 40,
+     "y": 20,
+     "w": 460,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "vera"
+    ],
+    "prompt": "Sam (exactly as in his character sheet) lifts a dripping soaked white round mop head out of the plain gray bucket after pressing the small foot pedal only once; water pours off it onto the floor into a puddle, Sam grimacing. Vera stands beside him with arms crossed, amused, one eyebrow raised. Both faces visible, kitchen background. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall, cabinets or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "One pump? That's a puddle maker.",
+     "x": 20,
+     "y": 20,
+     "w": 430,
+     "size": 25
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "How many, then?",
+     "x": 760,
+     "y": 20,
+     "w": 300,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "O-Cedar's own rules",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Pedal pumps",
+       "5 to 7",
+       "#1E8E5A"
+      ],
+      [
+       "Water",
+       "to the MAX line",
+       "#1B2A41"
+      ],
+      [
+       "Wash the head",
+       "warm, no bleach",
+       "#1B2A41"
+      ],
+      [
+       "New head",
+       "about every 3 months",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "O-Cedar EasyWring use-and-care page and printed guide (read Dec 20, 2026). Fabric softener is out too.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 600,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Ten minutes later, the same kitchen floor now clean and only faintly damp with a soft sheen, no paw prints. Sam (exactly as in his character sheet) stands relaxed holding the mop upright, smiling. Biscuit the small beagle (exactly as in his character sheet, red collar) sits in the middle of the clean floor, proud and tidy, tail wagging. Warm late-afternoon light. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall, cabinets or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Ten minutes later.",
+     "x": 30,
+     "y": 20,
+     "w": 280
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Damp, not wet. Floor's back.",
+     "x": 640,
+     "y": 20,
+     "w": 420,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "sam"
+    ],
+    "prompt": "Low-angle close-up near the floor: Sam (exactly as in his character sheet)'s white sneaker clearly presses down on top on the round white microfiber mop head on the floor while he lifts the plain gray pole away, so the head pops off the triangle base without his hands touching it. Sam smiling, kitchen background. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall, cabinets or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Step on the head and it pops off. Hands stay clean.",
+     "x": 30,
+     "y": 20,
+     "w": 640,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Before you buy one",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "EasyWring system",
+       "$39.99 at Target",
+       "#1B2A41"
+      ],
+      [
+       "Refill heads, 2-pack",
+       "$13.49 at Target",
+       "#1E8E5A"
+      ],
+      [
+       "America's Test Kitchen",
+       "best mop and bucket",
+       "#1E8E5A"
+      ],
+      [
+       "O-Cedar warranty",
+       "1 year",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Target, Dec 20, 2026; America's Test Kitchen, June 24, 2025 (model 148473); O-Cedar contact page, Dec 20, 2026.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "By the back door, Sam (exactly as in his character sheet) hangs the washed white round mop head on a hook to air dry, away from the empty plain gray bucket. Biscuit the small beagle (exactly as in his character sheet, red collar) stands at the glass back door looking longingly out at the snowy yard, one paw raised, mischievous. Sam glances at Biscuit with a suspicious look. Cozy, funny. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall, cabinets or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Dry it outside the bucket. Biscuit... don't.",
+     "x": 40,
+     "y": 20,
+     "w": 520,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "vera",
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Bright kitchen, warm ending: Vera smiles and points toward the viewer, Sam (exactly as in his character sheet) laughs while holding the mop with its pole extended tall, and Biscuit the small beagle (exactly as in his character sheet, red collar) sits between them with a muddy nose, looking innocent. All three faces visible. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall, cabinets or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Send this to whoever mops with a wobbly handle!",
+     "x": 20,
+     "y": 14,
+     "w": 430,
+     "size": 24
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Twist tight. Then mop.",
+     "x": 720,
+     "y": 14,
+     "w": 320,
+     "size": 25
+    }
+   ]
+  }
+ ]
+}

@@ -3,12 +3,12 @@
     {
       "id": "in-real-life",
       "card": "ocedar-mop",
-      "title": "A day with the O-Cedar spin mop \u2014 in real life",
+      "title": "A day with the O-Cedar spin mop — in real life",
       "panels": [
         {
           "glyph": "clock",
           "head": "Saturday, 9 a.m.",
-          "text": "Vera fills the bucket, adds a squirt of floor cleaner and dunks the head. The foot pedal does the wringing.",
+          "text": "Vera fills the bucket to the max line and twists the handle right until it locks. A loose handle folds mid-swipe.",
           "host": {
             "pose": "present"
           }
@@ -22,12 +22,12 @@
         {
           "glyph": "warning",
           "head": "The weak spot",
-          "text": "Owners most often report the handle loosening or snapping. Tighten the connector and do not lean on it."
+          "text": "4 of Target's 20 newest reviews reported a handle that collapsed or broke (Dec 2026). Do not lean on it."
         },
         {
           "glyph": "sun",
           "head": "Afterwards",
-          "text": "Step on the head to pop it off, machine wash without bleach or softener, and let it dry flat.",
+          "text": "Step on the head to pop it off, wash it warm without bleach or softener, and dry it flat.",
           "host": {
             "pose": "thumbsup"
           }

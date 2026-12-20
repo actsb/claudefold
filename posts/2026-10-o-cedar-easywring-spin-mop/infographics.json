@@ -2,89 +2,89 @@
   {
     "type": "steps",
     "name": "howto",
-    "title": "The O-Cedar spin mop in five minutes",
-    "sub": "Six steps from box to dry floor, from O-Cedar's use-and-care guidance and owner tips",
-    "footer": "Sources: O-Cedar use-and-care and washing pages (as seen in search snippets; read your own manual).",
+    "title": "The O-Cedar spin mop, done right",
+    "sub": "Six steps from O-Cedar's use-and-care page and printed guide; the step people skip is locking the handle",
+    "footer": "Sources: O-Cedar use-and-care page and printed Use & Care Guide (read December 20, 2026); NWFA floor-care advice.",
     "items": [
       {
-        "head": "Assemble and lock",
-        "body": "Twist the handle sections together and lock the length. Press the head onto the frame until it clicks."
+        "head": "Lock the handle",
+        "body": "Screw the pole into the red base. Turn left to set the height, then right to lock, hard."
       },
       {
-        "head": "Fill the bucket",
-        "body": "Water up to the line, plus any floor cleaner you like. Sealed floors only."
+        "head": "Click the head on",
+        "body": "Press the head onto the base until it clicks, then tug to check it holds."
       },
       {
-        "head": "Dunk, then spin",
-        "body": "Put the head in the basket and pump the pedal 5 to 7 times (O-Cedar). More pumps for hardwood."
+        "head": "Fill to the max line",
+        "body": "Warm water, about 2 teaspoons of floor cleaner per 1.6 gallons if you like. No bleach."
       },
       {
-        "head": "Mop in lines",
-        "body": "Work back toward the door. Rinse and re-wring when the head turns grey."
+        "head": "Pump 5 to 7 times",
+        "body": "Hold the handle loosely so the head spins. Pump more for sealed hardwood."
       },
       {
-        "head": "Pop the head off",
-        "body": "Step on it to detach, so your hands stay clean."
+        "head": "Step to release",
+        "body": "Step on the strands and tilt the handle away to pop the head off."
       },
       {
-        "head": "Wash and dry flat",
-        "body": "Machine or hand wash, no bleach or fabric softener, air dry. Replace about every 3 months."
+        "head": "Wash warm, dry flat",
+        "body": "Warm, delicate cycle, no bleach or softener. Dry head and bucket before storing."
       }
     ]
   },
   {
     "type": "stores",
     "name": "stores",
-    "title": "Where to buy it, and when Amazon isn't the cheapest",
-    "sub": "October 2, 2026: what search snippets reported; most carried no date",
-    "footer": "Prices and policies as seen in the month of writing; the buttons show today's.",
+    "title": "Where to buy it in December",
+    "sub": "December 20, 2026: Target read that day; the others from undated search results",
+    "footer": "Prices seen on the date shown; the buttons show today's price.",
     "rows": [
       {
         "store": "Amazon",
         "price": "See today's price",
         "ship": "Free with Prime",
         "returns": "About 30 days",
-        "note": "Bundles are separate listings; 5% S&S on refills",
-        "verdict": "ok"
-      },
-      {
-        "store": "Walmart",
-        "price": "$35\u2013$40 \u00b7 undated",
-        "ship": "Varies",
-        "returns": "About 90 days",
-        "note": "Rollback to $34.96 reported",
+        "note": "Bundles are separate listings",
         "verdict": "ok"
       },
       {
         "store": "Target",
-        "price": "$34.99 \u00b7 undated",
+        "price": "$39.99 · Dec 20",
         "ship": "Free over $35",
-        "returns": "About 90 days",
-        "note": "Refills $9\u2013$15 per pack",
+        "returns": "90 days",
+        "note": "$50.81 with 2 extra heads",
         "verdict": "ok"
       },
       {
-        "store": "Lowe's",
-        "price": "$34.98 \u00b7 undated",
+        "store": "Walmart",
+        "price": "$39.96 · undated",
         "ship": "Varies",
-        "returns": "Not checked",
-        "note": "$29.98 for Rewards members, Jul 10, 2025",
+        "returns": "Holiday: Jan 31",
+        "note": "$34.96 on Aug 20, 2026",
         "verdict": "ok"
       },
       {
-        "store": "Brand store",
-        "price": "Not confirmed",
-        "ship": "Not confirmed",
-        "returns": "Not confirmed",
-        "note": "Price not found in snippets",
+        "store": "Home Depot",
+        "price": "$34.96–$39.96",
+        "ship": "Varies",
+        "returns": "90 days",
+        "note": "2-head bundle $44.96",
         "verdict": "ok"
       },
       {
-        "store": "Temu / look-alikes",
+        "store": "O-Cedar",
+        "price": "Not sold direct",
+        "ship": "—",
+        "returns": "Via retailer, 90 days",
+        "note": "1-year warranty; handles out of stock",
+        "verdict": "ok"
+      },
+      {
+        "store": "Generic look-alikes",
         "price": "Not verified",
         "ship": "Slow",
         "returns": "Varies",
-        "note": "Generic heads only; no O-Cedar track record",
+        "note": "Head fit not checked",
         "verdict": "no"
       }
     ]

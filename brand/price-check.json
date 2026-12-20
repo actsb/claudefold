@@ -353,28 +353,35 @@
   {
    "key": "ocedar-easywring",
    "category": "cleaning",
-   "name": "O-Cedar EasyWring Spin Mop",
+   "name": "O-Cedar EasyWring Spin Mop (148473)",
    "guide": "ocedar-mop",
    "card": [
     "posts/2026-10-o-cedar-easywring-spin-mop",
     "ocedar-mop"
    ],
-   "model": "EasyWring 1-tank system (mop, bucket, one head); the RinseClean 2-tank is a different, pricier set.",
-   "street": "About $35–$40; Walmart $34.96 (Aug 20, 2026), Target $34.99, Staples $39.99 (undated)",
-   "good": "under $35",
-   "great": "under $30",
+   "model": "EasyWring 1-tank system, model 148473 (148475 at Lowe's): mop, bucket, one head. The RinseClean 2-tank is a different, pricier set whose heads do not fit.",
+   "street": "$39.99 at Target, $50.81 with a 2-pack of extra heads (Dec 20, 2026); Walmart $39.96 and Home Depot $34.96–$39.96 in undated search results; Walmart $34.96 on Aug 20, 2026; Target low $27.99 (Jan 15, 2025)",
+   "good": "$34.99 or less",
+   "great": "$29.99 or less (or the 2-extra-head bundle at $44.99 or less)",
    "verdict": "ok",
-   "why": "No 2026 Black Friday price announced as of Nov 8, 2026; it rarely moves much below $35, so buy now if you need it and wait only for under $30. A bundle with refill heads is the better saving.",
-   "sources": "Slickdeals, Aug 20, 2026; Costco bundle, July 2025",
-   "checked": "2026-11-08",
+   "why": "Full price at Target on Dec 20, 2026, and no Black Friday 2026 price turned up at other stores. If your mop is dead, the $50.81 bundle (about $5.41 per extra head) is the better buy; otherwise wait for $34.99 or less.",
+   "sources": "Target product and bundle pages, Dec 20, 2026; Slickdeals, Aug 20, 2026; Target deal posts, Jan 15, 2025",
+   "checked": "2026-12-20",
    "stores": [
     {
      "name": "Target",
-     "url": "https://www.target.com/p/o-cedar-easywring-spin-mop-and-bucket-system/-/A-50335649"
+     "url": "https://www.target.com/p/o-cedar-easywring-spin-mop-and-bucket-system/-/A-50335649",
+     "seen": "$39.99, Dec 20, 2026"
     },
     {
      "name": "Walmart",
-     "url": "https://www.walmart.com/ip/O-Cedar-EasyWring-Spin-Mop-Bucket-System/44187544"
+     "url": "https://www.walmart.com/ip/O-Cedar-EasyWring-Spin-Mop-Bucket-System/44187544",
+     "seen": "$39.96 (search result, undated)"
+    },
+    {
+     "name": "Home Depot",
+     "url": "https://www.homedepot.com/p/O-Cedar-EasyWring-Microfiber-Spin-Mop-and-Bucket-System-148473/205923455",
+     "seen": "$34.96–$39.96 (search results, undated)"
     }
    ]
   },
@@ -4722,6 +4729,7 @@
   }
  ],
  "changelog": [
+  "Dec 20, 2026: O-Cedar EasyWring re-checked for the improve day. $39.99 at Target and $50.81 with a 2-pack of extra heads; Walmart $39.96 and Home Depot $34.96–$39.96 in undated search results; no Black Friday 2026 price found outside Amazon. Lines now $34.99 / $29.99 (or the bundle at $44.99); verdict ok. No CPSC recall for O-Cedar or any spin mop.",
   "Week of Dec 19, 2026: re-checked the five oldest entries. ThermoPop 2 is $20 at ThermoWorks (49% off, buy); GOOLOO GP4000 $99.99 at GOOLOO, lines lowered to under $90 / about $78 (wait); Ninja AF101 back near $119.99 after Macy's $79.99 ended Dec 5 (wait); KitchenAid Artisan's holiday floor was $330–$350 (now ok); NOCO GB70 still $187–$200 (ok). Recall Check: seven new recalls on Dec 17, including CLAM rechargeable hand warmers; none on a model we recommend.",
   "Dec 18, 2026: car batteries at Costco, Walmart and Sam's Club. Added the TOPDON BT100 tester ($50.58 sale at TOPDON, $50.78 at Walmart; ok) and re-checked the NOCO GB40 ($99.95 at Walmart and Best Buy; buy). No recall of either in CPSC data; CPSC warned about Hererod PW40/EW40 jump starters on Sep 17, 2026.",
   "Dec 17, 2026: Bedsure heated throw. Re-checked the 50x60 flannel throw: $40.99 at Target (Ash), $60.99-$83.99 at Bedsure, Walmart U by Bedsure $22.99-$28.99 in snippets (unconfirmed); great line lowered to under $25, verdict ok. No Bedsure recall since 2023 in CPSC's database (through Dec 10, 2026).",
