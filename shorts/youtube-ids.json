@@ -392,7 +392,8 @@
   "hook_type": "trap",
   "url": "https://youtube.com/shorts/CPY9mFKWiX8",
   "uploaded": "2026-12-19",
-  "publish_at": "2026-12-19T16:00:00Z"
+  "publish_at": "2026-12-19T16:00:00Z",
+  "comment": "Ugz1rP8oGjXMOfnJqnZ4AaABAg"
  },
  "ep28": {
   "id": "pumZRE83iXU",
@@ -408,13 +409,16 @@
   "publish_at": "2026-12-20T16:00:00Z"
  },
  "ep29": {
-  "id": null,
+  "id": "Cv7nPGvbwwU",
   "post": "ocedar-mop",
   "title": "O-Cedar Spin Mop: The Handle Folds Unless You Do This 🧹",
   "caption": "Verdict Picks Toon, Episode 29: Biscuit and the Shrinking Mop, in 36 seconds.",
   "seconds": 36.1,
   "built": "2026-12-20",
   "plan": "content rules 2026-12-06",
-  "hook_type": "trap"
+  "hook_type": "trap",
+  "url": "https://youtube.com/shorts/Cv7nPGvbwwU",
+  "uploaded": "2026-12-21",
+  "publish_at": "2026-12-21T16:00:00Z"
  }
 }

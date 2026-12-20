@@ -246,3 +246,14 @@ Season 4's titles, 11 translations, subtitles and thumbnail were finished today;
 
 ## Pin the Prof H Lab comment (2026-12-19)
 YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. season4 (https://youtu.be/rFk8XLUMJWU)
+
+
+## Pin the Prof H Lab comment (2026-12-20)
+YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep27 (https://youtu.be/CPY9mFKWiX8)
+
+## 28. YouTube Studio items for the scheduled upload of 2026-12-20 (no API for these)
+Short ep29 was uploaded private and publishes Dec 21, 2026 11:00 New York. No other video is waiting (ep11 stays on hold until the next deal event).
+* **ep29** https://youtu.be/Cv7nPGvbwwU, "O-Cedar Spin Mop: The Handle Folds Unless You Do This 🧹", publishes Dec 21, 2026 11:00 New York.
+  * Playlist: Verdict Picks Toon.
+  * Related video: Season 4 (https://youtu.be/rFk8XLUMJWU) until Season 5 is up.
+  * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.
