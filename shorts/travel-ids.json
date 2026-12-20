@@ -27,7 +27,17 @@
   "at": "2026-12-24T14:30:00-05:00",
   "post": "uplistsikhe",
   "captions": [
-   "en"
+   "ar",
+   "de",
+   "en",
+   "es",
+   "fr",
+   "hi",
+   "id",
+   "it",
+   "pt",
+   "ru",
+   "tr"
   ],
   "en_word_groups": true
  },
@@ -128,9 +138,12 @@
    "en",
    "es",
    "fr",
+   "hi",
    "id",
+   "it",
    "pt",
-   "ru"
+   "ru",
+   "tr"
   ],
   "en_word_groups": true
  },
@@ -141,7 +154,11 @@
   "at": "2026-12-25T14:30:00-05:00",
   "post": "hub",
   "captions": [
-   "en"
+   "de",
+   "en",
+   "es",
+   "fr",
+   "pt"
   ],
   "en_word_groups": true
  },
