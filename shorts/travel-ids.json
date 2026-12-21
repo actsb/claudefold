@@ -154,11 +154,17 @@
   "at": "2026-12-25T14:30:00-05:00",
   "post": "hub",
   "captions": [
+   "ar",
    "de",
    "en",
    "es",
    "fr",
-   "pt"
+   "hi",
+   "id",
+   "it",
+   "pt",
+   "ru",
+   "tr"
   ],
   "en_word_groups": true
  },
@@ -169,7 +175,17 @@
   "at": "2026-12-26T14:30:00-05:00",
   "post": "prometheus",
   "captions": [
-   "en"
+   "ar",
+   "de",
+   "en",
+   "es",
+   "fr",
+   "hi",
+   "id",
+   "it",
+   "pt",
+   "ru",
+   "tr"
   ],
   "en_word_groups": true
  },
@@ -180,7 +196,8 @@
   "at": "2026-12-27T14:30:00-05:00",
   "post": "batumi",
   "captions": [
-   "en"
+   "en",
+   "es"
   ],
   "en_word_groups": true
  },
