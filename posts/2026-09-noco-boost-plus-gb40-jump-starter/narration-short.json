@@ -2,75 +2,67 @@
  [
   {
    "who": "narrator",
-   "text": "Dead battery! Grandma waits!"
-  }
- ],
- [
-  {
-   "who": "narrator",
-   "text": "Coldest morning of the year."
+   "text": "Your jump starter is probably flat right now!"
   }
  ],
  [
   {
    "who": "jo",
-   "text": "Not today! I have a pie!"
-  }
- ],
- [
-  {
-   "who": "sam",
-   "text": "We just need a second car!"
-  }
- ],
- [
-  {
-   "who": "jo",
-   "text": "Wait. Grandma's present is a jump starter!"
-  }
- ],
- [
-  {
-   "who": "narrator",
-   "text": "Red clamp to positive, black to bare metal. Press Power."
-  }
- ],
- [
-  {
-   "who": "sam",
-   "text": "I'll just hold these, then."
-  }
- ],
- [
-  {
-   "who": "vera",
-   "text": "One paid roadside jump: about $50–$120 per 2026 third-party estimates."
-  },
-  {
-   "who": "vera",
-   "text": "The GB40 lists at $99.95 on NOCO's store, Nov 2026."
+   "text": "Good thing I gave you this!"
   }
  ],
  [
   {
    "who": "june",
-   "text": "You remembered my hour in the cold."
-  },
-  {
-   "who": "jo",
-   "text": "Never again, Grandma! This one's yours."
-  }
- ],
- [
-  {
-   "who": "june",
-   "text": "I'll charge it every few months!"
+   "text": "Was I supposed to charge it?"
   }
  ],
  [
   {
    "who": "narrator",
-   "text": "Read the full NOCO GB40 review on Verdict Picks."
+   "text": "A flat jump starter is just a brick."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "TechGearLab says top it off about every 6 months."
+  }
+ ],
+ [
+  {
+   "who": "june",
+   "text": "Charge it in the car?"
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "NOCO's GB40 guide says bring it inside."
+  }
+ ],
+ [
+  {
+   "who": "june",
+   "text": "So it needs me, too."
+  }
+ ],
+ [
+  {
+   "who": "june",
+   "text": "Sweetheart, it worked!"
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "That saves about $49 on a roadside call."
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "See our pick on Verdict Picks: tap Prof H Lab. Send this to whoever keeps one in the glovebox."
   }
  ]
 ]
