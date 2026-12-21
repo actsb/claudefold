@@ -406,7 +406,8 @@
   "hook_type": "trap",
   "url": "https://youtube.com/shorts/pumZRE83iXU",
   "uploaded": "2026-12-20",
-  "publish_at": "2026-12-20T16:00:00Z"
+  "publish_at": "2026-12-20T16:00:00Z",
+  "comment": "UgzaZgn96XUfOqMJrIZ4AaABAg"
  },
  "ep29": {
   "id": "Cv7nPGvbwwU",
@@ -422,13 +423,16 @@
   "publish_at": "2026-12-21T16:00:00Z"
  },
  "ep30": {
-  "id": null,
+  "id": "h-aQ1xsFqTw",
   "post": "noco-gb40",
   "title": "NOCO GB40 Jump Starter: A Flat One Is Just a Brick 🔋❄️",
   "caption": "Verdict Picks Toon, Episode 30: Grandma June's Flat Brick, in 37 seconds.",
   "seconds": 36.5,
   "built": "2026-12-21",
   "plan": "content rules 2026-12-06",
-  "hook_type": "trap"
+  "hook_type": "trap",
+  "url": "https://youtube.com/shorts/h-aQ1xsFqTw",
+  "uploaded": "2026-12-22",
+  "publish_at": "2026-12-22T16:00:00Z"
  }
 }

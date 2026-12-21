@@ -257,3 +257,14 @@ Short ep29 was uploaded private and publishes Dec 21, 2026 11:00 New York. No ot
   * Playlist: Verdict Picks Toon.
   * Related video: Season 4 (https://youtu.be/rFk8XLUMJWU) until Season 5 is up.
   * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.
+
+
+## Pin the Prof H Lab comment (2026-12-21)
+YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep28 (https://youtu.be/pumZRE83iXU)
+
+## 29. YouTube Studio items for the scheduled upload of 2026-12-21 (no API for these)
+Short ep30 was uploaded private and publishes Dec 22, 2026 11:00 New York. No other video is waiting (ep11 stays on hold until the next deal event).
+* **ep30** https://youtu.be/h-aQ1xsFqTw, "NOCO GB40 Jump Starter: A Flat One Is Just a Brick 🔋❄️", publishes Dec 22, 2026 11:00 New York.
+  * Playlist: Verdict Picks Toon.
+  * Related video: Season 4 (https://youtu.be/rFk8XLUMJWU) until Season 5 is up.
+  * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.
