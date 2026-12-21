@@ -720,26 +720,28 @@
     "noco-gb40"
    ],
    "model": "GB40, 1000A, for gas engines up to 6.0 liters (the GB50 is the bigger one).",
-   "street": "$99.95 at Walmart and Best Buy (Best Buy 'was $114.99'), Dec 18, 2026; NOCO list $99.95; Home Depot $99.95 with a $74.95 card offer, Nov 10, 2026",
-   "good": "about $75 to $80",
-   "great": "under $75",
-   "verdict": "buy",
-   "why": "Dec 18, 2026: Black Friday is over and the big-box stores are back at the $99.95 list; past deals sat near $75 to $80 (Slickdeals). Buy now if your battery is weak this winter; wait only for under $75",
-   "sources": "NOCO list price; Slickdeals, Aug 26, 2025",
-   "checked": "2026-12-18",
+   "street": "$99.95 at NOCO, Walmart and Home Depot, $99.99 at AutoZone and Bass Pro Shops, $134.99 at Tractor Supply (search results, Dec 21, 2026); Home Depot $74.95 only with a new store card",
+   "good": "$75 or less",
+   "great": "$60 or less",
+   "verdict": "ok",
+   "why": "Dec 21, 2026: $99.95 is the full price everywhere we looked. Walmart sold it for $50 on Nov 28, 2026 (DealNews), so the next big sale should beat $75; buy now only if your battery is weak this winter",
+   "sources": "Search results, Dec 21, 2026; DealNews (Walmart, Nov 28, 2026); Slickdeals (AutoZone $79.99, 2023)",
+   "checked": "2026-12-21",
    "stores": [
     {
      "name": "NOCO",
-     "url": "https://no.co/gb40"
-    },
-    {
-     "name": "The Home Depot",
-     "url": "https://www.homedepot.com/p/NOCO-GB40-1000-Amp-12-Volt-UltraSafe-Lithium-Jump-Starter-For-Up-To-6-Liter-Gasoline-And-3-Liter-Diesel-Engines-GB40/311961298"
+     "url": "https://no.co/gb40",
+     "seen": "$99.95, Dec 21, 2026"
     },
     {
      "name": "Walmart",
      "url": "https://www.walmart.com/ip/NOCO-Boost-Plus-GB40-1000A-12V-UltraSafe-Portable-Lithium-Jump-Starter/46605770",
-     "seen": "$99.95, Dec 2026"
+     "seen": "$99.95, Dec 21, 2026"
+    },
+    {
+     "name": "The Home Depot",
+     "url": "https://www.homedepot.com/p/NOCO-GB40-1000-Amp-12-Volt-UltraSafe-Lithium-Jump-Starter-For-Up-To-6-Liter-Gasoline-And-3-Liter-Diesel-Engines-GB40/311961298",
+     "seen": "$99.95, Dec 21, 2026"
     }
    ]
   },
@@ -4729,6 +4731,7 @@
   }
  ],
  "changelog": [
+  "Dec 21, 2026: NOCO GB40 re-checked for the improve day. $99.95 at NOCO, Walmart and Home Depot, $99.99 at AutoZone, $134.99 at Tractor Supply; Walmart sold it for $50 on Nov 28, 2026 (DealNews). Lines now $75 / $60; verdict ok (was buy at the old lines). No CPSC recall for NOCO; CPSC warned on Hererod PW40/EW40 jump starters on Sep 17, 2026.",
   "Dec 20, 2026: O-Cedar EasyWring re-checked for the improve day. $39.99 at Target and $50.81 with a 2-pack of extra heads; Walmart $39.96 and Home Depot $34.96–$39.96 in undated search results; no Black Friday 2026 price found outside Amazon. Lines now $34.99 / $29.99 (or the bundle at $44.99); verdict ok. No CPSC recall for O-Cedar or any spin mop.",
   "Week of Dec 19, 2026: re-checked the five oldest entries. ThermoPop 2 is $20 at ThermoWorks (49% off, buy); GOOLOO GP4000 $99.99 at GOOLOO, lines lowered to under $90 / about $78 (wait); Ninja AF101 back near $119.99 after Macy's $79.99 ended Dec 5 (wait); KitchenAid Artisan's holiday floor was $330–$350 (now ok); NOCO GB70 still $187–$200 (ok). Recall Check: seven new recalls on Dec 17, including CLAM rechargeable hand warmers; none on a model we recommend.",
   "Dec 18, 2026: car batteries at Costco, Walmart and Sam's Club. Added the TOPDON BT100 tester ($50.58 sale at TOPDON, $50.78 at Walmart; ok) and re-checked the NOCO GB40 ($99.95 at Walmart and Best Buy; buy). No recall of either in CPSC data; CPSC warned about Hererod PW40/EW40 jump starters on Sep 17, 2026.",

@@ -395,5 +395,25 @@
   ],
   "checked": "December 20, 2026",
   "anchor": "cost"
+ },
+ "2026-09-noco-boost-plus-gb40-jump-starter": {
+  "pick": "NOCO Boost Plus GB40 (1,000A, gas engines up to 6.0L)",
+  "why": "The Drive's Best Overall (February 2025); glovebox-sized, with clamps that stay dead until connected right.",
+  "lines": [
+   [
+    "Price line",
+    "$99.95 at NOCO, Walmart and Home Depot (December 21, 2026); $50 at Walmart on November 28, 2026 (DealNews); good at $75 or less."
+   ],
+   [
+    "3-year cost",
+    "About $100 with a charge every 3 months, against $194.97 for AAA Classic (EIA 18.17 cents per kWh; our math)."
+   ],
+   [
+    "What fails first",
+    "Owners report charge loss at one to two years; the warranty is one year, and NOCO's guide says charge only between 32°F and 104°F."
+   ]
+  ],
+  "checked": "December 21, 2026",
+  "anchor": "cost"
  }
 }

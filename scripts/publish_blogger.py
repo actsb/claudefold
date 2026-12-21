@@ -142,8 +142,8 @@ POSTS = {
     "noco-gb40": {
         "dir": "posts/2026-09-noco-boost-plus-gb40-jump-starter",
         "url": "https://acts39.blogspot.com/2026/10/noco-gb40-jump-starter-review-2026.html",
-        "title": "NOCO GB40 Review 2026: Is the Glovebox Jump Starter Still Worth About $90?",
-        "aliases": ["NOCO GB40 Review 2026: The Glovebox Jump Starter With 110,000+ Amazon Ratings"],   # title it was live under before the Amazon-policy sweep
+        "title": "NOCO GB40 Review (2026): What Fails First, the Charge Habit, GB40 vs GBX45 vs GB50",
+        "aliases": ["NOCO GB40 Review 2026: The Glovebox Jump Starter With 110,000+ Amazon Ratings", "NOCO GB40 Review 2026: Is the Glovebox Jump Starter Still Worth About $90?"],   # retitled on the 2026-12-21 improve day   # title it was live under before the Amazon-policy sweep
         "slug_title": "NOCO GB40 Jump Starter Review 2026",
         "labels": ["Car", "Tools", "Best Sellers", "Review", "Under $150", "Amazon Finds", "Product of the Day"],
     },

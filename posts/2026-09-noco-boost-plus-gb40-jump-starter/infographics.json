@@ -3,80 +3,80 @@
     "type": "steps",
     "name": "howto",
     "title": "The NOCO GB40 in five minutes",
-    "sub": "Four steps from dead battery to running engine, from NOCO's instructions as seen in search snippets",
-    "footer": "Source: NOCO GB40 user guide and support pages (not opened in full); read the manual that came in your box.",
+    "sub": "From NOCO's GB40 user guide (March 2025 edition), read Dec 21, 2026",
+    "footer": "Source: NOCO GB40 user guide; charging range 32°F to 104°F. Read the guide that came in your box.",
     "items": [
       {
+        "head": "Charge it indoors",
+        "body": "Charge between 32°F and 104°F: about 3 hours at 2A. Do it every three months and before a cold snap."
+      },
+      {
         "head": "Switch everything off",
-        "body": "Headlights, radio and A/C off in the dead car. Park nose to nose only if you must; the NOCO needs no second car."
+        "body": "Headlights, radio and heater off in the dead car."
       },
       {
         "head": "Clamp on",
-        "body": "Red clamp to the positive post, black clamp to the negative post or bare metal ground."
+        "body": "Red clamp to the positive post, black to the negative post or bare metal. A red light means reversed."
       },
       {
         "head": "Press Power",
-        "body": "Check that the white Boost light is on. A solid red light means reversed clamps."
+        "body": "Wait for the white Boost light, then start the car. Up to 30 seconds connected."
       },
       {
-        "head": "Start the car",
-        "body": "Most start at once; some need the boost connected up to 30 seconds. Wait 20\u201330 seconds before a retry."
+        "head": "Rest between tries",
+        "body": "20 to 30 seconds between tries, no more than five in 15 minutes."
       },
       {
-        "head": "Remove the clamps",
-        "body": "Disconnect and keep the unit. No more than 5 jumps in 15 minutes, then rest it."
-      },
-      {
-        "head": "Recharge it",
-        "body": "Charge by USB, about 3 hours at 2A. Top up every few months; do not leave it empty for a year."
+        "head": "Recharge and test",
+        "body": "Clamps off, pack back on charge, and get the car battery tested."
       }
     ]
   },
   {
     "type": "stores",
     "name": "stores",
-    "title": "Where to buy it, and when Amazon is not the best bet",
-    "sub": "October 3, 2026: what search snippets reported; most carried no date",
-    "footer": "Prices and policies as seen in the month of writing; the buttons show today's.",
+    "title": "Where to buy the NOCO GB40",
+    "sub": "December 21, 2026: search results and one product page",
+    "footer": "Prices seen Dec 21, 2026; Walmart's $50 was Nov 28, 2026 (DealNews). The buttons show today's price.",
     "rows": [
       {
         "store": "Amazon",
         "price": "See the button",
         "ship": "Free with Prime",
         "returns": "About 30 days",
-        "note": "Often discounted during Prime events; buy sold by Amazon or NOCO",
-        "verdict": "win"
-      },
-      {
-        "store": "Walmart",
-        "price": "$63.99\u2013$99.95 \u00b7 conflicting",
-        "ship": "Varies",
-        "returns": "Not checked",
-        "note": "Snippets disagreed; Home Depot seen at $91.21 (Oct 3)",
+        "note": "Buy new, sold by Amazon.com or NOCO",
         "verdict": "ok"
       },
       {
-        "store": "Target",
-        "price": "Not confirmed",
-        "ship": "Not checked",
-        "returns": "Not checked",
-        "note": "No Target price found",
+        "store": "Walmart",
+        "price": "$99.95",
+        "ship": "Free over $35",
+        "returns": "To Jan 31, 2027",
+        "note": "$50 on Nov 28, 2026 (DealNews)",
+        "verdict": "win"
+      },
+      {
+        "store": "Home Depot",
+        "price": "$99.95",
+        "ship": "Varies",
+        "returns": "90 days",
+        "note": "$74.95 only with a new store card",
         "verdict": "ok"
       },
       {
         "store": "Brand store",
         "price": "$99.95 list",
-        "ship": "Shipping extra",
+        "ship": "Not checked",
         "returns": "30 days, direct only",
-        "note": "NOCO's store, 1-year warranty",
+        "note": "NOCO; 1-year warranty",
         "verdict": "ok"
       },
       {
-        "store": "Temu / look-alikes",
-        "price": "$20\u2013$55 look-alikes",
-        "ship": "Slow",
+        "store": "Look-alikes",
+        "price": "$37–$83",
+        "ship": "Varies",
         "returns": "Varies",
-        "note": "Gooloo, NEXPOW etc.; reviewers say real output is far below the label",
+        "note": "'4000A' labels; CPSC warned on Hererod packs",
         "verdict": "no"
       }
     ]

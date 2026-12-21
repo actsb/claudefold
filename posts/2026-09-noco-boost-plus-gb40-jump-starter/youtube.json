@@ -1,39 +1,59 @@
 {
- "music_seed": 27,
- "words": 100,
- "title": "Coldest Morning, Dead Battery, Grandma's Gift ❄️ | Verdict Picks Toon Ep.6 #Shorts",
- "description": "The coldest morning of the year. Jo's car just clicks, Grandma June is waiting, and nobody will stop for a jump.\nThen Jo remembers what's in the gift box on the back seat.\n\nVerdict Picks Toon, Episode 6. Our full NOCO Boost Plus GB40 review, with the price to wait for and how to use it:\nhttps://acts39.blogspot.com/2026/10/noco-gb40-jump-starter-review-2026.html\n\nFacts in this Short: The GB40's list price is $99.95 at NOCO's store (November 2026); our guide calls about $75 to $80 a good price. A paid roadside jump without a membership costs about $50 to $120 per call, per third-party estimates we could not confirm at the source; they vary by region (our NOCO GB40 vs GB50 vs GOOLOO guide, October 30, 2026). Clamp order and the recharge habit follow NOCO's GB40 instructions as summarised in our guide: red to positive, black to negative or bare metal, press Power; top it up every few months.\n\nCharacters and scenes are fictional. Art and voices generated with Google Gemini (AI); story, lettering and facts by Verdict Picks. Not sponsored by any brand. Our guides contain affiliate links: as an Amazon Associate we earn from qualifying purchases.\n\n#Shorts #JumpStarter #DeadBattery #WinterDriving #Webtoon",
+ "music_seed": 30,
+ "words": 80,
+ "title": "NOCO GB40 Jump Starter: A Flat One Is Just a Brick 🔋❄️",
+ "description": "Grandma June's car just clicks on a frozen morning, and the jump starter in her glovebox has been sitting flat since last Christmas. Jo carries it inside to charge, because lithium packs don't charge below freezing, and three hours later the car starts.\n\nFull guide, today's price, what fails first and the three-year cost:\nhttps://acts39.blogspot.com/2026/10/noco-gb40-jump-starter-review-2026.html\n\nFacts in this Short: NOCO's GB40 user guide gives a charging range of 32°F to 104°F, storage from -4°F to 122°F, about 3 hours for a full charge at 2A and no more than five tries in 15 minutes. NOCO rates the GB40 (1,000A) for gas engines up to 6.0L and diesels up to 3.0L. TechGearLab (Apr 29, 2026) measured 15.57 Wh of the claimed 24 Wh and advises topping it off about every 6 months. It was $99.95 at NOCO, Walmart and Home Depot on Dec 21, 2026; Walmart sold it for $50 on Nov 28, 2026 (DealNews). A pay-per-call jump from HONK starts at about $49. NOCO's warranty is 1 year.\n\nCharacters and scenes are fictional. Art and voices generated with Google Gemini (AI); story, lettering and facts by Verdict Picks. Not sponsored by any brand. Our guides contain affiliate links: as an Amazon Associate we earn from qualifying purchases.\n\n#Shorts #JumpStarter #NOCO #DeadBattery #WinterDriving",
  "band": "Full review & today's price: acts39.blogspot.com",
  "thumb": {
-  "art": "Comic dramatic snowy parking lot at dawn: the top 40 percent of the image is only a plain pale icy-blue winter sky with a few soft snowflakes. Below that: Jo, seen from the waist up, her whole face visible, glasses askew and eyes huge in comic panic, stands beside her small snow-covered hatchback with its hood up, clutching a homemade pie in one arm; at her feet Biscuit the beagle puppy in a tiny knitted sweater howls at the sky; on the car roof a ribbon-wrapped gift box glows warmly like a hero under a spotlight. Cold blue light against warm amber glow, frosty breath, dynamic diagonal composition, funny. Keep the upper 40 percent of the image simpler.",
+  "art": "Comic scene on a snowy driveway at dawn. The top 40 percent of the image is only plain pale icy-blue winter sky with no objects. Below that: Grandma June (exactly as in her character sheet) in a scarf holds up a plain unbranded black jump starter box with red and black clamps, looking at it guiltily, while Jo (exactly as in her character sheet, round tortoiseshell glasses, winter coat) beside her facepalms in comic despair next to a plain generic silver sedan with its hood up. Funny. No logos, no text.",
   "cast": [
-   "jo",
-   "biscuit"
+   "june",
+   "jo"
   ],
   "lines": [
-   "DEAD BATTERY,",
-   "GRANDMA WAITS"
+   "A FLAT ONE",
+   "IS A BRICK!"
   ],
   "accent": "#8ECAE6",
-  "badge": "EP.6"
+  "badge": "EP.30"
  },
  "tags": [
   "NOCO GB40",
   "NOCO Boost Plus GB40",
   "jump starter",
   "portable jump starter",
+  "how to charge jump starter",
+  "jump starter cold weather",
   "dead car battery",
-  "car battery cold weather",
-  "jump start a car",
-  "winter car kit",
+  "winter car tips",
+  "car battery dead",
   "webtoon",
   "buying guide",
-  "점프스타터",
+  "점프 스타터",
   "ジャンプスターター",
   "arrancador de batería",
-  "booster de batterie",
+  "booster batterie",
   "Starthilfe Powerbank",
   "auxiliar de partida",
   "汽车应急启动电源"
- ]
+ ],
+ "hook": "Your jump starter is probably flat right now!",
+ "short_facts": [
+  "NOCO's GB40 guide says charge it only between 32°F and 104°F: bring it inside, about 3 hours at 2A.",
+  "TechGearLab measured 15.57 Wh of the claimed 24 Wh and says top it off about every 6 months; owners report charge loss after one to two years.",
+  "It was $99.95 at NOCO, Walmart and Home Depot on December 21, 2026; a pay-per-call jump starts at about $49."
+ ],
+ "short_panels": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  10,
+  12
+ ],
+ "plan": "content rules 2026-12-06 (daily/toon-episodes.md)",
+ "hook_type": "trap"
 }
