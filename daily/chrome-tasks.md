@@ -268,3 +268,14 @@ Short ep30 was uploaded private and publishes Dec 22, 2026 11:00 New York. No ot
   * Playlist: Verdict Picks Toon.
   * Related video: Season 4 (https://youtu.be/rFk8XLUMJWU) until Season 5 is up.
   * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.
+
+
+## Pin the Prof H Lab comment (2026-12-22)
+YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep29 (https://youtu.be/Cv7nPGvbwwU)
+
+## 30. YouTube Studio items for the scheduled upload of 2026-12-22 (no API for these)
+Short ep31 was uploaded private and publishes Dec 23, 2026 11:00 New York. No other video is waiting (ep11 stays on hold until the next deal event).
+* **ep31** https://youtu.be/aL5kLTuM9XU, "Beckham Hotel Pillows: Fold Yours. If It Stays Folded, It's Done 😴", publishes Dec 23, 2026 11:00 New York.
+  * Playlist: Verdict Picks Toon.
+  * Related video: Season 4 (https://youtu.be/rFk8XLUMJWU) until Season 5 is up.
+  * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.
