@@ -196,8 +196,17 @@
   "at": "2026-12-27T14:30:00-05:00",
   "post": "batumi",
   "captions": [
+   "ar",
+   "de",
    "en",
-   "es"
+   "es",
+   "fr",
+   "hi",
+   "id",
+   "it",
+   "pt",
+   "ru",
+   "tr"
   ],
   "en_word_groups": true
  },
@@ -207,7 +216,16 @@
   "title": "Prometheus Cave: The Exit Is Not the Entrance",
   "at": "2026-12-28T14:30:00-05:00",
   "post": "prometheus",
-  "captions": []
+  "captions": [
+   "ar",
+   "de",
+   "en",
+   "es",
+   "fr",
+   "id",
+   "pt",
+   "ru"
+  ]
  },
  "s12-runway-stop": {
   "video": "x6UEeETB_XE",
