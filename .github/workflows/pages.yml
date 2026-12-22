@@ -1,0 +1,41 @@
+name: Pages (media only)
+
+# Serves the blog's pictures, Shorts and the Pinterest feed from https://actsb.github.io/claudefold/ at the same
+# addresses as before, without the posts' text or the repository's notes (owner decision, 2026-12-19;
+# scripts/pages_site.py says what is included). Replaces the "deploy from branch" Pages build.
+
+on:
+  push:
+    branches: [claude/sharp-lovelace-n7vhzq]
+  # pinterest-feed.yml pushes with the built-in token, and such a push starts no "on: push" workflow:
+  # without this the released pins would not reach the served feed until somebody else's next push
+  workflow_run:
+    workflows: ["Pinterest feed"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect media and feeds
+        run: python3 scripts/pages_site.py _site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
