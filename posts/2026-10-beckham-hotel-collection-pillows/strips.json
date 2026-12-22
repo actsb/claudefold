@@ -3,12 +3,12 @@
     {
       "id": "in-real-life",
       "card": "beckham-pillows",
-      "title": "A day with the Beckham pillows — in real life",
+      "title": "A year with a soft pillow pair, in real life",
       "panels": [
         {
           "glyph": "clock",
-          "head": "Saturday, 9 a.m.",
-          "text": "Two flat vacuum-packed rolls arrive. Vera shakes them out and gives them a day to puff up.",
+          "head": "Day one",
+          "text": "The pair arrives squashed. Vera reads the sewn-in label first, then shakes and fluffs.",
           "host": {
             "pose": "present"
           }
@@ -16,18 +16,18 @@
         {
           "glyph": "check",
           "product": true,
-          "head": "Plush, with a core",
-          "text": "On the bed they look full and soft. Back and light side sleepers get on well with them."
+          "head": "That night",
+          "text": "Tall and soft. Back sleepers and most side sleepers are the ones it suits."
         },
         {
           "glyph": "warning",
-          "head": "The catch",
-          "text": "Months later one pillow sits lower. Vera does the fold test: if it stays folded, it is done."
+          "head": "Six months in",
+          "text": "It sits lower. Cold gentle wash, low dry, fluff. Follow your own tag."
         },
         {
           "glyph": "sun",
-          "head": "Afterwards",
-          "text": "A gentle wash, dryer balls, a fluff, and a spare pair for the guest room.",
+          "head": "The fold test",
+          "text": "Fold it, let go. It springs open: keep it. It stays folded: replace it.",
           "host": {
             "pose": "thumbsup"
           }

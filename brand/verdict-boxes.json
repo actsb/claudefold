@@ -415,5 +415,25 @@
   ],
   "checked": "December 21, 2026",
   "anchor": "cost"
+ },
+ "2026-10-beckham-hotel-collection-pillows": {
+  "pick": "Beckham Hotel Collection Original pillows, Standard/Queen, set of 2 (at about $45 or less)",
+  "why": "tall, soft and washable for back and most side sleepers; flattening is the known weak point (Tom's Guide, 3.6 of 5, November 25, 2025).",
+  "lines": [
+   [
+    "Price line",
+    "$69.99 at Beckham's own store (December 22, 2026); good under $45, great at about $35."
+   ],
+   [
+    "3-year cost",
+    "About $140 at $69.99 a pair, $90 at $45, replaced every 18 months; two Coop Originals $178 (our math)."
+   ],
+   [
+    "Version trap",
+    "Older reviews are of the Gel pair; the current one is the Original Down Alternative. Read the sewn-in label on arrival."
+   ]
+  ],
+  "checked": "December 22, 2026",
+  "anchor": "cost"
  }
 }

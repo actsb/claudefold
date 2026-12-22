@@ -1,0 +1,416 @@
+{
+ "id": "ep31",
+ "series": "Verdict Picks Toon",
+ "episode": "Episode 31 · The pillow fold test",
+ "ai_art": true,
+ "title": "Biscuit and the Pancake Pillow",
+ "subtitle": "A pillow that folds like a taco, two that arrive like tortillas, and the test that tells a dead one from a sleepy one.",
+ "end": "The Beckham pair compared below: why some go flat, what 17 buyers reported, December prices, and three years against Coop, IKEA and Target.",
+ "panels": [
+  {
+   "gap": 120,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "A snowy winter morning in a cozy small bedroom, window with snow outside. Sam (exactly as in his character sheet) sits up in bed, hair squashed flat on one side, one hand on his stiff neck, holding up a limp, thin, floppy flat white bed pillow that droops over his hand like a pancake. Biscuit the small beagle (exactly as in his character sheet, red collar) sleeps blissfully on the one big fluffy plump white pillow at the other side of the bed. Medium-wide shot, soft morning light, funny. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "My pillow retired last night.",
+     "x": 430,
+     "y": 30,
+     "w": 500,
+     "size": 28
+    },
+    {
+     "t": "sfx",
+     "text": "floop",
+     "x": 250,
+     "y": 1160,
+     "size": 50,
+     "rot": -6
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Same bedroom. Sam (exactly as in his character sheet), wearing his mustard-yellow hoodie and light gray joggers, stands beside the bed looking down, baffled, both hands lifted away from one single thin, limp, worn-out white bed pillow on the mattress. The pillow is folded over in half like a soft taco, its two thin halves lying flat on each other with one rounded fold edge, and it stays folded by itself. Biscuit the small beagle (exactly as in his character sheet, red collar) pokes his nose into the fold of the pillow, curious. Both faces visible. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "I folded it. It... stayed folded.",
+     "x": 40,
+     "y": 20,
+     "w": 440,
+     "size": 27
+    }
+   ]
+  },
+  {
+   "gap": 540,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "vera"
+    ],
+    "prompt": "Dynamic impact panel, square: Vera seen from the waist up, leaning in with a playful but firm face, holding up toward the viewer, at chest height below her face, one thin limp worn-out white bed pillow bent double: a clear U-shaped fold like a taco shell seen from the side, both open ends pointing up, drooping over her hands. Her whole face is visible. Behind her one single uninterrupted radial burst of mint-green and cream light lines spreading from the center to every edge, including the very top edge. Heroic, funny energy. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Stays folded? That pillow is done!",
+     "x": 520,
+     "y": 40,
+     "w": 470,
+     "size": 32,
+     "kind": "shout"
+    },
+    {
+     "t": "sfx",
+     "text": "!!",
+     "x": 90,
+     "y": 620,
+     "size": 100,
+     "rot": -8
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "When is a pillow done?",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Stays folded",
+       "replace it",
+       "#C9781B"
+      ],
+      [
+       "Springs open",
+       "keep it",
+       "#1E8E5A"
+      ],
+      [
+       "Down alternative lasts",
+       "1 to 2 years",
+       "#1B2A41"
+      ],
+      [
+       "Polyester lasts",
+       "6 months to 2 years",
+       "#1B2A41"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Fold test: Cleveland Clinic physician, April 2026. Lifespans: Sleep Foundation, May 22, 2023.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 600,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "By the bedroom bed, Sam (exactly as in his character sheet) has just opened a plain clear plastic bag and holds up a brand-new white pillow that is vacuum-flattened, thin and wrinkled like a flatbread; a second flat one lies on the bed. He looks disappointed and doubtful. Biscuit the small beagle (exactly as in his character sheet, red collar) sniffs the flat one on the bed. Plain brown unmarked cardboard box on the floor. Both faces visible. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Two days later.",
+     "x": 30,
+     "y": 20,
+     "w": 260
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "I ordered pillows. These are tortillas.",
+     "x": 24,
+     "y": 86,
+     "w": 270,
+     "size": 24
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "vera",
+     "biscuit"
+    ],
+    "prompt": "Sam (exactly as in his character sheet) vigorously shakes and punches a white pillow in the air, and it is puffing up big and round; the burst of air blows Biscuit the small beagle (exactly as in his character sheet, red collar)'s long ears straight back. Vera stands beside them, amused, one finger raised as if explaining. Bright bedroom. All three faces visible. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Shake it, check the label, give it a day.",
+     "x": 600,
+     "y": 8,
+     "w": 370,
+     "size": 22
+    },
+    {
+     "t": "sfx",
+     "text": "POOF!",
+     "x": 110,
+     "y": 130,
+     "size": 50,
+     "rot": -8
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "The Beckham pair, on paper",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Loft, says Beckham",
+       "8 inches",
+       "#1B2A41"
+      ],
+      [
+       "Suits",
+       "back and side sleepers",
+       "#1E8E5A"
+      ],
+      [
+       "A 10 lb weight",
+       "almost flattened it",
+       "#C9781B"
+      ],
+      [
+       "Tom's Guide score",
+       "3.6 of 5",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Beckham product page (read Dec 22, 2026); Tom's Guide, Nov 25, 2025, after just over two weeks. It advises stomach and hot sleepers to skip it.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Evening bedroom with warm lamp light. Sam (exactly as in his character sheet) lies on his back in bed, relaxed and smiling with his head on a plump, fluffy white pillow, eyes half closed. Biscuit the small beagle (exactly as in his character sheet, red collar) is climbing onto the second plump white pillow beside him, tail up, looking determined. Both faces visible. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "The next night.",
+     "x": 30,
+     "y": 20,
+     "w": 260
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "One is mine. One is... negotiable.",
+     "x": 620,
+     "y": 20,
+     "w": 440,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Laundry nook: Sam (exactly as in his character sheet) kneels in front of a plain unbranded white front-loading washing machine, putting in two white pillows, one on each side, so the drum looks balanced. Biscuit the small beagle (exactly as in his character sheet, red collar) sits next to him with a tennis ball in his mouth. Cheerful daylight. Both faces visible. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Two together. Cold, gentle. Then dry low, if your tag agrees.",
+     "x": 30,
+     "y": 20,
+     "w": 640,
+     "size": 25
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Two pillows, three years",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Beckham at $69.99",
+       "about $140",
+       "#C9781B"
+      ],
+      [
+       "Beckham at $45",
+       "$90",
+       "#1E8E5A"
+      ],
+      [
+       "Coop Original",
+       "$178",
+       "#1B2A41"
+      ],
+      [
+       "Target basics",
+       "$14",
+       "#1B2A41"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Makers' and Target store prices, Dec 22, 2026; $45 is our buy line. Polyester pairs replaced every 18 months, Coop once: our math.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Bedroom in daylight. Sam (exactly as in his character sheet) has folded a plump white pillow in half on the bed and let go; it springs open so fast it bounces Biscuit the small beagle (exactly as in his character sheet, red collar) gently up into the air, ears flying, delighted. Sam laughs, hands up. Funny, warm. Both faces visible. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "It springs back. So does he.",
+     "x": 24,
+     "y": 8,
+     "w": 250,
+     "size": 23
+    },
+    {
+     "t": "sfx",
+     "text": "BOING!",
+     "x": 660,
+     "y": 80,
+     "size": 58,
+     "rot": 8
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "vera",
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Cozy bedroom, warm ending: Vera smiles and points toward the viewer, Sam (exactly as in his character sheet) hugs a folded thin old white pillow and laughs, and Biscuit the small beagle (exactly as in his character sheet, red collar) lies like a king on top of a stack of two plump white pillows on the bed. All three faces visible. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Send this to whoever sleeps on a pancake!",
+     "x": 20,
+     "y": 14,
+     "w": 430,
+     "size": 24
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Go fold yours. I'll wait.",
+     "x": 720,
+     "y": 14,
+     "w": 320,
+     "size": 25
+    }
+   ]
+  }
+ ]
+}

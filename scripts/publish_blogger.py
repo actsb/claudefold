@@ -150,8 +150,8 @@ POSTS = {
     "beckham-pillows": {
         "dir": "posts/2026-10-beckham-hotel-collection-pillows",
         "url": "https://acts39.blogspot.com/2026/10/beckham-hotel-pillows-review-2026.html",
-        "title": "Beckham Hotel Collection Pillows Review 2026: Plush, Cheap, Not Forever",
-        "aliases": ["Beckham Hotel Collection Pillows Review 2026: Amazon's #1 Pillow, Honestly"],   # title it was live under before the Amazon-policy sweep
+        "title": "Beckham Hotel Pillows Review (2026): Do They Go Flat? 3-Year Cost vs Coop, Target",
+        "aliases": ["Beckham Hotel Collection Pillows Review 2026: Amazon's #1 Pillow, Honestly", "Beckham Hotel Collection Pillows Review 2026: Plush, Cheap, Not Forever"],   # title it was live under before the Amazon-policy sweep
         "slug_title": "Beckham Hotel Pillows Review 2026",
         "labels": ["Sleep", "Bedding", "Best Sellers", "Review", "Under $50", "Amazon Finds", "Product of the Day"],
     },

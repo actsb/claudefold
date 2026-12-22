@@ -10,6 +10,14 @@ Blogger uses this text for each post's `<meta name="description">` and its share
 
 Every description is 150 characters or fewer (Blogger's limit). Newest first; the daily Routine adds each new post at the top of the list.
 
+## Beckham Hotel Pillows Review (2026): Do They Go Flat? 3-Year Cost vs Coop, Target
+
+https://acts39.blogspot.com/2026/10/beckham-hotel-pillows-review-2026.html
+
+```text
+Beckham Hotel pillows: do they go flat, the fold test, $69.99 in December vs our $45 line, and the 3-year cost against Coop, IKEA and Target.
+```
+
 ## NOCO GB40 Review (2026): What Fails First, the Charge Habit, GB40 vs GBX45 vs GB50
 
 https://acts39.blogspot.com/2026/10/noco-gb40-jump-starter-review-2026.html
@@ -357,14 +365,6 @@ https://acts39.blogspot.com/2026/10/best-bidet-2026.html
 
 ```text
 Best bidet of 2026: why owners recommend the LUXE NEO 185, how the KOHLER PureWash M100 and M300 compare, install costs and honest complaints.
-```
-
-## Beckham Hotel Collection Pillows Review 2026: Plush, Cheap, Not Forever
-
-https://acts39.blogspot.com/2026/10/beckham-hotel-pillows-review-2026.html
-
-```text
-Beckham Hotel Collection pillows reviewed: who they suit, how long they last, care tips, a fair price for the pair and when to buy.
 ```
 
 ## Claude + Higgsfield MCP: From One Photo to an AI Product Video (2026 Setup, Credits, 13 Uses, US Rules)

@@ -2,81 +2,89 @@
   {
     "type": "steps",
     "name": "howto",
-    "title": "Caring for the Beckham pillows in five minutes",
-    "sub": "Six steps from the vacuum pack to the fold test, from care guides we found for this pillow",
-    "footer": "Sources: care guides for this pillow (not confirmed as the maker's tag) and Cleveland Clinic's newsroom fold test. Read your own tag.",
+    "title": "Six steps to a pillow that lasts",
+    "sub": "From the sewn-in label to the fold test; the step people skip is the label",
+    "footer": "Sources: Beckham product page (read December 22, 2026); Tom's Guide washing guide, March 28, 2026; Sleep Foundation; Cleveland Clinic physician via WSLS, April 2026.",
     "items": [
       {
-        "head": "Let it loft",
-        "body": "Shake it out and wait a day, or 20 minutes on low heat."
+        "head": "Read the label",
+        "body": "Check the brand on the tag, shake hard, then give the pillow a day."
       },
       {
         "head": "Add a protector",
-        "body": "It keeps sweat and oils out of the fill."
+        "body": "A zippered pair was $5 at Target on December 22, 2026."
       },
       {
-        "head": "Fluff daily",
-        "body": "A quick punch and shake delays the flat look."
+        "head": "Fluff every morning",
+        "body": "Tom's Guide found this fill needs it."
       },
       {
-        "head": "Wash gently",
-        "body": "Cold, gentle, two pillows at once, extra rinse, no softener."
+        "head": "Wash two together",
+        "body": "Cold and gentle, about every 3 to 6 months."
       },
       {
         "head": "Dry low",
-        "body": "Low heat with dryer balls, then break up clumps."
+        "body": "With dryer balls, unless your tag says line dry. Then fluff."
       },
       {
         "head": "Fold test",
-        "body": "If it stays folded, it is time to replace it."
+        "body": "Stays folded when you let go? Time to replace it."
       }
     ]
   },
   {
     "type": "stores",
     "name": "stores",
-    "title": "Where to buy it, and why Amazon usually wins",
-    "sub": "Oct 4 and Nov 12, 2026: what search snippets and store pages showed; the Amazon row shows no price, use the button",
-    "footer": "Prices and policies as seen in the month of writing; the buttons show today's.",
+    "title": "Where to buy a pair in December",
+    "sub": "December 22, 2026: Beckham, Target and Coop read that day; Walmart from search results",
+    "footer": "Prices seen on the date shown; the buttons show today's price.",
     "rows": [
       {
         "store": "Amazon",
-        "price": "See the button",
+        "price": "See today's price",
         "ship": "Free with Prime",
         "returns": "About 30 days",
-        "note": "Brand storefront; frequent promos; check Sold by",
-        "verdict": "win"
+        "note": "Check Sold by; ASIN B01LYNW421",
+        "verdict": "ok"
+      },
+      {
+        "store": "Beckham",
+        "price": "$69.99 (list $89.99)",
+        "ship": "Free in the US",
+        "returns": "Contact in 30 days",
+        "note": "King pair $84.99",
+        "verdict": "ok"
       },
       {
         "store": "Walmart",
-        "price": "Queen out of stock",
+        "price": "$45.99 · no stock",
         "ship": "Varies",
-        "returns": "Not checked",
-        "note": "Nov 12, 2026; $45.99–$79.99 on Oct 4 (sellers unknown)",
+        "returns": "Holiday: Jan 31",
+        "note": "Undated; seller unconfirmed",
         "verdict": "ok"
       },
       {
         "store": "Target",
-        "price": "Not confirmed",
-        "ship": "Not checked",
-        "returns": "Not checked",
-        "note": "Only a gel-pillow search page; no price found",
+        "price": "$7 for two",
+        "ship": "Free over $35",
+        "returns": "365 days",
+        "note": "Room Essentials, not Beckham",
         "verdict": "ok"
       },
       {
-        "store": "Brand store",
-        "price": "$69.99 (list $89.99)",
+        "store": "Coop",
+        "price": "$178 for two",
         "ship": "Not checked",
-        "returns": "30 days, \"make it right\"",
-        "note": "Seen Nov 12, 2026; beware look-alike sites",
+        "returns": "100-night trial",
+        "note": "Adjustable; 5-year warranty",
         "verdict": "ok"
       },
       {
-        "store": "Temu / look-alikes",
-        "price": "Not found",
+        "store": "Look-alike sites",
+        "price": "Not checked",
         "ship": "—",
         "returns": "—",
-        "note": "Look-alike listings and reports of off-brand pillows (unverified)",
+        "note": "Unofficial sites use the name",
         "verdict": "no"
       }
     ]
