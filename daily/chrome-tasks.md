@@ -279,3 +279,7 @@ Short ep31 was uploaded private and publishes Dec 23, 2026 11:00 New York. No ot
   * Playlist: Verdict Picks Toon.
   * Related video: Season 4 (https://youtu.be/rFk8XLUMJWU) until Season 5 is up.
   * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.
+
+
+## Pin the Prof H Lab comment (2026-12-23)
+YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep30 (https://youtu.be/h-aQ1xsFqTw)
