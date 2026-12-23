@@ -159,12 +159,15 @@ def localize(sid, out, title, description, tags, lines, kind):
     cache["meta"]["en"] = {"title": title, "description": description, "tags": tags}; cache["subs"]["en"] = lines
     for lang, name in LANGS.items():
         if lang in cache["meta"]: continue
-        r = gemini_json(f"Translate this YouTube {kind}'s title, description, tags and spoken subtitle lines from English into {name}, natural and lively as a native "
+        ask = (f"Translate this YouTube {kind}'s title, description, tags and spoken subtitle lines from English into {name}, natural and lively as a native "
                         f"speaker would write them, keeping the jokes. Keep product names, model numbers, prices, URLs, hashtags, chapter timestamps and source names "
                         f"exactly; translate dates naturally; 'space heater' is an electric room heater. Tags: 10 to 15 short search terms people in that language "
                         f"really type (keep brand names). Return JSON {{\"title\": str (max 100 characters), \"description\": str, \"tags\": [str], "
                         f"\"subtitles\": [str] (same count and order)}}.\n\n" + json.dumps({"title": title, "description": description, "tags": tags, "subtitles": lines}, ensure_ascii=False))
-        if len(r.get("subtitles", [])) != len(lines): raise SystemExit(f"{lang}: subtitle count mismatch")
+        for attempt in range(3):     # the model sometimes wraps the object in a list or drops a line: ask again
+            r = gemini_json(ask); r = r[0] if isinstance(r, list) and len(r) == 1 else r
+            if isinstance(r, dict) and len(r.get("subtitles", [])) == len(lines): break
+        else: raise SystemExit(f"{lang}: subtitle count mismatch")
         cache["meta"][lang] = {"title": r["title"][:100], "description": r["description"], "tags": r["tags"]}; cache["subs"][lang] = r["subtitles"]
         cache_f.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8"); print("translated", lang)
     return cache["meta"], cache["subs"]

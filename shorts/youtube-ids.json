@@ -226,6 +226,18 @@
    "uploaded": "2026-12-18",
    "publish_at": "2026-12-18T15:00:00Z",
    "comment": "UgyDLQZyd3_yyhrgaMp4AaABAg"
+  },
+  "season5": {
+   "id": null,
+   "episodes": [
+    "ep26",
+    "ep29",
+    "ep28"
+   ],
+   "built": "2026-12-23",
+   "seconds": 373.7,
+   "note": "five days after season4's upload (Dec 18); the three most-viewed episodes since Season 4 by live count on Dec 23, 2026 (ep26 54 views, ep29 25, ep28 12), strongest cold open first",
+   "plan": "owner rules 2026-12-12, 2026-12-14 (trap hook) and 2026-12-23 (length follows the content)"
   }
  },
  "ep16": {
