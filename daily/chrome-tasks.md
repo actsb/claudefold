@@ -283,3 +283,13 @@ Short ep31 was uploaded private and publishes Dec 23, 2026 11:00 New York. No ot
 
 ## Pin the Prof H Lab comment (2026-12-23)
 YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep30 (https://youtu.be/h-aQ1xsFqTw)
+
+## 31. YouTube Studio items for the scheduled uploads of 2026-12-23 (no API for these)
+Season 5 and Short ep32 were uploaded private and publish Dec 24, 2026. No other video is waiting (ep11 stays on hold until the next deal event).
+* **Season 5** https://youtu.be/0A86TuJhuT4, "3 Buying Traps: Frozen Wipers, Folding Mop, 36-Month Battery Warranty", publishes 10:00 New York.
+  * Playlist: Verdict Picks Toon.
+  * Set it as the related video of ep26 (https://youtube.com/shorts/DbTwSCpJy6M), ep28 (https://youtube.com/shorts/pumZRE83iXU), ep29 (https://youtube.com/shorts/Cv7nPGvbwwU) and of ep30, ep31 and ep32.
+* **ep32** https://youtu.be/UVviXXdu5hQ, "LUXE NEO 185 Bidet: Knob Off Is NOT Water Off 💦", publishes 11:00 New York.
+  * Playlist: Verdict Picks Toon.
+  * Related video: Season 5 (https://youtu.be/0A86TuJhuT4).
+* Pinned comments (Prof H Lab): posted automatically by youtube_comment.py once each video is public; then pin them.

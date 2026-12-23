@@ -228,7 +228,7 @@
    "comment": "UgyDLQZyd3_yyhrgaMp4AaABAg"
   },
   "season5": {
-   "id": null,
+   "id": "0A86TuJhuT4",
    "episodes": [
     "ep26",
     "ep29",
@@ -237,7 +237,10 @@
    "built": "2026-12-23",
    "seconds": 373.7,
    "note": "five days after season4's upload (Dec 18); the three most-viewed episodes since Season 4 by live count on Dec 23, 2026 (ep26 54 views, ep29 25, ep28 12), strongest cold open first",
-   "plan": "owner rules 2026-12-12, 2026-12-14 (trap hook) and 2026-12-23 (length follows the content)"
+   "plan": "owner rules 2026-12-12, 2026-12-14 (trap hook) and 2026-12-23 (length follows the content)",
+   "url": "https://youtu.be/0A86TuJhuT4",
+   "uploaded": "2026-12-24",
+   "publish_at": "2026-12-24T15:00:00Z"
   }
  },
  "ep16": {
@@ -463,13 +466,16 @@
   "publish_at": "2026-12-23T16:00:00Z"
  },
  "ep32": {
-  "id": null,
+  "id": "UVviXXdu5hQ",
   "post": "bidets2026",
   "title": "LUXE NEO 185 Bidet: Knob Off Is NOT Water Off 💦",
   "caption": "Verdict Picks Toon, Episode 32: Biscuit Didn't Do It, in 34 seconds.",
   "seconds": 34.4,
   "built": "2026-12-23",
   "plan": "content rules 2026-12-06",
-  "hook_type": "trap"
+  "hook_type": "trap",
+  "url": "https://youtube.com/shorts/UVviXXdu5hQ",
+  "uploaded": "2026-12-24",
+  "publish_at": "2026-12-24T16:00:00Z"
  }
 }
