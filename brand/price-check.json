@@ -975,23 +975,23 @@
     "neo185"
    ],
    "model": "NEO 185 dual nozzle (the 185 Plus costs a few dollars more; the NEO 120 has one nozzle).",
-   "street": "$49.99 at LUXE's store and at Target (Nov 15, 2026); Walmart $49.99 (search snippet, undated)",
+   "street": "$49.99 at LUXE's store and at Target (Dec 23, 2026); Home Depot $42.47, Walmart $44.99 and Lowe's $45.99 in search results, undated",
    "good": "under $45",
    "great": "under $40",
-   "verdict": "buy",
-   "why": "It sits at $49.99 everywhere we looked and LUXE's holiday offers are bundles of Plus models only, so waiting for Black Friday saves a few dollars at most.",
-   "sources": "LUXE store and Target product pages, Nov 15, 2026; Walmart listing (search snippet, undated)",
-   "checked": "2026-11-15",
+   "verdict": "ok",
+   "why": "$49.99 is its everyday price at LUXE and Target, and no after-Christmas sale is announced; some stores' listings showed $42 to $46 around the holidays, so take that if you see it.",
+   "sources": "LUXE store and Target product pages read Dec 23, 2026; Home Depot, Walmart and Lowe's listings (search results, undated)",
+   "checked": "2026-12-23",
    "stores": [
     {
      "name": "LUXE Bidet",
      "url": "https://luxebidet.com/products/neo-185",
-     "seen": "$49.99, Nov 2026"
+     "seen": "$49.99, Dec 2026"
     },
     {
      "name": "Target",
      "url": "https://www.target.com/p/neo-185-mechanical-bidet-attachment-blue-luxe-bidet/-/A-80202389",
-     "seen": "$49.99, Nov 2026"
+     "seen": "$49.99, Dec 2026"
     },
     {
      "name": "The Home Depot",
@@ -4731,6 +4731,7 @@
   }
  ],
  "changelog": [
+  "Dec 23, 2026: LUXE NEO 185 re-checked for the improve day. $49.99 at LUXE and Target; Home Depot ($42.47), Walmart ($44.99) and Lowe's ($45.99) showed less in undated search results. Lines stay under $45 / under $40, verdict now ok (no after-Christmas sale announced). No CPSC recall of any bidet.",
   "Dec 22, 2026: Beckham Hotel Collection pillows re-checked for the improve day. Still $69.99 at Beckham's own store (list $89.99); Walmart's queen pair shows $45.99 but out of stock in search results; no Black Friday 2026 price found outside Amazon. Lines stay under $45 / about $35, verdict wait. No CPSC recall for Beckham, Utopia or Coop pillows.",
   "Dec 21, 2026: NOCO GB40 re-checked for the improve day. $99.95 at NOCO, Walmart and Home Depot, $99.99 at AutoZone, $134.99 at Tractor Supply; Walmart sold it for $50 on Nov 28, 2026 (DealNews). Lines now $75 / $60; verdict ok (was buy at the old lines). No CPSC recall for NOCO; CPSC warned on Hererod PW40/EW40 jump starters on Sep 17, 2026.",
   "Dec 20, 2026: O-Cedar EasyWring re-checked for the improve day. $39.99 at Target and $50.81 with a 2-pack of extra heads; Walmart $39.96 and Home Depot $34.96–$39.96 in undated search results; no Black Friday 2026 price found outside Amazon. Lines now $34.99 / $29.99 (or the bundle at $44.99); verdict ok. No CPSC recall for O-Cedar or any spin mop.",

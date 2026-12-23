@@ -435,5 +435,25 @@
   ],
   "checked": "December 22, 2026",
   "anchor": "cost"
+ },
+ "2026-10-best-bidet-2026": {
+  "pick": "LUXE NEO 185 (cold water, two nozzles, no outlet)",
+  "why": "rear and front nozzles for the price others charge for one; its Plus version is CNN Underscored's runner-up attachment (2026, 35 bidets tried).",
+  "lines": [
+   [
+    "Price line",
+    "$49.99 at LUXE and Target (December 23, 2026); good under $45, great under $40."
+   ],
+   [
+    "3-year cost",
+    "About $347 with paper and water, against $546 for paper alone and $818 for a $420 TOTO S2 (our math)."
+   ],
+   [
+    "Valve trap",
+    "Turning the knob off leaves the hose under pressure: close the toilet's valve if you will be away more than a few days."
+   ]
+  ],
+  "checked": "December 23, 2026",
+  "anchor": "cost"
  }
 }

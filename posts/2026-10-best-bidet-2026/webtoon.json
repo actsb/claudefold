@@ -1,0 +1,456 @@
+{
+ "id": "ep32",
+ "series": "Verdict Picks Toon",
+ "episode": "Episode 32 · The valve behind the toilet",
+ "ai_art": true,
+ "title": "Biscuit Didn't Do It",
+ "subtitle": "A geyser, a mystery puddle, and the one valve to close before a winter trip.",
+ "end": "The LUXE NEO 185 compared below: what leaks first, December prices, and three years against TUSHY and TOTO.",
+ "panels": [
+  {
+   "gap": 120,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "A bright small home bathroom with pale mint tiles. Sam (exactly as in his character sheet, fully dressed in his mustard-yellow hoodie and light gray joggers) STANDS beside a clean white toilet with the lid up and a slim plain white generic bidet attachment under the seat, with a small two-knob control panel at its side, bending slightly with one hand on the two-knob control panel fixed at the side of the toilet seat; a thin strong arc of clear water shoots up from INSIDE the toilet bowl (from under the back of the seat, not from the knobs) and splashes him right in the face, his eyes shut, mouth wide open in comic shock. Biscuit the small beagle (exactly as in his character sheet, red collar) leaps joyfully at the water with his tongue out. Droplets everywhere, dynamic, very funny. The upper third is plain tiled wall. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "I only wanted to see if it WORKED!",
+     "x": 400,
+     "y": 30,
+     "w": 540,
+     "size": 28
+    },
+    {
+     "t": "sfx",
+     "text": "PSSSHT!",
+     "x": 150,
+     "y": 250,
+     "size": 62,
+     "rot": -8
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Same mint-tiled bathroom, water droplets on the walls and mirror. Sam (exactly as in his character sheet, fully dressed in his mustard-yellow hoodie and light gray joggers) is dripping wet, hair flattened, a white towel around his shoulders, staring blankly at the toilet; Biscuit the small beagle (exactly as in his character sheet, red collar), also wet, shakes himself and sprays water around. Both faces visible, plain wall above them. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "It works. Knob off! Let's pack.",
+     "x": 480,
+     "y": 18,
+     "w": 330,
+     "size": 26
+    },
+    {
+     "t": "sfx",
+     "text": "drip",
+     "x": 690,
+     "y": 190,
+     "size": 40,
+     "rot": 6
+    }
+   ]
+  },
+  {
+   "gap": 540,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "vera"
+    ],
+    "prompt": "Dynamic impact panel, square: Vera seen from the waist up, leaning in, playful but firm, one palm pushed out toward the viewer in a clear stop gesture at chest height, a dry folded white towel over her other arm. Her whole face is visible. Behind her one single uninterrupted radial burst of aqua-blue and cream light lines spreading from the center to every edge, including the very top edge. Heroic, funny energy. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "The knob is off. The WATER isn't!",
+     "x": 520,
+     "y": 36,
+     "w": 470,
+     "size": 32,
+     "kind": "shout"
+    },
+    {
+     "t": "sfx",
+     "text": "!!",
+     "x": 90,
+     "y": 620,
+     "size": 100,
+     "rot": -8
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Knob off is not water off",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Knob closed",
+       "only the spray stops",
+       "#C9781B"
+      ],
+      [
+       "Hose and T-adapter",
+       "still under pressure",
+       "#C9781B"
+      ],
+      [
+       "Away for days?",
+       "close the wall valve",
+       "#1E8E5A"
+      ],
+      [
+       "Which way?",
+       "clockwise",
+       "#1B2A41"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Bio Bidet SlimGlow and SlimEdge manuals: turn the supply valve off if unused for more than a few days. LUXE blog, Sep 8, 2026: close the T-valve after every wash.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 600,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Early morning light, the same mint-tiled bathroom, now tidy. A small clear puddle on the floor tiles behind and beside the white toilet. Medium shot from the knees up. Sam (exactly as in his character sheet, fully dressed in his mustard-yellow hoodie and light gray joggers), slim, natural adult proportions, warm brown skin, short dark curly hair, stands with a toothbrush in his mouth, looking down suspiciously at Biscuit the small beagle (exactly as in his character sheet, red collar), who sits beside the puddle looking innocent and offended, one paw raised. Both faces visible, plain wall above. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "The next morning.",
+     "x": 30,
+     "y": 20,
+     "w": 300
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Biscuit. Was that you?",
+     "x": 625,
+     "y": 18,
+     "w": 176,
+     "size": 22
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "vera",
+     "biscuit"
+    ],
+    "prompt": "Same bathroom floor level: Vera crouches beside the toilet, pointing at the small metal T-shaped connector and thin braided hose near the wall, where one clear drop is hanging. Sam (exactly as in his character sheet, fully dressed in his mustard-yellow hoodie and light gray joggers) crouches next to her holding a small flat black rubber ring washer between finger and thumb, surprised. Biscuit the small beagle (exactly as in his character sheet, red collar) between them looks proud. All three faces visible, plain wall above. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Not guilty. The washer isn't sitting flat.",
+     "x": 190,
+     "y": 10,
+     "w": 340,
+     "size": 21
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Sorry, Biscuit.",
+     "x": 640,
+     "y": 12,
+     "w": 150,
+     "size": 21
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "What leaks first",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Usual spot",
+       "the T-adapter",
+       "#C9781B"
+      ],
+      [
+       "First fix",
+       "washer flat side down",
+       "#1E8E5A"
+      ],
+      [
+       "New T-adapter",
+       "$8.99 at LUXE",
+       "#1B2A41"
+      ],
+      [
+       "Warranty, registered",
+       "24 months, not 18",
+       "#1E8E5A"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "LUXE NEO 185 Plus manual, accessories and warranty pages, read Dec 23, 2026. LUXE says stop using a bidet that drips.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Living room and hallway, daytime. Sam (exactly as in his character sheet, fully dressed in his mustard-yellow hoodie and light gray joggers) holds a big glossy white generic electric toilet seat under one arm and stretches its short power cord as far as it goes toward a wall outlet that is far out of reach, straining comically on one leg; Biscuit the small beagle (exactly as in his character sheet, red collar) pulls the end of the cord gently by the soft strap in his mouth, helping. Both faces visible, plain wall above. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Meanwhile",
+     "x": 30,
+     "y": 20,
+     "w": 170
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "It needs an outlet WHERE?",
+     "x": 580,
+     "y": 16,
+     "w": 270,
+     "size": 23
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "sam",
+     "vera"
+    ],
+    "prompt": "A bright kitchen table: Vera sits with a plain calculator, smiling, holding up a small plain white bidet attachment with two knobs in one hand; Sam (exactly as in his character sheet, fully dressed in his mustard-yellow hoodie and light gray joggers) sits next to her with a big plain white electric toilet seat on his lap, comparing the two, one eyebrow raised. Both faces visible; the upper third is plain wall. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "This one needs a wrench. That one needs an electrician.",
+     "x": 195,
+     "y": 8,
+     "w": 360,
+     "size": 21
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "My wallet likes the wrench.",
+     "x": 625,
+     "y": 10,
+     "w": 172,
+     "size": 20
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Three years, paper included",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Just paper",
+       "$546",
+       "#C9781B"
+      ],
+      [
+       "LUXE NEO 185",
+       "$347",
+       "#1E8E5A"
+      ],
+      [
+       "TUSHY Classic 3.0",
+       "$426",
+       "#1B2A41"
+      ],
+      [
+       "TOTO S2 electric seat",
+       "$818",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Our math, Dec 23, 2026: $49.99 at LUXE and Target, $129 at TUSHY, $420 dealer price; $182 of paper a year (OnePoll 2020, for TUSHY), halved.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Bathroom, cheerful daylight. Biscuit the small beagle (exactly as in his character sheet, red collar) runs past wrapped in a long trailing ribbon of white toilet paper like a mummy, delighted; Sam (exactly as in his character sheet, fully dressed in his mustard-yellow hoodie and light gray joggers) leans on the door frame laughing, arms folded. A tall neat stack of unused white toilet paper rolls on a shelf. Both faces visible, plain wall above. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Fine. Somebody has to use it up.",
+     "x": 470,
+     "y": 14,
+     "w": 340,
+     "size": 24
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Same mint-tiled bathroom, winter light through a small window with snow outside. Sam (exactly as in his character sheet, fully dressed in his mustard-yellow hoodie and light gray joggers), with warm brown skin and short dark curly hair as in his sheet, crouches low beside the white toilet, reaching down to the small oval metal shut-off valve near the FLOOR at the bottom of the wall behind the toilet, from which a thin braided hose runs up to the tank, and turns it with one hand, looking back over his shoulder with a proud smile. Next to him an open small suitcase on the floor, with Biscuit the small beagle (exactly as in his character sheet, red collar) sitting inside it on folded clothes, wearing a tiny knitted scarf, ready to travel. Both faces visible, plain wall above. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Before the trip.",
+     "x": 30,
+     "y": 20,
+     "w": 300
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Clockwise. Until it stops.",
+     "x": 600,
+     "y": 12,
+     "w": 220,
+     "size": 23
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "vera",
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Happy ending, medium shot from the waist up, the characters large and filling the lower two thirds of the frame, a mint-tiled bathroom behind them: Vera (long straight dark-brown hair, light skin) smiles and points toward the viewer, Sam (exactly as in his character sheet, fully dressed in his mustard-yellow hoodie and light gray joggers), with warm brown skin and short dark curly hair as in his sheet, stands beside her with a dry towel over his shoulder giving a thumbs up, Biscuit the small beagle (exactly as in his character sheet, red collar) wears a tiny towel wrapped like a turban, proud. All three faces visible, plain wall above. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room (wall or ceiling) in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Send this to whoever has a bidet and a suitcase!",
+     "x": 175,
+     "y": 6,
+     "w": 310,
+     "size": 20
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Valve first. Then the suitcase.",
+     "x": 622,
+     "y": 8,
+     "w": 172,
+     "size": 20
+    }
+   ]
+  }
+ ]
+}

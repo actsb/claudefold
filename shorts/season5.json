@@ -1,0 +1,334 @@
+{
+ "id": "season5",
+ "orient": "landscape",
+ "music_seed": 23,
+ "label": "Season 5",
+ "words": 1000,
+ "hook_type": "trap",
+ "hook": "One frozen morning can kill a brand-new wiper blade!",
+ "brief": "Landscape YouTube video, \"This week's 3 buying traps\" (owner rules, 2026-12-12, 2026-12-14 and 2026-12-23: the length follows the content, no filler): the three episodes with the most views since Season 4, the strongest cold open first. The first 30 seconds name all three traps: wiping ice off a windshield with the wipers, a spin mop handle that folds because it was never twisted tight, and a 36-month car battery warranty that is prorated. Each episode: its trap in the cold open, the comic story, then about 140 words on Vera's whiteboard: the standout facts, the value (one or two sourced prices at most, the rest as differences) and what owners say at non-Amazon stores, with one line for the main complaint.",
+ "title": "3 Buying Traps: Frozen Wipers, Folding Mop, 36-Month Battery Warranty | Verdict Picks Toon S5",
+ "intro": {
+  "art": "A snowy suburban driveway in the early morning, warm light from an open garage: Vera stands in the center facing the viewer with a mischievous knowing smile, one hand raised with exactly three fingers up (index, middle and ring finger raised and spread, the thumb and little finger folded down against the palm); on the left Jo and her grandmother June stand beside a simple generic invented car seen from the side, with an iced-over windshield, no badge, no emblem, no plate; on the right Sam leans on a plain white spin mop whose handle has folded short, Biscuit the beagle puppy sitting on a plain black unlabeled car battery. Friendly ensemble key art, no logos, no signs, no license plate. No logos, no text. Wide cinematic 16:9 composition, one single continuous scene.",
+  "cast": [
+   "vera",
+   "sam",
+   "jo",
+   "june",
+   "biscuit"
+  ],
+  "card": [
+   "This week's 3 buying traps."
+  ],
+  "sub": [
+   "Trap 1: wiping ice with your wipers. Trap 2: a mop handle nobody twisted. Trap 3: the word next to 36 months.",
+   "Three stories, then the facts behind them."
+  ]
+ },
+ "outro": {
+  "card": [
+   "Read the full guides"
+  ],
+  "sub": [
+   "Every number in this video has a source.",
+   "Links in the description."
+  ]
+ },
+ "description": "This week's 3 buying traps, each as a short webtoon story and then the facts on Vera's whiteboard: frozen wiper blades yanked off the glass, a spin mop handle that folds unless you twist it tight, and a \"36-month\" car battery warranty that is a shrinking refund. The three episodes are the ones you watched most since Season 4.\n\nChapters\n{chapters}\n\nThe full guides, with every source:\nEpisode 26, winter wiper blades: https://acts39.blogspot.com/2026/12/winter-wiper-blades-2026.html\nEpisode 29, O-Cedar EasyWring spin mop: https://acts39.blogspot.com/2026/10/o-cedar-easywring-spin-mop-review-2026.html\nEpisode 28, Costco vs Walmart vs Sam's Club car batteries: https://acts39.blogspot.com/2026/12/costco-vs-walmart-car-battery-2026.html\n\nPrices in this video are dated: they were seen on the days shown and may have changed. Check today's price in each guide.\n\nCharacters and scenes are fictional. Art and voices generated with Google Gemini (AI); story, lettering and facts by Verdict Picks. Not sponsored by any brand. Our guides contain affiliate links: as an Amazon Associate we earn from qualifying purchases.\n\n#BuyingTraps #WiperBlades #SpinMop #CarBattery #Webtoon",
+ "thumb": {
+  "art": "Explosive comic key art. All characters are in the RIGHT 45 percent of the frame, nothing of them left of the middle: Vera (long straight dark-brown hair) in front with both hands on her hips and a confident grin, Jo behind her holding a torn black car wiper blade and looking shocked, Sam (warm brown skin, short dark curly hair, exactly as in his character sheet) holding a plain white mop whose handle has folded in half, a small plain black unlabeled car battery at their feet, snowflakes flying. The LEFT 55 percent of the frame is only a bold radial burst background in icy blue and yellow with no people and no objects. No logos.",
+  "cast": [
+   "vera",
+   "jo",
+   "sam"
+  ],
+  "lines": [
+   "3 BUYING",
+   "TRAPS",
+   "THIS WEEK"
+  ],
+  "accent": "#FFD23F",
+  "badge": "SEASON 5",
+  "align": "left"
+ },
+ "tags": [
+  "buying traps",
+  "webtoon",
+  "buying guide",
+  "wiper blades",
+  "Bosch ICON",
+  "Rain-X Latitude",
+  "frozen wipers",
+  "O-Cedar EasyWring",
+  "spin mop",
+  "car battery",
+  "Costco car battery",
+  "Walmart EverStart",
+  "car battery warranty",
+  "Verdict Picks",
+  "웹툰",
+  "ウェブトゥーン",
+  "historieta",
+  "bande dessinée",
+  "Webcomic",
+  "quadrinhos",
+  "条漫"
+ ],
+ "episodes": [
+  {
+   "dir": "posts/2026-12-winter-wiper-blades-how-long-they-last",
+   "open": {
+    "art": "A snowy street at dawn: a small plain car with a thick sheet of ice on the windshield, one black wiper blade bent and tearing as it is stuck fast in the ice. Jo in a winter coat over her teal cardigan pulls at the wiper arm with both hands, eyes squeezed shut; June stands beside her in a wool hat, covering her ears. Funny, crisp winter light. No license plate. No logos, no text. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "jo",
+     "june"
+    ],
+    "caption": "Trap 1. The wipers are frozen to the glass, so Jo gives them a pull. The blade gives first."
+   },
+   "board": {
+    "art": "Vera stands at the left third of a bright garage studio with snow outside the window beside a large blank whiteboard that fills the right 60 percent of the frame, a completely blank smooth blue ice scraper with no marks and two plain black wiper blades on a small bench near her, gesturing toward the board with an open hand, confident friendly smile. No logos, no words anywhere. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "vera"
+    ]
+   },
+   "slides": [
+    {
+     "title": "The frozen-morning rules",
+     "rows": [
+      [
+       "First",
+       "defroster, until the ice melts"
+      ],
+      [
+       "Then",
+       "a scraper, not the wipers"
+      ],
+      [
+       "Never",
+       "pull frozen blades free"
+      ],
+      [
+       "TRICO recall, 1982",
+       "225,000 blades"
+      ]
+     ],
+     "source": "AAA Oregon/Idaho and AAA Club Alliance (January 10, 2026); NHTSA recall 82E004000"
+    },
+    {
+     "title": "Cheap twice, or good once?",
+     "rows": [
+      [
+       "Rain-X Latitude pair, twice a year",
+       "about $63"
+      ],
+      [
+       "Bosch ICON pair, once a year",
+       "about $69"
+      ],
+      [
+       "The difference",
+       "about $6"
+      ],
+      [
+       "Blades last",
+       "6 to 12 months"
+      ]
+     ],
+     "source": "22 + 26 in. pair: Walmart and CarParts.com, December 16, 2026; auto chains, November 2026; AAA, Bosch, Rain-X. Our math"
+    },
+    {
+     "title": "What testers and owners say",
+     "rows": [
+      [
+       "Project Farm, one year outdoors",
+       "Bosch ICON won"
+      ],
+      [
+       "Canadian Tire owners, ICON FX",
+       "about 4 in 5 recommend it"
+      ],
+      [
+       "Main complaint, every brand",
+       "streaks sooner than promised"
+      ],
+      [
+       "Fitting",
+       "free at O'Reilly and Advance"
+      ]
+     ],
+     "source": "Project Farm (November 2020); Canadian Tire reviews and store service pages (December 2026), as summarized in our guide"
+    }
+   ]
+  },
+  {
+   "dir": "posts/2026-10-o-cedar-easywring-spin-mop",
+   "open": {
+    "art": "A bright kitchen with a wet shiny floor covered in muddy paw prints: Sam leans hard on a plain white spin mop and its telescoping handle suddenly collapses to half its length, tipping him forward with a shocked face, arms flailing; Biscuit the beagle puppy with muddy paws watches, head tilted. A plain unbranded gray mop bucket behind him. Funny, dynamic. No logos, no text. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "caption": "Trap 2. Sam pulled the mop handle out long, but he never twisted it tight. One push, and it folds."
+   },
+   "board": {
+    "art": "Vera stands at the left third of a bright clean kitchen studio beside a large blank whiteboard that fills the right 60 percent of the frame, a plain white spin mop leaning on a plain unbranded gray bucket near her, gesturing toward the board with an open hand, confident friendly smile. No logos, no words anywhere. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "vera"
+    ]
+   },
+   "slides": [
+    {
+     "title": "What fails first: the handle",
+     "rows": [
+      [
+       "Handle collapses or breaks",
+       "4 of 20 reviews"
+      ],
+      [
+       "Head keeps popping off",
+       "3 of 20"
+      ],
+      [
+       "The fix",
+       "twist every section right to lock"
+      ],
+      [
+       "O-Cedar warranty",
+       "1 year"
+      ]
+     ],
+     "source": "Our count of the 20 newest Target reviews (October 11 to December 20, 2026); O-Cedar use-and-care page"
+    },
+    {
+     "title": "Why testers still pick it",
+     "rows": [
+      [
+       "America's Test Kitchen",
+       "best mop and bucket set"
+      ],
+      [
+       "TODAY",
+       "4.65 of 5"
+      ],
+      [
+       "Pedal pumps",
+       "5 to 7: damp, not wet"
+      ],
+      [
+       "The head",
+       "machine washable"
+      ]
+     ],
+     "source": "America's Test Kitchen (June 24, 2025); TODAY (April 17, 2026); O-Cedar"
+    },
+    {
+     "title": "The value, and who should skip it",
+     "rows": [
+      [
+       "Price at Target",
+       "$39.99 (Dec 20, 2026)"
+      ],
+      [
+       "Three years, all in",
+       "about $114"
+      ],
+      [
+       "Per weekly mopping",
+       "about 73 cents"
+      ],
+      [
+       "Skip it if",
+       "your wood floor is unsealed"
+      ]
+     ],
+     "source": "Target, December 20, 2026; our math with a new head every 3 months; National Wood Flooring Association"
+    }
+   ]
+  },
+  {
+   "dir": "posts/2026-12-car-battery-costco-vs-walmart-vs-sams-club",
+   "open": {
+    "art": "A big plain warehouse store aisle: Sam, wearing his mustard-yellow hoodie with white drawstrings and light gray joggers, proudly hugs a plain black unlabeled car battery like a trophy, smiling; in his other hand a long blank paper receipt unrolls all the way to the floor, and Biscuit the beagle puppy holds the end of the paper in his mouth, looking up doubtfully. Funny, bright. No labels, no signs. No logos, no text. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "caption": "Trap 3. Thirty-six months of warranty! Sam missed one small word next to it: prorated."
+   },
+   "board": {
+    "art": "Vera stands at the left third of a bright garage studio with a workbench beside a large blank whiteboard that fills the right 60 percent of the frame, a plain black unlabeled car battery on the workbench near her, gesturing toward the board with an open hand, confident friendly smile. No logos, no words anywhere. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "vera"
+    ]
+   },
+   "slides": [
+    {
+     "title": "36 months is not always 36 months",
+     "rows": [
+      [
+       "Costco",
+       "a refund that shrinks each month"
+      ],
+      [
+       "Sam's Club Duracell",
+       "36 months, free swap"
+      ],
+      [
+       "Walmart EverStart Maxx",
+       "3 years, free swap"
+      ],
+      [
+       "Installation",
+       "free at Walmart and Sam's Club"
+      ]
+     ],
+     "source": "Costco battery page, Walmart and Sam's Club listings, December 18, 2026"
+    },
+    {
+     "title": "If the battery dies at 30 months",
+     "rows": [
+      [
+       "Sam's Club or Walmart",
+       "$0 more"
+      ],
+      [
+       "Costco refund",
+       "about $21"
+      ],
+      [
+       "Costco, next battery",
+       "about $104 more"
+      ],
+      [
+       "Lowest price tag",
+       "still Costco"
+      ]
+     ],
+     "source": "Our math on a $124.99 battery with a straight-line refund, as owners describe it; Costco does not publish its formula"
+    },
+    {
+     "title": "The catch, and one free step",
+     "rows": [
+      [
+       "Consumer Reports average",
+       "EverStart last of 10 brands"
+      ],
+      [
+       "You are buying",
+       "the free swap"
+      ],
+      [
+       "Owners' main complaint",
+       "\"not dead enough\" to swap"
+      ],
+      [
+       "Before you pay",
+       "get a free counter test"
+      ]
+     ],
+     "source": "Consumer Reports scores as reported by BGR (February 27, 2026); owner reports 2023 to 2026, as summarized in our guide"
+    }
+   ]
+  }
+ ]
+}

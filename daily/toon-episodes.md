@@ -35,6 +35,7 @@ Art: Google Gemini (gemini-2.5-flash-image) from our scripts, via `scripts/toon_
 | 29 | Biscuit and the Shrinking Mop | posts/2026-10-o-cedar-easywring-spin-mop | 12 | 2026-12-20 (improve day); Short 2026-12-20 (trap hook) |
 | 30 | Grandma June's Flat Brick | posts/2026-09-noco-boost-plus-gb40-jump-starter | 12 | 2026-12-21 (improve day; replaces the Short-only ep6 comic in that folder, kept as webtoon-ep6.json); Short 2026-12-21 (trap hook) |
 | 31 | Biscuit and the Pancake Pillow | posts/2026-10-beckham-hotel-collection-pillows | 12 | 2026-12-22 (improve day); Short 2026-12-22 (trap hook) |
+| 32 | Biscuit Didn't Do It | posts/2026-10-best-bidet-2026 | 13 | 2026-12-23 (improve day); Short 2026-12-23 (trap hook) |
 
 Videos (shorts/): ep1.mp4, ep2.mp4, ep3.mp4, ep5.mp4, ep6.mp4, ep7.mp4, ep8.mp4 to ep13.mp4 (built 2026-11-30), ep14.mp4 (built 2026-12-01), ep15.mp4 (built 2026-12-02), ep16.mp4 (built 2026-12-03), ep17.mp4 (built 2026-12-04), ep18.mp4 (built 2026-12-06), ep19.mp4 (built 2026-12-07), ep20.mp4 (built 2026-12-08), ep21.mp4 (built 2026-12-09; YouTube IDs in shorts/youtube-ids.json) (YouTube Shorts, 1080x1920) season1.mp4 (episodes 1-3, 1920x1080, 4:13, chapters) and season2.mp4 (episodes 8-13, 1920x1080, 18:43, chapters, built 2026-11-30; upload request in daily/youtube-upload-2026-11-30.md), each with 11-language subtitles and metadata; Blogger page "Verdict Picks Toon" (brand/pages/toon.html, scripts/toon_page.py).
 

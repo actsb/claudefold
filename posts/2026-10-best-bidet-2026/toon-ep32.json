@@ -1,0 +1,122 @@
+{
+ "id": "ep32",
+ "title": "Biscuit Didn't Do It",
+ "panels": 13,
+ "ai_art": true,
+ "series": "Verdict Picks Toon",
+ "slices": [
+  {
+   "file": "ep32-1.webp",
+   "w": 800,
+   "h": 620,
+   "alt": "Comic, part 1 of 14: Verdict Picks Toon: Biscuit Didn't Do It"
+  },
+  {
+   "file": "ep32-2.webp",
+   "w": 800,
+   "h": 1362,
+   "alt": "Comic, part 2 of 14: Sam: I only wanted to see if it WORKED! (Sound: PSSSHT!)"
+  },
+  {
+   "file": "ep32-3.webp",
+   "w": 800,
+   "h": 917,
+   "alt": "Comic, part 3 of 14: Sam: It works. Knob off! Let's pack. (Sound: drip)"
+  },
+  {
+   "file": "ep32-4.webp",
+   "w": 800,
+   "h": 1150,
+   "alt": "Comic, part 4 of 14: Vera: The knob is off. The WATER isn't! (Sound: !!)"
+  },
+  {
+   "file": "ep32-5.webp",
+   "w": 800,
+   "h": 940,
+   "alt": "Comic, part 5 of 14: Board, Knob off is not water off: Knob closed only the spray stops; Hose and T-adapter still under pressure; Away for days? close the wall valve; Which way? clockwise Bio Bidet SlimGlow and SlimEdge manuals: turn the supply valve off if unused for more than a few days. LUXE blog, Sep 8, 2026: close the T-valve after every wash."
+  },
+  {
+   "file": "ep32-6.webp",
+   "w": 800,
+   "h": 947,
+   "alt": "Comic, part 6 of 14: Caption: The next morning. Sam: Biscuit. Was that you?"
+  },
+  {
+   "file": "ep32-7.webp",
+   "w": 800,
+   "h": 727,
+   "alt": "Comic, part 7 of 14: Vera: Not guilty. The washer isn't sitting flat. Sam: Sorry, Biscuit."
+  },
+  {
+   "file": "ep32-8.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 8 of 14: Board, What leaks first: Usual spot the T-adapter; First fix washer flat side down; New T-adapter $8.99 at LUXE; Warranty, registered 24 months, not 18 LUXE NEO 185 Plus manual, accessories and warranty pages, read Dec 23, 2026. LUXE says stop using a bidet that drips."
+  },
+  {
+   "file": "ep32-9.webp",
+   "w": 800,
+   "h": 917,
+   "alt": "Comic, part 9 of 14: Caption: Meanwhile Sam: It needs an outlet WHERE?"
+  },
+  {
+   "file": "ep32-10.webp",
+   "w": 800,
+   "h": 980,
+   "alt": "Comic, part 10 of 14: Vera: This one needs a wrench. That one needs an electrician. Sam: My wallet likes the wrench."
+  },
+  {
+   "file": "ep32-11.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 11 of 14: Board, Three years, paper included: Just paper $546; LUXE NEO 185 $347; TUSHY Classic 3.0 $426; TOTO S2 electric seat $818 Our math, Dec 23, 2026: $49.99 at LUXE and Target, $129 at TUSHY, $420 dealer price; $182 of paper a year (OnePoll 2020, for TUSHY), halved."
+  },
+  {
+   "file": "ep32-12.webp",
+   "w": 800,
+   "h": 1097,
+   "alt": "Comic, part 12 of 14: Sam: Fine. Somebody has to use it up."
+  },
+  {
+   "file": "ep32-13.webp",
+   "w": 800,
+   "h": 917,
+   "alt": "Comic, part 13 of 14: Caption: Before the trip. Sam: Clockwise. Until it stops."
+  },
+  {
+   "file": "ep32-14.webp",
+   "w": 800,
+   "h": 1163,
+   "alt": "Comic, part 14 of 14: Vera: Send this to whoever has a bidet and a suitcase! Sam: Valve first. Then the suitcase. The LUXE NEO 185 compared below: what leaks first, December prices, and three years against TUSHY and TOTO."
+  }
+ ],
+ "transcript": [
+  "Verdict Picks Toon: Biscuit Didn't Do It",
+  "Sam: I only wanted to see if it WORKED!",
+  "(Sound: PSSSHT!)",
+  "Sam: It works. Knob off! Let's pack.",
+  "(Sound: drip)",
+  "Vera: The knob is off. The WATER isn't!",
+  "(Sound: !!)",
+  "Board, Knob off is not water off: Knob closed only the spray stops; Hose and T-adapter still under pressure; Away for days? close the wall valve; Which way? clockwise",
+  "Bio Bidet SlimGlow and SlimEdge manuals: turn the supply valve off if unused for more than a few days. LUXE blog, Sep 8, 2026: close the T-valve after every wash.",
+  "Caption: The next morning.",
+  "Sam: Biscuit. Was that you?",
+  "Vera: Not guilty. The washer isn't sitting flat.",
+  "Sam: Sorry, Biscuit.",
+  "Board, What leaks first: Usual spot the T-adapter; First fix washer flat side down; New T-adapter $8.99 at LUXE; Warranty, registered 24 months, not 18",
+  "LUXE NEO 185 Plus manual, accessories and warranty pages, read Dec 23, 2026. LUXE says stop using a bidet that drips.",
+  "Caption: Meanwhile",
+  "Sam: It needs an outlet WHERE?",
+  "Vera: This one needs a wrench. That one needs an electrician.",
+  "Sam: My wallet likes the wrench.",
+  "Board, Three years, paper included: Just paper $546; LUXE NEO 185 $347; TUSHY Classic 3.0 $426; TOTO S2 electric seat $818",
+  "Our math, Dec 23, 2026: $49.99 at LUXE and Target, $129 at TUSHY, $420 dealer price; $182 of paper a year (OnePoll 2020, for TUSHY), halved.",
+  "Sam: Fine. Somebody has to use it up.",
+  "Caption: Before the trip.",
+  "Sam: Clockwise. Until it stops.",
+  "Vera: Send this to whoever has a bidet and a suitcase!",
+  "Sam: Valve first. Then the suitcase.",
+  "The LUXE NEO 185 compared below: what leaks first, December prices, and three years against TUSHY and TOTO."
+ ]
+}

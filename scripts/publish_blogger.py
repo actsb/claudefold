@@ -158,7 +158,8 @@ POSTS = {
     "bidets2026": {
         "dir": "posts/2026-10-best-bidet-2026",
         "url": "https://acts39.blogspot.com/2026/10/best-bidet-2026.html",
-        "title": "Best Bidet of 2026: The $50 Attachment Owners Recommend (vs KOHLER PureWash, TUSHY, TOTO)",
+        "title": "Best Bidet 2026: LUXE NEO 185 vs TUSHY vs KOHLER, 3-Year Cost and What Leaks First",
+        "aliases": ["Best Bidet of 2026: The $50 Attachment Owners Recommend (vs KOHLER PureWash, TUSHY, TOTO)"],   # live title until December 23, 2026
         "slug_title": "Best Bidet 2026",
         "labels": ["Bathroom", "Bidets", "Buying Guide", "Best Sellers", "Under $50", "Amazon Finds"],
     },
