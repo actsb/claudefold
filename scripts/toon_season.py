@@ -174,8 +174,10 @@ def main(cfg_path, out):
         segs.append(sf); seg_lens.append(sum(ls) - XF * (len(ls) - 1))
     mp4 = out / f"{sid}.mp4"
     xfade(segs, seg_lens, ["-i", str(mixed)], ["-map", f"{len(segs)}:a", "-t", f"{total:.2f}"],
-          ["-c:v", "libx264", "-preset", "slower", "-tune", "animation", "-b:v", "540k", "-maxrate", "760k", "-bufsize", "1520k", "-pix_fmt", "yuv420p",
-           "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-movflags", "+faststart"], mp4)
+          ["-c:v", "libx264", "-preset", "fast", "-crf", "16", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-ar", "48000"], work / "nocue.mp4")
+    import subscribe_cue as SC
+    SC.burn(work / "nocue.mp4", mp4, size=(VW, VH), total=total, ff=FF,
+            enc=["-c:v", "libx264", "-preset", "slower", "-tune", "animation", "-b:v", "540k", "-maxrate", "760k", "-bufsize", "1520k", "-pix_fmt", "yuv420p"])
     def ts(s): s = int(s); return f"{s//60}:{s%60:02d}"
     chap = "\n".join(f"{ts(starts[i])} {name}" for name, i in chapters)
     desc_en = cfg["description"].replace("{chapters}", chap)

@@ -15,6 +15,7 @@ Needs FFMPEG (scripts/bootstrap.sh) and Playwright (scripts/render_png.mjs).
 import json, os, pathlib, re, subprocess, sys, urllib.request, urllib.error, html
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import webtoon
+import subscribe_cue as SC
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FF = os.environ.get("FFMPEG") or str(next(pathlib.Path("/tmp").glob("claude-0/*/*/scratchpad/ffm/node_modules/ffmpeg-static/ffmpeg"), "ffmpeg"))
@@ -239,8 +240,9 @@ def main(d, out, translate=True):
         chain.append(f"{last}subtitles={work / 'cap.ass'}[cap]"); last = "[cap]"
     if not chain: chain.append(f"{last}null[only]"); last = "[only]"
     run(FF, "-y", *ins, "-i", mixed, "-filter_complex", ";".join(chain), "-map", last, "-map", f"{len(clips)}:a", "-t", f"{total:.2f}",
-        "-c:v", "libx264", "-preset", "slow", "-crf", "21", "-maxrate", "8M", "-bufsize", "12M", "-pix_fmt", "yuv420p",
-        "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", mp4)
+        "-c:v", "libx264", "-preset", "fast", "-crf", "14", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", work / "nocue.mp4")
+    SC.burn(work / "nocue.mp4", mp4, y=SC.TOON_Y, size=(VW, VH), total=total, ff=FF,
+            enc=["-c:v", "libx264", "-preset", "slow", "-crf", "21", "-maxrate", "8M", "-bufsize", "12M", "-pix_fmt", "yuv420p"])
     meta, subs = localize(sid, out, yt["title"], yt["description"], yt.get("tags", []), [c[2] for c in cues], "Short") if translate else ({"en": {"title": yt["title"], "description": yt["description"], "tags": yt.get("tags", [])}}, {"en": [c[2] for c in cues]})
     for lang, lines in subs.items():
         (out / f"{sid}.{lang}.srt").write_text("".join(f"{k+1}\n{srt_time(a)} --> {srt_time(b)}\n{line}\n\n" for k, ((a, b, _), line) in enumerate(zip(cues, lines))), encoding="utf-8")

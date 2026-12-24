@@ -23,6 +23,11 @@
 - 그 글만 다시 게시하면 `publish_blogger.py`가 글 맨 앞에 쇼츠, VideoObject 구조화 데이터, "Watch on YouTube"·Prof H Lab 구독·전체 에피소드 링크를 넣습니다.
 - `python3 scripts/toon_page.py` 후 `--page "Verdict Picks Toon"`으로 에피소드 페이지를 갱신합니다.
 
+## 구독 표시 (운영자 지시, 2026-12-25)
+- **화면 속 구독 아이콘:** `scripts/subscribe_cue.py`가 빨간 SUBSCRIBE 버튼(종·커서 애니메이션)을 그립니다. `toon_shorts.py`, `toon_season.py`, `travel_video.py`가 자동으로 넣습니다. 쇼츠는 마지막 4초, 롱폼은 35% 지점과 끝나기 19초 전에 5초씩. 다른 도구로 만든 영상은 `python scripts/subscribe_cue.py IN.mp4 OUT.mp4`로 넣습니다.
+- 화면 속 그림은 눌리지 않습니다. 실제로 눌리는 것은 채널 워터마크(PC, 2026-12-25 SUBSCRIBE 글자가 있는 것으로 교체)와 최종 화면입니다.
+- **롱폼 최종 화면:** 올릴 때마다 Studio → 세부정보 → 최종 화면에서 "구독" 요소와 "시청자 맞춤" 동영상을 넣습니다. API로는 안 됩니다.
+
 ## 운영 주기 (운영자 지시, 2026-11-30)
 | 언제 | 무엇을 | 어떻게 |
 |---|---|---|

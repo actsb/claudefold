@@ -13,6 +13,7 @@ Spec: {"id", "format": "short"|"long", "place", "seed", "shots": [...]}. A shot:
   big    large text at the top;  hl: words of it drawn in the accent colour
   card   {"kind": "bars"|"stat"|"list"|"route"|"days"|"title", ...} a drawn card over the blurred photo
   move   "in" | "out" | "left" | "right" | "up" | "down" (default: chosen by the photo's shape)
+  (the animated SUBSCRIBE cue is added by scripts/subscribe_cue.py; spec "subscribe": [seconds] moves it, false leaves it out)
   place  the small location label from this shot on;  pad: silent seconds after the line;  chapter: chapter name (long-forms)
 """
 import json, math, os, pathlib, subprocess, sys
@@ -21,6 +22,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import toon_voice as V
 import make_music
+import subscribe_cue as SC
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PH = ROOT / ".local" / "travel" / "photos"; OUT = ROOT / ".local" / "travel" / "video"
@@ -275,7 +277,8 @@ def build(spec_f, voice=True, sheet=False):
     cmd = [FF, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{C.W}x{C.H}", "-r", str(FPS), "-i", "-"]
     if voice: cmd += ["-i", str(aud), "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2"]
     cmd += ["-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-map_metadata", "-1", "-shortest", str(base.with_suffix(".mp4"))]
-    ff = subprocess.Popen(cmd, stdin=subprocess.PIPE); cap_c = {}; n_total = int(total * FPS); shots_f = []; fi = 0; place = sp.get("place", ""); thumbs = []
+    ff = subprocess.Popen(cmd, stdin=subprocess.PIPE); cap_c = {}; n_total = int(total * FPS); shots_f = []; fi = 0; place = sp.get("place", ""); thumbs = []; cue_ts = sp.get("subscribe", SC.times(total, C.long)) or []   # spec "subscribe": [seconds] or false
+    cx, cy = SC.pos(C.long, sp.get("subscribe_y"))
     for si, s in enumerate(sp["shots"]):
         f0, f1 = int(round(s["t0"] * FPS)), min(n_total, int(round(s["t1"] * FPS))); n = f1 - f0; place = s.get("place", place); tg = tag_img(place, C) if place else None
         reader = None; seg = []
@@ -315,6 +318,8 @@ def build(spec_f, voice=True, sheet=False):
                     o = cap_c[x]
                     if o.shape[1] > C.W - 120 - (0 if C.long else 70): k = (C.W - 120 - (0 if C.long else 70)) / o.shape[1]; o = cap_c[x] = cv2.resize(o, None, fx=k, fy=k, interpolation=cv2.INTER_AREA)
                     blend(fr, o, (C.W - o.shape[1]) // 2 - (0 if C.long else 25), C.capy - o.shape[0] // 2); break
+            cue = SC.overlay(now, cue_ts, C.long)
+            if cue is not None: blend(fr, np.array(cue), cx, cy)
             ff.stdin.write(fr.tobytes())
             if i == int(n * .6): thumbs.append(cv2.resize(fr, (480, 270) if C.long else (270, 480)))
         if reader: reader.stdout.close(); reader.kill()
