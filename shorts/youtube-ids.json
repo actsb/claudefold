@@ -463,7 +463,8 @@
   "hook_type": "trap",
   "url": "https://youtube.com/shorts/aL5kLTuM9XU",
   "uploaded": "2026-12-23",
-  "publish_at": "2026-12-23T16:00:00Z"
+  "publish_at": "2026-12-23T16:00:00Z",
+  "comment": "UgyMCX93jZ2IOzYclXB4AaABAg"
  },
  "ep32": {
   "id": "UVviXXdu5hQ",
@@ -479,13 +480,16 @@
   "publish_at": "2026-12-24T16:00:00Z"
  },
  "ep33": {
-  "id": null,
+  "id": "cfSXUSt39bI",
   "post": "instant-pot-duo",
   "title": "Instant Pot Duo: Your 10-Minute Recipe Takes 80 ⏱️",
   "caption": "Verdict Picks Toon, Episode 33: Grandma June's New Bracelet, in 34 seconds.",
   "seconds": 34.1,
   "built": "2026-12-24",
   "plan": "content rules 2026-12-06",
-  "hook_type": "trap"
+  "hook_type": "trap",
+  "url": "https://youtube.com/shorts/cfSXUSt39bI",
+  "uploaded": "2026-12-25",
+  "publish_at": "2026-12-25T16:00:00Z"
  }
 }

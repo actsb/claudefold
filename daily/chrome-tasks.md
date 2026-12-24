@@ -293,3 +293,14 @@ Season 5 and Short ep32 were uploaded private and publish Dec 24, 2026. No other
   * Playlist: Verdict Picks Toon.
   * Related video: Season 5 (https://youtu.be/0A86TuJhuT4).
 * Pinned comments (Prof H Lab): posted automatically by youtube_comment.py once each video is public; then pin them.
+
+
+## Pin the Prof H Lab comment (2026-12-24)
+YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep31 (https://youtu.be/aL5kLTuM9XU)
+
+## 32. YouTube Studio items for the scheduled upload of 2026-12-24 (no API for these)
+Short ep33 was uploaded private and publishes Dec 25, 2026 11:00 New York. No other video is waiting (ep11 stays on hold until the next deal event).
+* **ep33** https://youtu.be/cfSXUSt39bI, "Instant Pot Duo: Your 10-Minute Recipe Takes 80 ⏱️", publishes Dec 25, 2026 11:00 New York.
+  * Playlist: Verdict Picks Toon.
+  * Related video: Season 5 (https://youtu.be/0A86TuJhuT4) until Season 6 is up.
+  * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.
