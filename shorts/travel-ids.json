@@ -48,7 +48,17 @@
   "at": "2026-12-29T14:30:00-05:00",
   "post": "katskhi",
   "captions": [
-   "en"
+   "ar",
+   "de",
+   "en",
+   "es",
+   "fr",
+   "hi",
+   "id",
+   "it",
+   "pt",
+   "ru",
+   "tr"
   ],
   "en_word_groups": true
  },
@@ -222,9 +232,12 @@
    "en",
    "es",
    "fr",
+   "hi",
    "id",
+   "it",
    "pt",
-   "ru"
+   "ru",
+   "tr"
   ]
  },
  "s12-runway-stop": {
@@ -305,7 +318,12 @@
   "title": "Georgia (the Country) in 6 Winter Days: Where the Hours Went",
   "at": "2026-12-30T12:30:00-05:00",
   "post": "hub",
-  "captions": []
+  "captions": [
+   "en",
+   "es",
+   "fr",
+   "pt"
+  ]
  },
  "long2-turkey": {
   "video": "4VETUzVf5p0",
