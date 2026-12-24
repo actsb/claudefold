@@ -2,82 +2,104 @@
   {
     "type": "steps",
     "name": "howto",
-    "title": "The Instant Pot Duo in five minutes",
-    "sub": "Six steps from box to first meal, from the Instant Pot Duo v5 manual (Aug 2025)",
-    "footer": "Source: Instant Pot Duo v5 user manual, Aug 2025; read your own model's manual.",
+    "title": "The Instant Pot Duo, right the first time",
+    "sub": "Six steps from the Duo manual (September 30, 2025)",
+    "footer": "Source: Instant Pot Duo user manual, 399-1235-03US, Sept 30, 2025. Follow your own model's manual.",
     "items": [
       {
-        "head": "Run the test",
-        "body": "Steam with water, no food, 5 minutes; discard the water."
+        "head": "Pot in first",
+        "body": "Steel pot in the base before any food or water."
+      },
+      {
+        "head": "Water test once",
+        "body": "1½ cups water, Steam, 5 minutes; discard the water."
       },
       {
         "head": "Seat the ring",
-        "body": "Press down, no puckering; replace every 12\u201318 months."
+        "body": "Flat, no puckers; replace every 12–18 months."
       },
       {
-        "head": "Add liquid",
-        "body": "1\u00bd cups minimum for 6 qt; stay below PC MAX."
+        "head": "Mind the lines",
+        "body": "1½ cups minimum; ½ line for rice, beans, pasta."
       },
       {
-        "head": "Lock and seal",
-        "body": "Arrow to lock, switch to Seal; up to 30 min to pressure."
+        "head": "Seal and allow time",
+        "body": "Up to 30 minutes before the countdown starts."
       },
       {
-        "head": "Pick a release",
-        "body": "Natural for stews and beans, quick for vegetables."
-      },
-      {
-        "head": "Open with care",
+        "head": "Release, then open",
         "body": "Wait for the float valve; hands away from steam."
       }
     ]
   },
   {
-    "type": "stores",
-    "name": "stores",
-    "title": "Where to buy it, and why Amazon usually wins",
-    "sub": "October 2026: search-snippet prices, mostly unconfirmed",
-    "footer": "Prices and policies as seen in the month of writing; the buttons show today's.",
+    "type": "matrix",
+    "name": "times",
+    "title": "What the recipe's number leaves out",
+    "sub": "Longest times by the Duo manual: heat-up plus cooking plus release",
+    "footer": "Instant Pot Duo manual, Sept 30, 2025: up to 30 minutes to reach pressure, up to 40 for natural release. The sums are ours; a small or hot load is faster.",
+    "columns": [
+      {
+        "head": "The recipe says",
+        "w": 250
+      },
+      {
+        "head": "Reaching pressure",
+        "w": 210
+      },
+      {
+        "head": "Natural release",
+        "w": 210
+      },
+      {
+        "head": "All in",
+        "w": 190
+      },
+      {
+        "head": "With quick release",
+        "w": 230
+      }
+    ],
     "rows": [
       {
-        "store": "Amazon",
-        "price": "See today's price",
-        "ship": "Free with Prime",
-        "returns": "Not checked",
-        "note": "Deepest sales seen: 30%\u201340% off list",
-        "verdict": "win"
+        "verdict": "ok",
+        "cells": [
+          "5 minutes",
+          "up to 30 min",
+          "up to 40 min",
+          "up to 75 min",
+          "about 35 min"
+        ]
       },
       {
-        "store": "Walmart",
-        "price": "$106\u2013$150 \u00b7 listings vary",
-        "ship": "Not checked",
-        "returns": "Not checked",
-        "note": "Mixes Walmart- and marketplace-sold",
-        "verdict": "ok"
+        "verdict": "ok",
+        "cells": [
+          "10 minutes",
+          "up to 30 min",
+          "up to 40 min",
+          "up to 80 min",
+          "about 40 min"
+        ]
       },
       {
-        "store": "Target",
-        "price": "$79.99 \u00b7 snippet",
-        "ship": "Not checked",
-        "returns": "Not checked",
-        "note": "Lowest seen; confirm it is the 7-in-1",
-        "verdict": "ok"
+        "verdict": "ok",
+        "cells": [
+          "25 minutes",
+          "up to 30 min",
+          "up to 40 min",
+          "up to 95 min",
+          "not for beans or stews"
+        ]
       },
       {
-        "store": "Brand store",
-        "price": "$109.99 list",
-        "ship": "Not checked",
-        "returns": "30 days",
-        "note": "Warranty: authorized sellers only",
-        "verdict": "ok"
-      },
-      {
-        "store": "Temu / look-alikes",
-        "price": "Not verified",
-        "ship": "Slow",
-        "returns": "Varies",
-        "note": "No fake Duo found; parts only",
-        "verdict": "no"
+        "verdict": "ok",
+        "cells": [
+          "35 minutes",
+          "up to 30 min",
+          "up to 40 min",
+          "up to 105 min",
+          "not for beans or stews"
+        ]
       }
     ]
   }

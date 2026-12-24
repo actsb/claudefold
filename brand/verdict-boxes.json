@@ -455,5 +455,25 @@
   ],
   "checked": "December 23, 2026",
   "anchor": "cost"
+ },
+ "2026-10-instant-pot-duo-6-quart": {
+  "pick": "Instant Pot Duo 6-quart, model 112-0170-01, on sale",
+  "why": "Good Housekeeping's Best Value, with some of the best rice of the Instant Pots it tried (November 9, 2026); at full price the newer Rio costs less.",
+  "lines": [
+   [
+    "Price line",
+    "$109.99 at Instant Pot's store (December 24, 2026); good under $80, great at $70 or less. In a hurry: the Rio was $89.99 at Target."
+   ],
+   [
+    "3-year cost",
+    "About $113 bought at $75, or 24 cents a meal; $148 at full price (our math)."
+   ],
+   [
+    "Time trap",
+    "A 10-minute recipe can take up to 80: pressure takes up to 30 minutes and natural release up to 40."
+   ]
+  ],
+  "checked": "December 24, 2026",
+  "anchor": "cost"
  }
 }

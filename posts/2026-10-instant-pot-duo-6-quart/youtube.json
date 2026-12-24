@@ -1,30 +1,34 @@
 {
- "music_seed": 18,
- "words": 100,
- "title": "Grandma's All-Day Stew vs. a Closet-Sized Kitchen 🦃 | Verdict Picks Toon Ep.7 #Shorts",
- "description": "Thanksgiving in a closet-sized kitchen. Every burner is full, and Grandma June's bean stew \"simmers all day.\"\nThen Jo finds last Christmas's gift, still in its box.\n\nVerdict Picks Toon, Episode 7. Our full Instant Pot Duo 6-quart review, with the price to wait for and the model-number trap:\nhttps://acts39.blogspot.com/2026/10/instant-pot-duo-6-quart-review-2026.html\n\nFacts in this Short: Instant Pot's own store listed the Duo 6-quart at $109.99, with no discount, on November 17, 2026. Black Friday 2025 took about 36% off (Bob Vila, November 28, 2025); our guide says about $75 or less is the price to wait for. Owners praise its speed and use it as one pot for rice, beans, stews, soup and yogurt (search summary of a Walmart listing, October 5, 2026).\n\nCharacters and scenes are fictional. Art and voices generated with Google Gemini (AI); story, lettering and facts by Verdict Picks. Not sponsored by any brand. Our guides contain affiliate links: as an Amazon Associate we earn from qualifying purchases.\n\n#Shorts #InstantPot #Thanksgiving #PressureCooker #Webtoon",
+ "music_seed": 33,
+ "words": 82,
+ "title": "Instant Pot Duo: Your 10-Minute Recipe Takes 80 ⏱️",
+ "description": "Jo promises Grandma June a ten-minute chili. Forty minutes later, dinner is still hissing and Grandma has a new bracelet. Vera shows what the timer leaves out.\n\nFull guide, today's price, what fails first and the cost per meal:\nhttps://acts39.blogspot.com/2026/10/instant-pot-duo-6-quart-review-2026.html\n\nFacts in this Short: the Instant Pot Duo manual (Sept 30, 2025) allows up to 30 minutes to reach pressure and up to 40 minutes or more for natural release, so a 10-minute recipe can take about 80 (our sum). The sealing ring must sit flat; the manual says to replace it every 12 to 18 months ($9.99 at Instant Pot, Dec 24, 2026). The 6-quart needs at least 1½ cups of thin liquid. Good Housekeeping names the Duo Best Value and praises its rice (Nov 9, 2026). America's Test Kitchen found the vegetables still raw after 8 hours of slow cooking (May 14, 2025). $109.99 at Instant Pot's store on Dec 24, 2026.\n\nCharacters and scenes are fictional. Art and voices generated with Google Gemini (AI); story, lettering and facts by Verdict Picks. Not sponsored by any brand. Our guides contain affiliate links: as an Amazon Associate we earn from qualifying purchases.\n\n#Shorts #InstantPot #PressureCooker #KitchenTips #Cooking",
  "band": "Full review & today's price: acts39.blogspot.com",
  "thumb": {
-  "art": "Comic dramatic tiny apartment kitchen on Thanksgiving: the top 40 percent of the image is only a plain warm cream wall with a single empty shelf. Below that: Jo, seen from the waist up, her whole face visible, glasses askew and eyes huge in comic panic, juggling a wooden spoon and a pot lid while every stove burner overflows with bubbling pots, a saucepan teeters on a toaster and a turkey glows in the small oven; on the counter beside her a gleaming stainless electric pressure cooker with a black lid shines like a hero under a warm spotlight. Warm amber and cranberry light, steam swirls, dynamic diagonal composition, funny. Keep the upper 40 percent of the image simpler.",
+  "art": "Comic scene in a cozy small kitchen. The top 40 percent of the image is only a plain butter-yellow wall with no objects. Below that: Jo (exactly as in her character sheet, bright auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) stares in wide-eyed comic panic at a plain unbranded round stainless-steel electric pressure cooker with a black lid and a blank dark panel, puffing a little steam, while June (exactly as in her character sheet, about 80, short silver curly hair, lavender knit cardigan) sits beside it with a napkin in her collar and an upright spoon, waiting drily. Funny, dynamic. No logos, no text.",
   "cast": [
-   "jo"
+   "jo",
+   "june"
   ],
   "lines": [
-   "ALL-DAY STEW?",
-   "BY FIVE?!"
+   "10 MINUTES?",
+   "TRY EIGHTY!"
   ],
-  "accent": "#FF8C42",
-  "badge": "EP.7"
+  "accent": "#FFB347",
+  "badge": "EP.33"
  },
  "tags": [
   "Instant Pot Duo",
+  "Instant Pot",
   "Instant Pot Duo 6 quart",
-  "Instant Pot review",
   "pressure cooker",
+  "how long does Instant Pot take",
+  "natural release",
+  "quick release",
+  "Instant Pot sealing ring",
+  "Instant Pot Rio",
   "electric pressure cooker",
-  "Instant Pot Black Friday",
-  "Thanksgiving cooking",
-  "small kitchen",
+  "kitchen tips",
   "webtoon",
   "buying guide",
   "인스턴트팟",
@@ -32,8 +36,27 @@
   "電気圧力鍋",
   "olla de presión eléctrica",
   "autocuiseur électrique",
-  "Schnellkochtopf",
   "panela de pressão elétrica",
-  "电压力锅"
- ]
+  "Schnellkochtopf"
+ ],
+ "hook": "Your ten-minute Instant Pot recipe takes eighty!",
+ "short_facts": [
+  "The Instant Pot Duo's manual allows up to 30 minutes to reach pressure and up to 40 minutes for natural release, so a 10-minute recipe can take up to 80 minutes.",
+  "No pressure and steam from the side? The silicone ring is missing or not flat. A new one is $9.99 at Instant Pot.",
+  "Good Housekeeping names the Duo Best Value and says its rice came out tender. America's Test Kitchen found raw vegetables after 8 hours of slow cooking.",
+  "It was $109.99, full price, at Instant Pot's store on December 24, 2026."
+ ],
+ "short_panels": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  8,
+  12,
+  13
+ ],
+ "plan": "content rules 2026-12-06 (daily/toon-episodes.md)",
+ "hook_type": "trap"
 }

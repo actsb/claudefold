@@ -2,69 +2,67 @@
  [
   {
    "who": "narrator",
-   "text": "Grandma June's All-Day Stew!"
-  }
- ],
- [
-  {
-   "who": "narrator",
-   "text": "Jo's first Thanksgiving hosting in a closet-sized kitchen."
-  }
- ],
- [
-  {
-   "who": "june",
-   "text": "My bean stew simmers all day!"
+   "text": "Why does your ten-minute Instant Pot recipe take eighty?"
   }
  ],
  [
   {
    "who": "jo",
-   "text": "All day?! You're coming at five!"
+   "text": "It said ten minutes!"
   }
  ],
  [
   {
-   "who": "narrator",
-   "text": "Cue Grandma's gift from last Christmas. Still in the box."
-  }
- ],
- [
-  {
-   "who": "narrator",
-   "text": "Owners praise its speed for rice, beans, stews, soup, yogurt."
+   "who": "june",
+   "text": "That was forty minutes ago."
   }
  ],
  [
   {
    "who": "vera",
-   "text": "List is $109.99 on Instant Pot's store, Nov 17, 2026."
-  },
+   "text": "Ten minutes is the middle!"
+  }
+ ],
+ [
   {
    "who": "narrator",
-   "text": "About 36% off last Black Friday, says Bob Vila, Nov 28, 2025."
+   "text": "The Duo manual allows up to 30 minutes for pressure, 40 for release."
   }
  ],
  [
   {
    "who": "jo",
-   "text": "Made in your present, Grandma."
+   "text": "Why the hissing?"
+  }
+ ],
+ [
+  {
+   "who": "jo",
+   "text": "Grandma, that's the seal!"
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "Good Housekeeping names the Duo Best Value, but America's Test Kitchen found raw vegetables after 8 hours of slow cooking."
   }
  ],
  [
   {
    "who": "june",
-   "text": "I always spent Thanksgiving stirring."
-  },
+   "text": "Best ten-minute chili ever."
+  }
+ ],
+ [
   {
-   "who": "jo",
-   "text": "This year, you just sit with me."
+   "who": "june",
+   "text": "I'm keeping the bracelet."
   }
  ],
  [
   {
    "who": "narrator",
-   "text": "Is the Instant Pot Duo worth it this Black Friday? Full review on Verdict Picks!"
+   "text": "See Verdict Picks! So,"
   }
  ]
 ]

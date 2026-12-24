@@ -1,13 +1,12 @@
 {
- "id": "ep7",
+ "id": "ep33",
  "series": "Verdict Picks Toon",
- "episode": "Episode 7 · Pressure cookers",
+ "episode": "Episode 33 · The ten-minute recipe",
  "ai_art": true,
- "title": "Grandma June's All-Day Stew",
- "subtitle": "Thanksgiving in a closet-sized kitchen. Grandma's bean stew takes all day. Jo has until five.",
- "end": "Is the Instant Pot Duo worth it this Black Friday? Full review and the price to wait for on Verdict Picks (acts39.blogspot.com).",
- "style": "Autumn holiday palette: warm amber and cranberry kitchen light, brushed-steel highlights, cozy golden evening.",
- "cast": {},
+ "title": "Grandma June's New Bracelet",
+ "subtitle": "A ten-minute chili, a hungry grandmother, and one missing ring.",
+ "end": "The Instant Pot Duo 6-quart below: how long it really takes, what fails first, and the price to wait for.",
+ "style": "Warm New Year's Eve palette: butter yellow, cream, soft cranberry and brushed steel, cozy evening light.",
  "panels": [
   {
    "gap": 120,
@@ -17,175 +16,124 @@
     "cast": [
      "jo"
     ],
-    "prompt": "Thanksgiving morning in a tiny city apartment kitchen barely wider than a closet: Jo, flour on her glasses and apron, stirs one pot while all four stove burners are crammed with bubbling pots, a roasting turkey fills the small oven behind its glowing window, cutting boards balance across the sink and blank sticky notes cover the cabinets. Comic chaos, warm amber morning light. Full-bleed single image, edge to edge, no split frames."
+    "prompt": "In a cozy small apartment kitchen with butter-yellow walls and a few plain New Year's paper streamers, warm evening light: Jo (exactly as in her character sheet: auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee), in a flour-dusted apron, grips the counter edge with both hands and stares in wide-eyed comic panic at a plain unbranded round stainless-steel electric pressure cooker with a black locking lid and a completely blank dark front panel sitting on the counter, lid closed, a tiny wisp of steam above it. A stack of empty soup bowls and spoons waits beside it. Dynamic low angle, very funny. The upper third is plain wall. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room's plain wall in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos."
    },
    "items": [
     {
-     "t": "narr",
-     "text": "Thanksgiving. Jo's first time hosting. Her kitchen is closet-sized.",
-     "x": 30,
-     "y": 30,
+     "t": "say",
+     "who": "jo",
+     "text": "It said TEN minutes!",
+     "x": 400,
+     "y": 40,
      "w": 520,
-     "dark": true
+     "size": 34,
+     "kind": "shout"
     }
    ]
   },
   {
-   "gap": 160,
+   "gap": 220,
    "full": true,
    "art": {
-    "size": "1024x1536",
+    "size": "1536x1024",
     "cast": [
-     "june"
+     "june",
+     "jo"
     ],
-    "prompt": "June in her own cozy kitchen on a video call, proudly holding up a worn handwritten recipe card (the writing abstract and unreadable) and a big wooden spoon, beaming; an old enamel stew pot simmers on the stove behind her. Warm autumn light through a lace curtain. The phone is out of frame. The recipe card she holds is blank, plain cream paper with no writing at all. Full-bleed single image, edge to edge, no split frames."
+    "prompt": "In a cozy small apartment kitchen with butter-yellow walls and a few plain New Year's paper streamers, warm evening light: June (exactly as in her character sheet: about 80, short silver curly hair, lavender knit cardigan, reading glasses on a chain) sits at a small table with a big white napkin tucked into her collar, a spoon held upright in one hand, an empty bowl in front of her, looking patiently and drily at Jo (exactly as in her character sheet: auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee), who stands behind the table wringing a dish towel, embarrassed. Both faces visible, plain wall above. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room's plain wall in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos."
    },
    "items": [
     {
      "t": "say",
      "who": "june",
-     "text": "Don't forget my bean stew, dear. It simmers all day!",
-     "x": 420,
-     "y": 60,
-     "w": 460
+     "text": "That was forty minutes ago, dear.",
+     "x": 190,
+     "y": 14,
+     "w": 330,
+     "size": 23
     }
    ]
   },
   {
-   "gap": 160,
+   "gap": 540,
    "full": true,
    "art": {
     "size": "1024x1024",
     "cast": [
-     "jo"
-    ],
-    "prompt": "Comedic shock close-up of Jo in her tiny kitchen, glasses askew, eyes huge, jaw dropped, manga shock lines radiating behind her; a pot lid flies off the crowded stove and a small saucepan is balanced precariously on top of a toaster; steam everywhere. Full-bleed single image, edge to edge, no split frames."
-   },
-   "items": [
-    {
-     "t": "say",
-     "who": "jo",
-     "kind": "shout",
-     "text": "All day?! You're coming at five!",
-     "x": 400,
-     "y": 40,
-     "w": 560,
-     "size": 30
-    },
-    {
-     "t": "sfx",
-     "text": "CLANG",
-     "x": 640,
-     "y": 300,
-     "size": 70,
-     "rot": -10,
-     "color": "#E63946"
-    }
-   ]
-  },
-  {
-   "gap": 520,
-   "full": true,
-   "art": {
-    "size": "1024x1536",
-    "cast": [
-     "jo"
-    ],
-    "prompt": "Jo on tiptoe on a small step stool, reaching into a high kitchen cupboard and pulling down a dusty, unopened plain cardboard box tied with a faded red gift ribbon; a beam of light catches the floating dust; her face lights up in a hopeful, comic eureka moment. Full-bleed single image, edge to edge, no split frames."
-   },
-   "items": [
-    {
-     "t": "say",
-     "who": "jo",
-     "text": "Grandma's gift from last Christmas. Still in the box.",
-     "x": 420,
-     "y": 60,
-     "w": 460
-    }
-   ]
-  },
-  {
-   "gap": 160,
-   "full": true,
-   "art": {
-    "size": "1024x1536",
-    "cast": [
-     "jo"
-    ],
-    "prompt": "In the tiny kitchen, a gleaming stainless electric pressure cooker with a black lid and a small blank front control panel sits on the one clear corner of the counter, lid locked, a calm glow around it, while the crowded stove still bubbles behind; in the foreground Jo has finally sat down on a kitchen stool, eyes closed, holding a mug of tea with both hands, blissfully relieved. Warm golden light. Full-bleed single image, edge to edge, no split frames."
-   },
-   "items": [
-    {
-     "t": "narr",
-     "text": "Owners praise its speed: one pot for rice, beans, stews, soup, yogurt.",
-     "x": 30,
-     "y": 30,
-     "w": 580
-    }
-   ]
-  },
-  {
-   "gap": 160,
-   "full": true,
-   "art": {
-    "size": "1024x1536",
-    "cast": [
      "vera"
     ],
-    "prompt": "Vera leans into the scene beside a gleaming stainless electric pressure cooker with a black lid, one hand raised like a friendly teacher sharing a secret with the viewer, a soft autumn-gold glow and a few drifting maple leaves around her; calm, confident, warm. Full-bleed single image, edge to edge, no split frames."
+    "prompt": "Dynamic impact panel, square: Vera (exactly as in her character sheet: long straight dark-brown hair, navy blazer over an emerald-green top) seen from the waist up, leaning in, playful but firm, holding a plain round kitchen timer with a blank face toward the viewer in one hand, the other palm raised. Her whole face is visible. Behind her one single uninterrupted radial burst of warm orange and cream light lines spreading from the center to every edge. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room's plain wall in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
    },
    "items": [
     {
      "t": "say",
      "who": "vera",
-     "text": "Want one? List is $109.99. Last Black Friday: about 36% off.",
-     "x": 420,
-     "y": 50,
-     "w": 480
+     "text": "Ten minutes is only the MIDDLE!",
+     "x": 470,
+     "y": 36,
+     "w": 560,
+     "size": 32,
+     "kind": "shout"
     },
     {
-     "t": "narr",
-     "text": "Instant Pot's store, Nov 17, 2026; Bob Vila, Nov 28, 2025.",
-     "x": 30,
-     "y": 200,
-     "w": 560,
-     "size": 22,
-     "dark": true
+     "t": "sfx",
+     "text": "!!",
+     "x": 90,
+     "y": 620,
+     "size": 100,
+     "rot": -8
     }
    ]
   },
   {
-   "gap": 520,
-   "full": true,
-   "art": {
-    "size": "1024x1536",
-    "cast": [
-     "jo",
-     "june"
-    ],
-    "prompt": "Evening at the apartment door: Jo, apron on and a little flushed but smiling, opens the door; June stands in the hallway in a lavender coat holding a pie, sniffing the air with delighted surprise; behind Jo in the tiny kitchen the stainless electric pressure cooker sits on the counter with its lid on and a gentle wisp of steam. Warm golden light spilling into the hall. Full-bleed single image, edge to edge, no split frames."
-   },
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
    "items": [
     {
-     "t": "say",
-     "who": "june",
-     "text": "Is that... my bean stew?",
-     "x": 400,
-     "y": 60,
-     "w": 420
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Where a 10-minute recipe goes",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Building pressure",
+       "up to 30 min",
+       "#C9781B"
+      ],
+      [
+       "Cooking",
+       "the 10 on the recipe",
+       "#1E8E5A"
+      ],
+      [
+       "Natural release",
+       "up to 40 min",
+       "#C9781B"
+      ],
+      [
+       "All in",
+       "up to 80 min",
+       "#1B2A41"
+      ]
+     ]
     },
     {
-     "t": "say",
-     "who": "jo",
-     "text": "Made in your present, Grandma.",
-     "x": 460,
-     "y": 200,
-     "w": 400
+     "t": "text",
+     "text": "Instant Pot Duo manual, Sept 30, 2025 (“up to 30 minutes”; “up to 40 minutes or more”). The sum is ours. Quick release is faster, for foods that allow it.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
     }
    ]
   },
   {
-   "gap": 520,
+   "gap": 600,
    "full": true,
    "art": {
     "size": "1536x1024",
@@ -193,24 +141,325 @@
      "jo",
      "june"
     ],
-    "prompt": "Heartwarming Thanksgiving night: Jo and June sit side by side at a small candlelit table in the tiny apartment, crowded with a roast turkey, a pie and bowls of steaming bean stew; June rests her hand over Jo's and both laugh warmly; city lights twinkle at dusk through the window. Cozy amber and cranberry glow. Full-bleed single image, edge to edge, no split frames."
+    "prompt": "In a cozy small apartment kitchen with butter-yellow walls and a few plain New Year's paper streamers, warm evening light: a plain unbranded round stainless-steel electric pressure cooker with a black locking lid and a completely blank dark front panel on the counter with a soft stream of white steam puffing sideways from under the edge of its lid. Jo (exactly as in her character sheet: auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) leans back from it at a safe distance holding up a wooden spoon like a tiny sword, alarmed; June (exactly as in her character sheet: about 80, short silver curly hair, lavender knit cardigan, reading glasses on a chain) sits calmly behind her at the table. Both faces visible, plain wall above. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room's plain wall in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Still no pressure.",
+     "x": 30,
+     "y": 20,
+     "w": 300
+    },
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "Why is it hissing?",
+     "x": 600,
+     "y": 16,
+     "w": 280,
+     "size": 24
+    },
+    {
+     "t": "sfx",
+     "text": "fssst",
+     "x": 120,
+     "y": 210,
+     "size": 44,
+     "rot": -8
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "june",
+     "jo"
+    ],
+    "prompt": "In a cozy small apartment kitchen with butter-yellow walls and a few plain New Year's paper streamers, warm evening light: June (exactly as in her character sheet: about 80, short silver curly hair, lavender knit cardigan, reading glasses on a chain) proudly holds up her forearm, wearing a wide translucent milky-white silicone ring as an oversized bangle on her wrist, smiling sweetly. Jo (exactly as in her character sheet: auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) stares at the bangle, both hands on her cheeks, mouth open. Behind them a plain unbranded round stainless-steel electric pressure cooker with a black locking lid and a completely blank dark front panel with its lid off, resting on the counter. Both faces visible, plain wall above. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room's plain wall in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only. Jo's hair is bright reddish-auburn (copper red), clearly red, never brown or black."
    },
    "items": [
     {
      "t": "say",
      "who": "june",
-     "text": "I always spent Thanksgiving stirring that pot.",
-     "x": 560,
-     "y": 40,
-     "w": 420
+     "text": "This bracelet? It was in the dishwasher.",
+     "x": 225,
+     "y": 10,
+     "w": 370,
+     "size": 22
     },
     {
      "t": "say",
      "who": "jo",
-     "text": "This year, you just sit with me.",
-     "x": 600,
-     "y": 180,
-     "w": 400
+     "text": "Grandma. That's the SEAL.",
+     "x": 620,
+     "y": 12,
+     "w": 250,
+     "size": 22
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Lid won't seal? Check two things",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "The silicone ring",
+       "in, flat, no puckers",
+       "#1E8E5A"
+      ],
+      [
+       "Thin liquid, 6-quart",
+       "at least 1½ cups",
+       "#1E8E5A"
+      ],
+      [
+       "Swap the ring",
+       "every 12–18 months",
+       "#1B2A41"
+      ],
+      [
+       "New ring",
+       "$9.99 at Instant Pot",
+       "#1B2A41"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Instant Pot Duo manual, Sept 30, 2025; ring price at Instant Pot's store, Dec 24, 2026. The manual says a missing or damaged ring lets steam out at the side.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "june",
+     "jo"
+    ],
+    "prompt": "In a cozy small apartment kitchen with butter-yellow walls and a few plain New Year's paper streamers, warm evening light: June (exactly as in her character sheet: about 80, short silver curly hair, lavender knit cardigan, reading glasses on a chain) bites hard into a whole thick orange carrot stick lifted from a bowl of pale stew, one eye shut from the crunch, comic motion lines. Jo (exactly as in her character sheet: auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) watches holding a ladle, wincing. Both faces visible, plain wall above. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room's plain wall in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only. Jo's hair is bright reddish-auburn (copper red), clearly red, never brown or black."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "America's Test Kitchen slow-cooked a stew in a Duo for 8 hours.",
+     "x": 30,
+     "y": 16,
+     "w": 360,
+     "size": 21
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Still raw!",
+     "x": 650,
+     "y": 16,
+     "w": 200,
+     "size": 24
+    },
+    {
+     "t": "sfx",
+     "text": "CRUNCH",
+     "x": 470,
+     "y": 190,
+     "size": 48,
+     "rot": 8
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "vera",
+     "jo"
+    ],
+    "prompt": "In a cozy small apartment kitchen with butter-yellow walls and a few plain New Year's paper streamers, warm evening light: Vera (exactly as in her character sheet: long straight dark-brown hair, navy blazer over an emerald-green top) stands beside the counter, one hand presenting a plain unbranded round stainless-steel electric pressure cooker with a black locking lid and a completely blank dark front panel with its lid off and a bowl of fluffy white rice beside it, smiling like a friendly teacher; Jo (exactly as in her character sheet: auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) next to her takes notes on a small blank notepad, relieved. Both faces visible in the lower two thirds; the upper third is plain wall. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room's plain wall in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Rice, beans, chili: yes. Slow cooking: no.",
+     "x": 230,
+     "y": 14,
+     "w": 390,
+     "size": 23
+    },
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "So press the other button.",
+     "x": 625,
+     "y": 20,
+     "w": 270,
+     "size": 22
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "What three test kitchens say",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Good Housekeeping",
+       "Best Value; tender rice",
+       "#1E8E5A"
+      ],
+      [
+       "America's Test Kitchen",
+       "rice, searing: good",
+       "#1E8E5A"
+      ],
+      [
+       "America's Test Kitchen",
+       "slow cooking: poor",
+       "#C9781B"
+      ],
+      [
+       "Reviewed",
+       "middle of the pack",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Good Housekeeping, Nov 9, 2026; America's Test Kitchen, May 14, 2025; Reviewed, Nov 12, 2025. They disagree, so the price decides.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "june",
+     "jo",
+     "vera"
+    ],
+    "prompt": "In a cozy small apartment kitchen with butter-yellow walls and a few plain New Year's paper streamers, warm evening light, at the small table: Jo (exactly as in her character sheet: auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) sits at a plain laptop seen from behind with a completely blank lid; June (exactly as in her character sheet: about 80, short silver curly hair, lavender knit cardigan, reading glasses on a chain) sits next to her knitting a very long lavender scarf, serene; Vera (exactly as in her character sheet: long straight dark-brown hair, navy blazer over an emerald-green top) leans in between them, holding up one finger. All three faces visible, plain wall above. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room's plain wall in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "$109.99 is full price. Wait for a sale.",
+     "x": 215,
+     "y": 10,
+     "w": 350,
+     "size": 22
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "I'm good at waiting.",
+     "x": 640,
+     "y": 14,
+     "w": 250,
+     "size": 22
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "june",
+     "jo"
+    ],
+    "prompt": "In a cozy small apartment kitchen with butter-yellow walls and a few plain New Year's paper streamers, warm evening light, now night with soft colorful fireworks blurred through the window: Jo (exactly as in her character sheet: auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) ladles thick red bean chili into bowls, beaming; June (exactly as in her character sheet: about 80, short silver curly hair, lavender knit cardigan, reading glasses on a chain) tastes a spoonful with eyes closed in bliss, napkin still in her collar. a plain unbranded round stainless-steel electric pressure cooker with a black locking lid and a completely blank dark front panel stands open on the table. Both faces visible, plain wall above. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room's plain wall in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Eighty minutes later.",
+     "x": 30,
+     "y": 20,
+     "w": 320
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Best ten-minute chili I ever waited for.",
+     "x": 590,
+     "y": 10,
+     "w": 370,
+     "size": 22
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "vera",
+     "jo",
+     "june"
+    ],
+    "prompt": "Happy ending, medium shot from the waist up, the characters large in the lower two thirds of the frame, in a cozy small apartment kitchen with butter-yellow walls and a few plain New Year's paper streamers, warm evening light: Vera (exactly as in her character sheet: long straight dark-brown hair, navy blazer over an emerald-green top) smiles and points toward the viewer; Jo (exactly as in her character sheet: auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) beside her raises a ladle; June (exactly as in her character sheet: about 80, short silver curly hair, lavender knit cardigan, reading glasses on a chain) proudly shows a wide milky-white silicone ring on her wrist like a bangle, with a cheeky grin. All three faces visible, plain wall above. The scene fills the whole image from the very top edge to the bottom: the upper part shows the same room's plain wall in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only. Jo's hair is bright reddish-auburn (copper red), clearly red, never brown or black."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Send this to whoever's cooking tonight!",
+     "x": 200,
+     "y": 8,
+     "w": 320,
+     "size": 21
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "I'm keeping the bracelet.",
+     "x": 630,
+     "y": 10,
+     "w": 250,
+     "size": 21
     }
    ]
   }

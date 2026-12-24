@@ -44,19 +44,24 @@
     "posts/2026-10-instant-pot-duo-6-quart",
     "instant-pot-duo"
    ],
-   "model": "Duo 6-quart, model IP-DUO60 or 112-0170-01; not the Duo Plus or the 8-quart.",
-   "street": "List $109.99 at Instant Pot's store; no discount on the day (Nov 17, 2026)",
+   "model": "Duo 6-quart 7-in-1, model 112-0170-01 (Duo 60 v5; older stock says IP-DUO60); not the 9-in-1 Duo Plus or the 8-quart.",
+   "street": "$109.99 at Instant Pot's store, no discount (Dec 24, 2026); Home Depot $99.99 (search result, undated)",
    "good": "under $80",
    "great": "$70 or less",
    "verdict": "wait",
-   "why": "Black Friday is November 27 and Cyber Monday November 30. Instant Pot's store showed no discount on November 17, 2026, and the reported 2025 Black Friday cut was about 36% off for the Duo 6-quart (Bob Vila, Nov 28, 2025), about $70 against the list.",
-   "sources": "Instant Pot store product page, fetched Nov 17, 2026; Bob Vila Black Friday 2025 deals (Nov 28, 2025); Digital Trends (Oct 2025)",
-   "checked": "2026-11-17",
+   "why": "Full price, and the newer Rio 6-quart was $89.99 at Target the same day. Posted sales of roughly 36% or more have come round several times a year; no after-Christmas sale is announced.",
+   "sources": "Instant Pot's store and Target product pages read Dec 24, 2026; Slickdeals deal history (percent off only); Home Depot search result, undated",
+   "checked": "2026-12-24",
    "stores": [
     {
      "name": "Instant Pot",
      "url": "https://instantpot.com/products/instant-pot-duo-6qt-multi-use-pressure-cooker",
-     "seen": "$109.99 list, Oct 2026"
+     "seen": "$109.99 list, Dec 24, 2026"
+    },
+    {
+     "name": "The Home Depot",
+     "url": "https://www.homedepot.com/p/Instant-Pot-6-qt-Stainless-Steel-Electric-Pressure-Cooker-112-0170-01/318242480",
+     "seen": "$99.99 in search result"
     },
     {
      "name": "Walmart",
@@ -1231,23 +1236,23 @@
     "duoplus"
    ],
    "model": "Duo Plus 6-quart Whisper Quiet, model 112-0169-01; not Target's 6QT 9-in-1 bundle (112-2356-01) or the older V3 (112-0156-01).",
-   "street": "List $139.99 at Instant Pot's store, no discount; Target $99.99 but out of stock (both Nov 21, 2026)",
+   "street": "List $139.99 at Instant Pot's store, no discount; Target $99.99 but out of stock (both Dec 24, 2026)",
    "good": "under $110",
    "great": "$80 or less",
    "verdict": "wait",
-   "why": "Instant Pot's store shows no sale yet and Target is out of stock; Black Friday 2025 took the Duo Plus 57% off (Bob Vila, Nov 28, 2025), so wait for Nov 27 unless you need it now.",
-   "sources": "instantpot.com and target.com, Nov 21, 2026; Bob Vila (Nov 28, 2025); pressurecookrecipes.com Black Friday 2025 tally",
-   "checked": "2026-11-21",
+   "why": "Full price at Instant Pot's store and out of stock at Target, and it has gone more than half off in past holiday sales (Bob Vila, Nov 28, 2025). Wait for the next one.",
+   "sources": "instantpot.com and target.com product pages, Dec 24, 2026; Bob Vila (Nov 28, 2025)",
+   "checked": "2026-12-24",
    "stores": [
     {
      "name": "Instant Pot",
      "url": "https://instantpot.com/products/instant-pot-duo-plus-6qt-multi-use-pressure-cooker-whisper-quiet",
-     "seen": "$139.99 list, Nov 21, 2026"
+     "seen": "$139.99 list, Dec 24, 2026"
     },
     {
      "name": "Target",
      "url": "https://www.target.com/p/instant-pot-6qt-duo-plus-with-whisper-quiet-pressure-cooker/-/A-94612737",
-     "seen": "$99.99, out of stock, Nov 21, 2026"
+     "seen": "$99.99, out of stock, Dec 24, 2026"
     },
     {
      "name": "Walmart",
@@ -4731,6 +4736,7 @@
   }
  ],
  "changelog": [
+  "Dec 24, 2026: Instant Pot Duo 6-quart re-checked for the improve day. $109.99 at Instant Pot's store, no discount; Target's Duo listing is gone, and its Rio 6-quart is $89.99. Lines stay under $80 / $70 or less, verdict wait. Duo Plus 6-quart also re-checked: $139.99 at Instant Pot, out of stock at Target, wait. No CPSC recall of any Instant Pot Duo.",
   "Dec 23, 2026: LUXE NEO 185 re-checked for the improve day. $49.99 at LUXE and Target; Home Depot ($42.47), Walmart ($44.99) and Lowe's ($45.99) showed less in undated search results. Lines stay under $45 / under $40, verdict now ok (no after-Christmas sale announced). No CPSC recall of any bidet.",
   "Dec 22, 2026: Beckham Hotel Collection pillows re-checked for the improve day. Still $69.99 at Beckham's own store (list $89.99); Walmart's queen pair shows $45.99 but out of stock in search results; no Black Friday 2026 price found outside Amazon. Lines stay under $45 / about $35, verdict wait. No CPSC recall for Beckham, Utopia or Coop pillows.",
   "Dec 21, 2026: NOCO GB40 re-checked for the improve day. $99.95 at NOCO, Walmart and Home Depot, $99.99 at AutoZone, $134.99 at Tractor Supply; Walmart sold it for $50 on Nov 28, 2026 (DealNews). Lines now $75 / $60; verdict ok (was buy at the old lines). No CPSC recall for NOCO; CPSC warned on Hererod PW40/EW40 jump starters on Sep 17, 2026.",
