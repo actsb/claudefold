@@ -2,7 +2,7 @@
  [
   {
    "who": "narrator",
-   "text": "Can your dash cam erase your crash in hours?"
+   "text": "Your dash cam can erase your crash in hours!"
   }
  ],
  [
@@ -14,7 +14,7 @@
  [
   {
    "who": "sam",
-   "text": "It saw that!"
+   "text": "Ha! The dash cam saw that!"
   }
  ],
  [
@@ -32,17 +32,17 @@
  [
   {
    "who": "sam",
-   "text": "And kept my singing instead?"
+   "text": "And it kept my singing?"
   }
  ],
  [
   {
    "who": "vera",
-   "text": "There's a lock button?"
+   "text": "Bumped? Press the lock button!"
   },
   {
-   "who": "narrator",
-   "text": "Press it after any bump!"
+   "who": "sam",
+   "text": "There's a button?!"
   }
  ],
  [
@@ -63,7 +63,7 @@
  ],
  [
   {
-   "who": "vera",
+   "who": "sam",
    "text": "My witness gets paid in biscuits."
   }
  ],
@@ -74,7 +74,7 @@
   },
   {
    "who": "narrator",
-   "text": "Find the REDTIGER F7NP on Verdict Picks to ask..."
+   "text": "The REDTIGER F7NP guide is on Verdict Picks, because..."
   }
  ]
 ]
