@@ -246,7 +246,18 @@
   "title": "Turkey Bus Tours: Ask About Shopping Stops",
   "at": "2026-12-31T14:30:00-05:00",
   "post": "turkey",
-  "captions": []
+  "captions": [
+   "ar",
+   "de",
+   "en",
+   "es",
+   "fr",
+   "id",
+   "it",
+   "pt",
+   "ru",
+   "tr"
+  ]
  },
  "s13-antalya-museum": {
   "video": "mtT1dI3WnNY",
@@ -319,10 +330,17 @@
   "at": "2026-12-30T12:30:00-05:00",
   "post": "hub",
   "captions": [
+   "ar",
+   "de",
    "en",
    "es",
    "fr",
-   "pt"
+   "hi",
+   "id",
+   "it",
+   "pt",
+   "ru",
+   "tr"
   ]
  },
  "long2-turkey": {
