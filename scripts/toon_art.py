@@ -29,7 +29,7 @@ CAST = {
 }
 
 NATIVE = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-NATIVE_MODEL = os.environ.get("TOON_IMAGE_MODEL", "gemini-3-pro-image")
+NATIVE_MODEL = os.environ.get("TOON_IMAGE_MODEL", "gemini-nano-banana-3")
 RATIO = {"1536x1024": "3:2", "1024x1536": "2:3", "1024x1024": "1:1"}
 
 def gen_native(prompt, size, refs=()):
