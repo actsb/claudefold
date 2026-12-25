@@ -1,0 +1,492 @@
+{
+ "id": "ep34",
+ "series": "Verdict Picks Toon",
+ "episode": "Episode 34 · The missing crash",
+ "ai_art": true,
+ "title": "Biscuit, Star Witness",
+ "subtitle": "A runaway cart, a proud dash cam, and a crash that vanished.",
+ "end": "The REDTIGER F7NP below: how long clips last, what fails first, and the price to wait for.",
+ "style": "Crisp winter palette: pale lavender sky, soft snow blue, mustard yellow and warm lamp light.",
+ "panels": [
+  {
+   "gap": 120,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Inside a parked small car on a snowy winter afternoon, seen from the dashboard looking at the front seats, plain pale-gray headliner and soft snowy light above: Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) sits in the driver's seat gripping a plain smartphone with a blank gray screen in both hands, staring at it in wide-eyed comic horror, mouth open; Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) sits on the passenger seat, head tilted, looking at the same phone. a small plain black unbranded dash camera on the windshield behind the rearview mirror is visible at the edge. Very funny, dynamic low angle. The upper third is plain car ceiling. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Where's my CRASH?!",
+     "x": 400,
+     "y": 40,
+     "w": 540,
+     "size": 36,
+     "kind": "shout"
+    }
+   ]
+  },
+  {
+   "gap": 520,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "A snowy supermarket parking lot at dusk, plain pale lavender winter sky above, a few warm lamps: a runaway empty metal shopping cart has just rolled into the rear bumper of a plain small light-blue hatchback with no brand badges and a blank white license plate, leaving a small dent, tiny impact lines; Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) stands a few steps away with a grocery bag, arms out in dismay, small groceries tumbling; Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) watches from the car's rear window with ears up. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "Eight days earlier.",
+     "x": 30,
+     "y": 18,
+     "w": 320
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Ha! The dash cam saw that.",
+     "x": 600,
+     "y": 16,
+     "w": 300,
+     "size": 23
+    },
+    {
+     "t": "sfx",
+     "text": "CLONK",
+     "x": 420,
+     "y": 330,
+     "size": 46,
+     "rot": -8
+    }
+   ]
+  },
+  {
+   "gap": 540,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "vera"
+    ],
+    "prompt": "Dynamic impact panel, square: Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top) seen from the waist up, leaning in, playful but firm, drawing a big circle in the air with one finger that leaves a glowing arrow loop trail, the other hand on her hip. Her whole face is visible. Behind her one single uninterrupted radial burst of cool blue and cream light lines spreading from the center to every edge, the burst reaching all the way to the top edge; her head is in the middle of the picture with only burst lines above it. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "It recorded right OVER it!",
+     "x": 440,
+     "y": 36,
+     "w": 600,
+     "size": 33,
+     "kind": "shout"
+    },
+    {
+     "t": "sfx",
+     "text": "!!",
+     "x": 90,
+     "y": 620,
+     "size": 100,
+     "rot": -8
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Hours until the loop comes round",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "32GB card",
+       "about 1.5–2 hours",
+       "#C9781B"
+      ],
+      [
+       "64GB card",
+       "3–4 hours",
+       "#C9781B"
+      ],
+      [
+       "128GB card",
+       "6–8 hours",
+       "#1E8E5A"
+      ],
+      [
+       "256GB card",
+       "12 hours or more",
+       "#1E8E5A"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "REDTIGER's July 21, 2026 estimate for its front-and-rear 4K + 1080P cameras, not a measurement; the 32GB row is our scaling. When the card is full, the oldest unlocked clips go first.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Inside a moving small car at night, seen from the dashboard toward the front seats, dark blue plain ceiling above and soft street-light bokeh: Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) in the driver's seat sings with his whole heart, eyes on the road, one hand on the wheel, the other raised dramatically; Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) on the passenger seat presses both long ears down with his paws, suffering. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "What it kept instead:",
+     "x": 30,
+     "y": 18,
+     "w": 330
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "And IIII-eee-IIII...",
+     "x": 620,
+     "y": 18,
+     "w": 300,
+     "size": 24
+    },
+    {
+     "t": "sfx",
+     "text": "♪ ♫",
+     "x": 100,
+     "y": 220,
+     "size": 60,
+     "rot": -10
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "vera",
+     "sam"
+    ],
+    "prompt": "Inside a parked small car in soft winter daylight, seen from the back seat between the front seats toward the windshield, plain pale sky through the glass: Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top) in the passenger seat turns and points one finger at the button of a small plain black unbranded dash camera on the windshield behind the rearview mirror; Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) in the driver's seat looks at it amazed, hand on forehead. Both faces visible in the lower two thirds. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Bumped? Press the lock button.",
+     "x": 225,
+     "y": 14,
+     "w": 370,
+     "size": 23
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "There's a BUTTON?",
+     "x": 630,
+     "y": 22,
+     "w": 260,
+     "size": 23
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "After any bump, before you drive on",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "1. Lock the clip",
+       "short press: Up button",
+       "#1E8E5A"
+      ],
+      [
+       "2. Copy it",
+       "to your phone",
+       "#1E8E5A"
+      ],
+      [
+       "3. Can't find it?",
+       "try the parking folder",
+       "#C9781B"
+      ],
+      [
+       "4. Do not",
+       "format the card",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "REDTIGER F7NP manual V2.6 (Nov 25, 2025) and FAQ, read Dec 25, 2026. Formatting deletes everything, locked clips included.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "A small light-blue unbranded car seen from the side bouncing comically over a pothole on a snowy street, all four wheels just off the ground, Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) at the wheel startled with hair flying up, Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) floating in mid-air beside him inside the car, ears straight up, visible through the big side windows. The car is in the lower half; one continuous pale lavender winter sky with treetops fills the upper half with no line across it. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "G-sensor on High.",
+     "x": 30,
+     "y": 18,
+     "w": 290
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Now it's saving every pothole!",
+     "x": 590,
+     "y": 14,
+     "w": 330,
+     "size": 23
+    },
+    {
+     "t": "sfx",
+     "text": "BONK",
+     "x": 110,
+     "y": 330,
+     "size": 50,
+     "rot": -10
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "vera",
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "By a plain small light-blue hatchback with no brand badges and a blank white license plate in a snowy driveway, plain pale sky above: Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top) smiles like a friendly teacher, holding one hand flat at a middle height between low and high; Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) copies the gesture seriously; Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) sits between them holding up one paw at the same height. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Medium. Locked clips fill the card too.",
+     "x": 240,
+     "y": 12,
+     "w": 400,
+     "size": 23
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Medium. Like my singing.",
+     "x": 640,
+     "y": 18,
+     "w": 270,
+     "size": 22
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "The budget pick, honestly",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Consumer Reports",
+       "its top pick (via BGR)",
+       "#1E8E5A"
+      ],
+      [
+       "Night video",
+       "mid-pack (via Quartz)",
+       "#C9781B"
+      ],
+      [
+       "Native 4K?",
+       "its own pages disagree",
+       "#C9781B"
+      ],
+      [
+       "REDTIGER's store",
+       "4.7 of 5, 998 reviews",
+       "#1E8E5A"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "BGR, Jan 26, 2026; Quartz, Oct 1, 2026; REDTIGER's Oct 7, 2026 article (“upscaled” and “natively”) and store reviews, read Dec 25, 2026.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "vera",
+     "biscuit"
+    ],
+    "prompt": "Cozy living room, warm evening lamp light, plain warm wall above, a few plain paper New Year streamers: Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) sits on a couch with a plain laptop seen from behind with a completely blank lid; Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top), with light fair skin, leans over the couch back holding up one finger; Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) rests his chin on the laptop's edge. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "It was $40 less in November.",
+     "x": 235,
+     "y": 4,
+     "w": 440,
+     "size": 22
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "So we wait. And I park far from carts.",
+     "x": 625,
+     "y": 12,
+     "w": 300,
+     "size": 22
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Inside a parked small car, seen from the back seat toward the windshield, American left-hand-drive car with the steering wheel on the LEFT side of the picture; the car's plain dark-gray ceiling fills the whole upper part of the picture up to the top edge; an empty metal shopping cart rolling away outside: Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) standing on the center console stretches up and presses the button of a small plain black unbranded dash camera on the windshield behind the rearview mirror with one paw, very proud; Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) in the driver's seat, turned in profile, his warm brown skin and very short dark curly hair clearly visible, stares at the dog, mouth open, delighted. The passenger seat is empty. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "The next cart.",
+     "x": 30,
+     "y": 18,
+     "w": 260
+    },
+    {
+     "t": "sfx",
+     "text": "click!",
+     "x": 470,
+     "y": 60,
+     "size": 52,
+     "rot": -6,
+     "color": "#1E8E5A"
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "He LOCKED it!",
+     "x": 650,
+     "y": 130,
+     "w": 240,
+     "size": 24
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "vera",
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Happy ending, medium shot, the characters in the lower two thirds, beside a plain small light-blue hatchback with no brand badges and a blank white license plate in a snowy lot with a plain pale lavender sky above: Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top) smiles and points toward the viewer; Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) beside her laughs, holding up a plain blank smartphone; Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) sits on the car hood wearing a tiny plain necktie, chin high, with a bone-shaped dog treat in his mouth. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Send this to whoever drives you around!",
+     "x": 210,
+     "y": 8,
+     "w": 350,
+     "size": 21
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "My witness gets paid in biscuits.",
+     "x": 625,
+     "y": 10,
+     "w": 300,
+     "size": 21
+    }
+   ]
+  }
+ ]
+}

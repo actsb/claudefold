@@ -759,24 +759,24 @@
     "posts/2026-10-redtiger-f7np-dash-cam",
     "redtiger-f7np"
    ],
-   "model": "F7NP front and rear; the bundle with a 128GB card costs more than the camera alone.",
-   "street": "REDTIGER's store $93.49 without a card (crossed-out $129.99) and $109.99 with a 128GB card (crossed-out $169.99), Nov 19, 2026",
+   "model": "F7NP, 4K front (REDTIGER's pages disagree on native or upscaled) and 1080P rear; not the F7NS, F7N or F7NP-EX. The bundle with a 128GB card costs $20 more than the camera alone.",
+   "street": "REDTIGER's store $149.99 with a 128GB card and $129.99 without (5% less in the cart), Dec 25, 2026",
    "good": "under $110",
    "great": "$100 or less",
-   "verdict": "buy",
-   "why": "On Nov 19, 2026, the first day of REDTIGER's announced Nov 19–30 Black Friday sale, its own store showed $93.49 without a card and $109.99 with a 128GB card: both inside our lines, and official-store orders get 18+6 months of warranty. Past cuts went little deeper (35%–43% off list, late 2025).",
-   "sources": "redtigercam.com, Nov 19, 2026; AndroidGuys, Nov 17, 2026; 9to5Toys, 2025",
-   "checked": "2026-11-19",
+   "verdict": "wait",
+   "why": "$40 more than from Nov 19 through Black Friday, when the same bundle was $109.99. If you need it now, REDTIGER says it refunds the difference if its own price drops within 30 days.",
+   "sources": "redtigercam.com product page, cart and return policy, Dec 25, 2026; REDTIGER blog, Nov 26, 2026; 9to5Toys, Nov 24, 2026",
+   "checked": "2026-12-25",
    "stores": [
     {
      "name": "REDTIGER",
      "url": "https://www.redtigercam.com/products/redtiger-f7np-4k-dash-cam",
-     "seen": "$93.49 without card, $109.99 with 128GB, Nov 19, 2026"
+     "seen": "$149.99 with 128GB, $129.99 without, Dec 25, 2026"
     },
     {
      "name": "Walmart",
      "url": "https://www.walmart.com/ip/882125614",
-     "seen": "Listing seen in search; price did not load, Nov 19, 2026"
+     "seen": "$129.99 in search result, undated"
     }
    ]
   },
@@ -2800,25 +2800,25 @@
   {
    "key": "redtiger-f7np-nov20-2026",
    "category": "car",
-   "name": "REDTIGER F7NP 4K Dash Cam (deal check, Nov 20)",
+   "name": "REDTIGER F7NP 4K Dash Cam (deal check)",
    "guide": "fake-deal-check",
    "card": [
     "posts/2026-11-how-to-tell-if-a-black-friday-deal-is-real",
     "redtiger-f7np"
    ],
-   "model": "F7NP front and rear (front camera listed by REDTIGER as 4K upscaled); not the F7NS or F7N.",
-   "street": "REDTIGER $93.49 without a card and $109.99 with a 128GB card (crossed out $129.99 / $169.99), Nov 20, 2026; Walmart $129.99 “was $199.99” (search result)",
+   "model": "F7NP, 4K front (REDTIGER's pages disagree on native or upscaled) and 1080P rear; not the F7NS, F7N or F7NP-EX. The bundle with a 128GB card costs $20 more than the camera alone.",
+   "street": "REDTIGER's store $149.99 with a 128GB card and $129.99 without (5% less in the cart), Dec 25, 2026",
    "good": "under $110",
    "great": "$100 or less",
-   "verdict": "buy",
-   "why": "The crossed-out price has moved from $157.13 (Nov 2025) to $129.99–$199.99, so ignore it; REDTIGER's Nov 19–30 sale puts the real price inside our lines, and last year's best was about $99.99 with a code.",
-   "sources": "redtigercam.com, fetched Nov 20, 2026; REDTIGER sponsored post, Nov 27, 2025; AndroidGuys, Nov 17, 2026",
-   "checked": "2026-11-20",
+   "verdict": "wait",
+   "why": "$40 more than from Nov 19 through Black Friday, when the same bundle was $109.99. If you need it now, REDTIGER says it refunds the difference if its own price drops within 30 days.",
+   "sources": "redtigercam.com product page, cart and return policy, Dec 25, 2026; REDTIGER blog, Nov 26, 2026; 9to5Toys, Nov 24, 2026",
+   "checked": "2026-12-25",
    "stores": [
     {
      "name": "REDTIGER",
      "url": "https://www.redtigercam.com/products/redtiger-f7np-4k-dash-cam",
-     "seen": "$93.49 / $109.99 with 128GB, Nov 20, 2026"
+     "seen": "$149.99 with 128GB, $129.99 without, Dec 25, 2026"
     },
     {
      "name": "Walmart",
@@ -4736,6 +4736,7 @@
   }
  ],
  "changelog": [
+  "Dec 25, 2026: REDTIGER F7NP re-checked for the improve day. $149.99 with a 128GB card and $129.99 without at REDTIGER's store (5% less in the cart), up from $109.99 and $93.49 in November; hardwire kit now included there. Lines stay under $110 / $100 or less, verdict now wait (was buy). No CPSC recall of REDTIGER found.",
   "Dec 24, 2026: Instant Pot Duo 6-quart re-checked for the improve day. $109.99 at Instant Pot's store, no discount; Target's Duo listing is gone, and its Rio 6-quart is $89.99. Lines stay under $80 / $70 or less, verdict wait. Duo Plus 6-quart also re-checked: $139.99 at Instant Pot, out of stock at Target, wait. No CPSC recall of any Instant Pot Duo.",
   "Dec 23, 2026: LUXE NEO 185 re-checked for the improve day. $49.99 at LUXE and Target; Home Depot ($42.47), Walmart ($44.99) and Lowe's ($45.99) showed less in undated search results. Lines stay under $45 / under $40, verdict now ok (no after-Christmas sale announced). No CPSC recall of any bidet.",
   "Dec 22, 2026: Beckham Hotel Collection pillows re-checked for the improve day. Still $69.99 at Beckham's own store (list $89.99); Walmart's queen pair shows $45.99 but out of stock in search results; no Black Friday 2026 price found outside Amazon. Lines stay under $45 / about $35, verdict wait. No CPSC recall for Beckham, Utopia or Coop pillows.",

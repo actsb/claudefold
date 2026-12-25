@@ -2,82 +2,96 @@
  {
   "type": "steps",
   "name": "howto",
-  "title": "The REDTIGER F7NP in five minutes",
-  "sub": "Six steps from box to first clip, drawn from the F7NP guides and owner tips",
-  "footer": "Sources: REDTIGER F7NP manual and brand guides; owner tips on DashCamTalk. Read your own manual.",
+  "title": "Set up the F7NP so it saves the right clip",
+  "sub": "Six steps from the F7NP manual V2.6 and REDTIGER's help pages",
+  "footer": "Sources: REDTIGER F7NP manual V2.6 (Nov 25, 2025), F7NP FAQ and loop-recording article, read Dec 25, 2026.",
   "items": [
    {
     "head": "Mount",
-    "body": "Behind the rearview mirror, clear of the wipers."
+    "body": "Behind the mirror, in the wipers' path, out of your view."
    },
    {
-    "head": "Power",
-    "body": "Car charger first; hardwire kit later."
-   },
-   {
-    "head": "Add a card",
-    "body": "High-endurance microSD; format it in-camera."
-   },
-   {
-    "head": "Turn on Wi-Fi",
-    "body": "It is off by default; pair the phone app."
+    "head": "Format the card",
+    "body": "In the camera. It erases everything, locked clips too."
    },
    {
     "head": "Set the clock",
-    "body": "Time zone, GPS stamp; recheck after clock changes."
+    "body": "Time zone and daylight saving are menu settings."
    },
    {
-    "head": "Test it",
-    "body": "Record, play back, then check the card monthly."
+    "head": "Practice the lock",
+    "body": "Short press Up while recording, then copy the clip."
+   },
+   {
+    "head": "G-sensor: Medium",
+    "body": "Too high fills the card; too low can miss a hit."
+   },
+   {
+    "head": "Parking mode",
+    "body": "Off by default, even with the hardwire kit fitted."
    }
   ]
  },
  {
-  "type": "stores",
-  "name": "stores",
-  "title": "Where to buy it: brand store, Amazon or Walmart",
-  "sub": "Brand store checked November 19, 2026; other rows from search results",
-  "footer": "Prices and policies as seen in the month of writing; the buttons show today's.",
+  "type": "matrix",
+  "name": "hours",
+  "title": "How long before the loop records over it?",
+  "sub": "Front and rear video together, unlocked clips",
+  "footer": "Hours: REDTIGER's estimate for its dual 4K + 1080P cameras, July 21, 2026, not a measurement. The 32GB row and the days are our math.",
+  "columns": [
+   {
+    "head": "Card",
+    "w": 180
+   },
+   {
+    "head": "Hours of driving",
+    "w": 270
+   },
+   {
+    "head": "Days at 1 hour a day",
+    "w": 290
+   },
+   {
+    "head": "Days at 2 hours a day",
+    "w": 290
+   }
+  ],
   "rows": [
    {
-    "store": "Brand store",
-    "price": "$93.49–$109.99",
-    "ship": "Not checked",
-    "returns": "Not checked",
-    "note": "18+6-month warranty on official-site orders",
-    "verdict": "win"
+    "verdict": "no",
+    "cells": [
+     "32GB",
+     "about 1.5 to 2",
+     "1 to 2 days",
+     "about 1 day"
+    ]
    },
    {
-    "store": "Amazon",
-    "price": "See today's price",
-    "ship": "Free with Prime",
-    "returns": "Not checked",
-    "note": "Black Friday sale Nov 19–30 announced",
-    "verdict": "ok"
+    "verdict": "ok",
+    "cells": [
+     "64GB",
+     "3 to 4",
+     "3 to 4 days",
+     "about 2 days"
+    ]
    },
    {
-    "store": "Walmart",
-    "price": "Did not load",
-    "ship": "Not checked",
-    "returns": "Not checked",
-    "note": "Marketplace mix; check the seller",
-    "verdict": "ok"
+    "verdict": "win",
+    "cells": [
+     "128GB",
+     "6 to 8",
+     "6 to 8 days",
+     "3 to 4 days"
+    ]
    },
    {
-    "store": "Target",
-    "price": "Not found",
-    "ship": "—",
-    "returns": "—",
-    "note": "No F7NP listing seen",
-    "verdict": "ok"
-   },
-   {
-    "store": "eBay / look-alikes",
-    "price": "Refurb $65–$90",
-    "ship": "Varies",
-    "returns": "Varies",
-    "note": "Uncertain warranty",
-    "verdict": "no"
+    "verdict": "win",
+    "cells": [
+     "256GB",
+     "12 or more",
+     "12 days or more",
+     "6 days or more"
+    ]
    }
   ]
  }

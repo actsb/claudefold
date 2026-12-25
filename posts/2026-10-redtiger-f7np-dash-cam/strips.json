@@ -3,12 +3,12 @@
     {
       "id": "in-real-life",
       "card": "redtiger-f7np",
-      "title": "A day with the REDTIGER F7NP — in real life",
+      "title": "One gentle bump, and the clip that stays",
       "panels": [
         {
           "glyph": "clock",
-          "head": "Dark commute",
-          "text": "Clocks go back Nov 1; the 5 p.m. drive is now after sunset.",
+          "head": "The bump",
+          "text": "A cart taps the bumper. Too soft for the sensor to notice.",
           "host": {
             "pose": "present"
           }
@@ -16,18 +16,18 @@
         {
           "glyph": "check",
           "product": true,
-          "head": "Mount and go",
-          "text": "Mount behind the mirror, plug in, card in: it records on start."
+          "head": "Press lock",
+          "text": "Short press of the Up button, while it still records."
         },
         {
           "glyph": "warning",
-          "head": "Fender bender",
-          "text": "The G-sensor locks the clip; copy it off the card the same day."
+          "head": "Copy it now",
+          "text": "Save the clip to your phone before you drive on."
         },
         {
           "glyph": "sun",
-          "head": "Parking, sorted",
-          "text": "With a hardwire kit the camera keeps watch while you sleep.",
+          "head": "Sleep well",
+          "text": "The loop rolls on. Your clip stays out of it.",
           "host": {
             "pose": "thumbsup"
           }

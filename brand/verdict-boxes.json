@@ -475,5 +475,25 @@
   ],
   "checked": "December 24, 2026",
   "anchor": "cost"
+ },
+ "2026-10-redtiger-f7np-dash-cam": {
+  "pick": "REDTIGER F7NP with a 128GB card, on sale",
+  "why": "Consumer Reports' top dash cam pick, as reported by BGR (January 26, 2026); night video is mid-pack.",
+  "lines": [
+   [
+    "Price line",
+    "$149.99 at REDTIGER's store (December 25, 2026), up from $109.99 in November; good under $110, great at $100 or less."
+   ],
+   [
+    "3-year cost",
+    "About $188 to $215 for driving only, $280 to $361 with parking mode (our math)."
+   ],
+   [
+    "Loop trap",
+    "A 128GB card holds about 6 to 8 hours. Lock the clip and copy it before you drive on."
+   ]
+  ],
+  "checked": "December 25, 2026",
+  "anchor": "compare"
  }
 }
