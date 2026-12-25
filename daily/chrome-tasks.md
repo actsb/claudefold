@@ -308,3 +308,10 @@ Short ep33 was uploaded private and publishes Dec 25, 2026 11:00 New York. No ot
 
 ## Pin the Prof H Lab comment (2026-12-25)
 YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep32 (https://youtu.be/UVviXXdu5hQ), season5 (https://youtu.be/0A86TuJhuT4)
+
+## 33. YouTube Studio items for the scheduled upload of 2026-12-25 (no API for these)
+Short ep34 was uploaded private and publishes Dec 26, 2026 11:00 New York. No other video is waiting (ep11 stays on hold until the next deal event).
+* **ep34** https://youtu.be/tV9rRPatpZ0, "REDTIGER F7NP Dash Cam: It Can Erase Your Crash in 6 Hours 🚗💥", publishes Dec 26, 2026 11:00 New York.
+  * Playlist: Verdict Picks Toon.
+  * Related video: Season 5 (https://youtu.be/0A86TuJhuT4) until Season 6 is up.
+  * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.
