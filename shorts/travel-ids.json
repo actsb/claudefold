@@ -252,6 +252,7 @@
    "en",
    "es",
    "fr",
+   "hi",
    "id",
    "it",
    "pt",
@@ -265,7 +266,19 @@
   "title": "Antalya Museum Is Gone. Its Ticket Price Isn't",
   "at": "2027-01-01T14:30:00-05:00",
   "post": "turkey",
-  "captions": []
+  "captions": [
+   "ar",
+   "de",
+   "en",
+   "es",
+   "fr",
+   "hi",
+   "id",
+   "it",
+   "pt",
+   "ru",
+   "tr"
+  ]
  },
  "s14-balloon-days": {
   "video": "-tB3rIjqEF4",
@@ -273,7 +286,13 @@
   "title": "Cappadocia Balloons: 8 Flying Days in February 2026",
   "at": "2027-01-02T14:30:00-05:00",
   "post": "cappadocia",
-  "captions": []
+  "captions": [
+   "de",
+   "en",
+   "es",
+   "fr",
+   "pt"
+  ]
  },
  "s15-istanbul-pass": {
   "video": "Fg8VlB1CFVs",
