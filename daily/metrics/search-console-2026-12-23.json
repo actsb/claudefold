@@ -1,0 +1,89 @@
+{
+ "site": "https://acts39.blogspot.com/",
+ "incomplete_from": null,
+ "this_week": {
+  "window": [
+   "2026-12-17",
+   "2026-12-23"
+  ],
+  "total": {
+   "clicks": 0,
+   "impressions": 83,
+   "position": 13.2
+  },
+  "us": {
+   "clicks": 0,
+   "impressions": 49,
+   "position": 15.1
+  },
+  "queries": {
+   "site:blogspot.com \"meijer\" \"gift card\" -site:meijer.com": {
+    "clicks": 0,
+    "impressions": 7,
+    "position": 93.3
+   }
+  },
+  "pages": {
+   "/": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 6.0
+   },
+   "/p/best-sellers.html": {
+    "clicks": 0,
+    "impressions": 27,
+    "position": 4.2
+   },
+   "/p/recall-check.html": {
+    "clicks": 0,
+    "impressions": 54,
+    "position": 18.0
+   },
+   "/p/robot-vacuums.html": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 8.0
+   }
+  }
+ },
+ "last_week": {
+  "window": [
+   "2026-12-10",
+   "2026-12-16"
+  ],
+  "total": {
+   "clicks": 0,
+   "impressions": 14,
+   "position": 32.2
+  },
+  "us": {
+   "clicks": 0,
+   "impressions": 10,
+   "position": 35.6
+  },
+  "queries": {
+   "kira smart glasses review": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 64.0
+   },
+   "site:blogspot.com \"meijer\" \"gift card\" -site:meijer.com": {
+    "clicks": 0,
+    "impressions": 4,
+    "position": 81.0
+   }
+  },
+  "pages": {
+   "/p/recall-check.html": {
+    "clicks": 0,
+    "impressions": 10,
+    "position": 37.4
+   },
+   "/p/smart-glasses.html": {
+    "clicks": 0,
+    "impressions": 4,
+    "position": 19.2
+   }
+  }
+ }
+}

@@ -5,7 +5,7 @@ Used by scripts/gsc_report.py, which puts the section in daily/metrics/search-co
 daily/metrics/index-status-<date>.json. Google only tells today's state, so a lookup cannot be made for a past date.
 
 Credentials: those of gsc_report.py plus BLOGGER_REFRESH_TOKEN, for the list of live posts and pages. Values are never printed.
-Google allows 2,000 lookups a day and 600 a minute for this site.
+Google allows 2,000 lookups a day and 600 a minute for this site; one takes about 6 seconds, so 12 at a time is about 115 a minute.
 """
 import collections, concurrent.futures, datetime as dt, json, pathlib, sys, time, urllib.error, urllib.parse, urllib.request
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -53,7 +53,7 @@ def take(gsc_token):
     home = inspect(gsc_token, "/")   # one address first, so a blocked host or a used-up quota fails at once
     if home["state"] == FAILED: raise RuntimeError("URL Inspection API: " + home["error"])
     rest = [p for p in urls if p != "/"]
-    with concurrent.futures.ThreadPoolExecutor(4) as ex: found = dict(zip(rest, ex.map(lambda p: inspect(gsc_token, p), rest)))
+    with concurrent.futures.ThreadPoolExecutor(12) as ex: found = dict(zip(rest, ex.map(lambda p: inspect(gsc_token, p), rest)))
     found["/"] = home
     bad = [r["error"] for r in found.values() if r["state"] == FAILED]
     if len(bad) > MAX_FAILED * len(found): raise RuntimeError(f"URL Inspection API: {len(bad)} of {len(found)} lookups failed, first: {bad[0]}")

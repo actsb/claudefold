@@ -113,7 +113,7 @@ def main(day, out):
     guides = [e for e in q if e.get("status") == "published" and e.get("url") and e.get("date")
               and since < datetime.date.fromisoformat(e["date"]) <= sat]
     toon = [(k, v) for k, v in ids.items() if k.startswith("ep") and isinstance(v, dict) and v.get("id") and v.get("publish_at")
-            and since < datetime.date.fromisoformat(v["publish_at"][:10]) <= sat + datetime.timedelta(days=6)]
+            and since < datetime.date.fromisoformat(v["publish_at"][:10]) and v["publish_at"] <= f"{sat}T13:00:00Z"]   # public before the 9 a.m. New York send
     toon.sort(key=lambda kv: abs((datetime.date.fromisoformat(kv[1]["publish_at"][:10]) - sat).days))
 
     def guide(i):

@@ -315,3 +315,7 @@ Short ep34 was uploaded private and publishes Dec 26, 2026 11:00 New York. No ot
   * Playlist: Verdict Picks Toon.
   * Related video: Season 5 (https://youtu.be/0A86TuJhuT4) until Season 6 is up.
   * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.
+
+
+## Pin the Prof H Lab comment (2026-12-26)
+YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep33 (https://youtu.be/cfSXUSt39bI)

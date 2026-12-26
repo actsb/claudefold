@@ -1720,24 +1720,24 @@
     "posts/2026-11-tvs-with-the-fewest-ai-features",
     "roku-select"
    ],
-   "model": "Select Series 55-inch, 2026 model year (not the 2025 55R5C5). US code unconfirmed; Best Buy Canada lists 55R5D5CA.",
-   "street": "Target $249.99 (was $299.99) and Best Buy $269.99 (was $349.99) in search-result snippets, undated, early Nov 2026",
+   "model": "55R5D5, 55-inch, 2026 model year (not the 2025 55R5C5).",
+   "street": "Best Buy $249.99, regular $349.99 (Nov 25, 2026); Electronic Express $379.99 (Dec 26, 2026); no live Best Buy price could be read on Dec 26",
    "good": "about $250",
    "great": "$200 or less",
    "verdict": "ok",
-   "why": "Already about 17-29% off list at Target and Best Buy; Black Friday 2025 cuts on Roku sets reached 33%, so $200 would be a real low, but $250 is a fair price today.",
-   "sources": "Target and Best Buy listings in search results, early Nov 2026 (snippets; Best Buy blocked fetches)",
-   "checked": "2026-11-02",
+   "why": "Best Buy's dated holiday price was $249.99, 29% off its $349.99 regular price. About $250 is a fair price; do not pay the $349.99 to $379.99 it goes back to between sales.",
+   "sources": "StackTheDeal, Nov 25, 2026 (Best Buy); Electronic Express listing on Simon, fetched Dec 26, 2026; Best Buy search snippets, undated ($249.99 and $269.99)",
+   "checked": "2026-12-26",
    "stores": [
     {
      "name": "Best Buy",
-     "url": "https://www.bestbuy.com/site/-/6673080.p",
-     "seen": "$269.99, snippet, undated, Nov 2026"
+     "url": "https://www.bestbuy.com/product/roku-55-class-select-series-4k-qled-smart-rokutv-2026/J3PFCJQR55",
+     "seen": "$249.99 (regular $349.99), Nov 25, 2026"
     },
     {
      "name": "Walmart",
      "url": "https://www.walmart.com/ip/55-Roku-Select-4K/20097802164",
-     "seen": "2026 Select 55-inch listing; price not captured, Nov 2026"
+     "seen": "price not confirmed, Dec 2026"
     }
    ]
   },
@@ -1751,23 +1751,28 @@
     "lg-c6"
    ],
    "model": "OLED55C6PUA, 55-inch (not the OLED55C6AUA, whose differences are unconfirmed).",
-   "street": "$1,799.99 at Best Buy and Walmart in search snippets, undated, Nov 2026; LG.com $1,999.99 on Nov 2, 2026",
-   "good": "$1,499",
-   "great": "$1,299 or less",
+   "street": "$1,299.99 at LG and Abt on Dec 26, 2026; $999.99 at Best Buy on Nov 27, 2026; list $1,999.99",
+   "good": "about $1,000",
+   "great": "$900 or less",
    "verdict": "wait",
-   "why": "Only about 10% under the $1,999 MSRP (LG release, Mar 5, 2026). 2025-model OLEDs fell 30-44% last Black Friday; wait for Best Buy's Nov 19-28 window.",
-   "sources": "LG US press release (Mar 5, 2026); LG.com product page fetched Nov 2, 2026; Best Buy and Walmart snippets",
-   "checked": "2026-11-02",
+   "why": "It sold for $999.99 at Best Buy, B&H, Crutchfield, Home Depot and LG in the fall sales, so today's $1,299.99 is $300 above a price those five stores have already charged. Wait for the next TV sale unless yours has died.",
+   "sources": "LG.com and Abt product pages, fetched Dec 26, 2026; Slickdeals, Oct 30, 2026 (price history to Nov 27, 2026)",
+   "checked": "2026-12-26",
    "stores": [
     {
      "name": "LG",
      "url": "https://www.lg.com/us/tvs/lg-oled55c6pua-oled-4k-tv",
-     "seen": "$1,999.99 list, Nov 2, 2026"
+     "seen": "$1,299.99, Dec 26, 2026"
+    },
+    {
+     "name": "Abt",
+     "url": "https://www.abt.com/LG-OLED-evo-AI-C6-4K-55-Inch-Smart-TV-OLED55C6PUA/p/240656.html",
+     "seen": "$1,299.99, Dec 26, 2026"
     },
     {
      "name": "Best Buy",
      "url": "https://www.bestbuy.com/product/lg-55-class-c6-series-oled-evo-ai-4k-smart-webos-tv-2026/JJ8VPZKKP3",
-     "seen": "$1,799.99, snippet, undated, Nov 2026"
+     "seen": "$999.99, Nov 27, 2026 (Slickdeals)"
     }
    ]
   },
@@ -1781,18 +1786,23 @@
     "tcl-qm7l"
    ],
    "model": "55QM7L (Best Buy SKU 6673190), not the QM7L Pro or the 2025 QM7K.",
-   "street": "$799.99 at Best Buy per Slickdeals price data last updated July 2026; PC Richard $797.99 (undated promo)",
-   "good": "$799",
-   "great": "$699 or less",
-   "verdict": "wait",
-   "why": "The $799.99 figure is months old and the set lists at $1,199.99; recheck at Best Buy's Nov 6 and Nov 19 events before buying.",
-   "sources": "Slickdeals price data (July 2026), Best Buy listing snippet, PC Richard snippet",
-   "checked": "2026-11-02",
+   "street": "$699.99 at TCL on Dec 26, 2026 (list $1,199.99); $698 at Walmart and $699.99 at Best Buy on Nov 13, 2026",
+   "good": "about $700",
+   "great": "$650 or less",
+   "verdict": "buy",
+   "why": "TCL's own store still has it at $699.99, 42% off list and within $2 of the lowest store price we found all season. TCL gives no end date for the sale.",
+   "sources": "TCL Christmas sale page, fetched Dec 26, 2026; Slickdeals, Nov 13, 2026",
+   "checked": "2026-12-26",
    "stores": [
+    {
+     "name": "TCL",
+     "url": "https://us.tcl.com/pages/christmas-sale",
+     "seen": "$699.99 (list $1,199.99), Dec 26, 2026"
+    },
     {
      "name": "Best Buy",
      "url": "https://www.bestbuy.com/product/tcl-55-class-qm7l-series-4k-uhd-hdr-sqd-mini-led-smart-tv-with-google-tv-2026/J36QYTHLR6",
-     "seen": "$799.99, Slickdeals data July 2026"
+     "seen": "$699.99, Nov 13, 2026 (Slickdeals)"
     }
    ]
   },
@@ -1806,23 +1816,28 @@
     "samsung-s90h"
    ],
    "model": "QN55S90HAEXZA, 55-inch (not the 2025 S90F).",
-   "street": "$1,299.99 at Best Buy and Samsung.com (SlashGear, Oct 19, 2026); list $1,999.99",
-   "good": "$1,299",
+   "street": "$1,397.99 at Abt through Jan 3, 2027 (seen Dec 26, 2026); $1,199 at The Big Screen Store in its Black Friday sale; list $1,999.99",
+   "good": "under $1,250",
    "great": "$1,199 or less",
-   "verdict": "ok",
-   "why": "35% off list is already near the depth of last year's cuts; buy if it reaches about $1,200 in Black Friday, otherwise this is a fair price.",
-   "sources": "SlashGear, Oct 19, 2026; Samsung.com page fetched Nov 2, 2026 (still showed $1,999.99)",
-   "checked": "2026-11-02",
+   "verdict": "wait",
+   "why": "Abt's $1,397.99 is about $200 above the $1,199 one dealer charged in the Black Friday sales, and Samsung's own page showed $1,999.99. Wait for about $1,200.",
+   "sources": "Abt and Samsung.com product pages, fetched Dec 26, 2026; The Big Screen Store deals page in search results, late Nov 2026",
+   "checked": "2026-12-26",
    "stores": [
+    {
+     "name": "Abt",
+     "url": "https://www.abt.com/Samsung-S90H-OLED-55-Inch-4K-Smart-TV-with-Samsung-Vision-AI-QN55S90HAEXZA/p/239240.html",
+     "seen": "$1,397.99 through Jan 3, 2027, Dec 26, 2026"
+    },
     {
      "name": "Samsung",
      "url": "https://www.samsung.com/us/tvs/oled-tv/55-inch-oled-4k-tv-s90h-sku-qn55s90haexza/",
-     "seen": "$1,999.99 list on the page, Nov 2, 2026; SlashGear reports $1,299.99 Oct 19"
+     "seen": "$1,999.99 on the page, Dec 26, 2026"
     },
     {
      "name": "Best Buy",
      "url": "https://www.bestbuy.com/product/samsung-55-class-s90h-oled-4k-uhd-smartvision-ai-smart-tizen-tv-2026/JJGRF3QG5T",
-     "seen": "$1,299.99 per SlashGear, Oct 19, 2026"
+     "seen": "price not confirmed, Dec 2026"
     }
    ]
   },
@@ -1836,18 +1851,23 @@
     "sony-bravia7"
    ],
    "model": "K55XR70M2, 55-inch True RGB Mini LED (US code).",
-   "street": "$1,398 at Abt on Nov 2, 2026; list $2,099.99 (Engadget, May 27, 2026)",
-   "good": "$1,398",
-   "great": "$1,199 or less",
-   "verdict": "ok",
-   "why": "33% under list at a major dealer today; Sony cuts are shallower than Samsung's or LG's, so waiting may save little.",
-   "sources": "Abt listing fetched Nov 2, 2026; Engadget May 27, 2026",
-   "checked": "2026-11-02",
+   "street": "$1,198 at Abt (through Jan 3, 2027) and at P.C. Richard on Dec 26, 2026; list $2,099.99",
+   "good": "about $1,200",
+   "great": "$1,100 or less",
+   "verdict": "buy",
+   "why": "$1,198 is 43% under list, $200 below its price on Nov 2, and under the $1,199 line we set then. Abt's rebate ends Jan 3, 2027.",
+   "sources": "Abt and P.C. Richard product pages, fetched Dec 26, 2026; Abt, Nov 2, 2026",
+   "checked": "2026-12-26",
    "stores": [
     {
      "name": "Abt",
      "url": "https://www.abt.com/Sony-BRAVIA-7-II-55-Inch-True-RGB-4K-HDR-Google-TV-with-Gemini-K55XR70M2/p/244173.html",
-     "seen": "$1,398, Nov 2, 2026"
+     "seen": "$1,198 through Jan 3, 2027, Dec 26, 2026"
+    },
+    {
+     "name": "P.C. Richard & Son",
+     "url": "https://www.pcrichard.com/sony-flat-panel-television-k55xr70m2/K55XR70M2.html",
+     "seen": "$1,198, Dec 26, 2026"
     }
    ]
   },
@@ -4736,6 +4756,7 @@
   }
  ],
  "changelog": [
+  "Week of Dec 26: five 55-inch TVs re-checked. Sony Bravia 7 II, $1,198 at Abt (through Jan 3) and P.C. Richard, now buy (was fair). TCL QM7L, $699.99 at TCL, now buy (was wait). Samsung S90H, $1,397.99 at Abt against $1,199 at a dealer in the Black Friday sales, now wait (was fair). LG C6, $1,299.99 at LG and Abt after $999.99 at five stores in the fall, still wait, lines lowered to about $1,000 / $900 or less. Roku Select, last dated price $249.99 at Best Buy (Nov 25), still fair.",
   "Dec 25, 2026: REDTIGER F7NP re-checked for the improve day. $149.99 with a 128GB card and $129.99 without at REDTIGER's store (5% less in the cart), up from $109.99 and $93.49 in November; hardwire kit now included there. Lines stay under $110 / $100 or less, verdict now wait (was buy). No CPSC recall of REDTIGER found.",
   "Dec 24, 2026: Instant Pot Duo 6-quart re-checked for the improve day. $109.99 at Instant Pot's store, no discount; Target's Duo listing is gone, and its Rio 6-quart is $89.99. Lines stay under $80 / $70 or less, verdict wait. Duo Plus 6-quart also re-checked: $139.99 at Instant Pot, out of stock at Target, wait. No CPSC recall of any Instant Pot Duo.",
   "Dec 23, 2026: LUXE NEO 185 re-checked for the improve day. $49.99 at LUXE and Target; Home Depot ($42.47), Walmart ($44.99) and Lowe's ($45.99) showed less in undated search results. Lines stay under $45 / under $40, verdict now ok (no after-Christmas sale announced). No CPSC recall of any bidet.",

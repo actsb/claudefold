@@ -95,7 +95,7 @@ def our_guides():
     return out
 
 
-GENERIC = {"best", "original", "classic", "heated", "portable", "cordless", "electric", "smart", "mini", "pack", "extra", "large", "small", "wireless", "digital", "instant-read", "budget", "premium", "amazon", "earth", "foldable", "yeti", "black", "white", "home", "kitchen"}
+GENERIC = {"best", "original", "classic", "heated", "portable", "cordless", "electric", "smart", "mini", "pack", "extra", "large", "small", "wireless", "digital", "instant-read", "budget", "premium", "amazon", "earth", "foldable", "yeti", "black", "white", "blue", "home", "kitchen"}
 
 
 def card(r, label, covered):
@@ -193,7 +193,8 @@ def main():
     if len(recalls) < 50:
         sys.exit(f"only {len(recalls)} recalls from the CPSC API since {start}; page not rewritten")
     out = page(recalls, today)
-    if "$" in re.sub(r"<(script|style)\b.*?</\1>", "", out, flags=re.S):
+    # our own guide titles may state a running cost ("$26 to $130 a Month"); every other "$" is a store price from the CPSC data
+    if "$" in re.sub(r'<(script|style)\b.*?</\1>|<p class="g">.*?</p>', "", out, flags=re.S):
         sys.exit("a price slipped into the recall page; page not rewritten")
     PAGE.write_text(out, encoding="utf-8")
     print(f"{PAGE.relative_to(ROOT)}: {out.count('data-q=')} recalls in our categories (of {len(recalls)} since {start})")
