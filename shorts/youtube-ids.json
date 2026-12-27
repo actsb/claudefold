@@ -506,16 +506,20 @@
   "hook_type": "trap",
   "url": "https://youtube.com/shorts/tV9rRPatpZ0",
   "uploaded": "2026-12-26",
-  "publish_at": "2026-12-26T16:00:00Z"
+  "publish_at": "2026-12-26T16:00:00Z",
+  "comment": "UgwTDydsdWtR9r5DPPt4AaABAg"
  },
  "ep35": {
-  "id": null,
+  "id": "GFpKWW8Q23s",
   "post": "rubbermaid-brilliance",
   "title": "Rubbermaid Brilliance 10-Piece: Same Name, Smaller Set! 🍲😱",
   "caption": "Verdict Picks Toon, Episode 35: The Soup That Didn't Fit, in 35 seconds.",
   "seconds": 34.9,
   "built": "2026-12-27",
   "plan": "content rules 2026-12-06",
-  "hook_type": "trap"
+  "hook_type": "trap",
+  "url": "https://youtube.com/shorts/GFpKWW8Q23s",
+  "uploaded": "2026-12-28",
+  "publish_at": "2026-12-28T16:00:00Z"
  }
 }
