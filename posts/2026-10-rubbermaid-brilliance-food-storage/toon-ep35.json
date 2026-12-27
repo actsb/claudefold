@@ -1,0 +1,122 @@
+{
+ "id": "ep35",
+ "title": "The Soup That Didn't Fit",
+ "panels": 13,
+ "ai_art": true,
+ "series": "Verdict Picks Toon",
+ "slices": [
+  {
+   "file": "ep35-1.webp",
+   "w": 800,
+   "h": 620,
+   "alt": "Comic, part 1 of 14: Verdict Picks Toon: The Soup That Didn't Fit"
+  },
+  {
+   "file": "ep35-2.webp",
+   "w": 800,
+   "h": 1520,
+   "alt": "Comic, part 2 of 14: Sam: It said TEN pieces!"
+  },
+  {
+   "file": "ep35-3.webp",
+   "w": 800,
+   "h": 1063,
+   "alt": "Comic, part 3 of 14: Caption: That morning. Sam: Same name. Same ten pieces. Cheaper!"
+  },
+  {
+   "file": "ep35-4.webp",
+   "w": 800,
+   "h": 1150,
+   "alt": "Comic, part 4 of 14: Vera: Check the BIG one! (Sound: !!)"
+  },
+  {
+   "file": "ep35-5.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 5 of 14: Board, Two sets, both called “10-piece”: Biggest box, set A 9.6 cups; All five boxes 18.6 cups; Biggest box, set B 4.7 cups; All five boxes 13.7 cups Set A: Target and Home Depot, Dec 27, 2026. Set B: a Rubbermaid.com listing and a Walmart deal post, Dec 24, 2025. Totals are our sums: set B holds about a quarter less."
+  },
+  {
+   "file": "ep35-6.webp",
+   "w": 800,
+   "h": 923,
+   "alt": "Comic, part 6 of 14: Sam: Ten pieces... FIVE boxes? Vera: The lids count too."
+  },
+  {
+   "file": "ep35-7.webp",
+   "w": 800,
+   "h": 723,
+   "alt": "Comic, part 7 of 14: Caption: America's Test Kitchen shook one full of water. No drops came out. (Sound: SLOSH)"
+  },
+  {
+   "file": "ep35-8.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 8 of 14: Board, The honest scorecard: America's Test Kitchen top plastic pick; Its shake test no drops; Cracks: 17 dated reports 8 within a year; Spare lids not sold America's Test Kitchen, Dec 10, 2025. Cracks: our count of owner comments on Slickdeals, 2022–2026; not a failure rate. Lids: Rubbermaid's reply on Target."
+  },
+  {
+   "file": "ep35-9.webp",
+   "w": 800,
+   "h": 893,
+   "alt": "Comic, part 9 of 14: Vera: Warm is fine. Hot goes in a bowl! Sam: There's a LIMIT?"
+  },
+  {
+   "file": "ep35-10.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 10 of 14: Board, Reheating in the plastic box: Its limit 165°F, briefly; Safe leftovers need 165°F; So: hot soup in a bowl; Just warming? open both latches Limit: Rubbermaid's care page, seen in search results: over 30 seconds at 165°F is cooking. Leftovers: USDA advice, Food Safety News, Dec 25, 2026."
+  },
+  {
+   "file": "ep35-11.webp",
+   "w": 800,
+   "h": 893,
+   "alt": "Comic, part 11 of 14: Sam: He was so young. Vera: Keep the receipt. You have 120 days."
+  },
+  {
+   "file": "ep35-12.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 12 of 14: Board, What it costs, December 2026: Home Depot's listing $16.17; Target $18.99; Plastic, bought twice under $38; The glass set about $28 more Set A, Dec 27, 2026; Home Depot's price is for one store, so check yours. Glass: Brilliance Glass 10-piece at Target, $46.74 against $18.99. Its lids are plastic too."
+  },
+  {
+   "file": "ep35-13.webp",
+   "w": 800,
+   "h": 913,
+   "alt": "Comic, part 13 of 14: Caption: The right box. Sam: It FITS!"
+  },
+  {
+   "file": "ep35-14.webp",
+   "w": 800,
+   "h": 1120,
+   "alt": "Comic, part 14 of 14: Vera: Send this to whoever packs your leftovers! Sam: He's keeping the hat. The Rubbermaid Brilliance 10-piece below: which set to buy, when they crack, and what three years cost."
+  }
+ ],
+ "transcript": [
+  "Verdict Picks Toon: The Soup That Didn't Fit",
+  "Sam: It said TEN pieces!",
+  "Caption: That morning.",
+  "Sam: Same name. Same ten pieces. Cheaper!",
+  "Vera: Check the BIG one!",
+  "(Sound: !!)",
+  "Board, Two sets, both called “10-piece”: Biggest box, set A 9.6 cups; All five boxes 18.6 cups; Biggest box, set B 4.7 cups; All five boxes 13.7 cups",
+  "Set A: Target and Home Depot, Dec 27, 2026. Set B: a Rubbermaid.com listing and a Walmart deal post, Dec 24, 2025. Totals are our sums: set B holds about a quarter less.",
+  "Sam: Ten pieces... FIVE boxes?",
+  "Vera: The lids count too.",
+  "Caption: America's Test Kitchen shook one full of water. No drops came out.",
+  "(Sound: SLOSH)",
+  "Board, The honest scorecard: America's Test Kitchen top plastic pick; Its shake test no drops; Cracks: 17 dated reports 8 within a year; Spare lids not sold",
+  "America's Test Kitchen, Dec 10, 2025. Cracks: our count of owner comments on Slickdeals, 2022–2026; not a failure rate. Lids: Rubbermaid's reply on Target.",
+  "Vera: Warm is fine. Hot goes in a bowl!",
+  "Sam: There's a LIMIT?",
+  "Board, Reheating in the plastic box: Its limit 165°F, briefly; Safe leftovers need 165°F; So: hot soup in a bowl; Just warming? open both latches",
+  "Limit: Rubbermaid's care page, seen in search results: over 30 seconds at 165°F is cooking. Leftovers: USDA advice, Food Safety News, Dec 25, 2026.",
+  "Sam: He was so young.",
+  "Vera: Keep the receipt. You have 120 days.",
+  "Board, What it costs, December 2026: Home Depot's listing $16.17; Target $18.99; Plastic, bought twice under $38; The glass set about $28 more",
+  "Set A, Dec 27, 2026; Home Depot's price is for one store, so check yours. Glass: Brilliance Glass 10-piece at Target, $46.74 against $18.99. Its lids are plastic too.",
+  "Caption: The right box.",
+  "Sam: It FITS!",
+  "Vera: Send this to whoever packs your leftovers!",
+  "Sam: He's keeping the hat.",
+  "The Rubbermaid Brilliance 10-piece below: which set to buy, when they crack, and what three years cost."
+ ]
+}

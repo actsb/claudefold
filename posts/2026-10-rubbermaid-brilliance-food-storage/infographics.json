@@ -2,114 +2,88 @@
   {
     "type": "steps",
     "name": "howto",
-    "title": "The Rubbermaid Brilliance in five minutes",
-    "sub": "What the box and the test kitchen say, in order",
-    "footer": "Sources: America's Test Kitchen (Dec 10, 2025); Target listing (Oct 13, 2026). Rubbermaid's own care page could not be read.",
+    "title": "Hot leftovers, without cooking the box",
+    "sub": "Six steps for the Rubbermaid Brilliance plastic set",
+    "footer": "Sources: FDA; America's Test Kitchen (Dec 10, 2025); Target listing and Rubbermaid replies, read Dec 27, 2026.",
     "items": [
       {
-        "head": "Count the pieces",
-        "body": "10 pc = 5 containers + 5 lids (1.3, 3.2, 9.6 cups)."
+        "head": "Go shallow",
+        "body": "Split a big pot into shallow glass or metal dishes."
       },
       {
-        "head": "Wash before first use",
-        "body": "Hand-wash; the gasket is attached, so clean it in place."
+        "head": "Two hours",
+        "body": "In the fridge by then. One hour above 90°F."
       },
       {
-        "head": "Cool the food",
-        "body": "Seal at room temperature, not hot (ATK)."
+        "head": "Box it cold",
+        "body": "Move the cold food into the plastic box."
       },
       {
-        "head": "Latch both sides",
-        "body": "Press until both latches click over the gasket."
+        "head": "Latch gently",
+        "body": "Press both latches. Do not force the lid."
       },
       {
-        "head": "Microwave: reheat only",
-        "body": "Target's listing says open the vented latches first."
+        "head": "Reheat in a bowl",
+        "body": "165°F for leftovers is too hot for the box."
       },
       {
-        "head": "Dishwasher: top rack",
-        "body": "Allowed on Target's listing; ATK advises hand-washing."
+        "head": "Hand-wash",
+        "body": "Or top rack only. It helps; it is no guarantee."
       }
     ]
   },
   {
     "type": "matrix",
-    "name": "stores",
-    "title": "Where to buy it: what each store showed",
-    "sub": "October–November 2026, dated prices only",
-    "footer": "Dated observations from deal posts and store pages. Buttons show today's price.",
+    "name": "sets",
+    "title": "Same name, same “10-piece”, two sizes",
+    "sub": "Rubbermaid Brilliance plastic sets, five boxes and five lids each",
+    "footer": "Target and Home Depot, Dec 27, 2026; Rubbermaid.com listing (search result); Walmart deal post, Dec 24, 2025. Totals are our sums.",
     "columns": [
       {
-        "head": "Store",
-        "w": 14
+        "head": "What is inside",
+        "w": 300
       },
       {
-        "head": "Price seen",
-        "w": 22
+        "head": "The set to buy",
+        "w": 360
       },
       {
-        "head": "Date",
-        "w": 14
-      },
-      {
-        "head": "Note",
-        "w": 50
+        "head": "The smaller set",
+        "w": 360
       }
     ],
     "rows": [
       {
+        "verdict": "ok",
         "cells": [
-          "Target",
-          "$18.39 for the 10-pc",
-          "Nov 22, 2026",
-          "Regular $22.99; single sizes from $10.39"
-        ],
-        "verdict": "win"
+          "Two small boxes",
+          "1.3 cups each",
+          "1.3 cups each"
+        ]
       },
       {
+        "verdict": "ok",
         "cells": [
-          "Walmart",
-          "$16.85 per 10-pc set",
-          "Dec 24, 2025",
-          "Priced from a 4-pack at $67.39 (deal post)"
-        ],
-        "verdict": "ok"
+          "Two medium boxes",
+          "3.2 cups each",
+          "3.2 cups each"
+        ]
       },
       {
+        "verdict": "win",
         "cells": [
-          "Target",
-          "$19.99 for the 12-pc",
-          "Feb 12, 2026",
-          "50% off; the glass 10-pc was $28.49 on Sep 9, 2026"
-        ],
-        "verdict": "ok"
+          "The biggest box",
+          "9.6 cups",
+          "4.7 cups"
+        ]
       },
       {
+        "verdict": "win",
         "cells": [
-          "Home Depot",
-          "$50.65 for the 20-pc",
-          "Oct 13, 2026",
-          "$2.53 a piece; 90-day returns"
-        ],
-        "verdict": "ok"
-      },
-      {
-        "cells": [
-          "Costco",
-          "$29.97 for the 16-pc",
-          "Oct 13, 2026",
-          "Out of stock online that day; $1.87 a piece"
-        ],
-        "verdict": "ok"
-      },
-      {
-        "cells": [
-          "Amazon",
-          "See today's price",
-          "Button",
-          "Not quoted here by policy"
-        ],
-        "verdict": "ok"
+          "All five together",
+          "18.6 cups",
+          "13.7 cups"
+        ]
       }
     ]
   }

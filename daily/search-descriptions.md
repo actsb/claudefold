@@ -10,6 +10,14 @@ Blogger uses this text for each post's `<meta name="description">` and its share
 
 Every description is 150 characters or fewer (Blogger's limit). Newest first; the daily Routine adds each new post at the top of the list.
 
+## Rubbermaid Brilliance Review (2026): Two 10-Piece Sets, When They Crack, 3-Year Cost
+
+https://acts39.blogspot.com/2026/10/rubbermaid-brilliance-review-2026.html
+
+```text
+Two Rubbermaid Brilliance 10-piece sets share a name; one holds a quarter less. Which to buy, when they crack, the 165°F limit and 3-year cost.
+```
+
 ## REDTIGER F7NP Review (2026): How Fast It Erases a Crash, 3-Year Cost, vs Viofo
 
 https://acts39.blogspot.com/2026/10/redtiger-f7np-dash-cam-review-2026.html
@@ -325,11 +333,6 @@ https://acts39.blogspot.com/2026/10/black-friday-tech-and-car-deals.html
 Which Black Friday 2026 tech and car deals are worth waiting for, which were already cheaper in October, and the price to aim for on 12 picks.
 ```
 
-## Rubbermaid Brilliance Review 2026: Are the Leak-Proof Containers Really Leak-Proof?
-https://acts39.blogspot.com/2026/10/rubbermaid-brilliance-review-2026.html
-```text
-Rubbermaid Brilliance 10-piece review: ATK top pick for sealing, but owners report cracks. Care tips, sale prices and when to buy glass.
-```
 
 ## Gifts for Car Lovers 2026: Useful Picks From Under $25 to $150
 https://acts39.blogspot.com/2026/10/gifts-for-car-lovers.html

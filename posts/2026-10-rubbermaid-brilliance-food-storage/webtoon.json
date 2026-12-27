@@ -1,0 +1,478 @@
+{
+ "id": "ep35",
+ "series": "Verdict Picks Toon",
+ "episode": "Episode 35 · The ten-piece mystery",
+ "ai_art": true,
+ "title": "The Soup That Didn't Fit",
+ "subtitle": "One bargain box, one big pot, and a very small surprise.",
+ "end": "The Rubbermaid Brilliance 10-piece below: which set to buy, when they crack, and what three years cost.",
+ "style": "Cozy winter-evening palette: warm cream, honey yellow, soft tomato orange and a little deep teal.",
+ "panels": [
+  {
+   "gap": 120,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "In a cozy small kitchen in the evening with a plain warm cream wall above and a few plain paper New Year streamers: Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) stands at the counter pouring a big pot of orange vegetable soup into one much too small plain clear rectangular plastic food box, generic and unbranded, the soup overflowing everywhere across the counter in a comic wave, his eyes wide, mouth open in horror; Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) sits on the floor in front looking up at the overflowing soup, startled, wearing a clear flat lid on his head like a hat. Very funny, dynamic low angle. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "It said TEN pieces!",
+     "x": 400,
+     "y": 40,
+     "w": 540,
+     "size": 36,
+     "kind": "shout"
+    }
+   ]
+  },
+  {
+   "gap": 520,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "A bright store aisle with plain blurred colorful shelves, plain pale ceiling above: Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) proudly hugs one plain white cardboard box with no printing at all, pointing at another plain white cardboard box of the same look but slightly bigger on the shelf beside him, delighted with his bargain; Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) sits in the shopping cart, one eyebrow raised, looking at the bigger box. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "That morning.",
+     "x": 30,
+     "y": 18,
+     "w": 270
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Same name. Same ten pieces. Cheaper!",
+     "x": 590,
+     "y": 14,
+     "w": 340,
+     "size": 23
+    }
+   ]
+  },
+  {
+   "gap": 540,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "vera"
+    ],
+    "prompt": "Dynamic impact panel, square: Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top) seen from the waist up, leaning in, playful but firm, holding up a large plain clear rectangular plastic food box, generic and unbranded, with a clear flat lid in one hand and a clearly smaller one of the same style in the other hand, both empty. Her whole face is visible. Behind her one single uninterrupted radial burst of warm yellow and cream light lines spreading from the center to every edge, the burst reaching all the way to the top edge; her head is in the middle of the picture with only burst lines above it. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Check the BIG one!",
+     "x": 400,
+     "y": 28,
+     "w": 540,
+     "size": 30,
+     "kind": "shout"
+    },
+    {
+     "t": "sfx",
+     "text": "!!",
+     "x": 90,
+     "y": 660,
+     "size": 100,
+     "rot": -8
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Two sets, both called “10-piece”",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Biggest box, set A",
+       "9.6 cups",
+       "#1E8E5A"
+      ],
+      [
+       "All five boxes",
+       "18.6 cups",
+       "#1E8E5A"
+      ],
+      [
+       "Biggest box, set B",
+       "4.7 cups",
+       "#C9781B"
+      ],
+      [
+       "All five boxes",
+       "13.7 cups",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Set A: Target and Home Depot, Dec 27, 2026. Set B: a Rubbermaid.com listing and a Walmart deal post, Dec 24, 2025. Totals are our sums: set B holds about a quarter less.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "vera",
+     "biscuit"
+    ],
+    "prompt": "In a cozy small kitchen in the evening with a plain warm cream wall above and a few plain paper New Year streamers: on a wooden table exactly five small empty clear plastic food boxes stand in one row and five clear flat lids lie in front of them; Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) on the left counts on his fingers, confused; Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top) on the right, with light fair skin, smiles and holds up one lid; Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) between them at the table edge wears a clear flat lid on his head like a hat, proud. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "Ten pieces... FIVE boxes?",
+     "x": 205,
+     "y": 14,
+     "w": 340,
+     "size": 23
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "The lids count too.",
+     "x": 620,
+     "y": 20,
+     "w": 300,
+     "size": 23
+    }
+   ]
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "In a cozy small kitchen in the evening with a plain warm cream wall above and a few plain paper New Year streamers: Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) dances wildly, joyfully shaking a closed plain clear rectangular plastic food box, generic and unbranded, with a clear flat lid full of orange soup above his head with both hands, not a single drop falling; below him Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) cowers under a small plain yellow umbrella, eyes squeezed shut, completely dry. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "America's Test Kitchen shook one full of water. No drops came out.",
+     "x": 30,
+     "y": 16,
+     "w": 470,
+     "size": 22
+    },
+    {
+     "t": "sfx",
+     "text": "SLOSH",
+     "x": 660,
+     "y": 130,
+     "size": 48,
+     "rot": 8,
+     "color": "#1E8E5A"
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "The honest scorecard",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "America's Test Kitchen",
+       "top plastic pick",
+       "#1E8E5A"
+      ],
+      [
+       "Its shake test",
+       "no drops",
+       "#1E8E5A"
+      ],
+      [
+       "Cracks: 17 dated reports",
+       "8 within a year",
+       "#C9781B"
+      ],
+      [
+       "Spare lids",
+       "not sold",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "America's Test Kitchen, Dec 10, 2025. Cracks: our count of owner comments on Slickdeals, 2022–2026; not a failure rate. Lids: Rubbermaid's reply on Target.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "vera",
+     "biscuit"
+    ],
+    "prompt": "In a cozy small kitchen in the evening with a plain warm cream wall above and a few plain paper New Year streamers: Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) is about to put a plain clear rectangular plastic food box, generic and unbranded, with a clear flat lid of soup into a plain open white microwave oven on the counter, frozen mid-step; Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top), with light fair skin, steps in with one palm raised like a traffic officer, the other hand holding out a plain ceramic soup bowl; Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) on the floor also raises one paw like a traffic officer. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Warm is fine. Hot goes in a bowl!",
+     "x": 235,
+     "y": 10,
+     "w": 400,
+     "size": 23
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "There's a LIMIT?",
+     "x": 645,
+     "y": 20,
+     "w": 260,
+     "size": 23
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Reheating in the plastic box",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Its limit",
+       "165°F, briefly",
+       "#C9781B"
+      ],
+      [
+       "Safe leftovers need",
+       "165°F",
+       "#C9781B"
+      ],
+      [
+       "So: hot soup",
+       "in a bowl",
+       "#1E8E5A"
+      ],
+      [
+       "Just warming?",
+       "open both latches",
+       "#1E8E5A"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Limit: Rubbermaid's care page, seen in search results: over 30 seconds at 165°F is cooking. Leftovers: USDA advice, Food Safety News, Dec 25, 2026.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "vera"
+    ],
+    "prompt": "In a cozy small kitchen in the evening with a plain warm cream wall above and a few plain paper New Year streamers: Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) holds up an empty clear plastic food box with one visible thin crack in its corner, looking at it sadly like a lost friend, one hand on his heart; Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top), with light fair skin, beside him gently hands him a plain blank white paper receipt, encouraging smile. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "He was so young.",
+     "x": 190,
+     "y": 16,
+     "w": 280,
+     "size": 23
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Keep the receipt. You have 120 days.",
+     "x": 590,
+     "y": 10,
+     "w": 370,
+     "size": 23
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "What it costs, December 2026",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Home Depot's listing",
+       "$16.17",
+       "#1E8E5A"
+      ],
+      [
+       "Target",
+       "$18.99",
+       "#1E8E5A"
+      ],
+      [
+       "Plastic, bought twice",
+       "under $38",
+       "#1E8E5A"
+      ],
+      [
+       "The glass set",
+       "about $28 more",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Set A, Dec 27, 2026; Home Depot's price is for one store, so check yours. Glass: Brilliance Glass 10-piece at Target, $46.74 against $18.99. Its lids are plastic too.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "In a cozy small kitchen in the evening with a plain warm cream wall above and a few plain paper New Year streamers: an open refrigerator glowing softly, Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) kneels before it and slides in one large plain clear rectangular plastic food box, generic and unbranded, with a clear flat lid filled with orange soup that fits perfectly, face full of triumphant joy, fist pumped; Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) beside him looks at the closed box with huge disappointed eyes and drooping ears. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "The right box.",
+     "x": 30,
+     "y": 18,
+     "w": 260
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "It FITS!",
+     "x": 610,
+     "y": 44,
+     "w": 220,
+     "size": 30,
+     "kind": "shout"
+    }
+   ]
+  },
+  {
+   "gap": 200,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "vera",
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Happy ending, medium shot, the characters in the lower two thirds, in a cozy small kitchen in the evening with a plain warm cream wall above and a few plain paper New Year streamers: Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top) smiles and points toward the viewer; Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) beside her laughs, holding a stack of two closed clear plastic food boxes; Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) sits on a stool in front, wearing a clear flat lid as a hat, chewing a bone-shaped dog treat, chin high. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Send this to whoever packs your leftovers!",
+     "x": 210,
+     "y": 8,
+     "w": 370,
+     "size": 21
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "He's keeping the hat.",
+     "x": 625,
+     "y": 16,
+     "w": 290,
+     "size": 21
+    }
+   ]
+  }
+ ]
+}

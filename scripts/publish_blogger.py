@@ -203,7 +203,8 @@ POSTS = {
     "rubbermaid-brilliance": {
         "dir": "posts/2026-10-rubbermaid-brilliance-food-storage",
         "url": "https://acts39.blogspot.com/2026/10/rubbermaid-brilliance-review-2026.html",
-        "title": "Rubbermaid Brilliance Review 2026: Are the Leak-Proof Containers Really Leak-Proof?",
+        "title": "Rubbermaid Brilliance Review (2026): Two 10-Piece Sets, When They Crack, 3-Year Cost",
+        "aliases": ["Rubbermaid Brilliance Review 2026: Are the Leak-Proof Containers Really Leak-Proof?"],
         "slug_title": "Rubbermaid Brilliance Review 2026",
         "labels": ["Kitchen", "Storage", "Best Sellers", "Review", "Under $50", "Amazon Finds", "Product of the Day"],
     },

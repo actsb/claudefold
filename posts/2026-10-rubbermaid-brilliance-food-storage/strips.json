@@ -3,12 +3,12 @@
     {
       "id": "in-real-life",
       "card": "rubbermaid-brilliance",
-      "title": "A day with the Rubbermaid Brilliance — in real life",
+      "title": "One pot of soup, and a box that lives",
       "panels": [
         {
           "glyph": "clock",
-          "head": "Sunday prep",
-          "text": "Cook, then cool to room temperature. ATK says never seal hot food in plastic.",
+          "head": "Check the size",
+          "text": "“10-piece” is not enough. Look for the 9.6-cup box.",
           "host": {
             "pose": "present"
           }
@@ -16,18 +16,18 @@
         {
           "glyph": "check",
           "product": true,
-          "head": "Latch both sides",
-          "text": "Two latches clip on over the attached gasket. Flat lids stack in the fridge."
+          "head": "Box it cold",
+          "text": "Chill hot soup in a shallow dish first, within two hours."
         },
         {
           "glyph": "warning",
-          "head": "Reheat with care",
-          "text": "Open the latches or vents for the microwave. ATK would rather you did not microwave plastic."
+          "head": "Heat in a bowl",
+          "text": "The box stops at 165°F. Your soup should not."
         },
         {
           "glyph": "sun",
-          "head": "Wash by hand",
-          "text": "Top rack is allowed, but cracked sets in reviews often went through the dishwasher.",
+          "head": "Keep the receipt",
+          "text": "A crack in the first 120 days? Write to Rubbermaid.",
           "host": {
             "pose": "thumbsup"
           }
