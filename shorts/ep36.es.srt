@@ -1,0 +1,48 @@
+1
+00:00:00,150 --> 00:00:02,785
+¿Compras este calefactor para calentar tu cuarto?
+
+2
+00:00:03,285 --> 00:00:05,173
+¡Lleva encendido una hora!
+
+3
+00:00:05,573 --> 00:00:07,817
+¡Esto calentará toda la habitación!
+
+4
+00:00:08,217 --> 00:00:10,456
+Te calienta a ti, no al cuarto.
+
+5
+00:00:10,856 --> 00:00:13,861
+TechGearLab descubrió que calentó menos de cinco grados.
+
+6
+00:00:14,261 --> 00:00:16,782
+A tres pies de distancia, es el mejor de 12.
+
+7
+00:00:17,182 --> 00:00:19,413
+Enchúfalo directamente a la pared.
+
+8
+00:00:19,813 --> 00:00:23,280
+Otro modelo Dreo, el DR-HSH015, fue retirado del mercado.
+
+9
+00:00:23,400 --> 00:00:24,902
+Lee la etiqueta que está debajo.
+
+10
+00:00:25,302 --> 00:00:27,179
+La habitación sigue fría.
+
+11
+00:00:27,579 --> 00:00:28,897
+¡Quiere protector solar!
+
+12
+00:00:29,297 --> 00:00:33,798
+¡Comparte esto y toca Prof H Lab para Verdict Picks! ¿Acaso...
+

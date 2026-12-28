@@ -1,0 +1,48 @@
+1
+00:00:00,150 --> 00:00:02,785
+Tu achètes ce radiateur pour chauffer ta chambre ?
+
+2
+00:00:03,285 --> 00:00:05,173
+Il est allumé depuis une heure !
+
+3
+00:00:05,573 --> 00:00:07,817
+Ça va chauffer toute la pièce !
+
+4
+00:00:08,217 --> 00:00:10,456
+Il te chauffe toi, pas la pièce.
+
+5
+00:00:10,856 --> 00:00:13,861
+TechGearLab a trouvé qu'il chauffait de moins de cinq degrés.
+
+6
+00:00:14,261 --> 00:00:16,782
+À trois pieds, c'est le meilleur sur 12.
+
+7
+00:00:17,182 --> 00:00:19,413
+Branchez-le directement au mur.
+
+8
+00:00:19,813 --> 00:00:23,280
+Un autre modèle Dreo, le DR-HSH015, a été rappelé.
+
+9
+00:00:23,400 --> 00:00:24,902
+Lisez l'étiquette en dessous.
+
+10
+00:00:25,302 --> 00:00:27,179
+La pièce est toujours glaciale.
+
+11
+00:00:27,579 --> 00:00:28,897
+Il lui faut de la crème solaire !
+
+12
+00:00:29,297 --> 00:00:33,798
+Partagez ça, puis cliquez sur Prof H Lab pour Verdict Picks ! Êtes-vous...
+

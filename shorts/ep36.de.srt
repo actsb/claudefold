@@ -1,0 +1,48 @@
+1
+00:00:00,150 --> 00:00:02,785
+Kaufst du diesen Heizlüfter, um dein Zimmer zu heizen?
+
+2
+00:00:03,285 --> 00:00:05,173
+Er läuft schon seit einer Stunde!
+
+3
+00:00:05,573 --> 00:00:07,817
+Der wird den ganzen Raum heizen!
+
+4
+00:00:08,217 --> 00:00:10,456
+Er heizt dich, nicht den Raum.
+
+5
+00:00:10,856 --> 00:00:13,861
+Laut TechGearLab heizt er um weniger als fünf Grad auf.
+
+6
+00:00:14,261 --> 00:00:16,782
+Aus drei Fuß Entfernung ist er der Beste von 12.
+
+7
+00:00:17,182 --> 00:00:19,413
+Steck ihn direkt in die Wandsteckdose.
+
+8
+00:00:19,813 --> 00:00:23,280
+Ein anderer Dreo, Modell DR-HSH015, wurde zurückgerufen.
+
+9
+00:00:23,400 --> 00:00:24,902
+Lies das Etikett auf der Unterseite.
+
+10
+00:00:25,302 --> 00:00:27,179
+Das Zimmer ist immer noch kalt.
+
+11
+00:00:27,579 --> 00:00:28,897
+Er will Sonnencreme!
+
+12
+00:00:29,297 --> 00:00:33,798
+Teile dies, dann tippe auf Prof H Lab für Verdict Picks! Bist du...
+
