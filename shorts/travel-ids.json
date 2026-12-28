@@ -69,7 +69,13 @@
   "at": "2027-01-05T14:30:00-05:00",
   "post": "ephesus",
   "captions": [
-   "en"
+   "ar",
+   "de",
+   "en",
+   "es",
+   "fr",
+   "pt",
+   "ru"
   ],
   "en_word_groups": true
  },
@@ -287,11 +293,17 @@
   "at": "2027-01-02T14:30:00-05:00",
   "post": "cappadocia",
   "captions": [
+   "ar",
    "de",
    "en",
    "es",
    "fr",
-   "pt"
+   "hi",
+   "id",
+   "it",
+   "pt",
+   "ru",
+   "tr"
   ]
  },
  "s15-istanbul-pass": {
@@ -300,7 +312,19 @@
   "title": "Istanbul MuseumPass: $113, and What It Skips",
   "at": "2027-01-03T14:30:00-05:00",
   "post": "istanbul",
-  "captions": []
+  "captions": [
+   "ar",
+   "de",
+   "en",
+   "es",
+   "fr",
+   "hi",
+   "id",
+   "it",
+   "pt",
+   "ru",
+   "tr"
+  ]
  },
  "s16-two-palaces": {
   "video": "cPfRGy5wXwo",
@@ -308,7 +332,19 @@
   "title": "Topkapi or Dolmabahçe? Check the Weekday First",
   "at": "2027-01-04T14:30:00-05:00",
   "post": "istanbul",
-  "captions": []
+  "captions": [
+   "ar",
+   "de",
+   "en",
+   "es",
+   "fr",
+   "hi",
+   "id",
+   "it",
+   "pt",
+   "ru",
+   "tr"
+  ]
  },
  "s18-ephesus-boy": {
   "video": "LUgl328PYqo",
