@@ -330,3 +330,11 @@ Short ep35 was uploaded private and publishes Dec 28, 2026 11:00 New York. No ot
   * Playlist: Verdict Picks Toon.
   * Related video: Season 5 (https://youtu.be/0A86TuJhuT4) until Season 6 is up.
   * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.
+
+
+## 35. YouTube Studio items for the scheduled upload of 2026-12-28 (no API for these)
+Short ep36 was uploaded private and publishes Dec 29, 2026 11:00 New York. No other video is waiting (ep11 stays on hold until the next deal event).
+* **ep36** https://youtu.be/30EEBsxduoI, "Dreo Atom One Heater: It Won't Heat Your Room! 🥶🐶", publishes Dec 29, 2026 11:00 New York.
+  * Playlist: Verdict Picks Toon.
+  * Related video: Season 5 (https://youtu.be/0A86TuJhuT4) until Season 6 is up.
+  * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.

@@ -561,7 +561,8 @@ def top_short(key, html):
     if not ids_f.exists() or 'id="vp-toon-short"' in html:
         return html
     ids = json.loads(ids_f.read_text(encoding="utf-8"))
-    ep = next((k for k, v in ids.items() if isinstance(v, dict) and v.get("post") == key and v.get("id") and not scheduled(v)), None)
+    # a post can have two Shorts (an improve day gives it a new episode): show the newest one that is public
+    ep = max((k for k, v in ids.items() if isinstance(v, dict) and v.get("post") == key and v.get("id") and not scheduled(v)), key=lambda k: int(k[2:]), default=None)
     m = re.match(r'\s*<div class="vp-post"[^>]*>', html)
     if not ep or not m:
         return html
