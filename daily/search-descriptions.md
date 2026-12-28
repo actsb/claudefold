@@ -10,6 +10,14 @@ Blogger uses this text for each post's `<meta name="description">` and its share
 
 Every description is 150 characters or fewer (Blogger's limit). Newest first; the daily Routine adds each new post at the top of the list.
 
+## Dreo Atom One Review 2026 (DR-HSH004): Great Up Close, Weak on Rooms, Recall Check
+
+https://acts39.blogspot.com/2026/10/dreo-space-heater-review-2026.html
+
+```text
+Dreo Atom One: best of 12 heaters up close, weak on whole rooms. 28 cents an hour, what fails first, and how to spot the recalled Dreo.
+```
+
 ## Rubbermaid Brilliance Review (2026): Two 10-Piece Sets, When They Crack, 3-Year Cost
 
 https://acts39.blogspot.com/2026/10/rubbermaid-brilliance-review-2026.html
@@ -317,13 +325,6 @@ https://acts39.blogspot.com/2026/10/gifts-under-50.html
 
 ```text
 Eight useful gifts under $50, led by the $39 ThermoPop 2 thermometer: who should skip each, owner complaints and Christmas order-by dates.
-```
-
-## Dreo Space Heater Review 2026: How It Compares With Dyson and Vornado
-https://acts39.blogspot.com/2026/10/dreo-space-heater-review-2026.html
-
-```text
-Dreo's $50 oscillating 1500W heater vs Vornado and Dyson: 27 cents an hour to run, what it heats, safety rules and where it is cheapest.
 ```
 
 ## Black Friday Tech and Car Deals 2026: The Ones Worth Waiting For

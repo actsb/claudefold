@@ -39,6 +39,7 @@ Art: Google Gemini (gemini-2.5-flash-image) from our scripts, via `scripts/toon_
 | 33 | Grandma June's New Bracelet | posts/2026-10-instant-pot-duo-6-quart | 13 | 2026-12-24 (improve day; replaces the Short-only ep7 comic in that folder, kept as webtoon-ep7.json); Short 2026-12-24 (trap hook) |
 | 34 | Biscuit, Star Witness | posts/2026-10-redtiger-f7np-dash-cam | 13 | 2026-12-25 (improve day); Short 2026-12-25 (trap hook) |
 | 35 | The Soup That Didn't Fit | posts/2026-10-rubbermaid-brilliance-food-storage | 13 | 2026-12-27 (improve day); Short 2026-12-27 (trap hook) |
+| 36 | The Warmest Beagle in the House | posts/2026-10-dreo-space-heater | 13 | 2026-12-28 (improve day; replaces the ep2 comic in that folder, kept as webtoon-ep2.json); Short 2026-12-28 (trap hook) |
 
 Videos (shorts/): ep1.mp4, ep2.mp4, ep3.mp4, ep5.mp4, ep6.mp4, ep7.mp4, ep8.mp4 to ep13.mp4 (built 2026-11-30), ep14.mp4 (built 2026-12-01), ep15.mp4 (built 2026-12-02), ep16.mp4 (built 2026-12-03), ep17.mp4 (built 2026-12-04), ep18.mp4 (built 2026-12-06), ep19.mp4 (built 2026-12-07), ep20.mp4 (built 2026-12-08), ep21.mp4 (built 2026-12-09; YouTube IDs in shorts/youtube-ids.json) (YouTube Shorts, 1080x1920) season1.mp4 (episodes 1-3, 1920x1080, 4:13, chapters) and season2.mp4 (episodes 8-13, 1920x1080, 18:43, chapters, built 2026-11-30; upload request in daily/youtube-upload-2026-11-30.md), each with 11-language subtitles and metadata; Blogger page "Verdict Picks Toon" (brand/pages/toon.html, scripts/toon_page.py).
 
@@ -222,3 +223,11 @@ Videos (shorts/): ep1.mp4, ep2.mp4, ep3.mp4, ep5.mp4, ep6.mp4, ep7.mp4, ep8.mp4 
     - **제안(운영자 확인 전, 미적용):** 롱폼을 6~8분, 회차 3~4개로 고정합니다(`shorts/season<N>.json`의 `words` 약 900). 시즌 4(7.6분) 결과로 확인합니다.
     - **운영자 결정 (2026-12-23): 길이는 고정하지 않고 내용에 맞춰 자유롭게 정합니다.** 6~8분 고정 제안은 적용하지 않습니다. 회차 수와 길이는 그 시즌 이야기와 정보에 필요한 만큼으로 하고, 채우기 위한 장면은 넣지 않습니다. 길이와 평균 시청 비율은 계속 기록해 비교 때마다 함께 봅니다.
   - 다음 판단은 12/28입니다. ep27이 들어와 함정형 4편이 차고, 시즌 4가 공개 7일을 넘기는 날입니다.
+- **2026-12-28 (판단일, 기본값 유지, 결정은 운영자 확인 후):** Analytics 데이터가 12/25까지 들어왔습니다(`research/youtube-compare-2026-12-28.md`, 그룹별 중앙값).
+  - 함정형 훅 9편(ep24~ep32), 새 방식(다른 훅) 12편, 구 방식 10편.
+  - 평균 시청 비율: 함정형 51.9%, 새 방식 47.3%, 구 방식 44.4%. 함정형이 +4.6%p로 기준 +10%p에 못 미칩니다.
+  - 첫 48시간 조회: 함정형 13, 새 방식 49, 구 방식 84. 함정형이 가장 적습니다.
+  - 20% 지점 유지율은 함정형 가운데 2편(ep25 0.58, ep26 0.71)만 값이 있어 비교하지 않습니다. 나머지는 조회가 적어 값이 0으로 나옵니다.
+  - 대부분 조회가 30회 미만이고, ep30의 평균 시청 비율 327.9%처럼 튀는 값이 있어 훅의 승패로 볼 수 없습니다.
+  - 롱폼: 시즌 4 평균 시청 비율 84.5%는 조회 3회의 값, 시즌 5 4.1%는 조회 4회의 값입니다. 길이의 효과를 판단할 수 없습니다.
+  - **제안(미적용):** 훅 기본값은 함정형으로 두고, 조회가 줄어든 원인을 먼저 봅니다. 하루 1편 11:00 공개만 하고 있으므로 다음 4편은 공개 시각을 18:00으로 바꿔 비교하는 방법이 후보입니다.

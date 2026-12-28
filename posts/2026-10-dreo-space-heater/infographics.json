@@ -2,114 +2,96 @@
   {
     "type": "steps",
     "name": "howto",
-    "title": "The Dreo space heater in five minutes",
-    "sub": "From the Dreo support page for the DR-HSH004, in order",
-    "footer": "Sources: Dreo support page for DR-HSH004 (Oct 15, 2026); CPSC news release (Jan 23, 2026). The manual PDF itself could not be read.",
+    "title": "The Dreo Atom One, set up safely",
+    "sub": "Six steps for the DR-HSH004",
+    "footer": "Sources: Dreo's DR-HSH004 manual, read Dec 28, 2026; CPSC, Jan 2026.",
     "items": [
       {
-        "head": "Wall outlet only",
-        "body": "No extension cord or power strip; a shared outlet can trip."
+        "head": "Wall outlet",
+        "body": "No cord, no power strip, nothing else on it."
       },
       {
-        "head": "Place it flat",
-        "body": "On a hard, level floor, 3 ft from anything that burns."
+        "head": "Three feet",
+        "body": "Clear on every side. Hard, level floor."
       },
       {
-        "head": "Set the thermostat",
-        "body": "41\u201395\u00b0F. Start at 68\u00b0F, then adjust."
+        "head": "Set auto-off",
+        "body": "On standby, hold Timer for 3 seconds."
       },
       {
-        "head": "Pick a mode",
-        "body": "ECO stops heating at the set temperature."
+        "head": "Hold the heat",
+        "body": "Eco mode stops at the temperature you set."
       },
       {
-        "head": "Aim the oscillation",
-        "body": "70\u00b0 sweep; it pauses in ECO once warm."
+        "head": "Feel the plug",
+        "body": "Warm is fine. Hot or loose means stop."
       },
       {
-        "head": "Clean each season",
-        "body": "Unplug, cool, dry cloth only: no detergents."
+        "head": "Rinse the filter",
+        "body": "Every 2 to 4 weeks. Dry it fully."
       }
     ]
   },
   {
     "type": "matrix",
-    "name": "stores",
-    "title": "Where to buy it: what each store showed",
-    "sub": "October 2026, dated prices only",
-    "footer": "Dated observations from deal posts and store pages (search snippets where a store blocked us). Buttons show today's price.",
+    "name": "models",
+    "title": "Which Dreo do you have?",
+    "sub": "Unplug it, let it cool, and read the label underneath",
+    "footer": "CPSC notice 27-054 (Oct 29, 2026); Dreo support pages and manuals. Recall data checked Dec 28, 2026.",
     "columns": [
       {
-        "head": "Store",
-        "w": 16
+        "head": "Label says",
+        "w": 220
       },
       {
-        "head": "Price seen",
-        "w": 22
+        "head": "Sold as",
+        "w": 270
       },
       {
-        "head": "Date",
-        "w": 16
+        "head": "Looks like",
+        "w": 270
       },
       {
-        "head": "Note",
-        "w": 46
+        "head": "Recall?",
+        "w": 300
       }
     ],
     "rows": [
       {
+        "verdict": "no",
         "cells": [
-          "Walmart",
-          "$29.99\u2013$43.99",
-          "Nov 2025\u2013Jan 2026",
-          "Deal posts on Dreo 1500W models; a $49.99 Atom One class listing is undated"
-        ],
-        "verdict": "win"
+          "DR-HSH015",
+          "Whole-Room 715",
+          "Round fan face, 13 in",
+          "Yes: made Apr 2025 to Jan 2026"
+        ]
       },
       {
+        "verdict": "win",
         "cells": [
-          "Costco",
-          "$79.99 online",
-          "Feb 11, 2026",
-          "A different Dreo (DR-HSH015), recalled Oct 29, 2026 (CPSC 27-054): do not buy"
-        ],
-        "verdict": "no"
+          "DR-HSH034",
+          "Whole-Room 714",
+          "Near twin of the 715",
+          "None found"
+        ]
       },
       {
+        "verdict": "win",
         "cells": [
-          "dreo.com",
-          "$49.99 Atom One",
-          "Oct 15, 2026",
-          "Halloween Sale banner; 30-day returns, you pay shipping"
-        ],
-        "verdict": "ok"
+          "DR-HSH004",
+          "Atom One",
+          "Slim box, 10 in",
+          "None found"
+        ]
       },
       {
+        "verdict": "win",
         "cells": [
-          "Target",
-          "$35.99 Atom 416",
-          "Undated",
-          "Search snippet; a different model"
-        ],
-        "verdict": "ok"
-      },
-      {
-        "cells": [
-          "Amazon",
-          "See today's price",
-          "Button",
-          "Not quoted here by policy; Cyber Monday 2025 coverage showed about 15% off Dreo"
-        ],
-        "verdict": "ok"
-      },
-      {
-        "cells": [
-          "Look-alikes",
-          "$23.99\u2013$74.99",
-          "Undated",
-          "Walmart marketplace brands; no Temu or AliExpress listings found"
-        ],
-        "verdict": "no"
+          "DR-HSH031",
+          "Atom Core",
+          "Near twin of the Atom One",
+          "None found"
+        ]
       }
     ]
   }

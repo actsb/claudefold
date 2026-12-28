@@ -1,0 +1,121 @@
+{
+ "id": "ep36",
+ "title": "The Warmest Beagle in the House",
+ "panels": 13,
+ "ai_art": true,
+ "series": "Verdict Picks Toon",
+ "slices": [
+  {
+   "file": "ep36-1.webp",
+   "w": 800,
+   "h": 620,
+   "alt": "Comic, part 1 of 14: Verdict Picks Toon: The Warmest Beagle in the House"
+  },
+  {
+   "file": "ep36-2.webp",
+   "w": 800,
+   "h": 1520,
+   "alt": "Comic, part 2 of 14: Sam: It's been on for an HOUR!"
+  },
+  {
+   "file": "ep36-3.webp",
+   "w": 800,
+   "h": 1063,
+   "alt": "Comic, part 3 of 14: Caption: Earlier that day. Sam: This will heat the WHOLE room!"
+  },
+  {
+   "file": "ep36-4.webp",
+   "w": 800,
+   "h": 1150,
+   "alt": "Comic, part 4 of 14: Vera: It heats YOU. Not the room! (Sound: !!)"
+  },
+  {
+   "file": "ep36-5.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 5 of 14: Board, One small Dreo, two very different scores: 3 feet away, 5 minutes +16.5°F; Rank for that, of 12 1st; Whole room, 1 hour +4.7°F; Overall rank, of 12 8th TechGearLab's measurements of the Dreo Atom One, updated Dec 15, 2026. Its test room is 200 square feet."
+  },
+  {
+   "file": "ep36-6.webp",
+   "w": 800,
+   "h": 923,
+   "alt": "Comic, part 6 of 14: Vera: Three feet from anything that burns. Sam: So I move, not the heat?"
+  },
+  {
+   "file": "ep36-7.webp",
+   "w": 800,
+   "h": 723,
+   "alt": "Comic, part 7 of 14: Vera: Straight into the wall. Always."
+  },
+  {
+   "file": "ep36-8.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 8 of 14: Board, Before you switch it on: Power strip or cord never; Clear space 3 feet; Hot or bent plug stop, check outlet; 24-hour auto-off OFF until you set it CPSC, Jan 2026; Dreo's DR-HSH004 manual, read Dec 28, 2026. A plug that is only warm is normal, says Dreo."
+  },
+  {
+   "file": "ep36-9.webp",
+   "w": 800,
+   "h": 1073,
+   "alt": "Comic, part 9 of 14: Caption: Bedtime. Vera: Asleep? Then it's off."
+  },
+  {
+   "file": "ep36-10.webp",
+   "w": 800,
+   "h": 873,
+   "alt": "Comic, part 10 of 14: Caption: One more check. Sam: The label is on its BELLY?"
+  },
+  {
+   "file": "ep36-11.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 11 of 14: Board, Which Dreo is under there?: DR-HSH015 recalled; Made Apr 2025–Jan 2026; Units in the US about 338,800; DR-HSH004 (Atom One) no recall found CPSC notice 27-054, Oct 29, 2026: the DR-HSH015 can overheat and ignite. Recall data checked Dec 28, 2026."
+  },
+  {
+   "file": "ep36-12.webp",
+   "w": 800,
+   "h": 893,
+   "alt": "Comic, part 12 of 14: Caption: The room is still cold. Sam: We're not."
+  },
+  {
+   "file": "ep36-13.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 13 of 14: Board, What it costs: At Dreo's store $49.99; On high, at most 28 cents an hour; Warranty 12 months; Best for one person, up close Dreo.com, Dec 28, 2026. Power: 1,500 watts at EIA's October 2026 average of 18.64 cents per kWh."
+  },
+  {
+   "file": "ep36-14.webp",
+   "w": 800,
+   "h": 1300,
+   "alt": "Comic, part 14 of 14: Vera: Send this to your coldest friend! Sam: He wants sunscreen. The Dreo Atom One below: what it can heat, what it cannot, and which Dreo was recalled."
+  }
+ ],
+ "transcript": [
+  "Verdict Picks Toon: The Warmest Beagle in the House",
+  "Sam: It's been on for an HOUR!",
+  "Caption: Earlier that day.",
+  "Sam: This will heat the WHOLE room!",
+  "Vera: It heats YOU. Not the room!",
+  "(Sound: !!)",
+  "Board, One small Dreo, two very different scores: 3 feet away, 5 minutes +16.5°F; Rank for that, of 12 1st; Whole room, 1 hour +4.7°F; Overall rank, of 12 8th",
+  "TechGearLab's measurements of the Dreo Atom One, updated Dec 15, 2026. Its test room is 200 square feet.",
+  "Vera: Three feet from anything that burns.",
+  "Sam: So I move, not the heat?",
+  "Vera: Straight into the wall. Always.",
+  "Board, Before you switch it on: Power strip or cord never; Clear space 3 feet; Hot or bent plug stop, check outlet; 24-hour auto-off OFF until you set it",
+  "CPSC, Jan 2026; Dreo's DR-HSH004 manual, read Dec 28, 2026. A plug that is only warm is normal, says Dreo.",
+  "Caption: Bedtime.",
+  "Vera: Asleep? Then it's off.",
+  "Caption: One more check.",
+  "Sam: The label is on its BELLY?",
+  "Board, Which Dreo is under there?: DR-HSH015 recalled; Made Apr 2025–Jan 2026; Units in the US about 338,800; DR-HSH004 (Atom One) no recall found",
+  "CPSC notice 27-054, Oct 29, 2026: the DR-HSH015 can overheat and ignite. Recall data checked Dec 28, 2026.",
+  "Caption: The room is still cold.",
+  "Sam: We're not.",
+  "Board, What it costs: At Dreo's store $49.99; On high, at most 28 cents an hour; Warranty 12 months; Best for one person, up close",
+  "Dreo.com, Dec 28, 2026. Power: 1,500 watts at EIA's October 2026 average of 18.64 cents per kWh.",
+  "Vera: Send this to your coldest friend!",
+  "Sam: He wants sunscreen.",
+  "The Dreo Atom One below: what it can heat, what it cannot, and which Dreo was recalled."
+ ]
+}

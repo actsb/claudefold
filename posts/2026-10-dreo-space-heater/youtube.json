@@ -1,37 +1,62 @@
 {
- "music_seed": 11,
- "title": "Grandma's Heater Was Plugged Into a Power Strip 🔥 | Verdict Picks Toon Ep.2 #Shorts",
- "description": "The first snow falls. Grandma June says she's fine. Her old heater, plugged into a power strip, says otherwise.\n\nVerdict Picks Toon, Episode 2. Our full Dreo space heater review, with the safety rules and the recall check:\nhttps://acts39.blogspot.com/2026/10/dreo-space-heater-review-2026.html\n\nFacts in this Short: CPSC says never plug a space heater into an extension cord or power strip, keep it three feet from drapes, furniture and bedding, and turn it off when you sleep or leave (CPSC, NFPA). CPSC recall notice 27-054, October 29, 2026: Dreo DR-HSH015, about 338,800 units, fire and burn hazard.\n\nCharacters and scenes are fictional. Art and voices generated with Google Gemini (AI); story, lettering and facts by Verdict Picks. Not sponsored by any brand. Our guides contain affiliate links: as an Amazon Associate we earn from qualifying purchases.\n\n#Shorts #SpaceHeater #WinterSafety #HomeSafety #Webtoon",
+ "music_seed": 36,
+ "words": 80,
+ "title": "Dreo Atom One Heater: It Won't Heat Your Room! 🥶🐶",
+ "description": "Sam buys a tiny heater for a big cold room. An hour later he is freezing and his beagle is sunbathing. Vera shows him what a small heater is really for.\n\nFull guide, the recall check, running cost and today's price:\nhttps://acts39.blogspot.com/2026/10/dreo-space-heater-review-2026.html\n\nFacts in this Short: TechGearLab (updated Dec 15, 2026) measured the Dreo Atom One at +16.5°F in five minutes about three feet away, the best spot heating of its 12 heaters, but only +4.7°F in an hour in its 200-square-foot room. CPSC says to plug heaters straight into a wall outlet and keep them three feet from anything that burns (Jan 2026). The 24-hour auto-off is not on by default, says Dreo's DR-HSH004 manual. CPSC notice 27-054 (Oct 29, 2026) recalls a different Dreo, the DR-HSH015 made April 2025 to January 2026: about 338,800 units, fire and burn hazard. We found no recall of the DR-HSH004 on Dec 28, 2026.\n\nCharacters and scenes are fictional. Art and voices generated with Google Gemini (AI); story, lettering and facts by Verdict Picks. Not sponsored by any brand. Our guides contain affiliate links: as an Amazon Associate we earn from qualifying purchases.\n\n#Shorts #SpaceHeater #Dreo #WinterTips #HomeSafety",
+ "band": "Full review & today's price: acts39.blogspot.com",
  "thumb": {
-  "art": "Comic dramatic winter living room: Grandma June sits in an armchair smiling sweetly with a mug of tea, completely unaware, while right behind her an overloaded power strip under a blanket throws bright orange sparks; Jo bursts through the doorway in the background, horrified, snow on her coat, arm outstretched. Warm amber light against cold blue night window, high drama, funny. Keep the upper 40 percent of the image simpler.",
+  "art": "Comic scene in a chilly living room on a winter evening. The top 40 percent of the image is only a plain pale blue-gray wall with no objects. Below that: Sam (exactly as in his character sheet, warm brown skin, short dark curly hair, mustard-yellow hoodie) shivers on a small wooden stool far at the back in blankets and a woolly hat, outraged, icy blue light; in front Biscuit the small beagle (exactly as in his character sheet, red collar) lies on his back on the bare floor like a sunbather with tiny round sunglasses in the golden glow of a small plain cream-colored generic space heater standing alone on bare wooden floor, one body length away, with no sofa, curtain or fabric near it. Funny, dramatic contrast of cold and warm. No logos, no text.",
   "cast": [
-   "june",
-   "jo"
+   "sam",
+   "biscuit"
   ],
   "lines": [
-   "GRANDMA,",
-   "NO!"
+   "ON FOR AN HOUR?",
+   "STILL FREEZING!"
   ],
-  "accent": "#FFB020",
-  "badge": "EP.2"
+  "accent": "#7FD3FF",
+  "badge": "EP.36"
  },
  "tags": [
-  "space heater safety",
+  "Dreo Atom One",
+  "Dreo space heater",
+  "Dreo heater review",
   "space heater",
-  "Dreo heater",
-  "heater recall",
-  "winter safety",
-  "power strip",
-  "CPSC",
+  "best space heater",
+  "small space heater",
+  "space heater safety",
+  "Dreo recall",
+  "DR-HSH004",
+  "DR-HSH015",
+  "winter tips",
+  "home office heater",
   "webtoon",
-  "animated story",
   "buying guide",
   "전기히터",
   "電気ヒーター",
   "calefactor",
   "radiateur électrique",
   "Heizlüfter",
-  "aquecedor elétrico",
-  "取暖器"
- ]
+  "aquecedor elétrico"
+ ],
+ "hook": "This little heater will not warm your room!",
+ "short_facts": [
+  "TechGearLab ran the small Dreo Atom One for a whole hour and the room warmed less than five degrees.",
+  "Three feet away it was the best of 12 heaters: over sixteen degrees warmer in five minutes. It heats you, not the room.",
+  "Plug it straight into the wall and keep three feet clear.",
+  "A different Dreo, model DR-HSH015, was recalled: read the label underneath."
+ ],
+ "short_panels": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  9,
+  11,
+  13
+ ],
+ "plan": "content rules 2026-12-06 (daily/toon-episodes.md)",
+ "hook_type": "trap"
 }

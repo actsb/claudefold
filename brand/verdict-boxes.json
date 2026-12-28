@@ -515,5 +515,25 @@
   ],
   "checked": "December 27, 2026",
   "anchor": "compare"
+ },
+ "2026-10-dreo-space-heater": {
+  "pick": "Dreo Atom One, model DR-HSH004, for one person up close",
+  "why": "the strongest heat from three feet away of 12 heaters in TechGearLab's comparison (December 15, 2026), but eighth overall.",
+  "lines": [
+   [
+    "Price line",
+    "$49.99 at Dreo's store, Silver only (December 28, 2026); good at $50 or less, great at about $41."
+   ],
+   [
+    "Running cost",
+    "At most 28 cents an hour on high (EIA, October 2026); $452.61 over three winters with the heater (our math)."
+   ],
+   [
+    "Model-number trap",
+    "The recalled Dreo is the DR-HSH015. The Atom One's label says DR-HSH004."
+   ]
+  ],
+  "checked": "December 28, 2026",
+  "anchor": "compare"
  }
 }

@@ -1,70 +1,34 @@
 {
- "id": "ep2",
+ "id": "ep36",
  "series": "Verdict Picks Toon",
- "episode": "Episode 2 · Space heaters",
+ "episode": "Episode 36 · The one-beagle heater",
  "ai_art": true,
- "title": "A Warm Room for Grandma June",
- "subtitle": "The first snow falls. Jo's grandmother says she's fine. Her old heater says otherwise.",
- "end": "Is the Dreo heater right for your room? Our full review is below.",
- "style": "Winter palette: deep blue snowy nights against warm amber interior light.",
+ "title": "The Warmest Beagle in the House",
+ "subtitle": "One tiny heater, one big cold room, and one very happy dog.",
+ "end": "The Dreo Atom One below: what it can heat, what it cannot, and which Dreo was recalled.",
+ "style": "Winter palette: icy blue-gray room against warm golden orange heater glow, a little mustard and deep teal.",
  "panels": [
   {
    "gap": 120,
    "full": true,
    "art": {
-    "size": "1536x1024",
-    "prompt": "Establishing shot at night: first snow falling over a small gray wooden one-story house with a pitched snowy roof, a front porch and one front window on a quiet street; one window glows warm amber; soft blue moonlight; peaceful but lonely. Full-bleed single image, edge to edge, no split frames."
-   },
-   "items": [
-    {
-     "t": "narr",
-     "text": "The first snow of the year. Jo's grandmother lives alone.",
-     "x": 30,
-     "y": 30,
-     "w": 560,
-     "dark": true
-    }
-   ]
-  },
-  {
-   "gap": 200,
-   "full": true,
-   "art": {
     "size": "1024x1536",
     "cast": [
-     "june"
+     "sam",
+     "biscuit"
     ],
-    "prompt": "Inside the small house: June sits in an old armchair wrapped in a thick blanket, holding a smartphone up for a video call and smiling bravely, though her breath is faintly visible in the cold room. An old, worn metal space heater glows dimly near her feet. Full-bleed single image, edge to edge, no split frames."
+    "prompt": "In a chilly living room on a winter evening with a plain pale blue-gray wall above and a snowy window low at one side: far at the back on a sofa Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) is wrapped in three blankets, a scarf and a woolly hat, shivering, breath visible as a small cloud, outraged; in the foreground Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) lies on his back in total bliss on the bare floor about one body length in front of a small plain cream-colored generic tabletop space heater with rounded corners, a simple grille and a warm orange glow, unbranded, standing on the bare wooden floor, wearing tiny round sunglasses like at the beach. Very funny contrast of icy blue at the back and golden orange around the dog. No rug or fabric near the heater. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
    },
    "items": [
     {
      "t": "say",
-     "who": "june",
-     "text": "Don't fuss, dear. I have my old heater.",
-     "x": 420,
-     "y": 60,
-     "w": 460
-    }
-   ]
-  },
-  {
-   "gap": 160,
-   "full": true,
-   "art": {
-    "size": "1024x1024",
-    "cast": [
-     "jo"
-    ],
-    "prompt": "Close-up of Jo's face in her city apartment at night, lit by the cool glow of a video call from below (the phone itself is out of frame), eyes narrowing with worry, lips pressed; city lights behind her. Full-bleed single image, edge to edge, no split frames."
-   },
-   "items": [
-    {
-     "t": "say",
-     "who": "jo",
-     "text": "Grandma... what is that heater plugged into?",
-     "x": 420,
-     "y": 50,
-     "w": 480
+     "who": "sam",
+     "text": "It's been on for an HOUR!",
+     "x": 400,
+     "y": 40,
+     "w": 560,
+     "size": 34,
+     "kind": "shout"
     }
    ]
   },
@@ -73,92 +37,65 @@
    "full": true,
    "art": {
     "size": "1536x1024",
-    "prompt": "Dramatic close-up at floor level: an old space heater's plug pushed into a cheap, dusty power strip and a frayed extension cord running under the edge of a fringed blanket; an ominous red-orange glow and a few small sparks at the power strip. Tense, warning mood, dark background. Full-bleed single image, edge to edge, no split frames."
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "In a chilly living room on a winter evening with a plain pale blue-gray wall above and a snowy window low at one side: Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) strides in proudly holding up one small plain white cardboard box with no printing in one hand like a trophy, the other arm sweeping around the big cold room; Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) in a tiny knitted scarf looks at the tiny box, then at the big room, one eyebrow raised. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
    },
    "items": [
     {
      "t": "narr",
-     "text": "CPSC: never plug a space heater into an extension cord or a power strip.",
+     "text": "Earlier that day.",
      "x": 30,
-     "y": 30,
-     "w": 600,
-     "dark": true
+     "y": 18,
+     "w": 270
     },
     {
-     "t": "sfx",
-     "text": "TSSK",
-     "x": 640,
-     "y": 230,
-     "size": 70,
-     "rot": -10,
-     "color": "#F4A261"
+     "t": "say",
+     "who": "sam",
+     "text": "This will heat the WHOLE room!",
+     "x": 610,
+     "y": 14,
+     "w": 330,
+     "size": 23
     }
    ]
   },
   {
-   "gap": 160,
+   "gap": 540,
    "full": true,
    "art": {
     "size": "1024x1024",
     "cast": [
-     "jo"
-    ],
-    "prompt": "Over-the-shoulder view from behind Jo at her desk late at night: we see the back of her auburn bob and teal cardigan and, beyond her, the laptop's screen glowing with an abstract blurry grid of product tiles (nothing readable); a framed photo of Jo and her grandmother on the desk; her hand on the trackpad, determined. Full-bleed single image, edge to edge, no split frames."
-   },
-   "items": [
-    {
-     "t": "say",
-     "who": "jo",
-     "kind": "shout",
-     "text": "She's getting a new one. Tonight.",
-     "x": 400,
-     "y": 40,
-     "w": 560,
-     "size": 30
-    }
-   ]
-  },
-  {
-   "gap": 160,
-   "full": true,
-   "art": {
-    "size": "1024x1536",
-    "cast": [
      "vera"
     ],
-    "prompt": "Vera appears beside a glowing floating checklist hologram with three blank lines, one hand raised like a teacher making a point, calm and confident; soft blue light around her. Full-bleed single image, edge to edge, no split frames."
+    "prompt": "Dynamic impact panel, square: Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top, light fair skin) seen from the waist up, leaning in, playful but firm, one finger pointing straight at the viewer, holding a small plain cream-colored generic tabletop space heater with rounded corners, a simple grille and a warm orange glow, unbranded that is switched off and unplugged under her other arm. Her whole face is visible. Behind her one single uninterrupted radial burst of warm orange and cream light lines spreading from the center to every edge, the burst reaching all the way to the top edge; her head is in the middle of the picture with only burst lines above it. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos."
    },
    "items": [
     {
      "t": "say",
      "who": "vera",
-     "text": "Good call. One check before you buy any heater this winter.",
-     "x": 420,
-     "y": 50,
-     "w": 480
-    }
-   ]
-  },
-  {
-   "gap": 160,
-   "full": true,
-   "art": {
-    "size": "1536x1024",
-    "prompt": "Close-up of two hands holding a small rectangular black ceramic space heater tilted back to read the blank white rating sticker on its underside; focused warm light on the blank sticker, dark background. Full-bleed single image, edge to edge, no split frames."
-   },
-   "items": [
+     "text": "It heats YOU. Not the room!",
+     "x": 400,
+     "y": 28,
+     "w": 560,
+     "size": 30,
+     "kind": "shout"
+    },
     {
-     "t": "narr",
-     "text": "Find the model number on the label, then look it up in the recall notice.",
-     "x": 30,
-     "y": 30,
-     "w": 600
+     "t": "sfx",
+     "text": "!!",
+     "x": 90,
+     "y": 660,
+     "size": 100,
+     "rot": -8
     }
    ]
   },
   {
    "gap": 160,
-   "h": 380,
+   "h": 560,
    "bg": "board",
    "items": [
     {
@@ -167,124 +104,72 @@
      "y": 40,
      "w": 640,
      "size": 23,
-     "title": "CPSC recall, October 29, 2026",
-     "color": "#C1121F",
+     "title": "One small Dreo, two very different scores",
+     "color": "#1B2A41",
      "rows": [
       [
-       "Dreo DR-HSH015 (black, remote)",
-       "recalled"
+       "3 feet away, 5 minutes",
+       "+16.5°F",
+       "#1E8E5A"
       ],
       [
-       "Units in the US",
-       "about 338,800"
+       "Rank for that, of 12",
+       "1st",
+       "#1E8E5A"
       ],
       [
-       "Hazard",
-       "fire and burn"
+       "Whole room, 1 hour",
+       "+4.7°F",
+       "#C9781B"
+      ],
+      [
+       "Overall rank, of 12",
+       "8th",
+       "#C9781B"
       ]
      ]
     },
     {
      "t": "text",
-     "text": "Source: CPSC notice 27-054. The Dreo in our review is a different model; check yours against the notice.",
+     "text": "TechGearLab's measurements of the Dreo Atom One, updated Dec 15, 2026. Its test room is 200 square feet.",
      "x": 360,
-     "y": 270,
-     "w": 620,
+     "y": 460,
+     "w": 640,
      "size": 19,
      "color": "#555"
     }
    ]
   },
   {
-   "gap": 520,
+   "gap": 560,
    "full": true,
    "art": {
-    "size": "1024x1536",
+    "size": "1536x1024",
     "cast": [
-     "jo",
-     "june"
+     "sam",
+     "vera",
+     "biscuit"
     ],
-    "prompt": "Snowy evening at the front door of the small house: Jo, snow on her coat, holds a plain unbranded cardboard box; June opens the door, overjoyed, arms wide to hug her. Warm light spills from inside. Emotional reunion. Full-bleed single image, edge to edge, no split frames."
+    "prompt": "In a chilly living room on a winter evening with a plain pale blue-gray wall above and a snowy window low at one side: Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) happily drags his armchair across the bare wooden floor toward a small plain cream-colored generic tabletop space heater with rounded corners, a simple grille and a warm orange glow, unbranded, standing on the bare wooden floor, stopping about one meter away from it; Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top, light fair skin) stands beside and holds both hands wide apart to show a distance; Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) lies next to the armchair, far away from the heater, eyes closed, smug, warm light on his face. The heater stands alone at the far right with at least one meter of completely empty bare floor on every side of it. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
    },
    "items": [
     {
      "t": "say",
-     "who": "june",
-     "text": "You drove all this way?",
-     "x": 400,
-     "y": 60,
-     "w": 420
+     "who": "vera",
+     "text": "Three feet from anything that burns.",
+     "x": 220,
+     "y": 12,
+     "w": 360,
+     "size": 23
     },
     {
      "t": "say",
-     "who": "jo",
-     "text": "You're worth the trip.",
-     "x": 460,
-     "y": 200,
-     "w": 380
-    }
-   ]
-  },
-  {
-   "gap": 160,
-   "full": true,
-   "art": {
-    "size": "1536x1024",
-    "cast": [
-     "jo"
-    ],
-    "prompt": "Jo kneels and plugs a compact black ceramic heater directly into a wall outlet in a cozy living room; the heater stands on the bare floor with clear empty space around it, far from the curtains and the armchair. Clean, safe, warm. Full-bleed single image, edge to edge, no split frames."
-   },
-   "items": [
-    {
-     "t": "narr",
-     "text": "Straight into the wall. Three feet clear of drapes, furniture and bedding (CPSC).",
-     "x": 30,
-     "y": 30,
-     "w": 620,
-     "dark": true
-    }
-   ]
-  },
-  {
-   "gap": 160,
-   "full": true,
-   "art": {
-    "size": "1024x1024",
-    "cast": [
-     "june"
-    ],
-    "prompt": "Close-up of June's hand pressing a button on a small remote control, the heater's soft orange glow in the background, June smiling in the warm light. Full-bleed single image, edge to edge, no split frames."
-   },
-   "items": [
-    {
-     "t": "narr",
-     "text": "Set it near 68°F. In Eco mode it stops heating once the room gets there (Dreo).",
-     "x": 30,
-     "y": 30,
-     "w": 600
-    }
-   ]
-  },
-  {
-   "gap": 520,
-   "full": true,
-   "art": {
-    "size": "1536x1024",
-    "cast": [
-     "jo",
-     "june"
-    ],
-    "prompt": "Heartwarming night scene: June in her armchair holding a mug of tea, Jo sitting on the floor leaning her head on her grandmother's knee, both smiling with eyes closed in the warm amber glow; snow falling outside the window. Full-bleed single image, edge to edge, no split frames."
-   },
-   "items": [
-    {
-     "t": "say",
-     "who": "june",
-     "text": "Warm at last.",
-     "x": 560,
-     "y": 40,
-     "w": 300
+     "who": "sam",
+     "text": "So I move, not the heat?",
+     "x": 640,
+     "y": 20,
+     "w": 300,
+     "size": 23
     }
    ]
   },
@@ -293,19 +178,289 @@
    "full": true,
    "art": {
     "size": "1536x1024",
-    "prompt": "Final quiet shot from outside at night: a small gray wooden one-story house with a pitched snowy roof, a front porch and one front window, in falling snow, its window glowing warm amber; the porch light switches off. Peaceful, tender ending. Full-bleed single image, edge to edge, no split frames."
+    "cast": [
+     "sam",
+     "vera",
+     "biscuit"
+    ],
+    "prompt": "In a chilly living room on a winter evening with a plain pale blue-gray wall above and a snowy window low at one side: Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) on the left holds a plain white power strip and a plug, about to connect them, frozen mid-move; Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top, light fair skin) on the right points firmly to a plain wall outlet low on the wall; Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) between them sits on the coiled cord, blocking it, very serious like a police dog. A small plain cream-colored generic space heater stands switched off on the bare floor. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Straight into the wall. Always.",
+     "x": 590,
+     "y": 14,
+     "w": 340,
+     "size": 23
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Before you switch it on",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Power strip or cord",
+       "never",
+       "#C9781B"
+      ],
+      [
+       "Clear space",
+       "3 feet",
+       "#1E8E5A"
+      ],
+      [
+       "Hot or bent plug",
+       "stop, check outlet",
+       "#C9781B"
+      ],
+      [
+       "24-hour auto-off",
+       "OFF until you set it",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "CPSC, Jan 2026; Dreo's DR-HSH004 manual, read Dec 28, 2026. A plug that is only warm is normal, says Dreo.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "vera",
+     "biscuit"
+    ],
+    "prompt": "In a chilly living room on a winter evening with a plain pale blue-gray wall above and a snowy window low at one side, late at night, lamp light: Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) has fallen asleep in an armchair, head back, mouth open, a book on his chest; a small plain cream-colored generic tabletop space heater with rounded corners, a simple grille and a warm orange glow, unbranded, standing on the bare wooden floor stands about one meter away; Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top, light fair skin) tiptoes in behind the heater, one finger on her lips, her other index finger pressing the button on top of the heater; one single thin cord runs from the back of the heater to a wall outlet and nobody touches it; Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) is wide awake, sitting upright, wearing a nightcap, staring at the viewer. The floor is completely bare wood: no rug, no carpet, no fabric anywhere near the heater, one meter of empty floor around it. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
    },
    "items": [
     {
      "t": "narr",
-     "text": "Off when you sleep or leave: CPSC and NFPA both say so. Goodnight, Grandma.",
+     "text": "Bedtime.",
      "x": 30,
+     "y": 18,
+     "w": 200
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Asleep? Then it's off.",
+     "x": 610,
+     "y": 14,
+     "w": 310,
+     "size": 23
+    }
+   ]
+  },
+  {
+   "gap": 520,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "In a chilly living room on a winter evening with a plain pale blue-gray wall above and a snowy window low at one side, bright morning light: Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) kneels on the bare floor and tilts a small plain cream-colored generic space heater, switched off with its cord unplugged and loose, to look at its underside, squinting through a big magnifying glass; Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) beside him looks through the other side of the same magnifying glass, one huge comic eye. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "One more check.",
+     "x": 30,
+     "y": 18,
+     "w": 290
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "The label is on its BELLY?",
+     "x": 610,
+     "y": 14,
+     "w": 330,
+     "size": 23
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Which Dreo is under there?",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "DR-HSH015",
+       "recalled",
+       "#C9781B"
+      ],
+      [
+       "Made",
+       "Apr 2025–Jan 2026",
+       "#C9781B"
+      ],
+      [
+       "Units in the US",
+       "about 338,800",
+       "#C9781B"
+      ],
+      [
+       "DR-HSH004 (Atom One)",
+       "no recall found",
+       "#1E8E5A"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "CPSC notice 27-054, Oct 29, 2026: the DR-HSH015 can overheat and ignite. Recall data checked Dec 28, 2026.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "In a chilly living room on a winter evening with a plain pale blue-gray wall above and a snowy window low at one side: Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) sits in an armchair reading a plain book, cozy and content, golden light on him; Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) lies on the bare floor next to the chair, both facing a small plain cream-colored generic tabletop space heater with rounded corners, a simple grille and a warm orange glow, unbranded, standing on the bare wooden floor about one meter in front of them; the rest of the big room around them stays icy blue with a little frost on the window, a small cartoon snowman visible outside looking in jealously. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "The room is still cold.",
+     "x": 30,
+     "y": 18,
+     "w": 330
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "We're not.",
+     "x": 620,
      "y": 30,
-     "w": 620,
-     "dark": true
+     "w": 220,
+     "size": 28
+    }
+   ]
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "What it costs",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "At Dreo's store",
+       "$49.99",
+       "#1E8E5A"
+      ],
+      [
+       "On high, at most",
+       "28 cents an hour",
+       "#1E8E5A"
+      ],
+      [
+       "Warranty",
+       "12 months",
+       "#C9781B"
+      ],
+      [
+       "Best for",
+       "one person, up close",
+       "#1E8E5A"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Dreo.com, Dec 28, 2026. Power: 1,500 watts at EIA's October 2026 average of 18.64 cents per kWh.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "vera",
+     "sam",
+     "biscuit"
+    ],
+    "prompt": "Happy ending, medium shot, the characters in the lower two thirds. In a chilly living room on a winter evening with a plain pale blue-gray wall above and a snowy window low at one side: Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top, light fair skin) smiles and points toward the viewer; Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) beside her laughs, holding a mug; Biscuit the small tricolor beagle puppy (exactly as in his character sheet, red collar) sits in front of them wearing tiny round sunglasses and lies back like a sunbather on the bare floor, a small plain cream-colored generic tabletop space heater with rounded corners, a simple grille and a warm orange glow, unbranded, standing on the bare wooden floor well to one side. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Send this to your coldest friend!",
+     "x": 215,
+     "y": 10,
+     "w": 360,
+     "size": 21
+    },
+    {
+     "t": "say",
+     "who": "sam",
+     "text": "He wants sunscreen.",
+     "x": 625,
+     "y": 18,
+     "w": 280,
+     "size": 21
     }
    ]
   }
- ],
- "cast": {}
+ ]
 }
