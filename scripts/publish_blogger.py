@@ -34,7 +34,8 @@ POSTS = {
     "robot-vacuums": {
         "dir": "posts/2026-09-best-robot-vacuums",
         "url": "https://acts39.blogspot.com/2026/09/best-robot-vacuums-2026_0205504732.html",
-        "title": "Best Robot Vacuums of 2026: Every Brand Compared, One Clear Verdict",
+        "title": "Best Robot Vacuums 2026: Buy Now or Wait? Door-Sill Climb, Sofa Height, 3-Year Cost",
+        "aliases": ["Best Robot Vacuums of 2026: Every Brand Compared, One Clear Verdict"],
         "slug_title": "Best Robot Vacuums of 2026: Every Brand Compared, One Clear Verdict",   # already live under this title
         "labels": ["Robot Vacuums", "Buying Guide", "Home Cleaning", "For Pet Owners", "Carpet", "Hardwood Floors", "Under $1000", "Roborock", "Dreame", "Roomba", "Smart Home", "Amazon Finds"],
     },

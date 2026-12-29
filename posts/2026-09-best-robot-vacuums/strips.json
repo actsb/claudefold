@@ -1,33 +1,35 @@
 {
  "strips": [
   {
-   "id": "x50-day",
-   "card": "x50",
-   "title": "A Tuesday with the Dreame X50 Ultra",
+   "id": "in-real-life",
+   "card": "curv2flow",
+   "title": "Before and after the robot arrives — in real life",
    "panels": [
     {
-     "glyph": "clock",
-     "head": "8:00 AM — you leave",
-     "text": "The schedule starts it after the door closes. Its legs lift it over the sill into the next room."
-    },
-    {
-     "glyph": "cable",
-     "head": "It sees the sock",
-     "text": "Camera + AI steer around socks and clutter. Keep short cords off the floor: TechRadar saw it miss short wires."
+     "glyph": "check",
+     "head": "Measure the sill",
+     "text": "Many robots cross only about 0.79 inch. Dreame claims 1.65 in one step.",
+     "host": {
+      "pose": "present"
+     }
     },
     {
      "glyph": "sofa",
-     "head": "Under the sofa: 3.5 inches",
-     "text": "The LiDAR turret lowers, so it fits under a sofa gap a 3.8-inch robot can't."
+     "head": "Measure the sofa",
+     "text": "3.13 inches for the lowest robot here, 4.7 for the tallest."
     },
     {
-     "glyph": "dock",
-     "product": true,
+     "glyph": "cable",
+     "head": "Clear the first map",
+     "text": "Cords and socks up, doors open, then set no-go zones."
+    },
+    {
+     "glyph": "clock",
+     "head": "Use the 30 days",
+     "text": "Run it daily, mop too. Early faults show up in the return window.",
      "host": {
       "pose": "thumbsup"
-     },
-     "head": "Home: it washes its mop",
-     "text": "The dock empties the bin and washes and dries the pads with hot water."
+     }
     }
    ]
   }

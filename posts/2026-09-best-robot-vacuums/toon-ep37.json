@@ -1,0 +1,120 @@
+{
+ "id": "ep37",
+ "title": "Harold Stops at the Door",
+ "panels": 13,
+ "ai_art": true,
+ "series": "Verdict Picks Toon",
+ "slices": [
+  {
+   "file": "ep37-1.webp",
+   "w": 800,
+   "h": 620,
+   "alt": "Comic, part 1 of 14: Verdict Picks Toon: Harold Stops at the Door"
+  },
+  {
+   "file": "ep37-2.webp",
+   "w": 800,
+   "h": 1520,
+   "alt": "Comic, part 2 of 14: Grandma June: Come on, Harold! It's only a STEP!"
+  },
+  {
+   "file": "ep37-3.webp",
+   "w": 800,
+   "h": 1063,
+   "alt": "Comic, part 3 of 14: Caption: An hour earlier. Jo: It cleans the WHOLE house!"
+  },
+  {
+   "file": "ep37-4.webp",
+   "w": 800,
+   "h": 1150,
+   "alt": "Comic, part 4 of 14: Vera: Harold can't climb that! (Sound: !!)"
+  },
+  {
+   "file": "ep37-5.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 5 of 14: Board, How high a step can it climb?: Roborock Q7 M5+ 0.79 in; Roborock Curv 2 Flow 0.79 in; Dreame L50 Ultra 1.65 in; Dreame X50 Ultra 1.65 in Makers' figures and Vacuum Wars, read Dec 29, 2026. The 2.36 in on Dreame's boxes takes two steps, not one."
+  },
+  {
+   "file": "ep37-6.webp",
+   "w": 800,
+   "h": 923,
+   "alt": "Comic, part 6 of 14: Grandma June: I knitted him a ramp. Jo: He's sliding, Grandma."
+  },
+  {
+   "file": "ep37-7.webp",
+   "w": 800,
+   "h": 723,
+   "alt": "Comic, part 7 of 14: Vera: Measure the sill first. Then the sofa."
+  },
+  {
+   "file": "ep37-8.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 8 of 14: Board, Then measure under the sofa: Dreame X50 Ultra 3.5 in tall; Dreame L50 Ultra 3.8 in tall; Roborock Q7 M5+ 3.9 in tall; Roborock Curv 2 Flow 4.7 in tall Makers' figures and Vacuum Wars, read Dec 29, 2026. X50 Ultra: with its laser tower lowered."
+  },
+  {
+   "file": "ep37-9.webp",
+   "w": 800,
+   "h": 1073,
+   "alt": "Comic, part 9 of 14: Caption: Harold the Second. Jo: He's STUCK!"
+  },
+  {
+   "file": "ep37-10.webp",
+   "w": 800,
+   "h": 873,
+   "alt": "Comic, part 10 of 14: Jo: This one has the BIGGER number! Vera: That's suction, not legs."
+  },
+  {
+   "file": "ep37-11.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 11 of 14: Board, The Dreame L50 Ultra in the lab: Sand out of carpet 90%; Avoiding clutter 20 of 24; With a shedding dog hair clogs weekly; Dreame, its maker “struggling” (Reuters) Vacuum Wars: lab results and its three-month home test (Sep 15, 2026). Reuters, Dec 23, 2026: JD.com is putting money into Dreame."
+  },
+  {
+   "file": "ep37-12.webp",
+   "w": 800,
+   "h": 1073,
+   "alt": "Comic, part 12 of 14: Grandma June: He has LEGS!"
+  },
+  {
+   "file": "ep37-13.webp",
+   "w": 800,
+   "h": 1053,
+   "alt": "Comic, part 13 of 14: Caption: Harold the Third. Grandma June: No sugar for Harold. It clogs him."
+  },
+  {
+   "file": "ep37-14.webp",
+   "w": 800,
+   "h": 1280,
+   "alt": "Comic, part 14 of 14: Vera: Send this to someone with a door sill! Grandma June: And a ruler, dear. Our robot vacuum guide below: how high each one climbs, how low each one fits, and what fails first."
+  }
+ ],
+ "transcript": [
+  "Verdict Picks Toon: Harold Stops at the Door",
+  "Grandma June: Come on, Harold! It's only a STEP!",
+  "Caption: An hour earlier.",
+  "Jo: It cleans the WHOLE house!",
+  "Vera: Harold can't climb that!",
+  "(Sound: !!)",
+  "Board, How high a step can it climb?: Roborock Q7 M5+ 0.79 in; Roborock Curv 2 Flow 0.79 in; Dreame L50 Ultra 1.65 in; Dreame X50 Ultra 1.65 in",
+  "Makers' figures and Vacuum Wars, read Dec 29, 2026. The 2.36 in on Dreame's boxes takes two steps, not one.",
+  "Grandma June: I knitted him a ramp.",
+  "Jo: He's sliding, Grandma.",
+  "Vera: Measure the sill first. Then the sofa.",
+  "Board, Then measure under the sofa: Dreame X50 Ultra 3.5 in tall; Dreame L50 Ultra 3.8 in tall; Roborock Q7 M5+ 3.9 in tall; Roborock Curv 2 Flow 4.7 in tall",
+  "Makers' figures and Vacuum Wars, read Dec 29, 2026. X50 Ultra: with its laser tower lowered.",
+  "Caption: Harold the Second.",
+  "Jo: He's STUCK!",
+  "Jo: This one has the BIGGER number!",
+  "Vera: That's suction, not legs.",
+  "Board, The Dreame L50 Ultra in the lab: Sand out of carpet 90%; Avoiding clutter 20 of 24; With a shedding dog hair clogs weekly; Dreame, its maker “struggling” (Reuters)",
+  "Vacuum Wars: lab results and its three-month home test (Sep 15, 2026). Reuters, Dec 23, 2026: JD.com is putting money into Dreame.",
+  "Grandma June: He has LEGS!",
+  "Caption: Harold the Third.",
+  "Grandma June: No sugar for Harold. It clogs him.",
+  "Vera: Send this to someone with a door sill!",
+  "Grandma June: And a ruler, dear.",
+  "Our robot vacuum guide below: how high each one climbs, how low each one fits, and what fails first."
+ ]
+}

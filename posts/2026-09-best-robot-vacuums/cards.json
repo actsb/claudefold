@@ -1,100 +1,64 @@
 {
- "category": "robot",
+ "category": "generic",
+ "buy_title": "The exact robot to order, and what to check on the listing",
+ "buy_total": "The button shows today's price; as an Amazon Associate we earn from qualifying purchases, and it never changes what you pay.",
  "cards": [
   {
-   "id": "x50",
-   "name": "Dreame X50 Ultra",
-   "short": "Dreame X50 Ultra",
-   "badge": "Top pick this week",
-   "price": "$799.99 at Dreame, Nov 24, 2026 (list $1,599.99)",
-   "chip": "Climbs 2.36 in · lowering turret · 3.5 in",
-   "buy_if": "you want the closest thing to our old top pick at $799.99: camera obstacle avoidance, a 3.5-in profile with the turret down, climbing legs and a hot-water dock.",
-   "skip_if": "your home is flat and simple — you'd be paying for legs you never use.",
-   "owners": "Owners are amazed by the climbing. Complaints: it still gets stuck on some thresholds, and the dock is huge.",
-   "cta": "https://www.amazon.com/s?k=Dreame+X50+Ultra&tag=verdictpicks-20",
-   "video": "eNPxHnvu28Y",
-   "video_title": "Dreame X50 Ultra review",
-   "art": {
-    "body": "#2B2B2B",
-    "rim": "#111",
-    "turret": true,
-    "camera": true,
-    "dock": "omni",
-    "accent": "#7FB3D5",
-    "mop": "pads"
-   },
-   "photo": {
-    "file": "brand/photos/dreame-x50-ultra.jpg",
-    "kind": "brand",
-    "credit": "Dreame press kit",
-    "source": "https://www.prnewswire.com/news-releases/dreame-technologys-x50-ultra-robot-vacuum-named-to-times-list-of-the-best-inventions-of-2025-302580023.html",
-    "terms": "https://www.prnewswire.com/news-releases/dreame-technologys-x50-ultra-robot-vacuum-named-to-times-list-of-the-best-inventions-of-2025-302580023.html",
-    "uses": [
-     "web"
-    ],
-    "checked": "2026-10-23"
-   }
-  },
-  {
-   "id": "saros-10r",
-   "name": "Roborock Saros 10R",
-   "short": "Roborock Saros 10R",
-   "badge": "Former top pick · not sold new",
-   "price": "No longer sold new in the US (Nov 24, 2026)",
-   "chip": "No turret · 3.14 in · omni dock",
-   "buy_if": "you want the robot that gets stuck least, fits under the most furniture and has the best app.",
-   "skip_if": "you can only find it refurbished-and-sold-out or above $900: buy the Dreame X50 Ultra instead.",
-   "owners": "Owners praise how rarely it needs rescuing. The top complaint is the dock's auto-empty port clogging in multi-pet homes — check it monthly.",
-   "cta": "https://www.amazon.com/s?k=Roborock+Saros+10R&tag=verdictpicks-20",
-   "video": "RXKR7-McdF0",
-   "video_title": "Roborock Saros 10R review — Vacuum Wars",
-   "art": {
-    "body": "#F4F4F1",
-    "rim": "#C4C4BE",
-    "turret": false,
-    "camera": true,
-    "dock": "omni",
-    "accent": "#1B2A41",
-    "mop": "pads"
-   },
-   "photo": {
-    "file": "brand/photos/roborock-saros-10r.jpg",
-    "kind": "brand",
-    "credit": "PRNewsfoto/Roborock",
-    "source": "https://www.prnewswire.com/apac/news-releases/ultra-slim-and-highly-intelligent-roborock-brings-the-saros-10r-to-australia-302461332.html",
-    "terms": "https://www.prnewswire.com/apac/news-releases/ultra-slim-and-highly-intelligent-roborock-brings-the-saros-10r-to-australia-302461332.html",
-    "uses": [
-     "web"
-    ],
-    "checked": "2026-10-23"
-   }
-  },
-  {
-   "id": "l50",
-   "name": "Dreame L50 Ultra",
-   "short": "Dreame L50 Ultra",
-   "badge": "Best value flagship",
-   "price": "$649.99 at Dreame, Nov 24, 2026 (launched at $1,399.99)",
-   "chip": "Climbing legs · hot-water dock · LiDAR",
-   "buy_if": "you want last year's flagship — legs that climb thresholds, a hot-water dock — for half its launch price.",
-   "skip_if": "your furniture sits lower than 3.8 inches, or you want the newest obstacle avoidance.",
-   "owners": "Owners love the features for the money. Complaints: the tall turret, and a mop-pad smell if the dock isn't cleaned.",
-   "cta": "https://www.amazon.com/s?k=Dreame+L50+Ultra&tag=verdictpicks-20",
+   "id": "curv2flow",
+   "name": "Roborock Qrevo Curv 2 Flow",
+   "short": "Roborock Qrevo Curv 2 Flow",
+   "badge": "Best for most flat homes, at about $600",
+   "price": "$799.99 at Roborock and Target, Dec 29, 2026; $599.99 in November. Good at $600 or less",
+   "chip": "Roller mop · keeps carpet dry · full dock",
+   "buy_if": "your doorways are flat, your floors are mostly hard, and you can wait for about $600 or use Target's $200 gift card.",
+   "skip_if": "a door sill is over about 3/4 inch, a sofa gap is under 5 inches, or cords live on your floor.",
+   "owners": "4.6 of 5 from 124 reviews at Target (Dec 29, 2026). Praise: the roller mop and few tangles. Complaints: roller parts and leaks, seven reports.",
+   "cta": "https://www.amazon.com/s?k=Roborock+Qrevo+Curv+2+Flow&tag=verdictpicks-20",
    "art": {
     "shape": "tile",
-    "label": "Dreame L50 Ultra"
+    "label": "Roborock Qrevo Curv 2 Flow"
+   },
+   "video": "8KaztjWcqns",
+   "video_title": "Roborock Curv 2 Flow After 90 Days — Should You Actually Buy It? Review",
+   "buy": {
+    "tier": "The pick",
+    "pick": "Roborock Qrevo Curv 2 Flow: self-cleaning roller mop, dock that empties, washes and dries",
+    "check": "The name says Curv 2 Flow. The Curv 2 Pro has pads, and the older Qrevo Curv is a different robot.",
+    "label": "See today's price"
+   }
+  },
+  {
+   "id": "s2",
+   "name": "eufy Omni S2",
+   "short": "eufy Omni S2",
+   "badge": "Best at missing clutter",
+   "price": "$949.99 at Target and in eufy's deal, Dec 29, 2026 (list $1,599.99)",
+   "chip": "24 of 24 for clutter · roller mop · 3.9 in",
+   "buy_if": "cords, socks and toys are always on your floor and you need a robot now.",
+   "skip_if": "your budget is under $900, or you want years of owner history first.",
+   "owners": "4.1 of 5 from 13 reviews at Target, first posted on eufy's site (Dec 29, 2026). One owner says it lost its map three times.",
+   "cta": "https://www.amazon.com/s?k=eufy+Omni+S2+robot+vacuum&tag=verdictpicks-20",
+   "art": {
+    "shape": "tile",
+    "label": "eufy Omni S2"
+   },
+   "buy": {
+    "tier": "For cluttered floors",
+    "pick": "eufy Omni S2: camera, roller mop, full dock",
+    "check": "It says Omni S2. The S2 Pro is a newer model, and the S1 Pro is the older one.",
+    "label": "See today's price"
    }
   },
   {
    "id": "flow2",
    "name": "Narwal Flow 2",
    "short": "Narwal Flow 2",
-   "badge": "Best mopping",
-   "price": "$949.99 at Narwal, Nov 24, 2026 (list $1,499.99)",
-   "chip": "Roller mop · 212°F wash · 31,000 Pa",
-   "buy_if": "your floors are mostly hard and you want them visibly cleaner than a spinning-pad robot leaves them.",
-   "skip_if": "you have a lot of carpet, or a tight budget.",
-   "owners": "Owners say the floors look mopped, not wiped. Complaints are about the app and a very large dock.",
+   "badge": "Best for stains",
+   "price": "$1,299.99 at Narwal, Dec 29, 2026; $949.99 on Nov 24. Good under $1,000",
+   "chip": "Track mop · 212°F dock wash · 3.7 in",
+   "buy_if": "dried-on spills on hard floors are your real problem.",
+   "skip_if": "you want a simple app, or you would have to pay today's price.",
+   "owners": "Two failure reports on Trustpilot, at about two and seven weeks. A Vacuum Wars tester praised the mop after three months and disliked the app.",
    "cta": "https://www.amazon.com/s?k=Narwal+Flow+2+robot+vacuum&tag=verdictpicks-20",
    "art": {
     "body": "#F7F7F5",
@@ -118,83 +82,55 @@
    }
   },
   {
-   "id": "s2",
-   "name": "eufy Omni S2",
-   "short": "eufy Omni S2",
-   "badge": "Best for pet hair & quietest",
-   "price": "About $1,100–$1,300 on sale (list $1,600)",
-   "chip": "Quietest flagship · split brush · 24/24 obstacles",
-   "buy_if": "you have shedding pets, work from home, or hate hair wrapped around the brush.",
-   "skip_if": "mopping is your main job — the roller-mop robots do it better.",
-   "owners": "Owners praise the quiet and the tangle-free brush. Complaints mention the price and eufy's app.",
-   "cta": "https://www.amazon.com/s?k=eufy+Omni+S2+robot+vacuum&tag=verdictpicks-20",
-   "video": "LRzkqir_3JA",
-   "video_title": "eufy Omni S2 review",
+   "id": "l50",
+   "name": "Dreame L50 Ultra",
+   "short": "Dreame L50 Ultra",
+   "badge": "Best for door sills, with a warning",
+   "price": "$759.99 on Dreame's App Only page, Dec 29, 2026; $649.99 on Nov 24. Good under $700",
+   "chip": "Climbs 1.65 in in one step · 3.8 in",
+   "buy_if": "a raised sill splits your home in two and you accept the risk with Dreame's future.",
+   "skip_if": "you want a company you know will answer in three years.",
+   "owners": "Seven failure reports, most in the first three weeks. Hair clogged it about weekly in a three-month test with a shedding dog.",
+   "cta": "https://www.amazon.com/s?k=Dreame+L50+Ultra&tag=verdictpicks-20",
    "art": {
     "shape": "tile",
-    "label": "eufy Omni S2"
+    "label": "Dreame L50 Ultra"
    }
   },
   {
-   "id": "x9s",
-   "name": "Ecovacs Deebot X9S Pro Omni",
-   "short": "Ecovacs Deebot X9S Pro Omni",
-   "badge": "Best roller-mop all-rounder",
-   "price": "About $1,000–$1,100 on sale for the X9 Pro (launched at $1,300); the X9S is the 2026 refresh",
-   "chip": "Roller mop · 30,000 Pa · LiDAR",
-   "buy_if": "you want roller mopping and strong vacuuming in one robot without Narwal's price.",
-   "skip_if": "you want the best app, or the flattest robot for low furniture.",
-   "owners": "Owners like the mop results. The complaint is the app, and a noisy dock cycle.",
-   "cta": "https://www.amazon.com/s?k=Ecovacs+Deebot+X9S+Pro+Omni&tag=verdictpicks-20",
-   "video": "7AtdDqNZfEQ",
-   "video_title": "Ecovacs Deebot X9 Pro Omni review",
+   "id": "q7m5",
+   "name": "Roborock Q7 M5+",
+   "short": "Roborock Q7 M5+",
+   "badge": "Best budget pick, on sale",
+   "price": "$359.99 at Roborock, Dec 29, 2026; $199.99 on Nov 24. Good under $230",
+   "chip": "Laser maps · no camera · self-empty dock",
+   "buy_if": "your floors are tidy and you want simple daily vacuuming.",
+   "skip_if": "you leave cords and socks out, or you want real mopping.",
+   "owners": "Long-term reports are thin. Owners say it cleans well and still catches rugs, cords and socks.",
+   "cta": "https://www.amazon.com/s?k=Roborock+Q7+M5%2B+robot+vacuum&tag=verdictpicks-20",
    "art": {
     "shape": "tile",
-    "label": "Ecovacs Deebot X9S Pro Omni"
-   }
-  },
-  {
-   "id": "x11",
-   "name": "Ecovacs Deebot X11 OmniCyclone",
-   "short": "Ecovacs Deebot X11 OmniCyclone",
-   "badge": "Best bagless",
-   "price": "$1,099.99 at Ecovacs, Nov 24, 2026 (list $1,499.99)",
-   "chip": "No dust bags · roller mop · 19,500 Pa",
-   "buy_if": "you never want to buy a dust bag again.",
-   "skip_if": "you have allergies — emptying a bagless bin is dustier than dropping a bag.",
-   "owners": "Owners love skipping bags. Complaints: emptying the cyclone bin, and the dock's size.",
-   "cta": "https://www.amazon.com/s?k=Ecovacs+Deebot+X11+OmniCyclone&tag=verdictpicks-20",
-   "art": {
-    "body": "#2C2C2C",
-    "rim": "#111",
-    "turret": true,
-    "camera": true,
-    "dock": "omni",
-    "accent": "#C9781B",
-    "mop": "roller"
+    "label": "Roborock Q7 M5+"
    },
-   "photo": {
-    "file": "brand/photos/ecovacs-deebot-x11-omnicyclone.jpg",
-    "kind": "brand",
-    "credit": "ECOVACS press image (PRNewswire)",
-    "source": "https://www.prnewswire.com/news-releases/ecovacs-unveils-award-winning-deebot-at-ifa-with-industrys-first-fast-charging-robotic-cleaner-302547789.html",
-    "terms": "https://www.prnewswire.com/news-releases/ecovacs-unveils-award-winning-deebot-at-ifa-with-industrys-first-fast-charging-robotic-cleaner-302547789.html",
-    "uses": [
-     "web"
-    ],
-    "checked": "2026-11-01"
+   "video": "vJrQ91fYapU",
+   "video_title": "Roborock Q7 M5 / M5+ Review - A Budget Combo Robot Vacuum",
+   "buy": {
+    "tier": "The budget pick",
+    "pick": "Roborock Q7 M5+: laser maps, no camera, dock that empties the bin",
+    "check": "Look for the plus sign. The plain Q7 M5 has no self-empty dock, and the Q7 L5 is a lower model.",
+    "label": "See today's price"
    }
   },
   {
    "id": "saros-20",
    "name": "Roborock Saros 20",
    "short": "Roborock Saros 20",
-   "badge": "Best for big, complicated homes",
-   "price": "$989.99 at Roborock, Nov 24, 2026 (list $1,599.99)",
-   "chip": "Remote camera view · many maps · 3.14 in",
-   "buy_if": "you have a big multi-room home and want the newest Roborock, with a camera you can drive from your phone.",
-   "skip_if": "the Saros 10R does 95% of this for $400 less.",
-   "owners": "Too new for a long owner track record. Early owners praise the navigation and question the price.",
+   "badge": "Lowest body, wrong price",
+   "price": "$1,599.99 at Roborock, Dec 29, 2026; $989.99 on Nov 24. Good at about $1,000",
+   "chip": "3.13 in tall · climbs 2.24 in (measured)",
+   "buy_if": "you have low furniture and high sills, and it drops back to about $1,000.",
+   "skip_if": "you would pay today's price: it is $610 more than in November.",
+   "owners": "3.9 of 5 from 103 reviews at Target, 21% one-star (Dec 29, 2026). Complaints: charging faults and mop pads that drop off.",
    "cta": "https://www.amazon.com/s?k=Roborock+Saros+20&tag=verdictpicks-20",
    "art": {
     "body": "#F4F4F1",
@@ -218,118 +154,35 @@
    }
   },
   {
-   "id": "curv2flow",
-   "name": "Roborock Qrevo Curv 2 Flow",
-   "short": "Roborock Qrevo Curv 2 Flow",
-   "badge": "Best mid-range",
-   "price": "$599.99 at Roborock, Nov 24, 2026 (list $999.99)",
-   "chip": "Roller mop · full dock · under $800",
-   "buy_if": "you want a self-cleaning roller mop and an everything-dock without flagship money.",
-   "skip_if": "you need the flattest robot or perfect obstacle avoidance.",
-   "owners": "Owners call it the sweet spot. Complaint: the roller needs an occasional hand-clean.",
-   "cta": "https://www.amazon.com/s?k=Roborock+Qrevo+Curv+2+Flow&tag=verdictpicks-20",
+   "id": "x50",
+   "name": "Dreame X50 Ultra",
+   "short": "Dreame X50 Ultra",
+   "badge": "Sold out: for owners",
+   "price": "Sold out at Dreame and Target, Dec 29, 2026; $799.99 on Nov 24",
+   "chip": "3.5 in · climbs 1.65 in in one step",
+   "buy_if": "you already own one: buy pads, bags and filters while you can find them.",
+   "skip_if": "you are shopping today. Parts were sold out at Dreame's US store too.",
+   "owners": "17 failure reports, 11 about mop pads that will not attach or are not detected. 3.1 of 5 from 18 reviews at Target (Dec 29, 2026).",
+   "cta": "https://www.amazon.com/s?k=Dreame+X50+Ultra&tag=verdictpicks-20",
    "art": {
-    "shape": "tile",
-    "label": "Roborock Qrevo Curv 2 Flow"
-   }
-  },
-  {
-   "id": "max705",
-   "name": "iRobot Roomba Max 705 Vac",
-   "short": "Roomba Max 705 Vac",
-   "badge": "Best for long hair",
-   "price": "Out of stock at iRobot, Nov 24, 2026 (list $899.99)",
-   "chip": "Rubber brushes · LiDAR · camera",
-   "buy_if": "long hair wraps every brush you own and you want simple, vacuum-only cleaning.",
-   "skip_if": "you want mopping, or you want no camera in the house.",
-   "owners": "Owners praise the tangle-free rubber rollers. Worries centre on iRobot's future after its bankruptcy.",
-   "cta": "https://www.amazon.com/s?k=iRobot+Roomba+Max+705+Vac&tag=verdictpicks-20",
-   "video": "8Awpya2MDek",
-   "video_title": "Roomba Max 705 review",
-   "art": {
-    "body": "#1F1F1F",
-    "rim": "#000",
+    "body": "#2B2B2B",
+    "rim": "#111",
     "turret": true,
     "camera": true,
-    "dock": "bin",
-    "accent": "#6B6B6B"
+    "dock": "omni",
+    "accent": "#7FB3D5",
+    "mop": "pads"
    },
    "photo": {
-    "file": "brand/photos/irobot-roomba-max-705-vac.jpg",
+    "file": "brand/photos/dreame-x50-ultra.jpg",
     "kind": "brand",
-    "credit": "iRobot press kit",
-    "source": "https://media.irobot.com/media-kits?item=50",
-    "terms": "https://media.irobot.com/",
+    "credit": "Dreame press kit",
+    "source": "https://www.prnewswire.com/news-releases/dreame-technologys-x50-ultra-robot-vacuum-named-to-times-list-of-the-best-inventions-of-2025-302580023.html",
+    "terms": "https://www.prnewswire.com/news-releases/dreame-technologys-x50-ultra-robot-vacuum-named-to-times-list-of-the-best-inventions-of-2025-302580023.html",
     "uses": [
      "web"
     ],
     "checked": "2026-10-23"
-   }
-  },
-  {
-   "id": "shark",
-   "name": "Shark PowerDetect Self-Empty",
-   "short": "Shark PowerDetect Self-Empty",
-   "badge": "Best for carpet under $350",
-   "price": "About $330 vacuum-only; about $430 with the NeverTouch mop",
-   "chip": "Best carpet pickup under $350 · bagless",
-   "buy_if": "your home is mostly carpet and you want a self-empty base with no bags to buy.",
-   "skip_if": "you want mopping or the fanciest app.",
-   "owners": "Owners praise carpet pickup for the money. Complaints: the app, and edge cleaning.",
-   "cta": "https://www.amazon.com/s?k=Shark+PowerDetect+Self-Empty+Robot+Vacuum&tag=verdictpicks-20",
-   "video": "HS7deYTT0BU",
-   "video_title": "Shark PowerDetect robot vacuum review",
-   "art": {
-    "shape": "tile",
-    "label": "Shark PowerDetect Self-Empty"
-   }
-  },
-  {
-   "id": "q7m5",
-   "name": "Roborock Q7 M5+",
-   "short": "Roborock Q7 M5+",
-   "badge": "Best budget with LiDAR",
-   "price": "$199.99 at Roborock, Nov 24, 2026 (list $429.99)",
-   "chip": "LiDAR maps · 10,000 Pa · 7-week bag",
-   "buy_if": "you want real maps and a self-empty dock for about $300.",
-   "skip_if": "you need obstacle avoidance for cables, socks and pet accidents.",
-   "owners": "Owners say it simply does the job. Complaint: it eats cables and socks.",
-   "cta": "https://www.amazon.com/s?k=Roborock+Q7+M5%2B+robot+vacuum&tag=verdictpicks-20",
-   "art": {
-    "shape": "tile",
-    "label": "Roborock Q7 M5+"
-   }
-  },
-  {
-   "id": "d10",
-   "name": "Dreame D10 Plus Gen 2",
-   "short": "Dreame D10 Plus Gen 2",
-   "badge": "Best self-empty under $250",
-   "price": "Out of stock at Dreame US, Nov 24, 2026 (list $299.99)",
-   "chip": "LiDAR · 4 L bag lasts 90 days",
-   "buy_if": "you want the cheapest robot that empties itself.",
-   "skip_if": "you have heavy shedders or thick carpet.",
-   "owners": "Owners love the 90-day bag. Complaints: weak on thick carpet, basic mopping.",
-   "cta": "https://www.amazon.com/s?k=Dreame+D10+Plus+Gen+2&tag=verdictpicks-20",
-   "art": {
-    "shape": "tile",
-    "label": "Dreame D10 Plus Gen 2"
-   }
-  },
-  {
-   "id": "11s",
-   "name": "eufy 11S MAX",
-   "short": "eufy 11S MAX",
-   "badge": "Cheapest we'd buy",
-   "price": "Sold out at eufy US, Nov 24, 2026 (list $279.99)",
-   "chip": "2.85 in · no app · it just works",
-   "buy_if": "you want daily crumb patrol on hard floors for the price of a nice dinner.",
-   "skip_if": "you want maps, an app or a dock.",
-   "owners": "Owners say it just works. Complaint: random paths, and it bumps furniture.",
-   "cta": "https://www.amazon.com/s?k=eufy+RoboVac+11S+MAX&tag=verdictpicks-20",
-   "art": {
-    "shape": "tile",
-    "label": "eufy 11S MAX"
    }
   }
  ]

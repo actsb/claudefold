@@ -40,6 +40,7 @@ Art: Google Gemini (gemini-2.5-flash-image) from our scripts, via `scripts/toon_
 | 34 | Biscuit, Star Witness | posts/2026-10-redtiger-f7np-dash-cam | 13 | 2026-12-25 (improve day); Short 2026-12-25 (trap hook) |
 | 35 | The Soup That Didn't Fit | posts/2026-10-rubbermaid-brilliance-food-storage | 13 | 2026-12-27 (improve day); Short 2026-12-27 (trap hook) |
 | 36 | The Warmest Beagle in the House | posts/2026-10-dreo-space-heater | 13 | 2026-12-28 (improve day; replaces the ep2 comic in that folder, kept as webtoon-ep2.json); Short 2026-12-28 (trap hook) |
+| 37 | Harold Stops at the Door | posts/2026-09-best-robot-vacuums | 13 | 2026-12-29 (improve day; replaces the ep4 comic in that folder, kept as webtoon-ep4.json); Short 2026-12-29 (trap hook) |
 
 Videos (shorts/): ep1.mp4, ep2.mp4, ep3.mp4, ep5.mp4, ep6.mp4, ep7.mp4, ep8.mp4 to ep13.mp4 (built 2026-11-30), ep14.mp4 (built 2026-12-01), ep15.mp4 (built 2026-12-02), ep16.mp4 (built 2026-12-03), ep17.mp4 (built 2026-12-04), ep18.mp4 (built 2026-12-06), ep19.mp4 (built 2026-12-07), ep20.mp4 (built 2026-12-08), ep21.mp4 (built 2026-12-09; YouTube IDs in shorts/youtube-ids.json) (YouTube Shorts, 1080x1920) season1.mp4 (episodes 1-3, 1920x1080, 4:13, chapters) and season2.mp4 (episodes 8-13, 1920x1080, 18:43, chapters, built 2026-11-30; upload request in daily/youtube-upload-2026-11-30.md), each with 11-language subtitles and metadata; Blogger page "Verdict Picks Toon" (brand/pages/toon.html, scripts/toon_page.py).
 

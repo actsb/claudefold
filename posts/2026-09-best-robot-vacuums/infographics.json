@@ -1,1 +1,116 @@
-[]
+[
+ {
+  "type": "steps",
+  "name": "howto",
+  "title": "A robot vacuum that doesn't get stuck",
+  "sub": "Six steps, two of them before you order",
+  "footer": "Sources: Roborock and Dreame manuals, read Dec 29, 2026; owner reports in this guide.",
+  "items": [
+   {
+    "head": "Measure",
+    "body": "Tallest door sill, lowest sofa gap."
+   },
+   {
+    "head": "Clear the floor",
+    "body": "Do it for the first map. Doors open."
+   },
+   {
+    "head": "Block traps",
+    "body": "No-go zones for cords and tassels."
+   },
+   {
+    "head": "Dry the mop",
+    "body": "Check that dock drying is on."
+   },
+   {
+    "head": "Every 2 weeks",
+    "body": "Clean the filter and main brush."
+   },
+   {
+    "head": "Monthly",
+    "body": "Look for hair in the dock port."
+   }
+  ]
+ },
+ {
+  "type": "matrix",
+  "name": "fit",
+  "title": "Will it fit your home?",
+  "sub": "Measure your tallest door sill and your lowest sofa gap",
+  "footer": "Makers' figures; Saros 20 step measured by Vacuum Wars. Read Dec 29, 2026.",
+  "columns": [
+   {
+    "head": "Robot",
+    "w": 330
+   },
+   {
+    "head": "One step up",
+    "w": 230
+   },
+   {
+    "head": "Robot height",
+    "w": 220
+   },
+   {
+    "head": "In short",
+    "w": 280
+   }
+  ],
+  "rows": [
+   {
+    "verdict": "win",
+    "cells": [
+     "Roborock Saros 20",
+     "2.24 in",
+     "3.13 in",
+     "High sills, low sofas"
+    ]
+   },
+   {
+    "verdict": "win",
+    "cells": [
+     "Dreame L50 Ultra",
+     "1.65 in",
+     "3.8 in",
+     "High sills"
+    ]
+   },
+   {
+    "verdict": "win",
+    "cells": [
+     "eufy Omni S2",
+     "1.38 in",
+     "3.9 in",
+     "Medium sills"
+    ]
+   },
+   {
+    "verdict": "win",
+    "cells": [
+     "Narwal Flow 2",
+     "1.18 in",
+     "3.7 in",
+     "Medium sills"
+    ]
+   },
+   {
+    "verdict": "no",
+    "cells": [
+     "Roborock Q7 M5+",
+     "0.79 in",
+     "3.9 in",
+     "Flat doorways only"
+    ]
+   },
+   {
+    "verdict": "no",
+    "cells": [
+     "Roborock Curv 2 Flow",
+     "0.79 in",
+     "4.7 in",
+     "Flat, and high sofas"
+    ]
+   }
+  ]
+ }
+]

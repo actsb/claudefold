@@ -1,29 +1,26 @@
 {
- "hero": "x50",
- "scale": 1.0,
- "tx": 590,
- "ty": 120,
+ "hero": "curv2flow",
+ "title_size": 64,
  "title": [
-  "Best Robot",
-  "Vacuums",
-  "of 2026"
+  "Robot vacuums:",
+  "measure this",
+  "before you buy"
  ],
  "subtitle": [
-  "Every brand compared. Owner reviews distilled.",
-  "One clear verdict for your home."
+  "Door sill and sofa gap come first.",
+  "Which robot fits, what fails first,",
+  "and which prices to wait out."
  ],
- "footer": "Roborock · Dreame · Ecovacs · eufy · Narwal · Shark · iRobot and more",
- "alt": "Best Robot Vacuums of 2026 — Verdict Picks buying guide, with the Dreame X50 Ultra, Dreame L50 Ultra and Narwal Flow 2",
+ "footer": "Guide · Best robot vacuums of 2026 · Verdict Picks",
+ "alt": "Best robot vacuums of 2026: measure your door sill and your sofa first, then decide whether to buy now or wait (Verdict Picks)",
  "pin": [
-  "One pick for every kind of home",
-  "14 robots in 30 seconds each",
-  "Lab tests + long-term owner reports"
+  "How high each robot climbs",
+  "How low a sofa it fits under",
+  "Buy now or wait, with dates"
  ],
  "url": "https://acts39.blogspot.com/2026/09/best-robot-vacuums-2026_0205504732.html",
  "style": "bright",
  "products": [
-  "x50",
-  "l50",
-  "flow2"
+  "curv2flow"
  ]
 }

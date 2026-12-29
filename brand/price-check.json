@@ -392,27 +392,57 @@
    ]
   },
   {
-   "key": "roborock-saros-10r",
+   "key": "eufy-omni-s2",
    "category": "cleaning",
-   "name": "Roborock Saros 10R",
+   "name": "eufy Omni S2",
    "guide": "robot-vacuums",
    "card": [
     "posts/2026-09-best-robot-vacuums",
-    "saros-10r"
+    "s2"
    ],
-   "model": "Saros 10R (the Saros 20 replaced it on March 23, 2026; the Saros 10 without the R is a different robot).",
-   "street": "List $1,599.99. Not sold new in the US: Roborock's product page redirects (HTTP 301) to the Saros 20, and no new unit was listed at Best Buy, Walmart, Target or Costco (Nov 24, 2026). Certified refurbished $899.99 at Roborock, sold out (Nov 14, 2026). Last new price seen: $899.99 at Roborock (Oct 14, 2026)",
-   "good": "$900 or less",
+   "model": "Omni S2 (T2081). Not the newer S2 Pro or the older S1 Pro.",
+   "street": "$949.99 at Target and in eufy's deal, list $1,599.99 (Dec 29, 2026)",
+   "good": "$950 or less",
    "great": "under $850",
    "verdict": "ok",
-   "why": "No new Saros 10R is for sale at the US stores we checked on Nov 24, 2026. If one turns up new at $900 or less, it is still a fair price; otherwise our guide's top pick this week is the Dreame X50 Ultra ($799.99 at Dreame).",
-   "sources": "Roborock store (redirect) and deals page, Best Buy, Walmart, Target and Costco searches, Nov 24, 2026; Roborock store, Oct 14 and Nov 14, 2026",
-   "checked": "2026-11-24",
+   "why": "A fair price for the robot that dodged the most clutter in Vacuum Wars' tests. We have no lower dated price outside Amazon.",
+   "sources": "eufy robot vacuum page and Target, Dec 29, 2026",
+   "checked": "2026-12-29",
    "stores": [
     {
-     "name": "Roborock (refurbished)",
-     "url": "https://us.roborock.com/products/certified-refurbished-90-new-roborock-saros-10r-robot-vacuum-with-multifunctional-dock-4-0",
-     "seen": "$899.99 certified refurbished, sold out, Nov 14, 2026"
+     "name": "eufy",
+     "url": "https://www.eufy.com/products/t2081111",
+     "seen": "$949.99 with the deal (list $1,599.99), Dec 29, 2026"
+    },
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/eufy-robot-vacuum-omni-s2-and-mop-combo-30-000-pa-aeroturbo-2-0-long-lasting-suction-hydrojet-2-0-self-cleaning-roller-mop-fragrance-diffuser/-/A-1010943033",
+     "seen": "$949.99, Dec 29, 2026"
+    }
+   ]
+  },
+  {
+   "key": "roborock-saros-20",
+   "category": "cleaning",
+   "name": "Roborock Saros 20",
+   "guide": "robot-vacuums",
+   "card": [
+    "posts/2026-09-best-robot-vacuums",
+    "saros-20"
+   ],
+   "model": "Saros 20. The 20X is the same robot with extra cloths and solution, says its seller at Target.",
+   "street": "$1,599.99 at Roborock, no discount (Dec 29, 2026); $989.99 on Nov 24, 2026",
+   "good": "$1,000 or less",
+   "great": "under $950",
+   "verdict": "wait",
+   "why": "$610 more than on Nov 24, 2026.",
+   "sources": "Roborock store, Nov 24 and Dec 29, 2026",
+   "checked": "2026-12-29",
+   "stores": [
+    {
+     "name": "Roborock",
+     "url": "https://us.roborock.com/products/roborock-saros-20",
+     "seen": "$1,599.99, Dec 29, 2026"
     }
    ]
   },
@@ -426,23 +456,23 @@
     "x50"
    ],
    "model": "X50 Ultra (the X60 Max Ultra Complete replaced it in February 2026).",
-   "street": "List $1,599.99; $799.99 at Dreame's store, Black Friday sale Nov 19–30 (Nov 24, 2026); the X50 Ultra Complete $899.99 (list $1,699.99) the same day. Dreame showed $999.99 on Nov 14 and Target $1,199.99 on Nov 16, 2026",
+   "street": "Sold out at Dreame ($999.99) and Target ($1,199.99) on Dec 29, 2026; $799.99 at Dreame on Nov 24, 2026",
    "good": "under $850",
    "great": "$800 or less",
-   "verdict": "buy",
-   "why": "$799.99 at Dreame on Nov 24, 2026 is our great line and equals Dreame's own Black Friday 2025 price ($799.99, Nov 20 to Dec 1, 2025). Buy before Nov 30.",
-   "sources": "Dreame store, Nov 24, 2026; Dreame and Target, Nov 14–16, 2026; Dreame Black Friday 2025 post (search snippet)",
-   "checked": "2026-11-24",
+   "verdict": "wait",
+   "why": "Sold out at both stores we checked, and Dreame's own bags, filters, brushes and pads for it were sold out too.",
+   "sources": "Dreame and Target stores, Dec 29, 2026",
+   "checked": "2026-12-29",
    "stores": [
     {
      "name": "Dreame",
      "url": "https://www.dreametech.com/products/x50-ultra-robot-vacuum",
-     "seen": "$799.99 (list $1,599.99), Nov 24, 2026"
+     "seen": "$999.99, sold out, Dec 29, 2026"
     },
     {
      "name": "Target",
      "url": "https://www.target.com/p/dreame-x50-ultra-robot-vacuum-black/-/A-95002753",
-     "seen": "$1,199.99, Nov 16, 2026"
+     "seen": "$1,199.99, out of stock, Dec 29, 2026"
     }
    ]
   },
@@ -456,23 +486,23 @@
     "curv2flow"
    ],
    "model": "Qrevo Curv 2 Flow (self-cleaning roller mop, omni dock). Not the Qrevo Curv or Curv 2 Pro.",
-   "street": "$599.99 at Roborock, list $999.99, Black Friday sale Nov 19–30 (Nov 24, 2026); Best Buy listed it (price not confirmed)",
-   "good": "under $650",
-   "great": "$600 or less",
-   "verdict": "buy",
-   "why": "$599.99 at Roborock on Nov 24, 2026 is $200 under the 'under $800' sale band we gave it in October. Buy before Nov 30.",
-   "sources": "Roborock store and deals page, Nov 24, 2026; 9to5Google, Nov 19, 2026",
-   "checked": "2026-11-24",
+   "street": "$799.99 at Roborock and Target, list $999.99 (Dec 29, 2026); Target's page lists a $200 gift card with it. $599.99 at Roborock on Nov 24 and $549.99 on Nov 27, 2026 (Robots For That)",
+   "good": "$600 or less",
+   "great": "$550 or less",
+   "verdict": "wait",
+   "why": "It was $200 less at Roborock five weeks ago. Buy now only at Target, and only if the $200 gift card shows in your cart. Roborock refunds the difference if its own price drops within 30 days.",
+   "sources": "Roborock and Target stores, Dec 29, 2026; Robots For That (Black Friday 2026 page)",
+   "checked": "2026-12-29",
    "stores": [
     {
      "name": "Roborock",
      "url": "https://us.roborock.com/products/roborock-qrevo-curv-2-flow",
-     "seen": "$599.99 (list $999.99), Nov 24, 2026"
+     "seen": "$799.99 (list $999.99), Dec 29, 2026"
     },
     {
-     "name": "Best Buy",
-     "url": "https://www.bestbuy.com/product/roborock-qrevo-curv-2-flow-robot-vacuum-and-mop-real-time-self-cleaning-roller-mop-dual-zero-tangle-ai-obstacle-avoidance-white/JJ8F5PCTK2/sku/6668432",
-     "seen": "listed, price not confirmed, Nov 24, 2026"
+     "name": "Target",
+     "url": "https://www.target.com/p/roborock-qrevo-curv-2-flow-robot-vacuum-and-mop-with-real-time-self-cleaning-roller-mop-and-20000pa/-/A-95079025",
+     "seen": "$799.99, $200 gift card listed, Dec 29, 2026"
     }
    ]
   },
@@ -486,18 +516,18 @@
     "l50"
    ],
    "model": "L50 Ultra (climbing legs, hot-water omni dock). Best Buy sells an \"L50 Ultra Kit\" bundle.",
-   "street": "$649.99 at Dreame, launched at $1,399.99, Black Friday sale Nov 19–30 (Nov 24, 2026); Best Buy L50 Ultra Kit listed at $749.99 in a search result (not confirmed)",
+   "street": "$759.99 on Dreame's App Only page, sold out on its normal page (Dec 29, 2026); $649.99 on Nov 24, 2026",
    "good": "under $700",
    "great": "$650 or less",
-   "verdict": "buy",
-   "why": "$649.99 at Dreame on Nov 24, 2026 is under the about-$700 Black Friday target we set in October.",
-   "sources": "Dreame store, Nov 24, 2026; Android Authority, Nov 19, 2026 (search snippet)",
-   "checked": "2026-11-24",
+   "verdict": "wait",
+   "why": "$110 more than in November, and Dreame is short of money: JD.com said in December 2026 that it will invest (Reuters). The three-year warranty depends on Dreame.",
+   "sources": "Dreame store, Dec 29, 2026; Reuters via SRN News, Dec 23, 2026",
+   "checked": "2026-12-29",
    "stores": [
     {
      "name": "Dreame",
-     "url": "https://www.dreametech.com/products/l50-ultra-robot-vacuum",
-     "seen": "$649.99 (launched $1,399.99), Nov 24, 2026"
+     "url": "https://www.dreametech.com/products/dreame-l50-ultra-robot-vacuum-app-only",
+     "seen": "$759.99, App Only page, Dec 29, 2026"
     }
    ]
   },
@@ -511,18 +541,18 @@
     "flow2"
    ],
    "model": "Flow 2 with the standard dock (white). Walmart lists restored units only.",
-   "street": "$949.99 at Narwal, list $1,499.99 (Nov 24, 2026); Narwal's sale phases: $999.99 Nov 1–18, $949.99 Nov 19–30 and Dec 1–7 (AndroidGuys, Nov 12, 2026)",
+   "street": "$1,299.99 at Narwal, list $1,499.99 (Dec 29, 2026); $949.99 on Nov 24, 2026",
    "good": "under $1,000",
    "great": "$900 or less",
-   "verdict": "ok",
-   "why": "$949.99 is a fair price and Narwal says it holds through Dec 7, so there is no rush before Cyber Monday. No new unit found at other US stores.",
-   "sources": "Narwal store, Nov 24, 2026; AndroidGuys, Nov 12, 2026",
-   "checked": "2026-11-24",
+   "verdict": "wait",
+   "why": "$350 more than on Nov 24, 2026. Wait for under $1,000.",
+   "sources": "Narwal store, Dec 29, 2026",
+   "checked": "2026-12-29",
    "stores": [
     {
      "name": "Narwal",
      "url": "https://us.narwal.com/products/flow-2-robot-vacuum-and-mop",
-     "seen": "$949.99 (list $1,499.99), Nov 24, 2026"
+     "seen": "$1,299.99 (list $1,499.99), Dec 29, 2026"
     }
    ]
   },
@@ -3012,24 +3042,24 @@
    "key": "roborock-q7-m5-plus",
    "category": "cleaning",
    "name": "Roborock Q7 M5+",
-   "guide": "robot-vacuums-no-camera",
+   "guide": "robot-vacuums",
    "card": [
-    "posts/2026-11-robot-vacuums-without-a-camera",
-    "roborock-q7-m5-plus"
+    "posts/2026-09-best-robot-vacuums",
+    "q7m5"
    ],
    "model": "Q7 M5+ with the auto-empty dock; LiDAR only, no obstacle sensor. Replaced the Q5 Max+. Not Walmart's “Q7M5 PlusX” or the Q7 L5.",
-   "street": "$199.99 at Roborock (White in stock, Black sold out), compare-at $429.99 (Nov 23, 2026); $219.99 on Black Friday 2025 and $249.99 on Feb 6, 2026 (9to5Toys)",
+   "street": "$359.99 at Roborock, list $429.99 (Dec 29, 2026); $199.99 on Nov 24, 2026 and $249.99 on Feb 6, 2026 (9to5Toys)",
    "good": "under $230",
    "great": "$200 or less",
-   "verdict": "buy",
-   "why": "$199.99 at Roborock on Nov 23, 2026 is $20 under its Black Friday 2025 price and $50 under February's. LiDAR only: it will hit socks and cables.",
-   "sources": "Roborock store and deals page, Nov 23, 2026; 9to5Toys, Nov 28, 2025 and Feb 6, 2026",
-   "checked": "2026-11-23",
+   "verdict": "wait",
+   "why": "$160 more than in November. LiDAR only: it will hit socks and cables.",
+   "sources": "Roborock store, Dec 29, 2026; 9to5Toys, Feb 6, 2026",
+   "checked": "2026-12-29",
    "stores": [
     {
      "name": "Roborock",
      "url": "https://us.roborock.com/products/roborock-q7-m5-plus",
-     "seen": "$199.99 (compare-at $429.99), Nov 23, 2026"
+     "seen": "$359.99 (list $429.99), Dec 29, 2026"
     }
    ]
   },
@@ -4757,6 +4787,7 @@
   }
  ],
  "changelog": [
+  "Dec 29, 2026: seven robot vacuums re-checked for the improve day. Prices rose after the holidays: Roborock Qrevo Curv 2 Flow $799.99 (was $599.99), Q7 M5+ $359.99 (was $199.99) and Saros 20 $1,599.99 (was $989.99) at Roborock, Narwal Flow 2 $1,299.99 (was $949.99), Dreame L50 Ultra $759.99 (was $649.99): all wait. Dreame X50 Ultra sold out, wait (was buy). New: eufy Omni S2, $949.99 at Target and eufy, fair. Saros 10R removed: no longer sold new. No CPSC recall of a household robot vacuum.",
   "Dec 28, 2026: Dreo Atom One re-checked for the improve day. $49.99 at Dreo's store, Silver only, the same as October. Correction: the $29.99 to $43.99 Walmart prices behind our old lines were for other Dreo models. Lines now $50 or less / about $41, verdict stays fair. The recalled Dreo is the DR-HSH015, not this one.",
   "Dec 27, 2026: Rubbermaid Brilliance 10-piece re-checked for the improve day. $18.99 at Target and $16.17 on Home Depot's listing (one store's price). Correction: two different 10-piece sets exist, and the $16.85 Walmart price behind our old great line was for the smaller one (4.7-cup box, not 9.6-cup); the $23.99 Target price we compared with was a 14-piece. Lines now $19 or less / $17 or less, verdict stays buy. No CPSC recall of Rubbermaid food storage.",
   "Week of Dec 26: five 55-inch TVs re-checked. Sony Bravia 7 II, $1,198 at Abt (through Jan 3) and P.C. Richard, now buy (was fair). TCL QM7L, $699.99 at TCL, now buy (was wait). Samsung S90H, $1,397.99 at Abt against $1,199 at a dealer in the Black Friday sales, now wait (was fair). LG C6, $1,299.99 at LG and Abt after $999.99 at five stores in the fall, still wait, lines lowered to about $1,000 / $900 or less. Roku Select, last dated price $249.99 at Best Buy (Nov 25), still fair.",

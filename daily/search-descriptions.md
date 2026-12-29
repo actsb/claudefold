@@ -10,6 +10,14 @@ Blogger uses this text for each post's `<meta name="description">` and its share
 
 Every description is 150 characters or fewer (Blogger's limit). Newest first; the daily Routine adds each new post at the top of the list.
 
+## Best Robot Vacuums 2026: Buy Now or Wait? Door-Sill Climb, Sofa Height, 3-Year Cost
+
+https://acts39.blogspot.com/2026/09/best-robot-vacuums-2026_0205504732.html
+
+```text
+Measure your door sill and sofa gap before you buy a robot vacuum. Which ones fit, what fails first, 3-year cost, and which prices to wait out.
+```
+
 ## Dreo Atom One Review 2026 (DR-HSH004): Great Up Close, Weak on Rooms, Recall Check
 
 https://acts39.blogspot.com/2026/10/dreo-space-heater-review-2026.html
@@ -194,14 +202,6 @@ https://acts39.blogspot.com/2026/11/rechargeable-hand-warmer-recalls-2026.html
 
 ```text
 Is your hand warmer recalled? Read the number on the bottom: 8 model numbers from 3 CPSC recalls in 2026, the refund steps and safer picks we'd buy.
-```
-
-## Best Robot Vacuums of 2026: Every Brand Compared, One Clear Verdict
-
-https://acts39.blogspot.com/2026/09/best-robot-vacuums-2026_0205504732.html
-
-```text
-Best robot vacuums of 2026, re-checked Nov 24: the Saros 10R is gone, so this week's pick is the Dreame X50 Ultra at $799.99. 14 robots compared.
 ```
 
 ## Robot Vacuums Without a Camera (2026): Roborock Q10 S5+ vs Q7 M5+ vs Tapo RV30 Max Plus
