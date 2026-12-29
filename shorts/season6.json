@@ -1,0 +1,335 @@
+{
+ "id": "season6",
+ "orient": "landscape",
+ "music_seed": 29,
+ "label": "Season 6",
+ "words": 1000,
+ "hook_type": "trap",
+ "hook": "Your dash cam can erase your crash in hours!",
+ "brief": "Landscape YouTube video, \"This week's 3 buying traps\" (owner rules, 2026-12-12, 2026-12-14 and 2026-12-23: the length follows the content, no filler): the three episodes with the most views since Season 5, the strongest cold open first. The first 30 seconds name all three traps: a dash cam that records over the crash, a jump starter that sits flat in the glovebox, and a bidet knob that does not turn the water off. Each episode: its trap in the cold open, the comic story, then about 140 words on Vera's whiteboard: the standout facts, the value (one or two sourced prices at most, the rest as differences) and what owners say at non-Amazon stores, with one line for the main complaint.",
+ "title": "3 Buying Traps: Dash Cam Erases Your Crash, Flat Jump Starter, Bidet Leak | Verdict Picks Toon S6",
+ "intro": {
+  "art": "A bright home garage with the big door open to a snowy driveway: Vera stands in the center facing the viewer with a mischievous knowing smile, one hand raised with exactly three fingers up (index, middle and ring finger raised and spread, the thumb and little finger folded down against the palm); on the left Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) leans on the front of a simple generic invented car with a small dent in the bumper, no badge, no emblem, no plate, looking worried, Biscuit the beagle puppy sitting on the hood; on the right Jo and her grandmother June hold a small plain black unlabeled box with two short red and black clamp cables, June smiling. Friendly ensemble key art, no signs, no license plate. No logos, no text. Wide cinematic 16:9 composition, one single continuous scene.",
+  "cast": [
+   "vera",
+   "sam",
+   "jo",
+   "june",
+   "biscuit"
+  ],
+  "card": [
+   "This week's 3 buying traps."
+  ],
+  "sub": [
+   "Trap 1: a dash cam that records over your crash. Trap 2: a jump starter nobody charged. Trap 3: a bidet knob that is not a valve.",
+   "Three stories, then the facts behind them."
+  ]
+ },
+ "outro": {
+  "card": [
+   "Read the full guides"
+  ],
+  "sub": [
+   "Every number in this video has a source.",
+   "Links in the description."
+  ]
+ },
+ "description": "This week's 3 buying traps, each as a short webtoon story and then the facts on Vera's whiteboard: a dash cam that records over your crash in hours, a jump starter that goes flat in the glovebox, and a bidet knob that stops the spray but not the water. The three episodes are the ones you watched most since Season 5.\n\nChapters\n{chapters}\n\nThe full guides, with every source:\nEpisode 34, REDTIGER F7NP dash cam: https://acts39.blogspot.com/2026/10/redtiger-f7np-dash-cam-review-2026.html\nEpisode 30, NOCO GB40 jump starter: https://acts39.blogspot.com/2026/10/noco-gb40-jump-starter-review-2026.html\nEpisode 32, best bidet 2026: https://acts39.blogspot.com/2026/10/best-bidet-2026.html\n\nPrices in this video are dated: they were seen on the days shown and may have changed. Check today's price in each guide.\n\nCharacters and scenes are fictional. Art and voices generated with Google Gemini (AI); story, lettering and facts by Verdict Picks. Not sponsored by any brand. Our guides contain affiliate links: as an Amazon Associate we earn from qualifying purchases.\n\n#BuyingTraps #DashCam #JumpStarter #Bidet #Webtoon",
+ "thumb": {
+  "art": "Explosive comic key art. All characters are in the RIGHT 45 percent of the frame, nothing of them left of the middle: Vera (long straight dark-brown hair) in front with both hands on her hips and a confident grin, Sam (warm brown skin, short dark curly hair, exactly as in his character sheet) behind her clutching his head in shock and holding a small plain black dash camera with a blank dark lens, June with silver hair holding a small plain black unlabeled box with red and black clamp cables, water droplets flying. The LEFT 55 percent of the frame is only a bold radial burst background in deep orange and yellow with no people and no objects. No logos.",
+  "cast": [
+   "vera",
+   "sam",
+   "june"
+  ],
+  "lines": [
+   "3 BUYING",
+   "TRAPS",
+   "THIS WEEK"
+  ],
+  "accent": "#FFD23F",
+  "badge": "SEASON 6",
+  "align": "left"
+ },
+ "tags": [
+  "buying traps",
+  "webtoon",
+  "buying guide",
+  "dash cam",
+  "REDTIGER F7NP",
+  "dash cam loop recording",
+  "jump starter",
+  "NOCO GB40",
+  "dead car battery",
+  "bidet",
+  "LUXE NEO 185",
+  "bidet leak",
+  "home tips",
+  "car tips",
+  "Verdict Picks",
+  "웹툰",
+  "ウェブトゥーン",
+  "historieta",
+  "bande dessinée",
+  "Webcomic",
+  "quadrinhos",
+  "条漫"
+ ],
+ "episodes": [
+  {
+   "dir": "posts/2026-10-redtiger-f7np-dash-cam",
+   "open": {
+    "art": "Inside a parked generic car at dusk seen from the back seat: Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) in the driver's seat stares in horror at a small plain black dash camera under the windshield whose screen is a blank glowing blur; through the windshield a runaway shopping cart rests against the dented front bumper; Biscuit the beagle puppy in the passenger seat covers his eyes with one paw. Funny, dramatic light. No license plate. No logos, no text. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "caption": "Trap 1. A cart hit Sam's car, and the dash cam saw it all. Eight days later, the clip is gone."
+   },
+   "board": {
+    "art": "Vera stands at the left third of a bright garage studio beside a large blank whiteboard that fills the right 60 percent of the frame, a small plain black dash camera with a blank screen on a bench near her, gesturing toward the board with an open hand, confident friendly smile. No logos, no words anywhere. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "vera"
+    ]
+   },
+   "slides": [
+    {
+     "title": "It records in circles",
+     "rows": [
+      [
+       "64GB card",
+       "3 to 4 hours"
+      ],
+      [
+       "128GB card",
+       "6 to 8 hours"
+      ],
+      [
+       "Then",
+       "the oldest unlocked clips go"
+      ],
+      [
+       "The fix",
+       "lock it, copy it, then drive"
+      ]
+     ],
+     "source": "REDTIGER's estimate for its front-and-rear 4K + 1080P cameras (July 21, 2026), not a measurement"
+    },
+    {
+     "title": "Is it a good camera?",
+     "rows": [
+      [
+       "Consumer Reports",
+       "its top dash cam pick"
+      ],
+      [
+       "Night video",
+       "mid-pack"
+      ],
+      [
+       "Front and rear cameras",
+       "both in the box"
+      ],
+      [
+       "A Viofo two-camera set",
+       "about $130 more"
+      ]
+     ],
+     "source": "BGR (January 26, 2026) and Quartz (October 1, 2026) on Consumer Reports; REDTIGER and BlackboxMyCar stores, December 25, 2026"
+    },
+    {
+     "title": "What owners say, and the catch",
+     "rows": [
+      [
+       "Praise the picture",
+       "about 17 of 59"
+      ],
+      [
+       "Praise the easy fit",
+       "about 16 of 59"
+      ],
+      [
+       "Dead or faulty camera",
+       "8 of 59"
+      ],
+      [
+       "Price with a card",
+       "$40 less in November"
+      ]
+     ],
+     "source": "Our count of 59 of the 60 newest reviews on REDTIGER's own store (September 23 to December 23, 2026)"
+    }
+   ]
+  },
+  {
+   "dir": "posts/2026-09-noco-boost-plus-gb40-jump-starter",
+   "open": {
+    "art": "A frosty driveway at sunrise: June in a lavender cardigan and wool hat stands by the open hood of a simple generic invented car, proudly holding up a small plain black unlabeled box with short red and black clamp cables; Jo in a winter coat leans in and stares at the box, whose lights are all dark, her face falling; their breath is visible. Funny, crisp winter light. No license plate, no emblem. No logos, no text. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "june",
+     "jo"
+    ],
+    "caption": "Trap 2. Grandma June has a jump starter for days like this. It has been flat since last Christmas."
+   },
+   "board": {
+    "art": "Vera stands at the left third of a bright garage studio with snow outside the window beside a large blank whiteboard that fills the right 60 percent of the frame, a small plain black unlabeled box with short red and black clamp cables on a bench near her, gesturing toward the board with an open hand, confident friendly smile. No logos, no words anywhere. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "vera"
+    ]
+   },
+   "slides": [
+    {
+     "title": "The charge habit",
+     "rows": [
+      [
+       "Top it off",
+       "about every 6 months"
+      ],
+      [
+       "A full charge",
+       "about 3 hours"
+      ],
+      [
+       "Charge it between",
+       "32°F and 104°F"
+      ],
+      [
+       "So on a frozen morning",
+       "bring it inside first"
+      ]
+     ],
+     "source": "TechGearLab's GB40 review (April 29, 2026); NOCO GB40 user guide"
+    },
+    {
+     "title": "What it can start",
+     "rows": [
+      [
+       "Gas engines",
+       "up to 6.0L"
+      ],
+      [
+       "Diesel engines",
+       "up to 3.0L"
+      ],
+      [
+       "Tested on a 4.0L V6",
+       "3 starts in a row at 33°F"
+      ],
+      [
+       "The Drive",
+       "Best Overall"
+      ]
+     ],
+     "source": "NOCO ratings; TechGearLab (April 29, 2026); The Drive (updated February 11, 2025)"
+    },
+    {
+     "title": "The value, and the main complaint",
+     "rows": [
+      [
+       "Regular price",
+       "$99.95 (Dec 21, 2026)"
+      ],
+      [
+       "Lowest we found",
+       "$50 at Walmart (Nov 28)"
+      ],
+      [
+       "One paid jump, no plan",
+       "about $49 and up"
+      ],
+      [
+       "Main complaint",
+       "stops holding a charge"
+      ]
+     ],
+     "source": "NOCO, Walmart and Home Depot listings; DealNews; HONK; owner reports on ProductReview.com.au, as summarized in our guide. Prices outside Amazon"
+    }
+   ]
+  },
+  {
+   "dir": "posts/2026-10-best-bidet-2026",
+   "open": {
+    "art": "A small bright bathroom: Sam (exactly as in his character sheet: warm brown skin, short dark curly hair, clean-shaven, mustard-yellow hoodie with white drawstrings) stands frozen in the doorway with a packed suitcase in one hand, staring at a puddle spreading on the tile floor beside a plain white toilet; Biscuit the beagle puppy sits next to the puddle with huge innocent eyes, one drop of water falling from a thin silver hose behind the toilet. Funny, clean, bright. No text on the suitcase. No logos, no text. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "sam",
+     "biscuit"
+    ],
+    "caption": "Trap 3. Sam turned the bidet knob off and packed his bag. The knob is off. The water is not."
+   },
+   "board": {
+    "art": "Vera stands at the left third of a bright clean bathroom studio beside a large blank whiteboard that fills the right 60 percent of the frame, a short plain silver braided hose and a small plain metal T-shaped connector on a white shelf near her, gesturing toward the board with an open hand, confident friendly smile. No logos, no words anywhere. Wide cinematic 16:9 composition, one single continuous scene.",
+    "cast": [
+     "vera"
+    ]
+   },
+   "slides": [
+    {
+     "title": "The knob is not a valve",
+     "rows": [
+      [
+       "Knob off",
+       "only the spray stops"
+      ],
+      [
+       "Hose and T-adapter",
+       "still under pressure"
+      ],
+      [
+       "Away more than a few days",
+       "close the wall valve"
+      ],
+      [
+       "Which way",
+       "clockwise until it stops"
+      ]
+     ],
+     "source": "Bio Bidet SlimGlow and SlimEdge manuals; LUXE blog (September 8, 2026)"
+    },
+    {
+     "title": "What leaks first, and the fix",
+     "rows": [
+      [
+       "Usual spot",
+       "the T-adapter connection"
+      ],
+      [
+       "First fix",
+       "seat the washer flat"
+      ],
+      [
+       "New T-adapter",
+       "$8.99 at LUXE"
+      ],
+      [
+       "Warranty if registered",
+       "24 months, not 18"
+      ]
+     ],
+     "source": "LUXE NEO 185 Plus manual, accessories and warranty pages, December 23, 2026"
+    },
+    {
+     "title": "Is it worth it?",
+     "rows": [
+      [
+       "LUXE NEO 185",
+       "$49.99 (Dec 23, 2026)"
+      ],
+      [
+       "Three years, with paper",
+       "about $199 less than paper alone"
+      ],
+      [
+       "Best Buy owners",
+       "4.7 of 5, 543 reviews"
+      ],
+      [
+       "Skip it if",
+       "you want warm water"
+      ]
+     ],
+     "source": "LUXE and Target; our math at $182 of paper a year, halved with a bidet; Best Buy rating from a search result, December 23, 2026"
+    }
+   ]
+  }
+ ]
+}

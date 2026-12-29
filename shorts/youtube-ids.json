@@ -242,6 +242,17 @@
    "uploaded": "2026-12-24",
    "publish_at": "2026-12-24T15:00:00Z",
    "comment": "Ugwczrh1BnNM2zR8J5R4AaABAg"
+  },
+  "season6": {
+   "id": null,
+   "episodes": [
+    "ep34",
+    "ep30",
+    "ep32"
+   ],
+   "built": "2026-12-29",
+   "note": "five days after season5's upload (Dec 24); the three most-viewed episodes since Season 5 by live count on Dec 29, 2026 (ep32 27 views, ep34 14, ep30 13), strongest cold open first",
+   "plan": "owner rules 2026-12-12, 2026-12-14 (trap hook) and 2026-12-23 (length follows the content)"
   }
  },
  "ep16": {
@@ -534,5 +545,15 @@
   "url": "https://youtube.com/shorts/30EEBsxduoI",
   "uploaded": "2026-12-29",
   "publish_at": "2026-12-29T16:00:00Z"
+ },
+ "ep37": {
+  "id": null,
+  "post": "robot-vacuums",
+  "title": "Roborock Q7 M5+ & Curv 2 Flow: Your Robot Vacuum Can't Climb This! 🚪🤖",
+  "caption": "Verdict Picks Toon, Episode 37: Harold Stops at the Door, in 36 seconds.",
+  "seconds": 35.7,
+  "built": "2026-12-29",
+  "plan": "content rules 2026-12-06",
+  "hook_type": "trap"
  }
 }
