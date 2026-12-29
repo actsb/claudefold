@@ -342,3 +342,15 @@ Short ep36 was uploaded private and publishes Dec 29, 2026 11:00 New York. No ot
 
 ## Pin the Prof H Lab comment (2026-12-29)
 YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep35 (https://youtu.be/GFpKWW8Q23s)
+
+
+## 36. YouTube Studio items for the scheduled uploads of 2026-12-29 (no API for these)
+Season 6 and Short ep37 were uploaded private and publish Dec 30, 2026. No other video is waiting (ep11 stays on hold until the next deal event).
+* **Season 6** https://youtu.be/BjAu3txKrm8, "3 Buying Traps: Dash Cam Erases Your Crash, Flat Jump Starter, Bidet Leak | Verdict Picks Toon S6", publishes Dec 30, 2026 10:00 New York.
+  * Playlist: Verdict Picks Toon.
+  * Once it is public, set it as the related video of ep30, ep32, ep34, ep35, ep36 and ep37.
+  * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.
+* **ep37** https://youtu.be/Hch5N_wyEOc, "Roborock Q7 M5+ & Curv 2 Flow: Your Robot Vacuum Can't Climb This! 🚪🤖", publishes Dec 30, 2026 11:00 New York.
+  * Playlist: Verdict Picks Toon.
+  * Related video: Season 6 (https://youtu.be/BjAu3txKrm8).
+  * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.
