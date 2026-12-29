@@ -75,7 +75,11 @@
    "es",
    "fr",
    "pt",
-   "ru"
+   "ru",
+   "id",
+   "tr",
+   "it",
+   "hi"
   ],
   "en_word_groups": true
  },
@@ -352,7 +356,11 @@
   "title": "Ephesus: \"Cleopatra's Sister\" Was a Boy",
   "at": "2027-01-06T14:30:00-05:00",
   "post": "ephesus",
-  "captions": []
+  "captions": [
+   "en",
+   "es",
+   "pt"
+  ]
  },
  "s19-pamukkale-barefoot": {
   "video": "DitcGUma3gg",
