@@ -1,0 +1,38 @@
+{
+  "strips": [
+    {
+      "id": "in-real-life",
+      "card": "ninja-af141",
+      "title": "A used air fryer, checked before you pay — in real life",
+      "panels": [
+        {
+          "glyph": "clock",
+          "head": "Ask for the label",
+          "text": "A photo of the model number, before you drive over.",
+          "host": {
+            "pose": "present"
+          }
+        },
+        {
+          "glyph": "check",
+          "product": true,
+          "head": "Match it",
+          "text": "Compare the whole number with the recall list."
+        },
+        {
+          "glyph": "warning",
+          "head": "On the list?",
+          "text": "Walk away. Selling it is against the law (CPSC)."
+        },
+        {
+          "glyph": "sun",
+          "head": "Not on it?",
+          "text": "Check the plug and cord, then make fries.",
+          "host": {
+            "pose": "thumbsup"
+          }
+        }
+      ]
+    }
+  ]
+}

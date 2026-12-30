@@ -126,6 +126,23 @@ def panel_clip_v2(png, art, D, out):
     run(FF, "-y", "-loop", "1", "-t", f"{D:.3f}", "-i", src, "-loop", "1", "-t", f"{D:.3f}", "-i", src,
         "-filter_complex", flt, "-map", "[v]", "-r", FPS, "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", out)
 
+def motion_clip(mp4, D, out, W=None, H=None, over=None, card=False):
+    """A moving panel (toon_motion.py) cut or slowed to D seconds. over: a transparent PNG laid on top (cover lettering,
+    captions, band). card=True shows a portrait clip as a card over its own blurred copy (story panels in the long-form).
+    The first 0.3 s is dropped: the model still settles from the source picture there."""
+    W, H = W or VW, H or VH
+    m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", subprocess.run([str(FF), "-i", str(mp4)], capture_output=True, text=True).stderr)
+    have = int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3]) - 0.3
+    slow = min(1.6, max(1.0, (D + 0.1) / have))            # slower rather than frozen; past 1.6x the last frame holds
+    base = f"[0:v]trim=start=0.3,setpts={slow:.4f}*(PTS-STARTPTS),tpad=stop_mode=clone:stop_duration={D:.2f},fps={FPS}"
+    if card: flt = (base + f",split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},gblur=sigma=30,eq=brightness=-0.2:saturation=1.1[bg];"
+                    f"[b]scale=-2:{round(H * 0.8 / 2) * 2}[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2+8[m]")
+    else: flt = base + f",scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}[m]"
+    ins = ["-i", mp4]
+    if over: ins += ["-loop", "1", "-i", over]; flt += f";[1:v]format=rgba,scale={W}:{H}[o];[m][o]overlay=0:0,format=yuv420p[v]"
+    else: flt += ";[m]format=yuv420p[v]"
+    run(FF, "-y", *ins, "-filter_complex", flt, "-map", "[v]", "-an", "-t", f"{D:.3f}", "-r", FPS, "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", out)
+
 def captions_ass(cues, whos, path, skip_until=0.0):
     """Big burned-in captions: each spoken line in chunks of up to four words (22 characters), timed by length.
     Narrator white, characters yellow. Lines spoken before skip_until (the hook over the cover, whose words are on it) are left out."""
@@ -216,10 +233,18 @@ def main(d, out, translate=True):
     starts, x = [], 0.0
     for D in dur: starts.append(x); x += D - XF
     total = x + XF
-    clips = []
+    clips, moving = [], 0
     for k, ((kind, p, art), D) in enumerate(zip(shots, dur)):
         c = work / f"c{k:02d}.mp4"
-        if kind == "still": still(p, D, c)
+        # moving panels (owner request, 2026-12-30; scripts/toon_motion.py): a panel without a clip keeps the still picture
+        mv = d / "toon-motion" / (f"{sid}-cover.mp4" if kind == "still" else f"{art.stem}.mp4" if art else "none")
+        if mv.exists():
+            over = None
+            if kind == "still":
+                import toon_thumbs as TT
+                over = work / "lettering.png"; TT.letter(None, yt["thumb"], VW, VH, over)
+            motion_clip(mv, D, c, over=over); moving += 1
+        elif kind == "still": still(p, D, c)
         elif LAYOUT == "v2": panel_clip_v2(p, art, D, c)
         else: panel_clip(p, art, D, png / "band.png", c)
         clips.append(c)
@@ -251,7 +276,7 @@ def main(d, out, translate=True):
         "default_language": "en", "made_for_kids": False, "category": "Howto & Style", "altered_content": "No (stylised cartoon, not realistic)",
         "paid_promotion": False, "voices": "Google Gemini TTS (AI voices)", "hook_type": yt.get("hook_type", HOOK_TYPE), "languages": LANGS, "metadata": meta}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     import shutil; shutil.rmtree(work, ignore_errors=True)
-    print(f"{mp4} ({mp4.stat().st_size // 1024} KB, {total:.1f} s, {len(clips)} shots, {len(cues)} voice lines); subtitles: {', '.join(subs)}")
+    print(f"{mp4} ({mp4.stat().st_size // 1024} KB, {total:.1f} s, {len(clips)} shots, {moving} moving, {len(cues)} voice lines); subtitles: {', '.join(subs)}")
 
 if __name__ == "__main__":
     a = sys.argv[1:]

@@ -12,7 +12,7 @@ New art is cached in shorts/art/ (rerun costs nothing).
 """
 import base64, html, json, os, pathlib, re, shutil, subprocess, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-import webtoon, toon_shorts as TS, toon_art as A, toon_longform as L
+import webtoon, toon_shorts as TS, toon_art as A, toon_longform as L, toon_motion as TM
 
 ROOT = TS.ROOT; FF = TS.FF
 L.VW, L.VH = 1920, 1080
@@ -66,11 +66,11 @@ def slide_svg(bg, s, label):
             + f'<rect x="0" y="0" width="{VW}" height="96" fill="#0B1424" fill-opacity="0.55"/>'
             + t(48, 62, label, 30, 800, "#FFFFFF") + t(VW - 48, 62, "VERDICT PICKS TOON", 24, 800, "#7FD1A8", "end") + '</svg>')
 
-def caption_svg(bg, caption, label):
+def caption_svg(bg, caption, label, alone=False):
     lines = webtoon.wrap(caption, 1500, 44, True)
     y = VH - 120 - 58 * len(lines)
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {VW} {VH}">'
-            f'<image href="data:image/jpeg;base64,{base64.b64encode(bg.read_bytes()).decode()}" width="{VW}" height="{VH}" preserveAspectRatio="xMidYMid slice"/>'
+            + ("" if alone else f'<image href="data:image/jpeg;base64,{base64.b64encode(bg.read_bytes()).decode()}" width="{VW}" height="{VH}" preserveAspectRatio="xMidYMid slice"/>') +
             f'<rect x="80" y="{y-70}" width="{VW-160}" height="{58*len(lines)+70}" rx="16" fill="#0B1424" fill-opacity="0.78"/>'
             + "".join(t(VW / 2, y + i * 58, l, 44, 700, "#FFFFFF", "middle") for i, l in enumerate(lines))
             + f'<rect x="0" y="0" width="{VW}" height="96" fill="#0B1424" fill-opacity="0.45"/>'
@@ -92,6 +92,12 @@ def main(cfg_path, out):
     # intro
     key = art(f"{sid}-intro", cfg["intro"]["art"], cfg["intro"]["cast"], out)
     (png / "intro.svg").write_text(caption_svg(key, " ".join(cfg["intro"]["card"] + cfg["intro"]["sub"]), cfg.get("label", "Season 1")), encoding="utf-8")
+    # moving opening and cold opens (owner request, 2026-12-30; toon_motion.py): the caption is laid over the clip
+    moves = {}
+    def move(name, img, spec, caption, label):
+        mv = TM.animate(img, out / "art" / f"{img.stem}.mp4", spec.get("motion"))
+        if mv: (png / f"{name}-band.svg").write_text(caption_svg(img, caption, label, alone=True), encoding="utf-8"); moves[png / f"{name}.png"] = (mv, png / f"{name}-band.png")
+    move("intro", key, cfg["intro"], " ".join(cfg["intro"]["card"] + cfg["intro"]["sub"]), cfg.get("label", "Season 1"))
     shots.append(("still", png / "intro.png", None, None, 5.5, new(" ".join(cfg["intro"]["card"] + cfg["intro"]["sub"]))))
     for e in cfg["episodes"]:
         d = ROOT / e["dir"]; spec, blocks = webtoon.build(d, return_blocks=True); eid = spec["id"]; label = f"Episode {eid[2:]} · {spec['title']}"
@@ -99,6 +105,7 @@ def main(cfg_path, out):
         chapters.append((f"Episode {eid[2:]}: {spec['title']}", 0 if not chapters else len(shots)))
         op = art(f"{sid}-{eid}-open", e["open"]["art"], e["open"].get("cast", []), out)
         (png / f"{eid}-open.svg").write_text(caption_svg(op, e["open"]["caption"], label), encoding="utf-8")
+        move(f"{eid}-open", op, e["open"], e["open"]["caption"], label)
         shots.append(("still", png / f"{eid}-open.png", None, None, 5.0, new(e["open"]["caption"])))
         for i, (gap, h, svg, tr) in enumerate(blocks[1:-1], 1):          # the story: lettered comic panels (no title or end card)
             (png / f"{eid}-b{i:02d}.svg").write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 {h}"><rect width="800" height="{h}" fill="#fff"/>{svg}</svg>', encoding="utf-8")
@@ -147,7 +154,12 @@ def main(cfg_path, out):
     clips = []
     for k, ((kind, p, a, b, D, ref), D2) in enumerate(zip(shots, dur)):
         c = work / f"c{k:03d}.mp4"
-        if not (reuse and c.exists() and c.stat().st_size > 0): (still_clip(p, D2, c) if kind == "still" else L.clip(p, a, D2, b, c))
+        if not (reuse and c.exists() and c.stat().st_size > 0):
+            mv = a.parent.parent / "toon-motion" / f"{a.stem}.mp4" if a else None          # the Short's moving panel, at no extra cost
+            if p in moves: TS.motion_clip(moves[p][0], D2, c, VW, VH, over=moves[p][1])
+            elif mv and mv.exists(): TS.motion_clip(mv, D2, c, VW, VH, over=b, card=True)
+            elif kind == "still": still_clip(p, D2, c)
+            else: L.clip(p, a, D2, b, c)
         clips.append(c)
     starts, x = [], 0.0
     for D in dur: starts.append(x); x += D - XF

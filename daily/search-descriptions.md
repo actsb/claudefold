@@ -10,6 +10,14 @@ Blogger uses this text for each post's `<meta name="description">` and its share
 
 Every description is 150 characters or fewer (Blogger's limit). Newest first; the daily Routine adds each new post at the top of the list.
 
+## Is My Air Fryer Recalled? 2026 Model List: Cosori, Gourmia, Insignia, PowerXL, Ninja
+
+https://acts39.blogspot.com/2026/12/air-fryer-recalls-2026.html
+
+```text
+Nine air fryer recalls by model number: Cosori, Gourmia, Insignia, PowerXL, Ninja Foodi. What you get, how to claim, and 3 with no recall.
+```
+
 ## Best Wireless Earbuds 2026: Buy Now or Wait? Measured Battery, Fit, Lost-Bud Cost
 
 https://acts39.blogspot.com/2026/09/best-wireless-earbuds-2026.html
