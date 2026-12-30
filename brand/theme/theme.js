@@ -96,6 +96,9 @@ if($('.rows[data-home]')||post||$('#guides[data-static]')){load(function(P){
 })}
 /* follow: panel from any Follow button, box after every article, one quiet reminder */
 var dlg=$('#fl'),here0=path(location.href),FP='/p/follow-verdict-picks.html';
+/* Google favorites answers "no results" for this blog (checked 2026-12-31), so its buttons are taken out of posts and the follow page */
+$$('a[href*="google.com/preferences/"]').forEach(function(a){var p=a.closest('p');if(!p)return;var q1=p.previousElementSibling,h=q1&&q1.previousElementSibling;
+  if(h&&h.tagName==='H3'&&/favorites/i.test(h.textContent)){h.remove();q1.remove()}p.remove()});
 function ways(){return $('.ways',dlg).cloneNode(true)}
 function openF(){var b=$('.fl-bar');if(b)b.remove();dlg.showModal()}
 D.addEventListener('click',function(e){var t=e.target;if(!t.closest)return;

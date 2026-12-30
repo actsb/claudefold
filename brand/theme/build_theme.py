@@ -103,14 +103,14 @@ def home_after():
 
 # One list feeds the Follow panel, the footer band and (through theme.js) the box in every post and the follow page.
 CAL = ("https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Verdict+Picks%3A+new+recalls+and+price+calls&amp;dates=20270102T150000Z/20270102T151500Z"
-       "&amp;recur=RRULE:FREQ%3DWEEKLY%3BBYDAY%3DSA&amp;details=https%3A%2F%2Facts39.blogspot.com%2Fp%2Frecall-check.html")
-WAYS = [("google", "star", "https://www.google.com/preferences/favorites?q=acts39.blogspot.com", "Favorite us on Google", "See our guides more often when you search"),
+       "&amp;recur=RRULE:FREQ%3DWEEKLY%3BBYDAY%3DSA&amp;trp=false&amp;details=https%3A%2F%2Facts39.blogspot.com%2Fp%2Frecall-check.html")
+# Google favorites is left out on purpose: on 2026-12-31 its tool answered "no results" for acts39.blogspot.com.
+WAYS = [("blogger", "user", "https://www.blogger.com/follow.g?blogID=9072207571822466986", "Follow with your Google account", "New guides in your Blogger reading list"),
         ("youtube", "play", "https://www.youtube.com/@profhlab?sub_confirmation=1", "Subscribe on YouTube", "One-minute versions of the guides"),
         ("pinterest", "pin", "https://www.pinterest.com/profhlab/", "Follow on Pinterest", "New guides as pins"),
-        ("blogger", "user", "https://www.blogger.com/follow.g?blogID=9072207571822466986", "Follow with your Google account", "New guides in your Blogger reading list"),
         ("calendar", "cal", CAL, "Saturday reminder", "A weekly Google Calendar note for new recalls"),
         ("rss", "rss", "/feeds/posts/default", "RSS feed", "For Feedly, Inoreader and other readers")]
-WAY_LIST = "<ul class='ways'>" + "".join(f"<li><a data-way='{k}' href='{u}' rel='noopener' target='_blank'>{SVG[i]}<span><b>{t}</b><span>{d}</span></span></a></li>" for k, i, u, t, d in WAYS) + "</ul>"
+WAY_LIST = "<ul class='ways'>" + "".join(f"<li class='w-{k}'><a data-way='{k}' href='{u}' rel='noopener' target='_blank'>{SVG[i]}<span><b>{t}</b><span>{d}</span></span></a></li>" for k, i, u, t, d in WAYS) + "</ul>"
 FOLLOW = ("<section class='follow'><div class='wrap'><div><h2>Get the next guide</h2><p>New and updated guides every week. Recalls every Saturday.</p></div>"
           f"<a class='btn fl-open' data-follow='1' href='/p/follow-verdict-picks.html'>{SVG['bell']}Follow Verdict Picks</a></div></section>"
           "<dialog aria-labelledby='fl-h' class='fl-dlg' id='fl'><button aria-label='Close' class='fl-x' type='button'>&#215;</button><h2 id='fl-h'>Follow Verdict Picks</h2>"

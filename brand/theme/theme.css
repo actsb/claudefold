@@ -110,6 +110,8 @@ h1,h2,h3{color:var(--ink);line-height:1.2;letter-spacing:-.015em;text-wrap:balan
 .ways a:hover{border-color:var(--green);background:var(--mint)}
 .ways .ic{width:26px;height:26px;stroke:var(--green-d);stroke-width:1.8}
 .ways b{display:block;color:var(--ink);font-size:16.5px}
+.ways .w-blogger a{background:var(--green-d)!important;border-color:var(--green-d);color:#fff}.ways .w-blogger a:hover{background:var(--ink)!important}.ways .w-blogger b{color:#fff}.ways .w-blogger .ic{stroke:#fff}
+.fl-card .w-blogger{grid-column:1/-1}
 .fl-card{background:var(--mint);border-radius:18px;padding:24px;margin:36px 0 0}
 .fl-card h2{margin:0 0 4px;font-size:23px}.fl-card p{margin:0 0 14px}
 .fl-card .ways{grid-template-columns:repeat(2,minmax(0,1fr))}.fl-card .ways a{background:#fff;height:100%}
