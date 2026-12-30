@@ -129,12 +129,476 @@
   ]
  },
  {
+  "product": "Ninja Air Fryer Pro 4-in-1 (AF141)",
+  "status": "none",
+  "file": "",
+  "image_url": "",
+  "source": "",
+  "credit": "",
+  "terms": "",
+  "terms_quote": "none stated",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "SharkNinja newsroom/IR 403 (per brief, not retried); businesswire.com 403 and its image host reset the connection. No AF141 release found by web search. Commons search completed: only the Ninja Foodi MAX Grill AG551EU, a different product.",
+  "cards": [
+   [
+    "posts/2026-12-air-fryer-recalls-2026",
+    "ninja-af141"
+   ]
+  ]
+ },
+ {
+  "product": "Cuisinart ClearView 4-Quart (AFC-4)",
+  "status": "none",
+  "file": "",
+  "image_url": "",
+  "source": "",
+  "credit": "",
+  "terms": "",
+  "terms_quote": "none stated",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "No AFC-4 press release or press image found; PR Newswire 302582801 shows other models (per brief); cuisinart.com/press is 404 and no Conair newsroom page was found. Commons search completed: 0 hits.",
+  "cards": [
+   [
+    "posts/2026-12-air-fryer-recalls-2026",
+    "cuisinart-afc4"
+   ]
+  ]
+ },
+ {
+  "product": "Nespresso Vertuo Pop",
+  "status": "ok",
+  "file": "brand/photos/nespresso-vertuo-pop.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Nespresso_Vertuo_Pop.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Nespresso_Vertuo_Pop.jpg",
+  "credit": "Photo: Tifa Zabat, CC BY-SA 4.0, Wikimedia Commons",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "terms_quote": "CC BY-SA 4.0 (licence field on the Commons file page)",
+  "uses": [
+   "web",
+   "social"
+  ],
+  "checked": "2026-12-31",
+  "notes": "Image: Mint-green and black Nespresso Vertuo Pop on a table with a white mug of coffee in front; warm pinkish light. Commons file page gives CC BY-SA 4.0: credit, link the licence, mark changes, share adaptations alike. Alternative: Nespresso Sweden press images saved as alt/vertuo-pop-red-press.png (907x1600) and alt/vertuo-pop-red-kitchen-press.jpg (5815x3877), source https://www.mynewsdesk.com/se/nespresso/images/ww-all-vl-vertuo-pop-c-red-002-3q-transpbg-21-xx-2634425 . Their 'Medieanvandning' licence allows journalists and bloggers to download, use and share to convey, report on or comment on the release, only unmodified and in whole; it does not mention affiliate/commercial use, so the CC photo is the safer pick.",
+  "cards": [
+   [
+    "posts/2026-11-black-friday-2026-best-sellers",
+    "vertuo-pop"
+   ]
+  ]
+ },
+ {
+  "product": "Ninja CREAMi 7-in-1 Ice Cream Maker (NC301)",
+  "status": "ok",
+  "file": "brand/photos/ninja-creami-7-in-1.jpg",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Ninja_Creami_Ice_Cream_Maker.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Ninja_Creami_Ice_Cream_Maker.jpg",
+  "credit": "Photo: TaurusEmerald, CC BY-SA 4.0, Wikimedia Commons",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "terms_quote": "CC BY-SA 4.0 (licence field on the Commons file page)",
+  "uses": [
+   "web",
+   "social"
+  ],
+  "checked": "2026-12-31",
+  "notes": "Image: Silver/black Ninja CREAMi on a granite counter, empty outer bowl on the base; panel reads Ice Cream, Sorbet, Lite Ice Cream, Smoothie Bowl, Gelato, Milkshake, Mix-in, Re-spin. The Commons page says only 'A Ninja Creami ice cream maker', no model number. Model judged from the panel: 6 programs plus Mix-in = the 7-in-1 (NC300 series), same panel layout as Ninja's own NC301RG press image. Other 7-in-1 retailer variants look the same, so caption it 'Ninja CREAMi 7-in-1'. Phone photo with EXIF: strip metadata before publishing. Also saved but HELD (no permission stated): alt/creami-nc301rg-prnewswire-HELD.jpg from https://www.prnewswire.com/news-releases/ninja-creami-americas-1-ice-cream-maker-inspires-80-days-of-celebration-as-a-countdown-to-the-start-of-summer-301495088.html",
+  "cards": [
+   [
+    "posts/2026-11-ninja-creami-vs-deluxe-vs-swirl",
+    "creami-7-in-1"
+   ]
+  ]
+ },
+ {
+  "product": "Ninja CREAMi XL Deluxe Gen 2, 11-in-1 (NC601)",
+  "status": "none",
+  "file": "",
+  "image_url": "",
+  "source": "",
+  "credit": "",
+  "terms": "",
+  "terms_quote": "none stated",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "SharkNinja newsroom/IR 403 (per brief, not retried); businesswire.com 403 and its image host reset the connection. No release with an NC601 image found. Commons 'Ninja CREAMi' search completed: one file, the 7-in-1, a different model.",
+  "cards": [
+   [
+    "posts/2026-11-ninja-creami-vs-deluxe-vs-swirl",
+    "creami-xl-nc601"
+   ]
+  ]
+ },
+ {
+  "product": "Ninja CREAMi Scoop & Swirl 13-in-1 (NC701)",
+  "status": "none",
+  "file": "",
+  "image_url": "",
+  "source": "",
+  "credit": "",
+  "terms": "",
+  "terms_quote": "none stated",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "SharkNinja newsroom/IR 403 (per brief, not retried); businesswire.com 403 and its image host reset the connection. A Business Wire image exists (release 20250211834173, filename NC701_WEBR_GalleryImages_16, listed on a financialcontent.com mirror, no reuse terms) but it could not be downloaded or viewed. It would be 'held' at best. Commons 'Ninja CREAMi' search completed: one file, the 7-in-1, a different model.",
+  "cards": [
+   [
+    "posts/2026-11-ninja-creami-vs-deluxe-vs-swirl",
+    "creami-swirl"
+   ]
+  ]
+ },
+ {
+  "product": "Ninja CREAMi Deluxe 11-in-1 (NC501, 1st Gen)",
+  "status": "none",
+  "file": "",
+  "image_url": "",
+  "source": "",
+  "credit": "",
+  "terms": "",
+  "terms_quote": "none stated",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "SharkNinja newsroom/IR 403 (per brief, not retried); businesswire.com 403 and its image host reset the connection. No release with an NC501 image found. Commons 'Ninja CREAMi' search completed: one file, the 7-in-1, a different model.",
+  "cards": [
+   [
+    "posts/2026-11-ninja-creami-vs-deluxe-vs-swirl",
+    "creami-deluxe-nc501"
+   ]
+  ]
+ },
+ {
+  "product": "KitchenAid Classic 4.5-Quart Tilt-Head Stand Mixer (K45SS)",
+  "status": "none",
+  "file": "",
+  "image_url": "",
+  "source": "",
+  "credit": "",
+  "terms": "",
+  "terms_quote": "none stated",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "kitchenaid.com press page 403, news.kitchenaid.com does not resolve, Press Loft needs a login. No Classic press image found. Commons searches completed (K45SS: 0 hits; KitchenAid mixer: first 20): the tilt-head photos are labelled Artisan or show no model name, so none can be confirmed as K45SS.",
+  "cards": [
+   [
+    "posts/2026-11-kitchenaid-classic-vs-artisan-vs-artisan-mini",
+    "kitchenaid-classic"
+   ]
+  ]
+ },
+ {
+  "product": "KitchenAid 5.5-Quart Bowl-Lift Stand Mixer (KSM55)",
+  "status": "none",
+  "file": "",
+  "image_url": "",
+  "source": "",
+  "credit": "",
+  "terms": "",
+  "terms_quote": "none stated",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "kitchenaid.com press page 403, news.kitchenaid.com does not resolve, Press Loft needs a login. No KSM55 release found; PR Newswire 301646472 is the 7-qt. Commons: bowl-lift photos are the older Professional 5 Plus and Heavy Duty, different models.",
+  "cards": [
+   [
+    "posts/2026-11-kitchenaid-classic-vs-artisan-vs-artisan-mini",
+    "kitchenaid-bowl-lift-55"
+   ]
+  ]
+ },
+ {
+  "product": "KitchenAid Artisan Mini 3.5-Quart Tilt-Head Stand Mixer (KSM3316X)",
+  "status": "held",
+  "file": "",
+  "image_url": "http://www.multivu.com/players/English/7766751-kitchenaid-artisan-mini-stand-mixer/image/kitchenaid%c2%ae-artisan%c2%ae-mini-stand-mixer-1-HR.jpg",
+  "source": "https://whirlpool.mediaroom.com/2016-03-04-New-KitchenAid-Stand-Mixer-Small-Yet-Mighty",
+  "credit": "KitchenAid / Whirlpool Corporation press image",
+  "terms": "https://www.whirlpoolcorp.com/legal-notice.html",
+  "terms_quote": "Release: none stated. Whirlpool legal notice: \"You may not access, download, copy, modify, distribute, transmit, display, reproduce, publish, license, create derivative works from, transfer, or sell any part of the content or Services or use the Services for commercial purposes\"",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "Image: Red tilt-head Artisan Mini with stainless bowl on a dark counter in a white and wood kitchen, eggs and flowers beside it. Whirlpool's 2016 launch release, image hosted on MultiVu. Correct product line, but the release gives no model number (KSM3311X and KSM3316X look alike). No image permission in the release. The quoted Whirlpool legal notice covers its own Services; whether it reaches this image is not stated. Commons search ran and hits were document scans, but the listing was cut off partway.",
+  "cards": [
+   [
+    "posts/2026-11-kitchenaid-classic-vs-artisan-vs-artisan-mini",
+    "kitchenaid-artisan-mini"
+   ]
+  ]
+ },
+ {
+  "product": "Sunbeam Royal Luxe Microplush Heated Throw (50 x 60 in)",
+  "status": "none",
+  "file": "",
+  "image_url": "",
+  "source": "",
+  "credit": "",
+  "terms": "",
+  "terms_quote": "none stated",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "sunbeam.com/press gave a bot check, newellbrands.com/news and /media are 404; web search found only Sunbeam heating-pad releases. Commons: 'electric blanket' hits are other brands; the Sunbeam search ran, but its listing was cut off partway.",
+  "cards": [
+   [
+    "posts/2026-11-heated-blanket-recalls-2026",
+    "sunbeam-luxe"
+   ]
+  ]
+ },
+ {
+  "product": "Sunbeam Restful Quilted Heated Mattress Pad, Queen (dual controllers)",
+  "status": "none",
+  "file": "",
+  "image_url": "",
+  "source": "",
+  "credit": "",
+  "terms": "",
+  "terms_quote": "none stated",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "sunbeam.com/press gave a bot check, newellbrands.com/news and /media are 404; web search found only Sunbeam heating-pad releases. Commons: 'electric blanket' hits are other brands; the Sunbeam search ran, but its listing was cut off partway.",
+  "cards": [
+   [
+    "posts/2026-11-heated-pad-vs-electric-blanket-vs-space-heater-cost",
+    "sunbeam-pad"
+   ]
+  ]
+ },
+ {
+  "product": "Sunbeam Microplush Heated Blanket, Queen (BSM9KQS)",
+  "status": "none",
+  "file": "",
+  "image_url": "",
+  "source": "",
+  "credit": "",
+  "terms": "",
+  "terms_quote": "none stated",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "sunbeam.com/press gave a bot check, newellbrands.com/news and /media are 404; web search found only Sunbeam heating-pad releases. Commons: 'electric blanket' hits are other brands; the Sunbeam search ran, but its listing was cut off partway.",
+  "cards": [
+   [
+    "posts/2026-11-heated-pad-vs-electric-blanket-vs-space-heater-cost",
+    "sunbeam-blanket"
+   ]
+  ]
+ },
+ {
+  "product": "Bedsure Heated Blanket Electric Throw (50 x 60 in)",
+  "status": "none",
+  "file": "",
+  "image_url": "",
+  "source": "",
+  "credit": "",
+  "terms": "",
+  "terms_quote": "none stated",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "Four Bedsure PR Newswire releases checked: two carry only sale banners (mixed blankets, no identifiable 50x60 throw), two have no product image. bedsurehome.com/pages/press exists but no media kit link was found in its HTML. Commons: one hit, a document rather than a product photo.",
+  "cards": [
+   [
+    "posts/2026-11-heated-blanket-recalls-2026",
+    "bedsure-throw"
+   ]
+  ]
+ },
+ {
+  "product": "Beautyrest Marselle Oversized Faux Fur Heated Throw (50 x 70 in)",
+  "status": "none",
+  "file": "",
+  "image_url": "",
+  "source": "",
+  "credit": "",
+  "terms": "",
+  "terms_quote": "none stated",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "No JLA Home or Beautyrest press image found by web search; jlahome.com/press did not respond. beautyrest.com/blogs/press loads but was not read in detail. Commons search completed: only old ads, stores and logos.",
+  "cards": [
+   [
+    "posts/2026-11-heated-blanket-recalls-2026",
+    "beautyrest-marselle"
+   ]
+  ]
+ },
+ {
+  "product": "Dreo Atom One 1500W ceramic heater (DR-HSH004)",
+  "status": "none",
+  "file": "",
+  "image_url": "",
+  "source": "",
+  "credit": "",
+  "terms": "",
+  "terms_quote": "none stated",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "dreo.com press, media-kit and newsroom URLs are 404; no Atom One release found; the image in PR Newswire 302259979 shows other models. COMMONS SEARCH NOT COMPLETED (server too busy); a separate web search of Commons found nothing.",
+  "cards": [
+   [
+    "posts/2026-11-heated-pad-vs-electric-blanket-vs-space-heater-cost",
+    "dreo-atom"
+   ]
+  ]
+ },
+ {
+  "product": "Pelonis HO-0279 1,500 W oil-filled radiator",
+  "status": "none",
+  "file": "",
+  "image_url": "",
+  "source": "",
+  "credit": "",
+  "terms": "",
+  "terms_quote": "none stated",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "us.pelonis.com press and news are 404; the only release found is about 2024 smart heaters. Commons 'Pelonis' listing was cut off after 3 unrelated files; the 'oil filled radiator' search showed no Pelonis.",
+  "cards": [
+   [
+    "posts/2026-11-heated-pad-vs-electric-blanket-vs-space-heater-cost",
+    "pelonis-oil"
+   ]
+  ]
+ },
+ {
+  "product": "Honeywell Cool Moisture Humidifier (HEV320B), evaporative",
+  "status": "none",
+  "file": "",
+  "image_url": "",
+  "source": "",
+  "credit": "",
+  "terms": "",
+  "terms_quote": "none stated",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "Brand press URL gave a bot check, as did helenoftroy.com (licensee); no press image found by web search. Commons has one Honeywell humidifier photo, 'Humidifier (51260595296).jpg' (CC BY 2.0), but it shows a white and blue 'germfree' model, not the HEV320B.",
+  "cards": [
+   [
+    "posts/2026-12-humidifier-distilled-water-monthly-cost",
+    "honeywell-hev320b"
+   ]
+  ]
+ },
+ {
+  "product": "Vornado Evap40 4-Gallon Evaporative Humidifier",
+  "status": "none",
+  "file": "",
+  "image_url": "",
+  "source": "",
+  "credit": "",
+  "terms": "",
+  "terms_quote": "none stated",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "vornado.com press, media and newsroom URLs redirect to the home page; no press room found. Commons 'Vornado' search completed (first 20): fans and buildings, no humidifier.",
+  "cards": [
+   [
+    "posts/2026-12-humidifier-distilled-water-monthly-cost",
+    "vornado-evap40"
+   ]
+  ]
+ },
+ {
+  "product": "Levoit Classic 300S Smart Ultrasonic Cool Mist Humidifier",
+  "status": "none",
+  "file": "",
+  "image_url": "",
+  "source": "",
+  "credit": "",
+  "terms": "",
+  "terms_quote": "none stated",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "levoit.com and vesync.com press URLs are 404; no release for this model found; Levoit releases seen cover other models. Commons 'Levoit' search completed (first 20): air purifiers only.",
+  "cards": [
+   [
+    "posts/2026-12-humidifier-distilled-water-monthly-cost",
+    "levoit-classic-300s"
+   ]
+  ]
+ },
+ {
+  "product": "Levoit LV600HH Hybrid Ultrasonic Warm and Cool Mist Humidifier, 6 L",
+  "status": "none",
+  "file": "",
+  "image_url": "",
+  "source": "",
+  "credit": "",
+  "terms": "",
+  "terms_quote": "none stated",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "levoit.com and vesync.com press URLs are 404; no release for this model found; Levoit releases seen cover other models. Commons 'Levoit' search completed (first 20): air purifiers only.",
+  "cards": [
+   [
+    "posts/2026-12-humidifier-distilled-water-monthly-cost",
+    "levoit-lv600hh"
+   ]
+  ]
+ },
+ {
+  "product": "Vicks Warm Mist Humidifier (V750), 1 gallon",
+  "status": "none",
+  "file": "",
+  "image_url": "",
+  "source": "",
+  "credit": "",
+  "terms": "",
+  "terms_quote": "none stated",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "Brand press URL gave a bot check, as did helenoftroy.com (licensee); no press image found by web search. The Vicks launch release (PR Newswire 226294911) has no product image on the page. Commons 'Vicks humidifier' search completed: 3 document scans, no product photo; the 'warm mist humidifier' listing was cut off partway.",
+  "cards": [
+   [
+    "posts/2026-12-humidifier-distilled-water-monthly-cost",
+    "vicks-v750"
+   ]
+  ]
+ },
+ {
   "product": "Nintendo Switch 2 + Mario Kart World bundle",
   "status": "ok",
   "file": "brand/photos/nintendo-switch-2.jpg",
   "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Nintendo_Switch_2_in_Handheld_Mode.jpg",
   "source": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_2_in_Handheld_Mode.jpg",
-  "credit": "Photo: Crisco 1492, CC BY-SA 4.0, Wikimedia Commons",
+  "credit": "Photo: Crisco 1492, CC BY-SA 4.0, Wikimedia Commons (console shown)",
   "terms": "https://creativecommons.org/licenses/by-sa/4.0",
   "terms_quote": "CC BY-SA 4.0 (licence confirmed through the Commons API file metadata)",
   "uses": [
@@ -1868,6 +2332,90 @@
    [
     "posts/2026-09-owala-freesip",
     "stanley"
+   ]
+  ]
+ },
+ {
+  "product": "Cosori TurboBlaze 6-Quart (CAF-DC601)",
+  "status": "held",
+  "file": "",
+  "image_url": "https://mma.prnewswire.com/media/2251496/COSORI_6_Quart_TurboBlaze_Air_Fryer.jpg",
+  "source": "https://www.prnewswire.com/news-releases/cosori-unveils-the-next-generation-6-quart-turboblaze-air-fryer-301961219.html",
+  "credit": "COSORI press image (PRNewswire)",
+  "terms": "https://www.prnewswire.com/terms-of-use/",
+  "terms_quote": "none stated in the release; the PR Newswire terms bar users to \"republish or retransmit information or content provided by PR Newswire or found on the Site without the express prior written permission of PR Newswire\"",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "Image: Dark gray TurboBlaze 6-quart on white, front view: the exact product. Held: no permission stated. Ask COSORI / VeSync PR. The press kit linked from the 2026 Iconic release covers only the Iconic.",
+  "cards": [
+   [
+    "posts/2026-12-air-fryer-recalls-2026",
+    "cosori-turboblaze"
+   ]
+  ]
+ },
+ {
+  "product": "Cuisinart ClearView 4-qt Glass Basket Air Fryer (AFC-4)",
+  "status": "none",
+  "file": "",
+  "image_url": "",
+  "source": "",
+  "credit": "",
+  "terms": "",
+  "terms_quote": "none stated",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "Same product as cuisinart-afc4. No AFC-4 press release or press image found; PR Newswire 302582801 shows other models (per brief); cuisinart.com/press is 404 and no Conair newsroom page was found. Commons search completed: 0 hits.",
+  "cards": [
+   [
+    "posts/2026-11-black-friday-2026-best-sellers",
+    "cuisinart-clearview"
+   ]
+  ]
+ },
+ {
+  "product": "Ring Battery Doorbell 2K",
+  "status": "held",
+  "file": "",
+  "image_url": "https://downloads.ctfassets.net/a3peezndovsu/4j9cJjJRUm1ETM8UcP78qF/869ece231bd535304867001b8f2d658b/Doorbells.zip",
+  "source": "https://ring.com/press",
+  "credit": "Ring press kit",
+  "terms": "https://ring.com/terms",
+  "terms_quote": "Ring grants you a limited, non-transferable, non-exclusive right to access and make personal and non-commercial use of the Ring Offerings.",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "Image: Front view of a doorbell with black camera top, speckled-gray body, blue-lit button and ring logo, on white. Same product as ring-battery-2k. From the public press-page \"Download Images\" zip, file 20251016_device_batterydoorbellgen2_front_sg_wall_left.jpg. The press page lists \"Ring Battery Doorbell 2K\"; the file calls it batterydoorbellgen2, matched because Amazon announced the Battery Doorbell (2nd Gen) as the 2K model. The press page itself states no usage permission; the quoted sentence is the general Ring terms. The zip also has a side view and a front-door scene. Commons keyword search was overloaded (429/\"too busy\"), so Commons was checked only by filename prefix and/or category pages. Saved size 5000x5000.",
+  "cards": [
+   [
+    "posts/2026-11-video-doorbells-without-a-subscription",
+    "ring-battery-doorbell-2k"
+   ]
+  ]
+ },
+ {
+  "product": "Ninja AF101 4-Quart Air Fryer",
+  "status": "none",
+  "file": "",
+  "image_url": "",
+  "source": "",
+  "credit": "",
+  "terms": "",
+  "terms_quote": "",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "Same product as the AF101 entries in pass2-2.json (none). Checked again with the AF141 on 2026-12-31: SharkNinja press pages return 403, nothing on Commons.",
+  "cards": [
+   [
+    "posts/2026-11-black-friday-vs-cyber-monday-2026-which-day",
+    "ninja-af101"
    ]
   ]
  }
