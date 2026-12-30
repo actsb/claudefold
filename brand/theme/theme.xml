@@ -292,7 +292,7 @@ function saveBtn(p){var b=el('button','sv');b.type='button';
   function paint(){var on=isSaved(p.url);b.setAttribute('aria-pressed',on);b.textContent=on?'Saved':'Save';b.setAttribute('aria-label',(on?'Remove from saved: ':'Save for later: ')+p.title)}
   b.addEventListener('click',function(){var u=path(p.url);
     if(isSaved(u))saved=saved.filter(function(s){return s.u!==u});else saved.unshift({u:u,t:p.title,i:p.img||''});
-    saved=saved.slice(0,40);put('vp-saved',saved);paint();count();if(isSaved(u))nudge('Saved on this device. Follow to hear when a guide or price changes.')});
+    saved=saved.slice(0,40);put('vp-saved',saved);paint();count();if(isSaved(u))nudge('Saved on this device. Follow to get the next guide too.')});
   paint();return b}
 function count(){$$('.hd-saved').forEach(function(a){$('.n',a).textContent=saved.length||''});
   var s=$('#saved');if(s){s.hidden=!saved.length&&location.hash!=='#saved';var g=$('.grid',s);g.textContent='';
