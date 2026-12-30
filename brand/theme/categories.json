@@ -1,0 +1,10 @@
+[
+ {"id":"cleaning","name":"Home & Cleaning","short":"Cleaning","blurb":"Robot vacuums, spot cleaners, mops and bidets","labels":["Robot Vacuums","Home Cleaning","Cleaning","Carpet Cleaners","Bathroom"]},
+ {"id":"kitchen","name":"Kitchen","short":"Kitchen","blurb":"Mixers, pressure cookers, storage and drinkware","labels":["Kitchen","Water Bottles"]},
+ {"id":"comfort","name":"Sleep & Comfort","short":"Comfort","blurb":"Heaters, blankets, pillows and clean air","labels":["Home Comfort","Sleep","Bedding","Air Purifiers","Hand Warmers","Light Therapy","Humidifiers","Winter"]},
+ {"id":"tech","name":"Tech & Smart Home","short":"Tech","blurb":"TVs, doorbells, earbuds, e-readers and power","labels":["Tech","TVs","Smart Home","Wireless Earbuds","Smart Glasses","Power Stations","Phones","E-Readers","AI Tools"]},
+ {"id":"car","name":"Car","short":"Car","blurb":"Batteries, jump starters, dash cams and wipers","labels":["Car"]},
+ {"id":"pets","name":"Pets","short":"Pets","blurb":"Dog food costs, beds, harnesses and hair removal","labels":["Pets","Dogs"]},
+ {"id":"deals","name":"Deals & Gifts","short":"Deals","blurb":"Sale checks, gift ideas and what to wait for","labels":["Deals","Gift Guide"]},
+ {"id":"travel","name":"Travel","short":"Travel","blurb":"Georgia and T\u00fcrkiye in winter, timed and priced","labels":["Georgia and T\u00fcrkiye Trip"]}
+]
