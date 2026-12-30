@@ -28,7 +28,7 @@ export FFMPEG=<printed path>
 
 ## 2. Pick today's product
 
-**Pause on new guides (owner decision, 2026-12-19; `research/index-diagnosis-2026-12-17.md`): no new guide from December 19, 2026 through January 9, 2027 (UTC dates).** Google reads our posts and declines to index them, and 13 travel posts go out in the same three weeks. Every run in that window is an improve day (section 2a; Saturday the weekly refresh), Monday, Wednesday and Friday included. This overrides the Monday/Wednesday/Friday rule in the routine prompt. Leave `daily/queue.json` as it is (do not move dates, do not refill). The Monday/Wednesday/Friday cadence below returns on January 10, 2027 unless the owner says otherwise.
+**New guides are on again (owner decision, 2026-12-30).** The pause that began on December 19, 2026 (`research/index-diagnosis-2026-12-17.md`) and was to last through January 9, 2027 ended early: the Monday/Wednesday/Friday cadence below applies from Friday, January 1, 2027 (UTC dates). The first new guide is the first `"queued"` entry in `daily/queue.json` (`air-fryer-recalls-2026`). The index test in section 2a is a separate decision and still runs: its ten posts stay frozen until January 16, 2027.
 
 **Cadence (October 17, 2026 diagnosis: zero pages indexed, Google "not convinced" by a new site that adds an AI-assisted guide every day).** A new guide goes out at most **three days a week: Monday, Wednesday and Friday** (UTC date of the run). On the other four days the run is an **improve day** (section 2a) and publishes no new post. Quality per page, not page count, is what moves a new site out of "Discovered – currently not indexed".
 
