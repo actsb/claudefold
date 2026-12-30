@@ -108,7 +108,11 @@ def all_guides(ps):
     return "\n".join(out) + "\n</div>\n"
 
 def css(): return (HERE / "theme.css").read_text("utf-8")
-def js(): return (HERE / "theme.js").read_text("utf-8").replace("__CATS__", json.dumps([{k: c[k] for k in ("id", "name", "labels")} for c in CATS], ensure_ascii=True))
+def baked(ps):
+    rows = [[p["url"].replace(SITE, ""), p["title"], p["img"].replace(PAGES + "posts/", "~"), p["cat"], p["sort"], [l for l in p["labels"] if l not in ("Amazon Finds", "Best Sellers")]] for p in ps]
+    return json.dumps(rows, ensure_ascii=True, separators=(",", ":"))
+
+def js(ps=None): return (HERE / "theme.js").read_text("utf-8").replace("__POSTS__", baked(ps or posts())).replace("__PAGES__", PAGES).replace("__CATS__", json.dumps([{k: c[k] for k in ("id", "name", "labels")} for c in CATS], ensure_ascii=True))
 FONT = "<link href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap' rel='stylesheet'/>"
 
 def theme():
