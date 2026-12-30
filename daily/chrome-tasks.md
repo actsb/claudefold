@@ -358,3 +358,10 @@ Season 6 and Short ep37 were uploaded private and publish Dec 30, 2026. No other
 
 ## Pin the Prof H Lab comment (2026-12-30)
 YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep36 (https://youtu.be/30EEBsxduoI)
+
+## 37. YouTube Studio items for the scheduled upload of 2026-12-30 (no API for these)
+Short ep38 was uploaded private and publishes Dec 31, 2026. No other video is waiting (ep11 stays on hold until the next deal event).
+* **ep38** https://youtu.be/Gz3HE4XcZRQ, "AirPods Pro 3 & Sony WF-1000XM6: Why One Earbud Keeps Falling Out! 🎧🐶", publishes Dec 31, 2026 11:00 New York.
+  * Playlist: Verdict Picks Toon.
+  * Related video: Season 6 (https://youtu.be/BjAu3txKrm8).
+  * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.
