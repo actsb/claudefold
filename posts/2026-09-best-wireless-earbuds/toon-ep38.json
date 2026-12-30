@@ -1,0 +1,118 @@
+{
+ "id": "ep38",
+ "title": "Biscuit Plays Fetch",
+ "panels": 13,
+ "ai_art": true,
+ "series": "Verdict Picks Toon",
+ "slices": [
+  {
+   "file": "ep38-1.webp",
+   "w": 800,
+   "h": 620,
+   "alt": "Comic, part 1 of 14: Verdict Picks Toon: Biscuit Plays Fetch"
+  },
+  {
+   "file": "ep38-2.webp",
+   "w": 800,
+   "h": 1520,
+   "alt": "Comic, part 2 of 14: Sam: Not AGAIN! Biscuit, DROP IT!"
+  },
+  {
+   "file": "ep38-3.webp",
+   "w": 800,
+   "h": 1053,
+   "alt": "Comic, part 3 of 14: Caption: One hour earlier. Sam: The BEST earbuds. Everyone says so!"
+  },
+  {
+   "file": "ep38-4.webp",
+   "w": 800,
+   "h": 1063,
+   "alt": "Comic, part 4 of 14: Caption: Throw number six. Sam: It's not a ball, buddy."
+  },
+  {
+   "file": "ep38-5.webp",
+   "w": 800,
+   "h": 1330,
+   "alt": "Comic, part 5 of 14: Vera: Your ears don't MATCH! (Sound: !!)"
+  },
+  {
+   "file": "ep38-6.webp",
+   "w": 800,
+   "h": 873,
+   "alt": "Comic, part 6 of 14: Sam: They've been lying to me for years?"
+  },
+  {
+   "file": "ep38-7.webp",
+   "w": 800,
+   "h": 900,
+   "alt": "Comic, part 7 of 14: Board, How many tip sizes in the box?: AirPods Pro 3 5; Sony WF-1000XM6 4; Pixel Buds Pro 2 4; Galaxy Buds4 Pro 3 Makers' pages, read Dec 30, 2026. Apple says you might need different ear tip sizes for your left and right ears."
+  },
+  {
+   "file": "ep38-8.webp",
+   "w": 800,
+   "h": 1073,
+   "alt": "Comic, part 8 of 14: Vera: Bigger tip on the left. Then run the fit test."
+  },
+  {
+   "file": "ep38-9.webp",
+   "w": 800,
+   "h": 893,
+   "alt": "Comic, part 9 of 14: Sam: They're STAYING!"
+  },
+  {
+   "file": "ep38-10.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 10 of 14: Board, How much noise do they cut?: AirPods Pro 3 90%; Sony WF-1000XM6 88%; Bose QC Ultra (2nd Gen) 85%; AirPods 5, no tips 59% SoundGuys' measurements, pages dated Feb to Nov 2026. Average drop in loudness with noise cancelling on."
+  },
+  {
+   "file": "ep38-11.webp",
+   "w": 800,
+   "h": 1073,
+   "alt": "Comic, part 11 of 14: Caption: Noise cancelling: on. Sam: So... peaceful."
+  },
+  {
+   "file": "ep38-12.webp",
+   "w": 800,
+   "h": 873,
+   "alt": "Comic, part 12 of 14: Sam: Now ONE is missing!"
+  },
+  {
+   "file": "ep38-13.webp",
+   "w": 800,
+   "h": 900,
+   "alt": "Comic, part 13 of 14: Board, Lost ONE earbud?: Google Pixel one bud, $70; Soundcore 4 NC both buds, $69.99; Samsung Galaxy no single bud; Bose buy a new set 9to5Google (Oct 2025), Soundcore, Samsung and Bose support, read Dec 30, 2026."
+  },
+  {
+   "file": "ep38-14.webp",
+   "w": 800,
+   "h": 1280,
+   "alt": "Comic, part 14 of 14: Vera: Send this to someone who keeps losing one! Sam: Biscuit's fit. First try. Our earbuds guide below: which pair fits your phone and your ears, what fails first, and what to pay."
+  }
+ ],
+ "transcript": [
+  "Verdict Picks Toon: Biscuit Plays Fetch",
+  "Sam: Not AGAIN! Biscuit, DROP IT!",
+  "Caption: One hour earlier.",
+  "Sam: The BEST earbuds. Everyone says so!",
+  "Caption: Throw number six.",
+  "Sam: It's not a ball, buddy.",
+  "Vera: Your ears don't MATCH!",
+  "(Sound: !!)",
+  "Sam: They've been lying to me for years?",
+  "Board, How many tip sizes in the box?: AirPods Pro 3 5; Sony WF-1000XM6 4; Pixel Buds Pro 2 4; Galaxy Buds4 Pro 3",
+  "Makers' pages, read Dec 30, 2026. Apple says you might need different ear tip sizes for your left and right ears.",
+  "Vera: Bigger tip on the left. Then run the fit test.",
+  "Sam: They're STAYING!",
+  "Board, How much noise do they cut?: AirPods Pro 3 90%; Sony WF-1000XM6 88%; Bose QC Ultra (2nd Gen) 85%; AirPods 5, no tips 59%",
+  "SoundGuys' measurements, pages dated Feb to Nov 2026. Average drop in loudness with noise cancelling on.",
+  "Caption: Noise cancelling: on.",
+  "Sam: So... peaceful.",
+  "Sam: Now ONE is missing!",
+  "Board, Lost ONE earbud?: Google Pixel one bud, $70; Soundcore 4 NC both buds, $69.99; Samsung Galaxy no single bud; Bose buy a new set",
+  "9to5Google (Oct 2025), Soundcore, Samsung and Bose support, read Dec 30, 2026.",
+  "Vera: Send this to someone who keeps losing one!",
+  "Sam: Biscuit's fit. First try.",
+  "Our earbuds guide below: which pair fits your phone and your ears, what fails first, and what to pay."
+ ]
+}

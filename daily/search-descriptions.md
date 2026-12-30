@@ -10,6 +10,14 @@ Blogger uses this text for each post's `<meta name="description">` and its share
 
 Every description is 150 characters or fewer (Blogger's limit). Newest first; the daily Routine adds each new post at the top of the list.
 
+## Best Wireless Earbuds 2026: Buy Now or Wait? Measured Battery, Fit, Lost-Bud Cost
+
+https://acts39.blogspot.com/2026/09/best-wireless-earbuds-2026.html
+
+```text
+Which earbuds fit your phone and ears, measured battery life, what one lost earbud costs, and which prices to wait out after the holidays.
+```
+
 ## Best Robot Vacuums 2026: Buy Now or Wait? Door-Sill Climb, Sofa Height, 3-Year Cost
 
 https://acts39.blogspot.com/2026/09/best-robot-vacuums-2026_0205504732.html
@@ -401,13 +409,5 @@ https://acts39.blogspot.com/2026/09/best-smart-glasses-2026.html
 
 ```text
 Best smart glasses of 2026: Ray-Ban Meta for photos and AI, Rokid Glasses for a screen in the lens, Xreal One Pro for movies on a plane.
-```
-
-## Best Wireless Earbuds of 2026: AirPods 5 & Pro 3 vs Sony, Bose, Galaxy Buds and Pixel Buds
-
-https://acts39.blogspot.com/2026/09/best-wireless-earbuds-2026.html
-
-```text
-Best wireless earbuds of 2026: AirPods Pro 3 for iPhone, Sony WF-1000XM6 for everyone else, and how Bose, Galaxy Buds and Pixel Buds compare.
 ```
 

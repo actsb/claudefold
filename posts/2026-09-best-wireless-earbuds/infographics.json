@@ -1,1 +1,125 @@
-[]
+[
+ {
+  "type": "steps",
+  "name": "howto",
+  "title": "Earbuds that stay in",
+  "sub": "Six steps, ten minutes, before the return window ends",
+  "footer": "Sources: Apple and Google fit instructions, read Dec 30, 2026; owner reports in this guide.",
+  "items": [
+   {
+    "head": "Update",
+    "body": "In the case, near your phone."
+   },
+   {
+    "head": "Fit test",
+    "body": "Run it in the phone's settings or app."
+   },
+   {
+    "head": "One side",
+    "body": "Change only the ear that fails."
+   },
+   {
+    "head": "Shake, chew",
+    "body": "Moves? Go up. Hurts? Go down."
+   },
+   {
+    "head": "Listen",
+    "body": "Quiet room, noise cancelling on."
+   },
+   {
+    "head": "Charge",
+    "body": "Check that both buds fill up."
+   }
+  ]
+ },
+ {
+  "type": "matrix",
+  "name": "measured",
+  "title": "Claimed vs measured",
+  "sub": "Battery with noise cancelling on, and how much noise each pair cut",
+  "footer": "SoundGuys tests and makers' claims, read Dec 30, 2026. Best result in each column: Technics, AirPods Pro 3.",
+  "columns": [
+   {
+    "head": "Earbuds",
+    "w": 330
+   },
+   {
+    "head": "Claimed",
+    "w": 220
+   },
+   {
+    "head": "Measured",
+    "w": 260
+   },
+   {
+    "head": "Noise cut",
+    "w": 250
+   }
+  ],
+  "rows": [
+   {
+    "verdict": "win",
+    "cells": [
+     "Technics AZ100",
+     "10 h",
+     "10 h 40 min",
+     "83%"
+    ]
+   },
+   {
+    "verdict": "win",
+    "cells": [
+     "Sony WF-1000XM6",
+     "8 h",
+     "9 h 41 min",
+     "88%"
+    ]
+   },
+   {
+    "verdict": "win",
+    "cells": [
+     "AirPods Pro 3",
+     "8 h",
+     "8 h 42 min",
+     "90%"
+    ]
+   },
+   {
+    "verdict": "ok",
+    "cells": [
+     "Pixel Buds Pro 2",
+     "8 h",
+     "7 h 55 min",
+     "About 80%"
+    ]
+   },
+   {
+    "verdict": "ok",
+    "cells": [
+     "Galaxy Buds4 Pro",
+     "6 h",
+     "6 h 1 min",
+     "84%"
+    ]
+   },
+   {
+    "verdict": "ok",
+    "cells": [
+     "Bose QC Ultra 2",
+     "6 h",
+     "5 h 34 min",
+     "85%"
+    ]
+   },
+   {
+    "verdict": "no",
+    "cells": [
+     "EarFun Air Pro 4+",
+     "8 h",
+     "6 h 17 min",
+     "About 80%"
+    ]
+   }
+  ]
+ }
+]

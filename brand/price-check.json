@@ -1039,34 +1039,33 @@
    "key": "airpods-pro-3",
    "category": "tech",
    "name": "Apple AirPods Pro 3",
-   "guide": "black-friday-tech-car",
+   "guide": "earbuds",
    "card": [
-    "posts/2026-10-black-friday-tech-car",
+    "posts/2026-09-best-wireless-earbuds",
     "pro3"
    ],
-   "model": "AirPods Pro 3 (2025); the AirPods 4 and Pro 2 are older models.",
-   "street": "List $249 at Apple (no cut; gift card Nov 27–30); $149 at Walmart (Macworld, Nov 25, 2026); $150 at Best Buy (CNN Underscored, Nov 23, 2026)",
-   "good": "under $170",
+   "model": "AirPods Pro 3: A3063, A3064 or A3065, printed under each bud. The Pro 2 numbers are A3047 to A3049 and A2931, A2699, A2698.",
+   "street": "$199.99 at Target and $249 at Apple (Dec 30, 2026); $149 at Walmart, Best Buy and Target in Black Friday week",
+   "good": "under $180",
    "great": "$150 or less",
-   "verdict": "buy",
-   "why": "$149 is $100 under list and $20 under the previous low of $169 (June 2026, Macworld); last year's Black Friday low was $219.99. Buy.",
-   "sources": "Macworld, Nov 25, 2026; CNN Underscored, Nov 23, 2026; apple.com, Nov 26, 2026",
-   "checked": "2026-11-26",
+   "verdict": "wait",
+   "why": "Target's price is $50 above the $149 three stores charged on Nov 23. If you need a pair now, $199.99 is still $49 under Apple's list.",
+   "sources": "target.com and apple.com, read Dec 30, 2026; Doctor of Credit, Nov 23, 2026",
+   "checked": "2026-12-30",
    "stores": [
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/ap2022-true-wireless-bluetooth-headphones/-/A-85978609",
+     "seen": "$199.99, Dec 30, 2026"
+    },
     {
      "name": "Apple",
      "url": "https://www.apple.com/shop/buy-airpods/airpods-pro-3",
-     "seen": "$249 list, Nov 26, 2026"
+     "seen": "$249 list, Dec 30, 2026"
     },
     {
      "name": "Walmart",
-     "url": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350",
-     "seen": "$149, Nov 25, 2026"
-    },
-    {
-     "name": "Best Buy",
-     "url": "https://www.bestbuy.com/site/6376563.p",
-     "seen": "$150, Nov 23, 2026"
+     "url": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350"
     }
    ]
   },
@@ -1148,24 +1147,18 @@
     "posts/2026-09-best-wireless-earbuds",
     "xm6"
    ],
-   "model": "WF-1000XM6 (2026); the XM5 is last year's model and much cheaper.",
-   "street": "List $329.99; $250 at Best Buy and Sony (CNN Underscored, Nov 23, 2026)",
+   "model": "WF1000XM6/B (black) or /S (silver). WF is the earbuds; WH-1000XM6 is the headphones.",
+   "street": "List $329.99; $250 at Best Buy and Sony in Black Friday week. Today's price at either store: not confirmed (Dec 30, 2026)",
    "good": "under $280",
-   "great": "$260 or less",
-   "verdict": "buy",
-   "why": "$250 is $80 (24%) under list and below the October low of $258 (Android Authority, Nov 24, 2026), and already at our great line. Adobe expects electronics to bottom out on Cyber Monday, but this is the XM6's first real cut: buy.",
-   "sources": "CNN Underscored, Nov 23, 2026 (search snippet); Android Authority and SoundGuys, Nov 24, 2026; Adobe, Sept 28 and Nov 25, 2026",
-   "checked": "2026-11-26",
+   "great": "$250 or less",
+   "verdict": "wait",
+   "why": "It sold for about $250 for weeks in November and early December. We could not confirm a sale now, and one undated search result had Best Buy near list.",
+   "sources": "CNN Underscored, Nov 23, 2026; Best Buy search result, undated, seen Dec 30, 2026",
+   "checked": "2026-12-30",
    "stores": [
     {
      "name": "Best Buy",
-     "url": "https://www.bestbuy.com/site/sony-wf-1000xm6-best-truly-wireless-noise-cancelling-earbuds-black/6667490.p",
-     "seen": "$250, Nov 23, 2026"
-    },
-    {
-     "name": "Target",
-     "url": "https://www.target.com/p/sony-wf1000xm6-s/-/A-95009025",
-     "seen": "$299.99, Nov 16, 2026"
+     "url": "https://www.bestbuy.com/product/sony-wf-1000xm6-best-truly-wireless-noise-cancelling-earbuds-black/J7XSRH5W6P"
     }
    ]
   },
@@ -2601,35 +2594,34 @@
   {
    "key": "airpods-pro-3-nov-2026",
    "category": "tech",
-   "name": "Apple AirPods Pro 3 (Nov 2026 re-check)",
+   "name": "Apple AirPods Pro 3 (Cyber Monday guide)",
    "guide": "black-friday-vs-cyber-monday",
    "card": [
     "posts/2026-11-black-friday-vs-cyber-monday-2026-which-day",
     "pro3"
    ],
-   "model": "AirPods Pro 3 (2025, heart-rate sensing), not AirPods Pro 2 or AirPods 4.",
-   "street": "List $249 at Apple; $179.99 at Target (Nov 16, 2026); $199.99 at Best Buy (search snippet, Nov 2026)",
-   "good": "under $190",
-   "great": "$170 or less",
-   "verdict": "buy",
-   "why": "$179.99 is $40 under the 2025 holiday low of $219.99, which held from Black Friday through Cyber Monday (9to5Toys). Macworld puts the all-time low at $169. Waiting for Cyber Monday might save $10; Target's holiday price match covers its own drops through Dec 24.",
-   "sources": "Target and apple.com, Nov 16, 2026; Best Buy search snippet; 9to5Toys, Dec 10, 2025; Macworld, Nov 14, 2026",
-   "checked": "2026-11-16",
+   "model": "AirPods Pro 3: A3063, A3064 or A3065, printed under each bud. The Pro 2 numbers are A3047 to A3049 and A2931, A2699, A2698.",
+   "street": "$199.99 at Target and $249 at Apple (Dec 30, 2026); $149 at Walmart, Best Buy and Target in Black Friday week",
+   "good": "under $180",
+   "great": "$150 or less",
+   "verdict": "wait",
+   "why": "Target's price is $50 above the $149 three stores charged on Nov 23. If you need a pair now, $199.99 is still $49 under Apple's list.",
+   "sources": "target.com and apple.com, read Dec 30, 2026; Doctor of Credit, Nov 23, 2026",
+   "checked": "2026-12-30",
    "stores": [
-    {
-     "name": "Apple",
-     "url": "https://www.apple.com/shop/buy-airpods/airpods-pro-3",
-     "seen": "$249 list, Nov 2026"
-    },
     {
      "name": "Target",
      "url": "https://www.target.com/p/ap2022-true-wireless-bluetooth-headphones/-/A-85978609",
-     "seen": "$179.99, Nov 16, 2026"
+     "seen": "$199.99, Dec 30, 2026"
     },
     {
-     "name": "Best Buy",
-     "url": "https://www.bestbuy.com/product/apple-airpods-pro-3-wireless-active-noise-cancelling-earbuds-with-heart-rate-sensing-feature-white/JJGCQLYK5F",
-     "seen": "$199.99, Nov 2026"
+     "name": "Apple",
+     "url": "https://www.apple.com/shop/buy-airpods/airpods-pro-3",
+     "seen": "$249 list, Dec 30, 2026"
+    },
+    {
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350"
     }
    ]
   },
@@ -2816,35 +2808,34 @@
   {
    "key": "airpods-pro-3-nov20-2026",
    "category": "tech",
-   "name": "Apple AirPods Pro 3 (deal check, Nov 20)",
+   "name": "Apple AirPods Pro 3 (deal-check guide)",
    "guide": "fake-deal-check",
    "card": [
     "posts/2026-11-how-to-tell-if-a-black-friday-deal-is-real",
     "pro3"
    ],
-   "model": "AirPods Pro 3 (2025, heart-rate sensing), not AirPods Pro 2 or AirPods 4.",
-   "street": "Apple $249.00; Target $179.99 with “reg $249.99” (Nov 20, 2026); Walmart and Best Buy about $199.99 (search results); Costco $199.99 with 2-year AppleCare+ (Oct 29, 2026)",
-   "good": "under $190",
-   "great": "$170 or less",
-   "verdict": "buy",
-   "why": "Target's “reg” price is 99¢ above Apple's own, but $179.99 is $40 under the 2025 holiday low of $219.99 and $10 above the 2026 low of $169.99 (Walmart, June 15). Target matches its own drops until Dec 24.",
-   "sources": "target.com and apple.com, fetched Nov 20, 2026; Slickdeals threads 2025–2026",
-   "checked": "2026-11-20",
+   "model": "AirPods Pro 3: A3063, A3064 or A3065, printed under each bud. The Pro 2 numbers are A3047 to A3049 and A2931, A2699, A2698.",
+   "street": "$199.99 at Target and $249 at Apple (Dec 30, 2026); $149 at Walmart, Best Buy and Target in Black Friday week",
+   "good": "under $180",
+   "great": "$150 or less",
+   "verdict": "wait",
+   "why": "Target's price is $50 above the $149 three stores charged on Nov 23. If you need a pair now, $199.99 is still $49 under Apple's list.",
+   "sources": "target.com and apple.com, read Dec 30, 2026; Doctor of Credit, Nov 23, 2026",
+   "checked": "2026-12-30",
    "stores": [
-    {
-     "name": "Apple",
-     "url": "https://www.apple.com/shop/buy-airpods/airpods-pro-3",
-     "seen": "$249.00, Nov 20, 2026"
-    },
     {
      "name": "Target",
      "url": "https://www.target.com/p/ap2022-true-wireless-bluetooth-headphones/-/A-85978609",
-     "seen": "$179.99 (reg $249.99), Nov 20, 2026"
+     "seen": "$199.99, Dec 30, 2026"
     },
     {
-     "name": "Costco",
-     "url": "https://www.costco.com/.product.4000404510.html",
-     "seen": "$199.99 with AppleCare+, Oct 29, 2026"
+     "name": "Apple",
+     "url": "https://www.apple.com/shop/buy-airpods/airpods-pro-3",
+     "seen": "$249 list, Dec 30, 2026"
+    },
+    {
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/AirPods-Pro-3/17835006350"
     }
    ]
   },
@@ -3327,19 +3318,23 @@
     "posts/2026-09-best-wireless-earbuds",
     "bose"
    ],
-   "model": "QC Ultra Earbuds 2nd Gen (2025, wireless charging case); the 1st Gen has no wireless charging.",
-   "street": "List $299; $229 at Bose through Jan 3, 2027 (bose.com, Nov 26, 2026); $229 at Best Buy (search result, Nov 26)",
+   "model": "The listing must say (2nd Gen). Target's $229.99 listing is refurbished; its highlights say so, the title does not.",
+   "street": "List $299; $229 at Bose (Dec 30, 2026), an offer dated through Jan 3, 2027",
    "good": "under $240",
    "great": "$229 or less",
    "verdict": "buy",
-   "why": "$229 matches the low 9to5Toys reported on Oct 30, 2026, and Bose's offer runs to January 3, so there is no rush, but no reason to wait for lower either.",
-   "sources": "bose.com, Nov 26, 2026; Best Buy search result; 9to5Toys, Oct 30, 2026",
-   "checked": "2026-11-26",
+   "why": "The only pick in our earbuds guide still at its November price at the maker's own store. If silence is what you want, order by January 3.",
+   "sources": "bose.com, read Dec 30, 2026; end date read there Nov 26, 2026",
+   "checked": "2026-12-30",
    "stores": [
     {
      "name": "Bose",
      "url": "https://www.bose.com/p/earbuds/bose-quietcomfort-ultra-earbuds-2nd-gen/QCUE2-HEADPHONEIN.html",
-     "seen": "$229, Nov 26, 2026"
+     "seen": "$229, Dec 30, 2026"
+    },
+    {
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/15853556239"
     }
    ]
   },
@@ -3352,23 +3347,22 @@
     "posts/2026-09-best-wireless-earbuds",
     "buds4pro"
    ],
-   "model": "Galaxy Buds4 Pro (SM-R640, March 2026); not the cheaper Buds4.",
-   "street": "List $249.99; $179.99 at Samsung (samsung.com, Nov 26, 2026); Best Buy $249.99 (undated search result)",
+   "model": "SM-R640. The plain Buds4 are SM-R540.",
+   "street": "List $249.99; $200 at Samsung (9to5Toys, Dec 16, 2026); $169.99 for Costco members in October",
    "good": "under $200",
-   "great": "$180 or less",
-   "verdict": "buy",
-   "why": "$70 off at Samsung is the lowest price we found at the stores we checked. One snippet of Samsung's promo terms ties the saving to buying a case in the same order (unverified): check the cart.",
-   "sources": "samsung.com, Nov 26, 2026",
-   "checked": "2026-11-26",
+   "great": "$170 or less",
+   "verdict": "ok",
+   "why": "Around $200 is fair on a Galaxy phone. Our November note called $179.99 the lowest we found; Costco members had paid $169.99 in October.",
+   "sources": "9to5Toys, Dec 16, 2026; Slickdeals, Oct 10 and Dec 12, 2026",
+   "checked": "2026-12-30",
    "stores": [
     {
      "name": "Samsung",
-     "url": "https://www.samsung.com/us/audio-sound/galaxy-buds4-pro/buy/galaxy-buds4-pro-black-sku-sm-r640nzkaxar/",
-     "seen": "$179.99, Nov 26, 2026"
+     "url": "https://www.samsung.com/us/audio-sound/galaxy-buds4-pro/buy/galaxy-buds4-pro-black-sku-sm-r640nzkaxar/"
     },
     {
-     "name": "Best Buy",
-     "url": "https://www.bestbuy.com/product/samsung-galaxy-buds4-pro-wireless-earbud-headphones-black/JJGRF3Q958/sku/6668660"
+     "name": "Costco",
+     "url": "https://www.costco.com/p/-/samsung-galaxy-buds4-pro/4201049488"
     }
    ]
   },
@@ -3382,23 +3376,22 @@
     "pixel"
    ],
    "model": "Pixel Buds Pro 2 (2024; new Olive color 2026); there is no Pro 3.",
-   "street": "List $229; $169 at the Google Store through Dec 1 and Best Buy through Nov 28 (search results, Nov 26, 2026)",
+   "street": "$229.99 at Target (Dec 30, 2026); $169 at the Google Store and Best Buy in November",
    "good": "under $180",
    "great": "$169 or less",
-   "verdict": "buy",
-   "why": "$169 is $60 off and the lowest price we found at the stores we checked; the offer ends December 1.",
-   "sources": "Google Store and Best Buy search results, Nov 26, 2026; 9to5Toys, Oct 30, 2026",
-   "checked": "2026-11-26",
+   "verdict": "wait",
+   "why": "Back to full price at Target, $60 above November.",
+   "sources": "target.com, read Dec 30, 2026; Google Store and Best Buy, Nov 26, 2026",
+   "checked": "2026-12-30",
    "stores": [
     {
      "name": "Google Store",
-     "url": "https://store.google.com/product/pixel_buds_pro_2?hl=en-US",
-     "seen": "$169, Nov 26, 2026"
+     "url": "https://store.google.com/product/pixel_buds_pro_2?hl=en-US"
     },
     {
-     "name": "Best Buy",
-     "url": "https://www.bestbuy.com/product/google-pixel-buds-pro-2-wireless-earbuds-with-active-noise-cancellation-bluetooth-headphones-hazel/J39HHJXTGX",
-     "seen": "$169, Nov 26, 2026"
+     "name": "Target",
+     "url": "https://www.target.com/p/google-pixel-buds-pro-2-true-wireless-bluetooth-headphone/-/A-93209224",
+     "seen": "$229.99, Dec 30, 2026"
     }
    ]
   },
@@ -3411,24 +3404,27 @@
     "posts/2026-09-best-wireless-earbuds",
     "liberty"
    ],
-   "model": "Liberty 4 NC (A3947); the Liberty 5 is newer and pricier.",
-   "street": "List $99.99; $69.99 at Best Buy (search result, Nov 26, 2026); Soundcore shows a $30-off badge",
-   "good": "under $75",
-   "great": "$65 or less",
-   "verdict": "buy",
-   "why": "$30 off is the usual holiday cut and no lower price turned up at the stores we checked.",
-   "sources": "Best Buy search result and soundcore.com, Nov 26, 2026",
-   "checked": "2026-11-26",
+   "model": "A3947. The Liberty 4 Pro is A3954 and the Liberty 5 is A3957.",
+   "street": "$99.99 at Soundcore (Dec 30, 2026); $69.99 at Best Buy on Nov 26",
+   "good": "$80 or less",
+   "great": "$70 or less",
+   "verdict": "ok",
+   "why": "Fair at $80, too much at $99.99. Soundcore's New Year sale runs to January 10 but does not say this model is in it, so check the cart.",
+   "sources": "soundcore.com, read Dec 30, 2026; Best Buy, Nov 26, 2026",
+   "checked": "2026-12-30",
    "stores": [
     {
      "name": "Soundcore",
      "url": "https://www.soundcore.com/products/liberty-4-nc-a3947z11",
-     "seen": "$99.99 with $30-off badge, Nov 26, 2026"
+     "seen": "$99.99, Dec 30, 2026"
     },
     {
      "name": "Best Buy",
-     "url": "https://www.bestbuy.com/product/soundcore-by-anker-liberty-4-nc-noise-canceling-true-wireless-earbud-headphones-navy-blue/JJ8586VSHS/sku/10846505",
-     "seen": "$69.99, Nov 26, 2026"
+     "url": "https://www.bestbuy.com/product/soundcore-by-anker-liberty-4-nc-noise-canceling-true-wireless-earbud-headphones-black/JJ8586VJKV"
+    },
+    {
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/1407081325"
     }
    ]
   },
@@ -3442,18 +3438,18 @@
     "technics"
    ],
    "model": "EAH-AZ100 (2025); the AZ80 is the older model.",
-   "street": "List $299.99; $149.99 at Technics (us.technics.com, Nov 26, 2026); B&H $199.99 (Slickdeals, Nov 14)",
-   "good": "under $180",
+   "street": "$299.99 at Technics (Dec 30, 2026); $149.99 there on Nov 26",
+   "good": "under $200",
    "great": "$150 or less",
-   "verdict": "buy",
-   "why": "Half price, matching its 2026 low and $73 under last Black Friday's $222.99 (SoundGuys, Nov 2025).",
-   "sources": "us.technics.com, Nov 26, 2026; Slickdeals, Nov 14, 2026; SoundGuys, Nov 2025",
-   "checked": "2026-11-26",
+   "verdict": "wait",
+   "why": "Technics charges twice what it did in Black Friday week.",
+   "sources": "us.technics.com, read Nov 26 and Dec 30, 2026",
+   "checked": "2026-12-30",
    "stores": [
     {
      "name": "Technics",
      "url": "https://us.technics.com/products/premium-hi-fi-true-wireless-earbuds-with-dolby-atmos-and-noise-cancelling-eah-az100",
-     "seen": "$149.99, Nov 26, 2026"
+     "seen": "$299.99, Dec 30, 2026"
     },
     {
      "name": "Best Buy",
@@ -4784,9 +4780,106 @@
      "url": "https://www.napaonline.com/en/p/TDQBT100"
     }
    ]
+  },
+  {
+   "key": "airpods-5",
+   "category": "tech",
+   "name": "Apple AirPods 5",
+   "guide": "earbuds",
+   "card": [
+    "posts/2026-09-best-wireless-earbuds",
+    "airpods5"
+   ],
+   "model": "A3531 to A3533; with the wireless case, A3439 to A3441. Both have noise cancelling. The older AirPods 4 come with and without it.",
+   "street": "$129 at Apple and $129.99 at Target (Dec 30, 2026); $89 at Walmart on Dec 23",
+   "good": "under $110",
+   "great": "$89 or less",
+   "verdict": "wait",
+   "why": "Walmart sold them for $89 a week ago (Slickdeals, Dec 23), $40 under today's price.",
+   "sources": "apple.com and target.com, read Dec 30, 2026; Slickdeals, Dec 5 and 23, 2026",
+   "checked": "2026-12-30",
+   "stores": [
+    {
+     "name": "Apple",
+     "url": "https://www.apple.com/shop/buy-airpods/airpods-5",
+     "seen": "$129, Dec 30, 2026"
+    },
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/apple-airpods-5-wireless-earbuds-with-active-noise-cancellation/-/A-85978611",
+     "seen": "$129.99, Dec 30, 2026"
+    },
+    {
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/Apple-AirPods-5-Wireless-Earbuds-with-Active-Noise-Cancellation/20951672018"
+    }
+   ]
+  },
+  {
+   "key": "powerbeats-pro-2",
+   "category": "tech",
+   "name": "Beats Powerbeats Pro 2",
+   "guide": "earbuds",
+   "card": [
+    "posts/2026-09-best-wireless-earbuds",
+    "powerbeats"
+   ],
+   "model": "Powerbeats Pro 2 (black is MX723LL/A); the 2019 Powerbeats Pro has no noise cancelling.",
+   "street": "$249.99 at Beats (Dec 30, 2026); $180 at Best Buy and Walmart on Nov 23",
+   "good": "under $190",
+   "great": "$170 or less",
+   "verdict": "wait",
+   "why": "Full price at Beats. Stores sold them at $180 in November, so check Best Buy and Walmart before paying more.",
+   "sources": "beatsbydre.com, read Dec 30, 2026; CNN Underscored, Nov 23, 2026",
+   "checked": "2026-12-30",
+   "stores": [
+    {
+     "name": "Beats",
+     "url": "https://www.beatsbydre.com/earbuds/powerbeats-pro-2",
+     "seen": "$249.99, Dec 30, 2026"
+    },
+    {
+     "name": "Best Buy",
+     "url": "https://www.bestbuy.com/product/beats-powerbeats-pro-2-true-wireless-active-noise-canceling-earbuds-jet-black/JJGCQ3FZLV/sku/11131142"
+    },
+    {
+     "name": "Walmart",
+     "url": "https://www.walmart.com/ip/15075506141"
+    }
+   ]
+  },
+  {
+   "key": "shokz-openfit-2-plus",
+   "category": "tech",
+   "name": "Shokz OpenFit 2+",
+   "guide": "earbuds",
+   "card": [
+    "posts/2026-09-best-wireless-earbuds",
+    "shokz"
+   ],
+   "model": "T921, with wireless charging and Dolby Audio. The OpenFit 2 is T920 and charges by cable only.",
+   "street": "$199.95 at Shokz (Dec 30, 2026); $99.99 at Best Buy, gray, on Nov 27",
+   "good": "under $140",
+   "great": "$100 or less",
+   "verdict": "wait",
+   "why": "List price is twice the November low. Shokz refunds the difference if its own price drops within 45 days.",
+   "sources": "shokz.com, read Dec 30, 2026; Slickdeals, Nov 27, 2026",
+   "checked": "2026-12-30",
+   "stores": [
+    {
+     "name": "Shokz",
+     "url": "https://shokz.com/products/openfit2plus",
+     "seen": "$199.95, Dec 30, 2026"
+    },
+    {
+     "name": "Best Buy",
+     "url": "https://www.bestbuy.com/product/shokz-openfit-2-open-ear-true-wireless-bluetooth-earbuds-black/J3GWSKC44V"
+    }
+   ]
   }
  ],
  "changelog": [
+  "Dec 30, 2026: ten earbuds re-checked for the improve day. Most holiday prices are gone: AirPods Pro 3 $199.99 at Target (was $149), Pixel Buds Pro 2 $229.99 at Target (was $169), Technics AZ100 $299.99 (was $149.99): wait, along with the Sony WF-1000XM6, whose current sale price we could not confirm. Bose QC Ultra Earbuds (2nd Gen) still $229 at Bose: buy by January 3. New: AirPods 5, Powerbeats Pro 2 and Shokz OpenFit 2+, all wait. Correction: Costco members paid $169.99 for the Galaxy Buds4 Pro in October, below the $179.99 we had called the lowest.",
   "Dec 29, 2026: seven robot vacuums re-checked for the improve day. Prices rose after the holidays: Roborock Qrevo Curv 2 Flow $799.99 (was $599.99), Q7 M5+ $359.99 (was $199.99) and Saros 20 $1,599.99 (was $989.99) at Roborock, Narwal Flow 2 $1,299.99 (was $949.99), Dreame L50 Ultra $759.99 (was $649.99): all wait. Dreame X50 Ultra sold out, wait (was buy). New: eufy Omni S2, $949.99 at Target and eufy, fair. Saros 10R removed: no longer sold new. No CPSC recall of a household robot vacuum.",
   "Dec 28, 2026: Dreo Atom One re-checked for the improve day. $49.99 at Dreo's store, Silver only, the same as October. Correction: the $29.99 to $43.99 Walmart prices behind our old lines were for other Dreo models. Lines now $50 or less / about $41, verdict stays fair. The recalled Dreo is the DR-HSH015, not this one.",
   "Dec 27, 2026: Rubbermaid Brilliance 10-piece re-checked for the improve day. $18.99 at Target and $16.17 on Home Depot's listing (one store's price). Correction: two different 10-piece sets exist, and the $16.85 Walmart price behind our old great line was for the smaller one (4.7-cup box, not 9.6-cup); the $23.99 Target price we compared with was a 14-piece. Lines now $19 or less / $17 or less, verdict stays buy. No CPSC recall of Rubbermaid food storage.",

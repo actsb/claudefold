@@ -42,7 +42,8 @@ POSTS = {
     "earbuds": {
         "dir": "posts/2026-09-best-wireless-earbuds",
         "url": "https://acts39.blogspot.com/2026/09/best-wireless-earbuds-2026.html",
-        "title": "Best Wireless Earbuds of 2026: AirPods 5 & Pro 3 vs Sony, Bose, Galaxy Buds and Pixel Buds",
+        "title": "Best Wireless Earbuds 2026: Buy Now or Wait? Measured Battery, Fit, Lost-Bud Cost",
+        "aliases": ["Best Wireless Earbuds of 2026: AirPods 5 & Pro 3 vs Sony, Bose, Galaxy Buds and Pixel Buds"],   # title before the December 30, 2026 rewrite
         "slug_title": "Best Wireless Earbuds 2026",
         "labels": ["Wireless Earbuds", "Buying Guide", "AirPods", "Sony", "Bose", "Noise Cancelling", "Under $300", "Under $100", "Tech Gifts", "Amazon Finds"],
     },

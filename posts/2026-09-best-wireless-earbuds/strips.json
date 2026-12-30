@@ -1,6 +1,37 @@
-{"strips": [{"id": "xm6-commute", "card": "xm6", "title": "A commute with the Sony WF-1000XM6", "panels": [
- {"glyph": "train", "head": "7:40 AM — the train hum", "text": "Tap once. Tier-1 noise cancelling takes the rumble down to almost nothing."},
- {"glyph": "phone", "head": "A call on a windy platform", "text": "Class-leading mics: the other side hears you, not the wind."},
- {"glyph": "battery", "head": "3 min in the case = 1 hour", "text": "Forgot to charge? A quick top-up covers the ride home."},
- {"glyph": "check", "product": true, "host": {"pose": "ear", "earbud": true}, "head": "9 hours later, still going", "text": "Measured 9h41m with ANC on. Works the same on iPhone and Android."}
-]}]}
+{
+ "strips": [
+  {
+   "id": "in-real-life",
+   "card": "pro3",
+   "title": "The first week with new earbuds — in real life",
+   "panels": [
+    {
+     "glyph": "check",
+     "head": "Fit each ear",
+     "text": "You might need a different tip size on each side, Apple says.",
+     "host": {
+      "pose": "present"
+     }
+    },
+    {
+     "glyph": "clock",
+     "head": "Listen in a quiet room",
+     "text": "Noise cancelling on. Any hiss or crackle? Return them."
+    },
+    {
+     "glyph": "cable",
+     "head": "Charge both buds",
+     "text": "Early charging faults show up in the return window."
+    },
+    {
+     "glyph": "sun",
+     "head": "Mark the date",
+     "text": "January 8 for Apple gifts, January 15 at Best Buy.",
+     "host": {
+      "pose": "thumbsup"
+     }
+    }
+   ]
+  }
+ ]
+}

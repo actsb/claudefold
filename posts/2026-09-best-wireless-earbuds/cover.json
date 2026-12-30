@@ -1,29 +1,26 @@
 {
- "hero": "xm6",
- "scale": 1.0,
- "tx": 590,
- "ty": 120,
+ "hero": "pro3",
+ "title_size": 64,
  "title": [
-  "Best Wireless",
-  "Earbuds",
-  "of 2026"
+  "Wireless earbuds:",
+  "buy now,",
+  "or wait?"
  ],
  "subtitle": [
-  "AirPods 5 & Pro 3 · Sony XM6 · Bose · Galaxy Buds",
-  "One pick for every phone and budget."
+  "Measured battery, not the claim.",
+  "What one lost earbud costs,",
+  "and which prices to wait out."
  ],
- "footer": "Black Friday prices checked Nov 26, 2026",
- "alt": "Best Wireless Earbuds of 2026 — Verdict Picks buying guide, with a render of the Sony WF-1000XM6",
+ "footer": "Guide · Best wireless earbuds of 2026 · Verdict Picks",
+ "alt": "Best wireless earbuds of 2026: measured battery life, what one lost earbud costs, and which prices to wait out (Verdict Picks)",
  "pin": [
-  "One pick per phone and budget",
-  "12 pairs, 30 seconds each",
-  "AirPods 5 & Pro 3 vs Sony, Bose"
+  "Battery: claimed vs measured",
+  "Lose one? Who sells just one",
+  "Buy now or wait, with dates"
  ],
  "url": "https://acts39.blogspot.com/2026/09/best-wireless-earbuds-2026.html",
  "style": "bright",
  "products": [
-  "xm6",
-  "pro3",
-  "bose"
+  "pro3"
  ]
 }

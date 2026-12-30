@@ -555,5 +555,25 @@
   ],
   "checked": "December 29, 2026",
   "anchor": "compare"
+ },
+ "2026-09-best-wireless-earbuds": {
+  "pick": "Sony WF-1000XM6, for any phone, at about $250",
+  "why": "9 hours 41 minutes measured with noise cancelling on, and first on four of the seven lists we read. On an iPhone, take the AirPods Pro 3.",
+  "lines": [
+   [
+    "Price line",
+    "The AirPods Pro 3 are $199.99 at Target (December 30, 2026), up from $149. The Sony was $250 in November; good under $280."
+   ],
+   [
+    "Lost-bud cost",
+    "One bud: $70 from Google (October 2025). Samsung and Bose do not sell a single one."
+   ],
+   [
+    "Fit trap",
+    "You might need a different tip size in each ear, Apple says. Test before your return date."
+   ]
+  ],
+  "checked": "December 30, 2026",
+  "anchor": "compare"
  }
 }
