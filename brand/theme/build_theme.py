@@ -109,7 +109,7 @@ WAYS = [("blogger", "user", "https://www.blogger.com/follow.g?blogID=90722075718
         ("youtube", "play", "https://www.youtube.com/@profhlab?sub_confirmation=1", "Subscribe on YouTube", "One-minute versions of the guides"),
         ("pinterest", "pin", "https://www.pinterest.com/profhlab/", "Follow on Pinterest", "New guides as pins"),
         ("calendar", "cal", CAL, "Saturday reminder", "A weekly Google Calendar note for new recalls"),
-        ("feedly", "rss", "https://feedly.com/i/subscription/feed%2Fhttps%3A%2F%2Facts39.blogspot.com%2Ffeeds%2Fposts%2Fdefault", "Follow in Feedly", "Any other RSS reader: paste our address")]
+        ("rss", "rss", "/feeds/posts/default", "Copy the RSS address", "Paste it into Feedly, Inoreader or any reader")]
 WAY_LIST = "<ul class='ways'>" + "".join(f"<li class='w-{k}'><a data-way='{k}' href='{u}' rel='noopener' target='_blank'>{SVG[i]}<span><b>{t}</b><span>{d}</span></span></a></li>" for k, i, u, t, d in WAYS) + "</ul>"
 FOLLOW = ("<section class='follow'><div class='wrap'><div><h2>Get the next guide</h2><p>New and updated guides every week. Recalls every Saturday.</p></div>"
           f"<a class='btn fl-open' data-follow='1' href='/p/follow-verdict-picks.html'>{SVG['bell']}Follow Verdict Picks</a></div></section>"

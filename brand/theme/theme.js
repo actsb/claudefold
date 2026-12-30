@@ -102,7 +102,8 @@ $$('a[href*="google.com/preferences/"]').forEach(function(a){var p=a.closest('p'
 function ways(){return $('.ways',dlg).cloneNode(true)}
 function openF(){var b=$('.fl-bar');if(b)b.remove();dlg.showModal()}
 D.addEventListener('click',function(e){var t=e.target;if(!t.closest)return;
-  var w=t.closest('[data-way]');if(w){put('vp-followed',1);var b=$('.fl-bar');if(b)b.remove();if(W.gtag)W.gtag('event','follow_click',{method:w.getAttribute('data-way')});return}
+  var w=t.closest('[data-way]');if(w){put('vp-followed',1);var b=$('.fl-bar');if(b)b.remove();if(W.gtag)W.gtag('event','follow_click',{method:w.getAttribute('data-way')});
+    if(w.getAttribute('data-way')==='rss'&&navigator.clipboard){e.preventDefault();var d=$('span span',w);navigator.clipboard.writeText(w.href).then(function(){d.textContent='Copied. Now paste it into your reader'},function(){location.href=w.href})}return}
   if(t.closest('[data-follow]')&&dlg.showModal&&!e.ctrlKey&&!e.metaKey){e.preventDefault();openF();return}
   if(t===dlg||t.closest('#fl .fl-x'))dlg.close()});
 function fcard(title,text){var c=el('section','fl-card');c.id='follow';c.appendChild(el('h2',null,title));c.appendChild(el('p',null,text));c.appendChild(ways());return c}
