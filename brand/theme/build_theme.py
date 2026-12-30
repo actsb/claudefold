@@ -54,6 +54,18 @@ def icon(cid):
 LOGO = ("<svg viewBox='0 0 40 40' aria-hidden='true'><rect width='40' height='40' rx='10' fill='#1B2A41'/><circle cx='20' cy='20' r='13' fill='#1E8E5A'/>"
         "<path d='M13.500 20.500l4.500 4.500 9-10' fill='none' stroke='#fff' stroke-width='3.600' stroke-linecap='round' stroke-linejoin='round'/></svg>")
 
+SVG = {k: f"<svg aria-hidden='true' class='ic' viewBox='0 0 24 24'>{d}</svg>" for k, d in {
+    "bell": "<path d='M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4'/>",
+    "find": "<circle cx='11' cy='11' r='7'/><path d='M16.500 16.500L21 21'/>",
+    "save": "<path d='M6 4h12v17l-6-4.500L6 21z'/>",
+    "star": "<path d='M12 3l2.800 5.700 6.200.9-4.500 4.400 1.100 6.200L12 17.300 6.400 20.200 7.500 14 3 9.600l6.200-.9z'/>",
+    "play": "<rect height='14' rx='4' width='20' x='2' y='5'/><path d='M10 9l5 3-5 3z'/>",
+    "pin": "<path d='M9 3h6l-1 7 4 4H6l4-4zM12 14v7'/>",
+    "user": "<circle cx='10' cy='8' r='4'/><path d='M3 20c0-4 3-6 7-6s5 1 6 2M19 8v6M16 11h6'/>",
+    "cal": "<rect height='16' rx='2' width='18' x='3' y='5'/><path d='M3 10h18M8 3v4M16 3v4'/>",
+    "rss": "<path d='M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14'/><circle cx='6' cy='18' r='1.500'/>",
+}.items()}
+
 def nav():
     li = "".join(f"<li><a data-c='{c['id']}' href='/p/all-guides.html#{c['id']}'>{esc(c['name'])}</a></li>" for c in CATS)
     return (li + "<li class='tool'><a data-c='recall' href='/p/recall-check.html'>Recall Check</a></li>"
@@ -66,7 +78,8 @@ def search(ident, ph, q=False):
 
 def header(q=True):
     return (f"<a class='skip' href='#main'>Skip to content</a><header class='hd'><div class='wrap'><div class='hd-top'><a class='brand' href='/'>{LOGO}<span>Verdict Picks</span></a>"
-            f"{search('q1', 'Search guides', q)}<a class='hd-find' href='/#q2'>Search</a><a class='hd-saved' href='/#saved'>Saved</a></div><nav aria-label='Categories'><ul class='cats'>{nav()}</ul></nav></div></header>")
+            f"{search('q1', 'Search guides', q)}<a aria-label='Search' class='hd-find' href='/#q2'>{SVG['find']}</a><a class='hd-saved' href='/#saved'>{SVG['save']}<span class='t'>Saved</span><span class='n'></span></a>"
+            f"<a class='fl-btn' data-follow='1' href='/p/follow-verdict-picks.html'>{SVG['bell']}Follow</a></div><nav aria-label='Categories'><ul class='cats'>{nav()}</ul></nav></div></header>")
 
 HERO_TEXT = ("<div><h1>Know which one to buy before you pay.</h1><p>We compare published lab tests, recalls, store prices and three-year costs, then name the model to buy and the one to skip.</p>"
              + search("q2", "Try &quot;robot vacuum&quot; or a model number") +
@@ -88,9 +101,20 @@ def home_after():
                      f"<section class='wrap sec'><div class='rows' data-home='1'>{rows}</div></section>"
                      f"<section class='wrap sec'><div class='sec-h'><h2>One-minute versions</h2><a href='/p/verdict-picks-toon.html'>All episodes</a></div><div class='grid four shorts'>{sh}</div></section>")}
 
-FOLLOW = ("<section class='follow'><div class='wrap'><div><h2>Get the next guide</h2><p>New and updated guides every week.</p></div><ul>"
-          f"<li><a href='https://www.youtube.com/@profhlab'>YouTube</a></li><li><a href='https://www.google.com/preferences/favorites?q=acts39.blogspot.com'>Favorite us on Google</a></li>"
-          "<li><a href='/feeds/posts/default'>RSS</a></li><li><a href='/p/follow-verdict-picks.html'>All ways to follow</a></li></ul></div></section>")
+# One list feeds the Follow panel, the footer band and (through theme.js) the box in every post and the follow page.
+CAL = ("https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Verdict+Picks%3A+new+recalls+and+price+calls&amp;dates=20270102T150000Z/20270102T151500Z"
+       "&amp;recur=RRULE:FREQ%3DWEEKLY%3BBYDAY%3DSA&amp;details=https%3A%2F%2Facts39.blogspot.com%2Fp%2Frecall-check.html")
+WAYS = [("google", "star", "https://www.google.com/preferences/favorites?q=acts39.blogspot.com", "Favorite us on Google", "See our guides more often when you search"),
+        ("youtube", "play", "https://www.youtube.com/@profhlab?sub_confirmation=1", "Subscribe on YouTube", "One-minute versions of the guides"),
+        ("pinterest", "pin", "https://www.pinterest.com/profhlab/", "Follow on Pinterest", "New guides as pins"),
+        ("blogger", "user", "https://www.blogger.com/follow.g?blogID=9072207571822466986", "Follow with your Google account", "New guides in your Blogger reading list"),
+        ("calendar", "cal", CAL, "Saturday reminder", "A weekly Google Calendar note for new recalls"),
+        ("rss", "rss", "/feeds/posts/default", "RSS feed", "For Feedly, Inoreader and other readers")]
+WAY_LIST = "<ul class='ways'>" + "".join(f"<li><a data-way='{k}' href='{u}' rel='noopener' target='_blank'>{SVG[i]}<span><b>{t}</b><span>{d}</span></span></a></li>" for k, i, u, t, d in WAYS) + "</ul>"
+FOLLOW = ("<section class='follow'><div class='wrap'><div><h2>Get the next guide</h2><p>New and updated guides every week. Recalls every Saturday.</p></div>"
+          f"<a class='btn fl-open' data-follow='1' href='/p/follow-verdict-picks.html'>{SVG['bell']}Follow Verdict Picks</a></div></section>"
+          "<dialog aria-labelledby='fl-h' class='fl-dlg' id='fl'><button aria-label='Close' class='fl-x' type='button'>&#215;</button><h2 id='fl-h'>Follow Verdict Picks</h2>"
+          f"<p>Free. Pick the place you already look.</p>{WAY_LIST}</dialog>")
 FOOT = ("<footer class='ft'><div class='wrap'><nav aria-label='About this site'><a href='/p/all-guides.html'>All guides</a><a href='/p/about-verdict-picks.html'>About</a><a href='/p/how-we-rank-products.html'>How we rank</a>"
         "<a href='/p/affiliate-disclosure.html'>Affiliate disclosure</a><a href='/p/privacy-cookie-policy.html'>Privacy</a><a href='/p/contact-us.html'>Contact</a></nav>"
         "<p>As an Amazon Associate I earn from qualifying purchases.</p><p>Guides compare published tests, prices and owner reports. We did not test the products ourselves.</p></div></footer>")

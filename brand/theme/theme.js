@@ -23,9 +23,9 @@ function saveBtn(p){var b=el('button','sv');b.type='button';
   function paint(){var on=isSaved(p.url);b.setAttribute('aria-pressed',on);b.textContent=on?'Saved':'Save';b.setAttribute('aria-label',(on?'Remove from saved: ':'Save for later: ')+p.title)}
   b.addEventListener('click',function(){var u=path(p.url);
     if(isSaved(u))saved=saved.filter(function(s){return s.u!==u});else saved.unshift({u:u,t:p.title,i:p.img||''});
-    saved=saved.slice(0,40);put('vp-saved',saved);paint();count()});
+    saved=saved.slice(0,40);put('vp-saved',saved);paint();count();if(isSaved(u))nudge('Saved on this device. Follow to hear when a guide or price changes.')});
   paint();return b}
-function count(){$$('.hd-saved').forEach(function(a){a.textContent='Saved'+(saved.length?' ('+saved.length+')':'')});
+function count(){$$('.hd-saved').forEach(function(a){$('.n',a).textContent=saved.length||''});
   var s=$('#saved');if(s){s.hidden=!saved.length&&location.hash!=='#saved';var g=$('.grid',s);g.textContent='';
     saved.forEach(function(x){g.appendChild(card({url:x.u,title:x.t,img:x.i}))});$('.empty',s).hidden=!!saved.length}}
 function head(p){var h=el('h3'),a=el('a',null,p.title);a.href=path(p.url);h.appendChild(a);return h}
@@ -94,5 +94,31 @@ if($('.rows[data-home]')||post||$('#guides[data-static]')){load(function(P){
   if(g){var have={};$$('h3 a',g).forEach(function(a){have[path(a.href)]=1});
     P.slice().reverse().forEach(function(p){if(have[path(p.url)])return;var t=$('#'+p.cat.id+' .grid',g);if(t)t.insertBefore(card(p),t.firstChild)})}
 })}
+/* follow: panel from any Follow button, box after every article, one quiet reminder */
+var dlg=$('#fl'),here0=path(location.href),FP='/p/follow-verdict-picks.html';
+function ways(){return $('.ways',dlg).cloneNode(true)}
+function openF(){var b=$('.fl-bar');if(b)b.remove();dlg.showModal()}
+D.addEventListener('click',function(e){var t=e.target;if(!t.closest)return;
+  var w=t.closest('[data-way]');if(w){put('vp-followed',1);var b=$('.fl-bar');if(b)b.remove();if(W.gtag)W.gtag('event','follow_click',{method:w.getAttribute('data-way')});return}
+  if(t.closest('[data-follow]')&&dlg.showModal&&!e.ctrlKey&&!e.metaKey){e.preventDefault();openF();return}
+  if(t===dlg||t.closest('#fl .fl-x'))dlg.close()});
+function fcard(title,text){var c=el('section','fl-card');c.id='follow';c.appendChild(el('h2',null,title));c.appendChild(el('p',null,text));c.appendChild(ways());return c}
+if(post){var old=$('.post-body .vp-follow'),fc=fcard('Get the next '+pc.name+' guide','Free. Pick the place you already look.');
+  if(old)old.replaceWith(fc);else $('.more').before(fc)}
+else if(view==='page'){var pb=$('.post-body');if(here0===FP)pb.insertBefore(ways(),pb.firstChild);
+  else if(here0==='/p/recall-check.html')pb.appendChild(fcard('Hear about the next recall','We update this page every Saturday.'));
+  else if(here0==='/p/price-check.html')pb.appendChild(fcard('Know when a price turns good','We update these calls every Saturday.'))}
+function nudge(text){
+  if(get('vp-followed',0)||$('.fl-bar')||dlg.open||here0===FP||Date.now()-get('vp-nudge',0)<12096e5)return;
+  put('vp-nudge',Date.now());
+  var b=el('div','fl-bar'),a=el('a','fl-btn','Follow'),x=el('button','fl-x','\u00d7');b.setAttribute('role','status');
+  a.href=FP;a.setAttribute('data-follow','1');x.type='button';x.setAttribute('aria-label','Close');
+  x.addEventListener('click',function(){b.remove()});b.appendChild(el('span',null,text));b.appendChild(a);b.appendChild(x);
+  /* stay above an AdSense anchor ad */
+  var ad=$('ins.adsbygoogle[data-anchor-status="displayed"]');if(ad){var r=ad.getBoundingClientRect();if(r.bottom>=innerHeight-4)b.style.bottom=(innerHeight-r.top+10)+'px'}
+  body.appendChild(b)}
+if(post){var onS=function(){var p=$('.post-body').getBoundingClientRect(),f=$('.fl-card').getBoundingClientRect();
+  if(innerHeight-p.top>p.height*.45&&f.top>innerHeight){W.removeEventListener('scroll',onS);nudge('Useful so far? Follow for the next '+pc.name+' guide.')}};
+  W.addEventListener('scroll',onS,{passive:true})}
 var q=$('.srch input[data-q]');if(q)q.value=q.getAttribute('data-q');
 })();
