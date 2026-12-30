@@ -1,0 +1,114 @@
+[
+  {
+    "type": "steps",
+    "name": "howto",
+    "title": "Your air fryer is on the list: now what?",
+    "sub": "In this order",
+    "footer": "Sources: CPSC recall notices and the brands' claim pages, read Dec 30, 2026.",
+    "items": [
+      {
+        "head": "Unplug it",
+        "body": "Even if it works fine."
+      },
+      {
+        "head": "Take photos",
+        "body": "Label, front and cord, before anything else."
+      },
+      {
+        "head": "Register",
+        "body": "Call or use the page in the recall notice."
+      },
+      {
+        "head": "Wait to cut",
+        "body": "Cut the cord only when told to."
+      },
+      {
+        "head": "Keep emails",
+        "body": "Claims can take weeks."
+      },
+      {
+        "head": "Never sell it",
+        "body": "Selling a recalled product is against the law."
+      }
+    ]
+  },
+  {
+    "type": "matrix",
+    "name": "where",
+    "title": "Where is the model number?",
+    "sub": "Unplug it and let it cool first",
+    "footer": "Label positions: CPSC recall notices 22-125 to 27-069, read Dec 30, 2026.",
+    "columns": [
+      {
+        "head": "Brand",
+        "w": 330
+      },
+      {
+        "head": "Look here",
+        "w": 330
+      },
+      {
+        "head": "Recalled numbers start with",
+        "w": 400
+      }
+    ],
+    "rows": [
+      {
+        "verdict": "no",
+        "cells": [
+          "Cosori",
+          "Underneath",
+          "CP158, CP137, CS158, CO137…"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "Insignia",
+          "Underneath",
+          "NS-AF"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "PowerXL",
+          "Underneath, or on the cord",
+          "DUAF"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "Gourmia oven",
+          "Back",
+          "GTF7530 only"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "Oster oven",
+          "Back",
+          "TSSTTVFD"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "Ninja Foodi",
+          "Side",
+          "OP30, OP350"
+        ]
+      },
+      {
+        "verdict": "no",
+        "cells": [
+          "Secura, Magic Chef",
+          "Underneath",
+          "SAF-53, MCAF56"
+        ]
+      }
+    ]
+  }
+]

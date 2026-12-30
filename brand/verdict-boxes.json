@@ -575,5 +575,25 @@
   ],
   "checked": "December 30, 2026",
   "anchor": "compare"
+ },
+ "2026-12-air-fryer-recalls-2026": {
+  "pick": "Ninja AF141, 5 quarts, no recall found",
+  "why": "the steadiest heat of five air fryers in RTINGS' data, and Tom's Guide's best overall (December 4, 2026).",
+  "lines": [
+   [
+    "Recall check",
+    "Nine US recalls since 2022, about 6.5 million units. Match the model number on the label."
+   ],
+   [
+    "Price line",
+    "$89.99 at Home Depot and Abt (December 30, 2026); good at $90 or less, great at about $80."
+   ],
+   [
+    "Three-year cost",
+    "$157.84 with electricity, at four cooks a week (our math)."
+   ]
+  ],
+  "checked": "December 30, 2026",
+  "anchor": "list"
  }
 }

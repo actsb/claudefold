@@ -1,0 +1,438 @@
+{
+ "id": "ep39",
+ "series": "Verdict Picks Toon",
+ "episode": "Episode 39 · The garage-sale fryer",
+ "ai_art": true,
+ "title": "Goodbye, Gerald",
+ "subtitle": "Grandma June found a bargain. Nobody checked the number underneath.",
+ "end": "The full model list below: which air fryers were recalled, what you get, and which ones have no recall.",
+ "style": "Cozy kitchen palette: soft mint green, warm cream, golden fries yellow, a little cherry red.",
+ "panels": [
+  {
+   "gap": 120,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "cast": [
+     "june",
+     "jo"
+    ],
+    "prompt": "In a cozy old-fashioned kitchen with a plain soft mint-green wall above in the evening: Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan, reading glasses on a chain) proudly presents a plain black egg-shaped generic basket air fryer with one front handle, completely unbranded, no display text on the counter like a game-show prize, a big red paper bow on top, a thin curl of gray smoke rising from its back that she has not noticed, beaming; Jo (exactly as in her character sheet: fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) bursts in through the door behind her, coat half on, arms flung out in alarm, mouth wide open. Funny, dynamic low angle. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "Grandma, UNPLUG it!",
+     "x": 400,
+     "y": 40,
+     "w": 560,
+     "size": 36,
+     "kind": "shout"
+    }
+   ],
+   "motion": "Grandma June proudly waves her hand at the air fryer and beams; smoke curls up faster from its back; Jo rushes in through the door and throws up her arms in alarm."
+  },
+  {
+   "gap": 520,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "june"
+    ],
+    "prompt": "A sunny neighborhood garage sale on a snowy-edged driveway with plain pale sky above: Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan, reading glasses on a chain) hugs a plain black egg-shaped generic basket air fryer with one front handle, completely unbranded, no display text to her chest in triumph, walking away fast like she has stolen a treasure; behind her a folding table with old lamps and teacups. No price tags, no signs. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "That morning.",
+     "x": 30,
+     "y": 18,
+     "w": 250
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Hardly used! And so cheap!",
+     "x": 610,
+     "y": 14,
+     "w": 330,
+     "size": 23
+    }
+   ],
+   "motion": "Grandma June hurries across the driveway hugging the air fryer, glancing back over her shoulder with a mischievous grin."
+  },
+  {
+   "gap": 540,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "vera"
+    ],
+    "prompt": "Dynamic impact panel, square: Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top, light fair skin) seen from the waist up, leaning in, playful but firm, holding a plain black egg-shaped generic basket air fryer with one front handle, completely unbranded, no display text, switched off, turned completely upside down in both hands to show its flat plain underside with one small blank white sticker. Her whole face is visible above it. Behind her one single uninterrupted radial burst of warm yellow and mint light lines spreading from the center to every edge, the burst reaching all the way to the top edge; her head is in the middle of the picture with only burst lines above it. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Flip it over FIRST!",
+     "x": 400,
+     "y": 28,
+     "w": 560,
+     "size": 32,
+     "kind": "shout"
+    },
+    {
+     "t": "sfx",
+     "text": "!!",
+     "x": 90,
+     "y": 660,
+     "size": 100,
+     "rot": -8
+    }
+   ],
+   "motion": "Vera flips the air fryer over in her hands, taps its underside twice with one finger and raises an eyebrow at the viewer; the light rays spin slowly behind her."
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Big recalls, still worth checking",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Cosori, 2023",
+       "about 2 million",
+       "#C9781B"
+      ],
+      [
+       "Insignia, 2022 and 2024",
+       "about 822,400",
+       "#C9781B"
+      ],
+      [
+       "PowerXL Dual, 2023",
+       "about 319,000",
+       "#C9781B"
+      ],
+      [
+       "Gourmia oven, Nov 2026",
+       "about 175,951",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "US units, from CPSC recall notices 23-130, 22-125, 24-159, 24-051 and 27-069. Only the listed model numbers are recalled.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "jo",
+     "june"
+    ],
+    "prompt": "In a cozy old-fashioned kitchen with a plain soft mint-green wall above: a plain black egg-shaped generic basket air fryer with one front handle, completely unbranded, no display text lies on its side on the table, unplugged, cord loose; Jo (exactly as in her character sheet: fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) reads its underside through her glasses, holding up a plain phone with a blank screen in the other hand; Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan, reading glasses on a chain) peeks over her shoulder, hands on cheeks, dismayed. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "The number matches.",
+     "x": 210,
+     "y": 16,
+     "w": 300,
+     "size": 23
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "But he makes such nice fries!",
+     "x": 610,
+     "y": 12,
+     "w": 350,
+     "size": 23
+    }
+   ],
+   "motion": "Jo leans in, looks from the underside of the air fryer to her phone, freezes, then slowly turns to Grandma June, who claps both hands to her cheeks."
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "june",
+     "vera"
+    ],
+    "prompt": "In a cozy old-fashioned kitchen with a plain soft mint-green wall above: Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan, reading glasses on a chain) stands protectively in front of a plain black egg-shaped generic basket air fryer with one front handle, completely unbranded, no display text, unplugged, on the table, arms spread wide like a bodyguard, chin up; Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top, light fair skin) opposite her smiles gently, one hand on her heart, the other showing a plain blank paper. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "june",
+     "text": "His name is Gerald.",
+     "x": 205,
+     "y": 16,
+     "w": 300,
+     "size": 23
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Gerald can catch fire.",
+     "x": 620,
+     "y": 16,
+     "w": 310,
+     "size": 23
+    }
+   ],
+   "motion": "Grandma June spreads her arms and shuffles sideways to block the air fryer like a goalkeeper; Vera tries to look around her and smiles."
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "What goes wrong inside",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "A wire overheats",
+       "Cosori, Secura",
+       "#C9781B"
+      ],
+      [
+       "The unit overheats",
+       "Insignia, Magic Chef",
+       "#C9781B"
+      ],
+      [
+       "Doors snap shut",
+       "Gourmia, Oster",
+       "#C9781B"
+      ],
+      [
+       "A basket part breaks",
+       "PowerXL Dual",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Hazards as CPSC describes them, 2022 to 2026. CPSC lists 205 reports of fire, melting or smoke for the Cosori recall alone.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "jo",
+     "june",
+     "vera"
+    ],
+    "prompt": "In a cozy old-fashioned kitchen with a plain soft mint-green wall above: Jo (exactly as in her character sheet: fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) kneels by the table and takes a photo of the underside of a plain black egg-shaped generic basket air fryer with one front handle, completely unbranded, no display text, unplugged, with a plain phone; Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan, reading glasses on a chain) beside it combs the air fryer's red paper bow tenderly, as if for a school portrait; Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top, light fair skin) watches, trying not to laugh. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Photo first. Then follow the notice.",
+     "x": 225,
+     "y": 12,
+     "w": 380,
+     "size": 23
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "His good side, please.",
+     "x": 640,
+     "y": 18,
+     "w": 290,
+     "size": 23
+    }
+   ],
+   "motion": "Grandma June combs the red bow with great care; Jo tilts the phone and takes the picture with a small flash; Vera shakes with silent laughter."
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "If your number is on the list",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "1. Stop and unplug",
+       "today",
+       "#1E8E5A"
+      ],
+      [
+       "2. Photograph",
+       "the label",
+       "#1E8E5A"
+      ],
+      [
+       "3. Follow the notice",
+       "refund, repair or swap",
+       "#1E8E5A"
+      ],
+      [
+       "4. Sell it or give it away",
+       "never",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "The remedy depends on the brand: see the table in the guide. Cut the cord only when the recall instructions tell you to.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "june",
+     "jo"
+    ],
+    "prompt": "In a cozy old-fashioned kitchen with a plain soft mint-green wall above, cheerful daylight: a small comic farewell party: a plain black egg-shaped generic basket air fryer with one front handle, completely unbranded, no display text with its power cord cut off sits on a chair at the table wearing a tiny paper party hat; Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan, reading glasses on a chain) raises a teacup in a solemn toast, dabbing one eye with a handkerchief; Jo (exactly as in her character sheet: fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) beside her bites her lip to hold back laughter. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "june",
+     "text": "You were hot stuff, Gerald.",
+     "x": 230,
+     "y": 14,
+     "w": 360,
+     "size": 23
+    },
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "TOO hot, Grandma.",
+     "x": 640,
+     "y": 20,
+     "w": 260,
+     "size": 23
+    }
+   ],
+   "motion": "Grandma June lifts her teacup in a slow solemn toast and dabs her eye; Jo bites her lip and her shoulders shake; the party hat on the air fryer tips over a little."
+  },
+  {
+   "gap": 520,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "jo",
+     "june"
+    ],
+    "prompt": "In a cozy old-fashioned kitchen with a plain soft mint-green wall above: Jo (exactly as in her character sheet: fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) and Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan, reading glasses on a chain) at the counter with a different plain white square-shaped generic basket air fryer, unbranded, standing well away from the wall with free space around it, plugged directly into a wall outlet; Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan, reading glasses on a chain) holds the new one's plain box and checks its underside sticker with her glasses pushed up, very professional like a detective; golden fries in a bowl. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "New one. Checked first.",
+     "x": 30,
+     "y": 18,
+     "w": 330
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Number? Clean!",
+     "x": 640,
+     "y": 24,
+     "w": 260,
+     "size": 23
+    }
+   ],
+   "motion": "Grandma June turns the box, squints at its underside through her glasses, then nods like a detective; Jo pops one fry into her mouth."
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "vera",
+     "june",
+     "jo"
+    ],
+    "prompt": "Happy ending, medium shot, the characters in the lower two thirds. In a cozy old-fashioned kitchen with a plain soft mint-green wall above: Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top, light fair skin) smiles and points toward the viewer; Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan, reading glasses on a chain) beside her proudly waters bright red geraniums planted in a plain black egg-shaped generic basket air fryer with one front handle, completely unbranded, no display text that has no cord at all and stands on the windowsill as a flower pot; Jo (exactly as in her character sheet: fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) laughs behind them with a bowl of fries. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Send this to someone with an air fryer!",
+     "x": 225,
+     "y": 8,
+     "w": 380,
+     "size": 21
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Gerald's retired.",
+     "x": 640,
+     "y": 18,
+     "w": 250,
+     "size": 21
+    }
+   ],
+   "motion": "Grandma June waters the red geraniums growing out of the air fryer, the flowers bounce; Vera points at the viewer and winks; Jo laughs."
+  }
+ ]
+}

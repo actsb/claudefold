@@ -42,6 +42,7 @@ Art: Google Gemini (gemini-2.5-flash-image) from our scripts, via `scripts/toon_
 | 36 | The Warmest Beagle in the House | posts/2026-10-dreo-space-heater | 13 | 2026-12-28 (improve day; replaces the ep2 comic in that folder, kept as webtoon-ep2.json); Short 2026-12-28 (trap hook) |
 | 37 | Harold Stops at the Door | posts/2026-09-best-robot-vacuums | 13 | 2026-12-29 (improve day; replaces the ep4 comic in that folder, kept as webtoon-ep4.json); Short 2026-12-29 (trap hook) |
 | 38 | Biscuit Plays Fetch | posts/2026-09-best-wireless-earbuds | 13 | 2026-12-30 (improve day; replaces the ep9 comic in that folder, kept as webtoon-ep9.json); Short 2026-12-30 (trap hook) |
+| 39 | Goodbye, Gerald | posts/2026-12-air-fryer-recalls-2026 | 12 | 2026-12-30 (new guide); Short 2026-12-30 (trap hook, first Short with moving panels) |
 
 Videos (shorts/): ep1.mp4, ep2.mp4, ep3.mp4, ep5.mp4, ep6.mp4, ep7.mp4, ep8.mp4 to ep13.mp4 (built 2026-11-30), ep14.mp4 (built 2026-12-01), ep15.mp4 (built 2026-12-02), ep16.mp4 (built 2026-12-03), ep17.mp4 (built 2026-12-04), ep18.mp4 (built 2026-12-06), ep19.mp4 (built 2026-12-07), ep20.mp4 (built 2026-12-08), ep21.mp4 (built 2026-12-09; YouTube IDs in shorts/youtube-ids.json) (YouTube Shorts, 1080x1920) season1.mp4 (episodes 1-3, 1920x1080, 4:13, chapters) and season2.mp4 (episodes 8-13, 1920x1080, 18:43, chapters, built 2026-11-30; upload request in daily/youtube-upload-2026-11-30.md), each with 11-language subtitles and metadata; Blogger page "Verdict Picks Toon" (brand/pages/toon.html, scripts/toon_page.py).
 
@@ -242,3 +243,11 @@ Videos (shorts/): ep1.mp4, ep2.mp4, ep3.mp4, ep5.mp4, ep6.mp4, ep7.mp4, ep8.mp4 
     | 5 | 6.2분 | 4 | 4.1% |
     - 시즌 4·5는 조회가 3~4회라 아직 의미 있는 비교가 아닙니다.
   - **제안(미적용):** 훅 기본값은 함정형으로 두고, 조회가 줄어든 원인을 먼저 봅니다. 하루 1편 11:00 공개만 하고 있으므로 다음 4편은 공개 시각을 18:00으로 바꿔 비교하는 방법이 후보입니다.
+
+## 움직이는 영상 (운영자 지시, 2026-12-30)
+- ep39부터 쇼츠의 표지와 그림 컷은 정지 그림이 아니라 움직이는 장면입니다. 숫자 카드와 끝 카드는 그대로 둡니다.
+- 도구: `scripts/toon_motion.py` (Google Gemini Omni 1.2 Flash). 웹툰 그림 한 장을 첫 장면으로 써서 4초짜리 세로 영상을 만들고, `toon_shorts.py`가 대사 길이에 맞춰 자르거나 늦춥니다.
+- 컷마다 `webtoon.json`에 `"motion"` 한 줄을 씁니다. 카메라가 아니라 인물의 동작 하나를 씁니다. 표지는 `youtube.json`의 `thumb`에 씁니다.
+- 비용: 720p 1초에 약 $0.07 (Google 요금표, 2026-12-30). 쇼츠 한 편에 약 $2.50, 매일 만들면 한 달 약 $75입니다. 롱폼은 오프닝과 도입 장면만 새로 만들어 한 편에 약 $1.40입니다.
+- 클립이 실패한 컷은 정지 그림으로 나가며, 그 때문에 쇼츠를 미루지 않습니다.
+- 비교: ep39부터를 새 묶음으로 보고, 4편이 공개 48시간을 넘기면 정지 그림 쇼츠와 평균 시청 비율, 20% 지점 유지율, 첫 48시간 조회를 비교합니다.

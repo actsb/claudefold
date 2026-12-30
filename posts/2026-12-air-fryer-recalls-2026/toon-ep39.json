@@ -1,0 +1,114 @@
+{
+ "id": "ep39",
+ "title": "Goodbye, Gerald",
+ "panels": 12,
+ "ai_art": true,
+ "series": "Verdict Picks Toon",
+ "slices": [
+  {
+   "file": "ep39-1.webp",
+   "w": 800,
+   "h": 620,
+   "alt": "Comic, part 1 of 13: Verdict Picks Toon: Goodbye, Gerald"
+  },
+  {
+   "file": "ep39-2.webp",
+   "w": 800,
+   "h": 1484,
+   "alt": "Comic, part 2 of 13: Jo: Grandma, UNPLUG it!"
+  },
+  {
+   "file": "ep39-3.webp",
+   "w": 800,
+   "h": 1063,
+   "alt": "Comic, part 3 of 13: Caption: That morning. Grandma June: Hardly used! And so cheap!"
+  },
+  {
+   "file": "ep39-4.webp",
+   "w": 800,
+   "h": 1150,
+   "alt": "Comic, part 4 of 13: Vera: Flip it over FIRST! (Sound: !!)"
+  },
+  {
+   "file": "ep39-5.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 5 of 13: Board, Big recalls, still worth checking: Cosori, 2023 about 2 million; Insignia, 2022 and 2024 about 822,400; PowerXL Dual, 2023 about 319,000; Gourmia oven, Nov 2026 about 175,951 US units, from CPSC recall notices 23-130, 22-125, 24-159, 24-051 and 27-069. Only the listed model numbers are recalled."
+  },
+  {
+   "file": "ep39-6.webp",
+   "w": 800,
+   "h": 923,
+   "alt": "Comic, part 6 of 13: Jo: The number matches. Grandma June: But he makes such nice fries!"
+  },
+  {
+   "file": "ep39-7.webp",
+   "w": 800,
+   "h": 723,
+   "alt": "Comic, part 7 of 13: Grandma June: His name is Gerald. Vera: Gerald can catch fire."
+  },
+  {
+   "file": "ep39-8.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 8 of 13: Board, What goes wrong inside: A wire overheats Cosori, Secura; The unit overheats Insignia, Magic Chef; Doors snap shut Gourmia, Oster; A basket part breaks PowerXL Dual Hazards as CPSC describes them, 2022 to 2026. CPSC lists 205 reports of fire, melting or smoke for the Cosori recall alone."
+  },
+  {
+   "file": "ep39-9.webp",
+   "w": 800,
+   "h": 893,
+   "alt": "Comic, part 9 of 13: Vera: Photo first. Then follow the notice. Grandma June: His good side, please."
+  },
+  {
+   "file": "ep39-10.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 10 of 13: Board, If your number is on the list: 1. Stop and unplug today; 2. Photograph the label; 3. Follow the notice refund, repair or swap; 4. Sell it or give it away never The remedy depends on the brand: see the table in the guide. Cut the cord only when the recall instructions tell you to."
+  },
+  {
+   "file": "ep39-11.webp",
+   "w": 800,
+   "h": 1073,
+   "alt": "Comic, part 11 of 13: Grandma June: You were hot stuff, Gerald. Jo: TOO hot, Grandma."
+  },
+  {
+   "file": "ep39-12.webp",
+   "w": 800,
+   "h": 1073,
+   "alt": "Comic, part 12 of 13: Caption: New one. Checked first. Grandma June: Number? Clean!"
+  },
+  {
+   "file": "ep39-13.webp",
+   "w": 800,
+   "h": 1300,
+   "alt": "Comic, part 13 of 13: Vera: Send this to someone with an air fryer! Grandma June: Gerald's retired. The full model list below: which air fryers were recalled, what you get, and which ones have no recall."
+  }
+ ],
+ "transcript": [
+  "Verdict Picks Toon: Goodbye, Gerald",
+  "Jo: Grandma, UNPLUG it!",
+  "Caption: That morning.",
+  "Grandma June: Hardly used! And so cheap!",
+  "Vera: Flip it over FIRST!",
+  "(Sound: !!)",
+  "Board, Big recalls, still worth checking: Cosori, 2023 about 2 million; Insignia, 2022 and 2024 about 822,400; PowerXL Dual, 2023 about 319,000; Gourmia oven, Nov 2026 about 175,951",
+  "US units, from CPSC recall notices 23-130, 22-125, 24-159, 24-051 and 27-069. Only the listed model numbers are recalled.",
+  "Jo: The number matches.",
+  "Grandma June: But he makes such nice fries!",
+  "Grandma June: His name is Gerald.",
+  "Vera: Gerald can catch fire.",
+  "Board, What goes wrong inside: A wire overheats Cosori, Secura; The unit overheats Insignia, Magic Chef; Doors snap shut Gourmia, Oster; A basket part breaks PowerXL Dual",
+  "Hazards as CPSC describes them, 2022 to 2026. CPSC lists 205 reports of fire, melting or smoke for the Cosori recall alone.",
+  "Vera: Photo first. Then follow the notice.",
+  "Grandma June: His good side, please.",
+  "Board, If your number is on the list: 1. Stop and unplug today; 2. Photograph the label; 3. Follow the notice refund, repair or swap; 4. Sell it or give it away never",
+  "The remedy depends on the brand: see the table in the guide. Cut the cord only when the recall instructions tell you to.",
+  "Grandma June: You were hot stuff, Gerald.",
+  "Jo: TOO hot, Grandma.",
+  "Caption: New one. Checked first.",
+  "Grandma June: Number? Clean!",
+  "Vera: Send this to someone with an air fryer!",
+  "Grandma June: Gerald's retired.",
+  "The full model list below: which air fryers were recalled, what you get, and which ones have no recall."
+ ]
+}

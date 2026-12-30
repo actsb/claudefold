@@ -79,29 +79,100 @@
     "ninja-af101"
    ],
    "model": "AF101, 4 quarts; check the model number, Ninja sells several similar baskets.",
-   "street": "List $119.99; Macy's $79.99 through Dec 5, 2026 (ended); Best Buy $89.99 and Target $79.99 in undated snippets",
+   "street": "$119.95 at Home Depot (Dec 30, 2026); Macy's $79.99 ended Dec 5, 2026",
    "good": "under $90",
    "great": "about $80",
    "verdict": "wait",
-   "why": "Macy's $79.99 holiday price ended Dec 5, 2026 and the list is back at $119.99 at most stores; it has dropped to $80–$90 several times this year (Target $89.99, Aug 2026), so wait for $90 or less.",
-   "sources": "Macy's listing, through Dec 5, 2026; pennlive, Aug 2026; Best Buy and Target search snippets, Dec 19, 2026",
-   "checked": "2026-12-19",
+   "why": "The larger 5-quart AF141 is $89.99 at Home Depot and Abt (Dec 30, 2026), so buy that instead of paying $119.95 here. The AF101 fell to $79.99 at Macy's through Dec 5, 2026: wait for $90 or less.",
+   "sources": "Home Depot and Abt, Dec 30, 2026; Macy's, through Dec 5, 2026",
+   "checked": "2026-12-30",
    "stores": [
     {
-     "name": "Best Buy",
-     "url": "https://www.bestbuy.com/product/ninja-air-fryer-black-gray/JXJVXGK9G5",
-     "seen": "$89.99, undated snippet"
-    },
-    {
-     "name": "Target",
-     "url": "https://www.target.com/p/ninja-4qt-air-fryer-black-af101/-/A-53649826",
-     "seen": "$79.99, undated snippet"
-    },
-    {
-     "name": "The Home Depot",
-     "url": "https://www.homedepot.com/p/NINJA-Basket-Electric-Air-Fryer-4-qt-Black-And-Gray-Digital-Temperature-Controls-to-Dehydrate-Roast-and-Reheat-AF101/307348719"
+     "name": "Home Depot",
+     "url": "https://www.homedepot.com/p/307348719",
+     "seen": "$119.95, Dec 30, 2026"
     }
    ]
+  },
+  {
+   "key": "ninja-af141",
+   "category": "kitchen",
+   "name": "Ninja AF141 5-Quart Air Fryer Pro",
+   "guide": "air-fryer-recalls-2026",
+   "card": [
+    "posts/2026-12-air-fryer-recalls-2026",
+    "ninja-af141"
+   ],
+   "model": "AF141, 5 quarts. Not the AF101 (4 quarts) or the AF161.",
+   "street": "$89.99 at Home Depot and Abt; list $129.99 (Dec 30, 2026)",
+   "good": "$90 or less",
+   "great": "about $80",
+   "verdict": "buy",
+   "why": "$10 above the $79.99 seen at Target, Kohl's, Macy's and Best Buy around Cyber Monday, and $40 under list. Home Depot's page lists the price until Jan 2, 2027. No recall found.",
+   "sources": "Home Depot and Abt, Dec 30, 2026; Slickdeals posts, Nov 29 and Dec 2, 2026",
+   "stores": [
+    {
+     "name": "Home Depot",
+     "url": "https://www.homedepot.com/p/329550753",
+     "seen": "$89.99, Dec 30, 2026"
+    },
+    {
+     "name": "Abt",
+     "url": "https://www.abt.com/Ninja-Air-Fryer-Pro-4-in-1-in-Gray-AF141/p/230094.html",
+     "seen": "$89.99, Dec 30, 2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "key": "cosori-turboblaze",
+   "category": "kitchen",
+   "name": "Cosori TurboBlaze 6-Quart Air Fryer",
+   "guide": "air-fryer-recalls-2026",
+   "card": [
+    "posts/2026-12-air-fryer-recalls-2026",
+    "cosori-turboblaze"
+   ],
+   "model": "CAF-DC601-KUS, dark gray. Not one of the Cosori models recalled in 2023.",
+   "street": "$119.99 at VeSync, Cosori's parent (Dec 30, 2026)",
+   "good": "$100 or less",
+   "great": "about $90",
+   "verdict": "wait",
+   "why": "It was $89.98 at Cosori's own store until Dec 18, 2026, so $119.99 is the full price again. No recall of this model found.",
+   "sources": "VeSync store, Dec 30, 2026; cosori.com sale page, through Dec 18, 2026",
+   "stores": [
+    {
+     "name": "VeSync",
+     "url": "https://www.vesync.com/product-detail/cosori-turboblaze-6-0-quart-air-fryer-612",
+     "seen": "$119.99, Dec 30, 2026"
+    }
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "key": "cuisinart-afc4",
+   "category": "kitchen",
+   "name": "Cuisinart ClearView 4-Quart Air Fryer",
+   "guide": "air-fryer-recalls-2026",
+   "card": [
+    "posts/2026-12-air-fryer-recalls-2026",
+    "cuisinart-afc4"
+   ],
+   "model": "AFC-4, 4 quarts, glass basket. The AFC-9 is the 9-quart.",
+   "street": "$139.99 at Target (Dec 30, 2026)",
+   "good": "under $100",
+   "great": "about $84",
+   "verdict": "wait",
+   "why": "Kohl's had it at $83.97 with a code on Dec 12–13, 2026, and it was $99.95 at Williams Sonoma and Bloomingdale's on Black Friday. No recall found.",
+   "sources": "Target, Dec 30, 2026; Hip2Save on Kohl's, Dec 2026; NBC, Nov 27, 2026",
+   "stores": [
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/-/A-1009841370",
+     "seen": "$139.99, Dec 30, 2026"
+    }
+   ],
+   "checked": "2026-12-30"
   },
   {
    "key": "kitchenaid-artisan",
@@ -4879,6 +4950,7 @@
   }
  ],
  "changelog": [
+  "Dec 30, 2026: three air fryers added with the recall guide. Ninja AF141, $89.99 at Home Depot and Abt, buy. Cosori TurboBlaze, $119.99, and Cuisinart ClearView AFC-4, $139.99, wait: both were at least $30 cheaper this month. Ninja AF101 re-checked: $119.95 at Home Depot, still wait, and the bigger AF141 costs less.",
   "Dec 30, 2026: ten earbuds re-checked for the improve day. Most holiday prices are gone: AirPods Pro 3 $199.99 at Target (was $149), Pixel Buds Pro 2 $229.99 at Target (was $169), Technics AZ100 $299.99 (was $149.99): wait, along with the Sony WF-1000XM6, whose current sale price we could not confirm. Bose QC Ultra Earbuds (2nd Gen) still $229 at Bose: buy by January 3. New: AirPods 5, Powerbeats Pro 2 and Shokz OpenFit 2+, all wait. Correction: Costco members paid $169.99 for the Galaxy Buds4 Pro in October, below the $179.99 we had called the lowest.",
   "Dec 29, 2026: seven robot vacuums re-checked for the improve day. Prices rose after the holidays: Roborock Qrevo Curv 2 Flow $799.99 (was $599.99), Q7 M5+ $359.99 (was $199.99) and Saros 20 $1,599.99 (was $989.99) at Roborock, Narwal Flow 2 $1,299.99 (was $949.99), Dreame L50 Ultra $759.99 (was $649.99): all wait. Dreame X50 Ultra sold out, wait (was buy). New: eufy Omni S2, $949.99 at Target and eufy, fair. Saros 10R removed: no longer sold new. No CPSC recall of a household robot vacuum.",
   "Dec 28, 2026: Dreo Atom One re-checked for the improve day. $49.99 at Dreo's store, Silver only, the same as October. Correction: the $29.99 to $43.99 Walmart prices behind our old lines were for other Dreo models. Lines now $50 or less / about $41, verdict stays fair. The recalled Dreo is the DR-HSH015, not this one.",

@@ -1,0 +1,76 @@
+{
+  "category": "generic",
+  "buy_title": "Three air fryers with no recall found, and what to check on the listing",
+  "buy_total": "The buttons show today's price; as an Amazon Associate we earn from qualifying purchases, and it never changes what you pay.",
+  "cards": [
+    {
+      "id": "ninja-af141",
+      "name": "Ninja Air Fryer Pro 4-in-1 (AF141)",
+      "short": "Ninja AF141",
+      "badge": "Top pick · steady heat, good price today",
+      "chip": "5 qt · 1,750 W · no recall found",
+      "price": "$89.99 at Home Depot and Abt (Dec 30, 2026); good at $90 or less, great at about $80",
+      "buy_if": "you cook for one to three and want fries fast. It holds 400°F within 14°F in RTINGS' test, the steadiest here.",
+      "skip_if": "noise bothers you (63 dBA, Prudent Reviews), or you want no PTFE: RTINGS lists a PTFE basket.",
+      "owners": "Tom's Guide best overall and RTINGS best budget pick (Dec 4, 2026). We found no CPSC report on it. Complaint in store listings: noise.",
+      "cta": "https://www.amazon.com/dp/B0CSZ7WBYW?tag=verdictpicks-20",
+      "buy": {
+        "tier": "Top pick",
+        "pick": "Ninja Air Fryer Pro 4-in-1, model AF141, 5 quarts",
+        "check": "The listing says AF141. The AF101 is smaller and cost more on Dec 30, 2026; the AF161 costs twice as much.",
+        "label": "See today's price"
+      },
+      "category": "generic",
+      "art": {
+        "shape": "tile",
+        "label": "Ninja AF141"
+      }
+    },
+    {
+      "id": "cosori-turboblaze",
+      "name": "Cosori TurboBlaze 6-Quart (CAF-DC601)",
+      "short": "Cosori TurboBlaze",
+      "badge": "Best cook · wait for $100",
+      "chip": "6 qt · 1,725 W · 2-year warranty",
+      "price": "$119.99 at VeSync, Cosori's parent (Dec 30, 2026); good at $100 or less, great at about $90",
+      "buy_if": "crisp fries and room for four matter most. It made the crispiest fries of the five in RTINGS' data, 81.2%.",
+      "skip_if": "you bake, since it drifts 42°F at 400°F, or the brand's 2023 recall would nag at you.",
+      "owners": "RTINGS best for most; America's Test Kitchen highly recommended. Not on the 2023 recall list. Two unverified CPSC reports of fire or overheating.",
+      "cta": "https://www.amazon.com/dp/B0C33CHG99?tag=verdictpicks-20",
+      "buy": {
+        "tier": "Best cook",
+        "pick": "Cosori TurboBlaze 6 quart, model CAF-DC601-KUS, dark gray",
+        "check": "The listing says TurboBlaze. Never buy a used CP158-AF or CP137-AF: those are recalled.",
+        "label": "See today's price"
+      },
+      "category": "generic",
+      "art": {
+        "shape": "tile",
+        "label": "Cosori TurboBlaze"
+      }
+    },
+    {
+      "id": "cuisinart-afc4",
+      "name": "Cuisinart ClearView 4-Quart (AFC-4)",
+      "short": "Cuisinart ClearView",
+      "badge": "Glass basket · longest warranty",
+      "chip": "4 qt · 1,600 W · 3-year warranty",
+      "price": "$139.99 at Target (Dec 30, 2026); good under $100, great at about $84",
+      "buy_if": "you want bare glass instead of a coated basket, and cook for one or two.",
+      "skip_if": "small children are around. The glass gets hot and can break, and it is slow with raw wings.",
+      "owners": "No dead units in the 20 reviews Target showed (Dec 30, 2026), though most came from Cuisinart's own site. We found no CPSC report on it.",
+      "cta": "https://www.amazon.com/dp/B0GVPBSXXF?tag=verdictpicks-20",
+      "buy": {
+        "tier": "Glass basket",
+        "pick": "Cuisinart ClearView 4 quart, model AFC-4",
+        "check": "AFC-4 is the 4-quart. AFC-9 is the 9-quart. The AIR-200 is not a ClearView.",
+        "label": "See today's price"
+      },
+      "category": "generic",
+      "art": {
+        "shape": "tile",
+        "label": "Cuisinart ClearView"
+      }
+    }
+  ]
+}

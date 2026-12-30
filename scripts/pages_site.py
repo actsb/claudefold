@@ -26,7 +26,7 @@ def published():
     files = subprocess.run(["git", "ls-files", "-z"], cwd=ROOT, capture_output=True, check=True).stdout.decode("utf-8").split("\0")
     for f in files:
         p = pathlib.PurePosixPath(f)
-        if not f or p.name in NEVER or p.name.startswith(".") or f.startswith(SKIP): continue
+        if not f or p.name in NEVER or p.name.startswith(".") or f.startswith(SKIP) or "/toon-motion/" in f: continue
         if p.suffix.lower() in MEDIA or f.startswith(FOLDERS):
             if (ROOT / f).is_file(): yield f
 

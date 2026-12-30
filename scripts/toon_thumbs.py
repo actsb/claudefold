@@ -7,7 +7,7 @@ The spec is the "thumb" dict in posts/<dir>/youtube.json or in the season JSON:
   {"art": scene prompt, "cast": [...], "lines": ["BIG", "WORDS"], "accent": "#FFD23F", "badge": "EP.1"}
 The model never draws the words (no-text rule); the lettering is SVG, so it is spelled right and on brand.
 """
-import base64, html, json, pathlib, subprocess, sys
+import base64, html, json, os, pathlib, subprocess, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import toon_art as A
 
@@ -30,6 +30,7 @@ def art(key, spec, ratio):
     return f
 
 def letter(bg, spec, W, H, out):
+    """The lettered cover; with bg=None only the lettering on a transparent background (PNG), laid over the moving cover."""
     lines = spec["lines"]; accent = spec.get("accent", "#FFD23F")
     portrait = H > W
     longest = max(len(l) for l in lines)
@@ -48,17 +49,17 @@ def letter(bg, spec, W, H, out):
              f'<text x="{W*0.94}" y="{H - bs*1.35}" text-anchor="end" font-family="Inter,sans-serif" font-size="{bs*0.8}" font-weight="900" fill="#FFFFFF" stroke="#0B1424" stroke-width="{bs*0.12:.0f}" paint-order="stroke" letter-spacing="3">VERDICT PICKS TOON</text>')
     shade = (f'<defs><linearGradient id="s" x1="0" y1="0" x2="{0 if portrait else 1}" y2="{1 if portrait else 0}"><stop offset="0" stop-color="#0B1424" stop-opacity="0.55"/>'
              f'<stop offset="0.55" stop-color="#0B1424" stop-opacity="0"/></linearGradient><linearGradient id="b" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0B1424" stop-opacity="0.6"/><stop offset="0.25" stop-color="#0B1424" stop-opacity="0"/></linearGradient></defs>')
-    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}">{shade}'
-           f'<image href="data:image/jpeg;base64,{base64.b64encode(bg.read_bytes()).decode()}" width="{W}" height="{H}" preserveAspectRatio="xMidYMid slice"/>'
-           f'<rect width="{W}" height="{H}" fill="url(#s)"/><rect width="{W}" height="{H}" fill="url(#b)"/>{txt}{badge}</svg>')
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}">{shade}' +
+           (f'<image href="data:image/jpeg;base64,{base64.b64encode(bg.read_bytes()).decode()}" width="{W}" height="{H}" preserveAspectRatio="xMidYMid slice"/>' if bg else "")
+           + f'<rect width="{W}" height="{H}" fill="url(#s)"/><rect width="{W}" height="{H}" fill="url(#b)"/>{txt}{badge}</svg>')
     work = OUT / f"work-{out.stem}"; work.mkdir(exist_ok=True)   # one folder per cover, so parallel builds never swap lettering
     for f in work.glob("*"): f.unlink()
     (work / "t.svg").write_text(svg, encoding="utf-8")
-    subprocess.run(["node", str(ROOT / "scripts" / "render_png.mjs"), str(work)], check=True, stdout=subprocess.DEVNULL)
+    subprocess.run(["node", str(ROOT / "scripts" / "render_png.mjs"), str(work)], check=True, stdout=subprocess.DEVNULL, env={**os.environ, "ALPHA": "0" if bg else "1"})
     subprocess.run(["convert", str(work / "t.png"), "-resize", f"{W}x{H}", "-quality", "90", str(out)], check=True)
     for f in work.glob("*"): f.unlink()
     work.rmdir()
-    print("thumb", out.relative_to(ROOT), f"{out.stat().st_size // 1024} KB")
+    print("thumb", out, f"{out.stat().st_size // 1024} KB")
 
 def main(target):
     p = ROOT / target

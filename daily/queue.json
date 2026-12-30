@@ -1736,8 +1736,8 @@
   {
    "key": "air-fryer-recalls-2026",
    "slug": "air-fryer-recalls-2026",
-   "date": "2026-12-18",
-   "status": "queued",
+   "date": "2026-12-30",
+   "status": "writing",
    "format": "roundup",
    "model": "posts/2026-10-best-bidet-2026",
    "name": "Air fryer recalls and safer picks",
@@ -1748,7 +1748,7 @@
     "label": "air fryer recalls"
    },
    "search": "Ninja air fryer",
-   "title": "Is My Air Fryer Recalled? 2026 Check: Gourmia's 175,951-Unit Recall, the Cosori List, and the Models With a Clean Record",
+   "title": "Is My Air Fryer Recalled? 2026 Model List: Cosori, Gourmia, Insignia, PowerXL, Ninja",
    "slug_title": "Air Fryer Recalls 2026",
    "labels": [
     "Kitchen",
@@ -1761,7 +1761,9 @@
    "hook": "CPSC Gourmia GTF7530 recall Nov 5, 2026 (175,951 units, 40 burn incidents, sold at Target); Cosori 2M-unit recall (Feb 2023) still searched; Cuisinart ClearView air fryer on NBC Select's Cyber Monday 2026 reader list (Nov 30, 2026); Circana forecasts air fryer dollar sales +15.6% in 2026; gift unboxing week",
    "picks": "All CPSC air fryer and air fryer oven recalls 2021-2026 (brand, model, units, hazard, remedy, where the model number is printed) as a table, with Health Canada cross-check; then 4-5 picks with no recall in CPSC data at the time of writing (Ninja AF101/AF161, Cuisinart ClearView, Instant Vortex Plus ClearCook, Cosori after its recall) with basket coating (PTFE vs ceramic), watts and running cost per use at the EIA rate; dated owner complaints from Target, Best Buy and Walmart; link Instant Pot and meat thermometer posts and Recall Check.",
    "cluster": "kitchen",
-   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)"
+   "source": "research/amazon-us-best-sellers-2026-12.md (section 4)",
+   "url": "https://acts39.blogspot.com/2026/12/air-fryer-recalls-2026.html",
+   "dir": "posts/2026-12-air-fryer-recalls-2026"
   },
   {
    "key": "litter-box-3-year-cost",
