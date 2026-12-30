@@ -6,5 +6,5 @@
  {"id":"car","name":"Car","short":"Car","blurb":"Batteries, jump starters, dash cams and wipers","labels":["Car"]},
  {"id":"pets","name":"Pets","short":"Pets","blurb":"Dog food costs, beds, harnesses and hair removal","labels":["Pets","Dogs"]},
  {"id":"deals","name":"Deals & Gifts","short":"Deals","blurb":"Sale checks, gift ideas and what to wait for","labels":["Deals","Gift Guide"]},
- {"id":"travel","name":"Travel","short":"Travel","blurb":"Georgia and T\u00fcrkiye in winter, timed and priced","labels":["Georgia and T\u00fcrkiye Trip"]}
+ {"id":"travel","name":"Travel","short":"Travel","blurb":"Georgia and T\u00fcrkiye in winter, plus travel gear","labels":["Georgia and T\u00fcrkiye Trip","Travel Gear"]}
 ]

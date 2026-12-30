@@ -40,6 +40,9 @@ def posts(now=None):
         img = re.sub(r"/s\d+/", "/w640-h336-c/", m.group(1)) if m else ""
         out.append(dict(url=p["url"], title=p["title"], labels=["Georgia and Türkiye Trip"], img=img,
                         updated=t.strftime("%B %-d, %Y") if sys.platform != "win32" else t.strftime("%B %d, %Y"), blurb="", sort=t.strftime("%Y-%m-%d")))
+    # live posts that are in neither list
+    out.append(dict(url=SITE + "/2026/12/20-of-youtubes-most-watched-travel.html", title="20 of YouTube's Most-Watched Travel Videos and the Gear for Each", labels=["Travel Gear"],
+                    img=PAGES + "posts/2026-12-most-watched-travel-videos-gear/images/cover.jpg", updated="December 24, 2026", blurb="", sort="2026-12-24"))
     out.sort(key=lambda p: p["sort"], reverse=True)
     for p in out:
         p["cat"] = cat_of(p["labels"])
@@ -109,7 +112,7 @@ def all_guides(ps):
 
 def css(): return (HERE / "theme.css").read_text("utf-8")
 def baked(ps):
-    rows = [[p["url"].replace(SITE, ""), p["title"], p["img"].replace(PAGES + "posts/", "~"), p["cat"], p["sort"], [l for l in p["labels"] if l not in ("Amazon Finds", "Best Sellers")]] for p in ps]
+    rows = [[p["url"].replace(SITE, ""), p["title"], p["img"].replace(PAGES + "posts/", "~"), p["cat"], p["sort"], [l for l in p["labels"] if l not in ("Amazon Finds", "Best Sellers")], int((ROOT / p["img"].replace(PAGES, "").replace("cover.jpg", "thumb.jpg")).is_file() and "cover.jpg" in p["img"])] for p in ps]
     return json.dumps(rows, ensure_ascii=True, separators=(",", ":"))
 
 def js(ps=None): return (HERE / "theme.js").read_text("utf-8").replace("__POSTS__", baked(ps or posts())).replace("__PAGES__", PAGES).replace("__CATS__", json.dumps([{k: c[k] for k in ("id", "name", "labels")} for c in CATS], ensure_ascii=True))
