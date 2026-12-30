@@ -430,6 +430,7 @@ POSTS = {
     },
     "air-fryer-recalls-2026": {
         "dir": "posts/2026-12-air-fryer-recalls-2026",
+        "url": "https://acts39.blogspot.com/2026/12/air-fryer-recalls-2026.html",
         "title": "Is My Air Fryer Recalled? 2026 Model List: Cosori, Gourmia, Insignia, PowerXL, Ninja",
         "slug_title": "Air Fryer Recalls 2026",
         "labels": ["Kitchen", "Air Fryers", "Recalls", "Safety", "Buying Guide", "Amazon Finds"],
