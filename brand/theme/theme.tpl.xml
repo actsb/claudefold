@@ -46,7 +46,7 @@ body#layout .wrap{max-width:none}
 <b:if cond='data:view.isMultipleItems'>
 <section class='wrap sec'>
 <div class='sec-h'>
-<b:if cond='data:view.isHomepage'><h2>Latest guides</h2>
+<b:if cond='data:view.isHomepage'><h2>New and updated guides</h2>
 <b:elseif cond='data:view.search.query'/><h1>Results for &#8220;<data:view.search.query/>&#8221;</h1>
 <b:elseif cond='data:view.search.label'/><h1><data:view.search.label/></h1>
 <b:else/><h1>Older guides</h1></b:if>
@@ -54,7 +54,7 @@ body#layout .wrap{max-width:none}
 <b:if cond='data:posts.empty'>
 <div class='empty'><p>No guide matches that yet. Try a shorter word, such as the product type or the brand, or pick a category above.</p><a class='btn' href='/p/all-guides.html'>See all guides</a></div>
 <b:else/>
-<div class='grid'>
+<div class='grid' expr:data-latest='data:view.isHomepage ? &quot;1&quot; : &quot;&quot;'>
 <b:loop index='n' values='data:posts' var='post'>
 <b:if cond='not data:view.isHomepage or data:n lt 7'>
 <article class='card' expr:data-pub='data:post.date.iso8601'>

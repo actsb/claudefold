@@ -143,7 +143,7 @@ def preview(out, ps):
                 f"<body data-view='{view}'>{head}<main id='main'>{main}</main>{FOLLOW}{FOOT}<script>{js()}</script></body></html>")
     f = next(p for p in ps if "earbuds" in p["url"])
     lead = f"<a class='lead' href='{f['url']}'><img alt='' height='630' src='{f['img']}' width='1200'/><div><span class='meta'><b>Featured guide</b></span><b>{esc(f['title'])}</b></div></a>"
-    latest = "<section class='wrap sec'><div class='sec-h'><h2>Latest guides</h2><a href='/p/all-guides.html'>All guides</a></div><div class='grid'>" + "".join(srv_card(p) for p in ps[:6]) + "</div></section>"
+    latest = "<section class='wrap sec'><div class='sec-h'><h2>New and updated guides</h2><a href='/p/all-guides.html'>All guides</a></div><div class='grid' data-latest='1'>" + "".join(srv_card(p) for p in ps[:6]) + "</div></section>"
     (out / "home.html").write_text(doc("home", f"<section class='hero'><div class='wrap'>{HERO_TEXT}{lead}</div></section>{h['saved']}{h['tiles']}{latest}{h['rest']}"), "utf-8")
     p = next(p for p in ps if "dog-food" in p["url"])
     body = (ROOT / "posts/2026-12-dog-food-price-per-pound-chewy-walmart-target-costco/post.html").read_text("utf-8")

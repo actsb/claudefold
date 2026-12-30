@@ -45,7 +45,7 @@ function parse(j){return (j.feed.entry||[]).map(function(e){
   return {url:path(u?u.href:''),title:e.title.$t,labels:L,img:thumb(e.media$thumbnail&&e.media$thumbnail.url||''),pub:+new Date(e.published.$t),date:day(e.published.$t)}})}
 function load(cb){
   var s;try{s=JSON.parse(sessionStorage.getItem('vp-new'))}catch(e){}
-  function done(n){n.forEach(function(p){p.cat=catOf(p.labels)});cb(n.concat(B).sort(function(a,b){return b.pub-a.pub}))}
+  function done(n){n=n.filter(function(p){return !K[p.url]});n.forEach(function(p){p.cat=catOf(p.labels)});cb(n.concat(B).sort(function(a,b){return b.pub-a.pub}))}
   if(s&&Date.now()-s.t<9e5)return done(s.p);
   cb(B.slice());
   var n=[];
@@ -75,6 +75,9 @@ if(post){pc=catOf(labs(post));mark(pc.id);
   $('.byl').appendChild(saveBtn({url:location.pathname,title:$('.art h1').textContent.trim(),img:kp?kp.img:im?im.content:''}))}
 if($('.rows[data-home]')||post||$('#guides[data-static]')){load(function(P){
   if($('.rows[data-home]')){
+    /* newest or most recently updated six, with one travel post at most */
+    var g6=$('main .grid[data-latest]'),tr=0,fu=f0?path(f0.href):'';
+    if(g6){var six=P.filter(function(p){return p.url!==fu&&(p.cat.id!=='travel'||tr++<1)}).slice(0,6);g6.textContent='';six.forEach(function(p){g6.appendChild(card(p))})}
     $$('.rowsec[data-c]').forEach(function(s){var id=s.getAttribute('data-c'),l=P.filter(function(p){return p.cat.id===id});
       $$('.li',s).forEach(function(e){e.remove()});l.slice(0,4).forEach(function(p){s.appendChild(li(p))});var a=$('.sec-h a',s);if(l.length)a.textContent='All '+l.length;s.hidden=!l.length})}
   if(post){var here=path(location.href),same=P.filter(function(p){return p.cat.id===pc.id&&path(p.url)!==here});
