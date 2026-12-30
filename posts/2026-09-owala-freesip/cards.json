@@ -47,6 +47,18 @@
       "art": {
         "shape": "tile",
         "label": "Stanley Quencher 40 oz"
+      },
+      "photo": {
+        "file": "brand/photos/stanley-quencher.jpg",
+        "kind": "brand",
+        "credit": "Photo: ajay_suresh, CC BY 2.0, Wikimedia Commons (cropped)",
+        "source": "https://commons.wikimedia.org/wiki/File:Stanley_Water_Bottle_(54285768420).jpg",
+        "terms": "https://creativecommons.org/licenses/by/2.0",
+        "uses": [
+          "web",
+          "social"
+        ],
+        "checked": "2026-12-31"
       }
     },
     {

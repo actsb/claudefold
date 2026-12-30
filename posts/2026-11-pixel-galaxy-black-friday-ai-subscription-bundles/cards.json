@@ -55,6 +55,18 @@
         "pick": "Galaxy Z Flip8, 256 GB, unlocked US model.",
         "check": "\"Z Flip8\" (not Flip7) and \"unlocked\" in the title; the AI Pro offer needs purchase and activation between Aug 1, 2026 and Aug 1, 2027.",
         "label": "See today's price"
+      },
+      "photo": {
+        "file": "brand/photos/samsung-galaxy-z-flip8.jpg",
+        "kind": "brand",
+        "credit": "Photo: Kyu3a, CC BY-SA 4.0, Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Galaxy_Z_Flip8_-_1.jpg",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+        "uses": [
+          "web",
+          "social"
+        ],
+        "checked": "2026-12-31"
       }
     },
     {
@@ -82,6 +94,18 @@
         "pick": "Galaxy S26 Ultra, 256 GB, unlocked US model.",
         "check": "\"S26 Ultra\" and \"unlocked\" in the title; avoid \"AT&T only\" or refurbished carrier units if you want it unlocked.",
         "label": "See today's price"
+      },
+      "photo": {
+        "file": "brand/photos/samsung-galaxy-s26-ultra.jpg",
+        "kind": "brand",
+        "credit": "Photo: Kyu3a, CC BY-SA 4.0, Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Galaxy_S26_Ultra_-_1.jpg",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+        "uses": [
+          "web",
+          "social"
+        ],
+        "checked": "2026-12-31"
       }
     },
     {
@@ -136,6 +160,18 @@
         "pick": "Galaxy S26 FE, 128 GB, unlocked US model.",
         "check": "\"S26 FE\" (not S25 FE) in the title; the AI Pro offer excludes anyone already on a discounted Pixel AI bundle.",
         "label": "See today's price"
+      },
+      "photo": {
+        "file": "brand/photos/samsung-galaxy-s26-fe.jpg",
+        "kind": "brand",
+        "credit": "Photo: Mais2015, CC0, Wikimedia Commons (cropped)",
+        "source": "https://commons.wikimedia.org/wiki/File:Galaxy_S26_FE.jpg",
+        "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "uses": [
+          "web",
+          "social"
+        ],
+        "checked": "2026-12-31"
       }
     },
     {
@@ -163,6 +199,18 @@
         "pick": "Pixel 10 Pro, 128 GB, unlocked, only well under the Pixel 11 Pro's price.",
         "check": "Assume no AI Pro months come with it; a listing that promises \"a year of AI Pro\" is out of date.",
         "label": "See today's price"
+      },
+      "photo": {
+        "file": "brand/photos/google-pixel-10-pro.jpg",
+        "kind": "brand",
+        "credit": "Photo: Fabe56, CC BY-SA 4.0, Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Arri%C3%A8re_du_Google_Pixel_10_Pro_pierre_de_lune_de_256_Go.jpg",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+        "uses": [
+          "web",
+          "social"
+        ],
+        "checked": "2026-12-31"
       }
     }
   ]
