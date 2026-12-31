@@ -3,7 +3,19 @@
   python3 scripts/image_audit.py --label before --out research/image-audit-2026-12-31.json [--save <folder>]
 Reads the public feeds (posts and pages, full HTML), so it needs no key. --save keeps a copy of each page's HTML first.
 A picture the theme hides still counts. Each run is stored under its label, so before and after stay side by side."""
-import datetime, html, json, pathlib, re, sys, urllib.request
+import urllib.error, datetime, html, json, pathlib, re, sys, urllib.request
+
+
+def opened(req, timeout=60):
+    """urlopen with three tries: Blogger drops a connection now and then."""
+    import time
+    for k in range(4):
+        try: return urllib.request.urlopen(req, timeout=timeout)
+        except urllib.error.HTTPError: raise
+        except OSError:
+            if k == 3: raise
+            time.sleep(2 * (k + 1))
+
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -19,7 +31,7 @@ def feed(kind):
 
     def get(start, n):
         u = f"{SITE}/feeds/{kind}/default?alt=json&max-results={n}&start-index={start}"
-        with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 image-audit"}), timeout=60) as r:
+        with opened(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 image-audit"}), timeout=60) as r:
             return json.load(r)["feed"]
     total = int(get(1, 1)["openSearch$totalResults"]["$t"])
     with ThreadPoolExecutor(6) as ex:
