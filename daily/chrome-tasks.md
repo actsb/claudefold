@@ -365,3 +365,7 @@ Short ep38 was uploaded private and publishes Dec 31, 2026. No other video is wa
   * Playlist: Verdict Picks Toon.
   * Related video: Season 6 (https://youtu.be/BjAu3txKrm8).
   * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.
+
+
+## Pin the Prof H Lab comment (2026-12-31)
+YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep37 (https://youtu.be/Hch5N_wyEOc), season6 (https://youtu.be/BjAu3txKrm8)
