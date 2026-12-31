@@ -1,0 +1,112 @@
+{
+ "id": "ep40",
+ "title": "What the Glasses Heard",
+ "panels": 12,
+ "ai_art": true,
+ "series": "Verdict Picks Toon",
+ "slices": [
+  {
+   "file": "ep40-1.webp",
+   "w": 800,
+   "h": 620,
+   "alt": "Comic, part 1 of 13: Verdict Picks Toon: What the Glasses Heard"
+  },
+  {
+   "file": "ep40-2.webp",
+   "w": 800,
+   "h": 1520,
+   "alt": "Comic, part 2 of 13: Jo: Grandma! It SAVED that!"
+  },
+  {
+   "file": "ep40-3.webp",
+   "w": 800,
+   "h": 903,
+   "alt": "Comic, part 3 of 13: Caption: That morning. Grandma June: Hey, glasses. Is Walter next door single?"
+  },
+  {
+   "file": "ep40-4.webp",
+   "w": 800,
+   "h": 923,
+   "alt": "Comic, part 4 of 13: Grandma June: And does he like pie?"
+  },
+  {
+   "file": "ep40-5.webp",
+   "w": 800,
+   "h": 1160,
+   "alt": "Comic, part 5 of 13: Vera: It can keep your voice for a YEAR! (Sound: !!)"
+  },
+  {
+   "file": "ep40-6.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 6 of 13: Board, What Meta keeps from its glasses (US): Your talks with Meta AI up to 1 year; A switch to stop that none; Cloud copies of photos up to 30 days; Photos you just take stay on the glasses Meta voice privacy notice, effective Dec 16, 2026; Engadget, Oct 25, 2026. Photos stay on the glasses until you import them."
+  },
+  {
+   "file": "ep40-7.webp",
+   "w": 800,
+   "h": 923,
+   "alt": "Comic, part 7 of 13: Jo: \"What does Walter smell like?\" Grandma June: I was gathering facts!"
+  },
+  {
+   "file": "ep40-8.webp",
+   "w": 800,
+   "h": 723,
+   "alt": "Comic, part 8 of 13: Grandma June: There. They can't hear me now. Vera: The log isn't in there."
+  },
+  {
+   "file": "ep40-9.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 9 of 13: Board, Four fixes in the Meta AI app: \"Hey Meta\" turn it off; Voice activity log delete it; Store visual data turn it off; Cloud media turn it off Paths as Engadget lists them, Oct 25, 2026. With the wake word off, you can still use the buttons to take photos."
+  },
+  {
+   "file": "ep40-10.webp",
+   "w": 800,
+   "h": 893,
+   "alt": "Comic, part 10 of 13: Grandma June: Goodbye, evidence. Jo: Every last pie question!"
+  },
+  {
+   "file": "ep40-11.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 11 of 13: Board, Still worth wearing? The short version: Ray-Ban Meta Gen 2 12MP photos, 3K video; Meta's battery claim 8 hours, mixed use; Reviewers, heavy use about 5 hours; Weak spot charging faults Meta's spec page; Android Central, Oct 26, 2025, and Gizmodo, Oct 7, 2026; Best Buy review summary, Nov 2026, and Meta's forum."
+  },
+  {
+   "file": "ep40-12.webp",
+   "w": 800,
+   "h": 1073,
+   "alt": "Comic, part 12 of 13: Grandma June: This one, I ask in person."
+  },
+  {
+   "file": "ep40-13.webp",
+   "w": 800,
+   "h": 1280,
+   "alt": "Comic, part 13 of 13: Vera: Send this to anyone with new smart glasses! Grandma June: He likes apple! Which pair to buy, what to wait for, and the settings to change first: all below."
+  }
+ ],
+ "transcript": [
+  "Verdict Picks Toon: What the Glasses Heard",
+  "Jo: Grandma! It SAVED that!",
+  "Caption: That morning.",
+  "Grandma June: Hey, glasses. Is Walter next door single?",
+  "Grandma June: And does he like pie?",
+  "Vera: It can keep your voice for a YEAR!",
+  "(Sound: !!)",
+  "Board, What Meta keeps from its glasses (US): Your talks with Meta AI up to 1 year; A switch to stop that none; Cloud copies of photos up to 30 days; Photos you just take stay on the glasses",
+  "Meta voice privacy notice, effective Dec 16, 2026; Engadget, Oct 25, 2026. Photos stay on the glasses until you import them.",
+  "Jo: \"What does Walter smell like?\"",
+  "Grandma June: I was gathering facts!",
+  "Grandma June: There. They can't hear me now.",
+  "Vera: The log isn't in there.",
+  "Board, Four fixes in the Meta AI app: \"Hey Meta\" turn it off; Voice activity log delete it; Store visual data turn it off; Cloud media turn it off",
+  "Paths as Engadget lists them, Oct 25, 2026. With the wake word off, you can still use the buttons to take photos.",
+  "Grandma June: Goodbye, evidence.",
+  "Jo: Every last pie question!",
+  "Board, Still worth wearing? The short version: Ray-Ban Meta Gen 2 12MP photos, 3K video; Meta's battery claim 8 hours, mixed use; Reviewers, heavy use about 5 hours; Weak spot charging faults",
+  "Meta's spec page; Android Central, Oct 26, 2025, and Gizmodo, Oct 7, 2026; Best Buy review summary, Nov 2026, and Meta's forum.",
+  "Grandma June: This one, I ask in person.",
+  "Vera: Send this to anyone with new smart glasses!",
+  "Grandma June: He likes apple!",
+  "Which pair to buy, what to wait for, and the settings to change first: all below."
+ ]
+}

@@ -155,7 +155,19 @@
       "video_channel": "",
       "video_why": "",
       "cta_label": "See the Libra Colour at Kobo",
-      "cta_style": "link"
+      "cta_style": "link",
+      "photo": {
+        "file": "brand/photos/kobo-libra-colour.jpg",
+        "kind": "brand",
+        "credit": "Photo: Kyu3a, CC BY-SA 4.0, Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Kobo_Libra_Colour.jpg",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+        "uses": [
+          "web",
+          "social"
+        ],
+        "checked": "2026-12-31"
+      }
     }
   ]
 }

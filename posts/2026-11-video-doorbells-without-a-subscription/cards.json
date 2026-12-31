@@ -163,6 +163,17 @@
         "pick": "Nest Doorbell (battery), not the Nest Doorbell (wired, 3rd gen), which is a different product.",
         "check": "Battery in the name; no microSD slot; wait for a sale near $150.",
         "label": "See today's price"
+      },
+      "photo": {
+        "file": "brand/photos/google-nest-doorbell-battery.jpg",
+        "kind": "brand",
+        "credit": "Source: Google.",
+        "source": "https://blog.google/image-library/",
+        "terms": "https://blog.google/image-library/",
+        "uses": [
+          "web"
+        ],
+        "checked": "2026-12-31"
       }
     }
   ],

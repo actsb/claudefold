@@ -595,5 +595,25 @@
   ],
   "checked": "December 30, 2026",
   "anchor": "list"
+ },
+ "2026-09-best-smart-glasses": {
+  "pick": "Ray-Ban Meta Gen 2, at about $284",
+  "why": "the same camera specs as the Gen 3 for $165 less. Want a screen in your lens or for movies? Wait for January 5.",
+  "lines": [
+   [
+    "Price line",
+    "$284.25 at Meta (December 30, 2026), equal to its 2026 low; list $379."
+   ],
+   [
+    "Real cost",
+    "About $533 with single-vision lenses. A replacement case is $99."
+   ],
+   [
+    "Voice trap",
+    "Meta keeps what you say to its AI for up to one year. In the US you can delete it, not stop it."
+   ]
+  ],
+  "checked": "December 31, 2026",
+  "anchor": "compare"
  }
 }

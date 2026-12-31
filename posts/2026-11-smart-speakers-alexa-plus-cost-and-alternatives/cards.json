@@ -82,6 +82,17 @@
         "pick": "Google Home Speaker in any colour; the listing must say Google Home Speaker, not the older Google Home or Nest Audio.",
         "check": "Check the sale price against the Google Store ($79.99 to Dec 2) before paying more; confirm the Premium trial length on the Google Store page.",
         "label": "See today's price"
+      },
+      "photo": {
+        "file": "brand/photos/google-home-speaker.jpg",
+        "kind": "brand",
+        "credit": "Source: Google.",
+        "source": "https://blog.google/image-library/",
+        "terms": "https://blog.google/image-library/",
+        "uses": [
+          "web"
+        ],
+        "checked": "2026-12-31"
       }
     },
     {
@@ -109,6 +120,18 @@
         "pick": "Echo Dot Max (2025). It is not the Echo Dot (5th gen) or the Echo Pop.",
         "check": "The listing says Echo Dot Max, with the Alexa+ line; shipped by a named retailer or Amazon itself.",
         "label": "See today's price"
+      },
+      "photo": {
+        "file": "brand/photos/amazon-echo-dot-max.jpg",
+        "kind": "brand",
+        "credit": "Photo: TaurusEmerald, CC BY-SA 4.0, Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_Max.jpg",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+        "uses": [
+          "web",
+          "social"
+        ],
+        "checked": "2026-12-31"
       }
     },
     {

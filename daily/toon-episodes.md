@@ -43,6 +43,7 @@ Art: Google Gemini (gemini-2.5-flash-image) from our scripts, via `scripts/toon_
 | 37 | Harold Stops at the Door | posts/2026-09-best-robot-vacuums | 13 | 2026-12-29 (improve day; replaces the ep4 comic in that folder, kept as webtoon-ep4.json); Short 2026-12-29 (trap hook) |
 | 38 | Biscuit Plays Fetch | posts/2026-09-best-wireless-earbuds | 13 | 2026-12-30 (improve day; replaces the ep9 comic in that folder, kept as webtoon-ep9.json); Short 2026-12-30 (trap hook) |
 | 39 | Goodbye, Gerald | posts/2026-12-air-fryer-recalls-2026 | 12 | 2026-12-30 (new guide); Short 2026-12-30 (trap hook, first Short with moving panels) |
+| 40 | What the Glasses Heard | posts/2026-09-best-smart-glasses | 12 | 2026-12-31 (improve day; replaces the ep12 comic in that folder, kept as webtoon-ep12.json); Short 2026-12-31 (trap hook, moving panels) |
 
 Videos (shorts/): ep1.mp4, ep2.mp4, ep3.mp4, ep5.mp4, ep6.mp4, ep7.mp4, ep8.mp4 to ep13.mp4 (built 2026-11-30), ep14.mp4 (built 2026-12-01), ep15.mp4 (built 2026-12-02), ep16.mp4 (built 2026-12-03), ep17.mp4 (built 2026-12-04), ep18.mp4 (built 2026-12-06), ep19.mp4 (built 2026-12-07), ep20.mp4 (built 2026-12-08), ep21.mp4 (built 2026-12-09; YouTube IDs in shorts/youtube-ids.json) (YouTube Shorts, 1080x1920) season1.mp4 (episodes 1-3, 1920x1080, 4:13, chapters) and season2.mp4 (episodes 8-13, 1920x1080, 18:43, chapters, built 2026-11-30; upload request in daily/youtube-upload-2026-11-30.md), each with 11-language subtitles and metadata; Blogger page "Verdict Picks Toon" (brand/pages/toon.html, scripts/toon_page.py).
 
@@ -251,3 +252,22 @@ Videos (shorts/): ep1.mp4, ep2.mp4, ep3.mp4, ep5.mp4, ep6.mp4, ep7.mp4, ep8.mp4 
 - 비용: 720p 1초에 약 $0.07 (Google 요금표, 2026-12-30). 쇼츠 한 편에 약 $2.50, 매일 만들면 한 달 약 $75입니다. 롱폼은 오프닝과 도입 장면만 새로 만들어 한 편에 약 $1.40입니다.
 - 클립이 실패한 컷은 정지 그림으로 나가며, 그 때문에 쇼츠를 미루지 않습니다.
 - 비교: ep39부터를 새 묶음으로 보고, 4편이 공개 48시간을 넘기면 정지 그림 쇼츠와 평균 시청 비율, 20% 지점 유지율, 첫 48시간 조회를 비교합니다.
+- **2026-12-31 (운영자 결정): 공개 시각 시험.** 다음 쇼츠 4편(ep39~ep42)은 뉴욕 18:00에 공개합니다.
+  - `scripts/youtube_schedule.py`의 `SHORT_SLOTS = "18:00"`이 기본값입니다.
+  - `youtube_compare.py`는 이 4편을 `@18` 그룹으로 묶습니다. 하루 2편이던 12/6~12/15의 18:00 공개분은 시험에서 뺍니다.
+- **2026-12-31 (관찰, 운영자 질문 "방식보다 내용·제목 차이가 크지 않나"):** 쇼츠 37편의 실시간 조회와 트래픽 출처를 보면 그렇습니다.
+  - **영상별 차이가 방식별 차이보다 훨씬 큽니다.** 같은 방식 안에서도 807회와 0회가 나옵니다. 그룹 중앙값 차이는 84·49·13회 수준입니다. 상위 5편이 전체 조회의 63%입니다.
+  - **잘된 쇼츠의 공통점:**
+    - 누구나 가진 물건 하나에 놀라운 위험이나 주장 하나를 쉬운 말로 붙였습니다.
+    - 807 히터+멀티탭, 319 물병 곰팡이 냄새, 292 공기청정기 "1,066 sq ft가 함정", 246 "30,000 Pa?!", 152 도어벨 3년 $639.96.
+    - 조회는 대부분 Shorts 피드에서 왔습니다(피드 비중 85~96%).
+  - **피드 대 검색:** 모델명을 앞세운 비교형 제목은 검색 조회가 붙고 피드 조회는 적었습니다.
+    - 예: 스마트글라스 검색 61·피드 22, 와이퍼 57·6, 배터리 34·4.
+    - 피드에서는 제목보다 주제와 첫 화면이 보이고, 검색에서는 제목이 중요합니다.
+  - **안 된 쇼츠:** 제목에 제품을 여러 개 나열했거나(하네스·KONG·배변봉투 4회), 낯선 모델 번호가 앞에 있거나(LUXE NEO 185, REDTIGER F7NP), 주제 자체가 좁았습니다.
+  - **더 시급한 신호:** 12/16 무렵부터 새 쇼츠의 Shorts 피드 조회가 거의 0입니다(ep26 6, ep28 4, ep30 1, ep31 3, ep32 6, ep33·ep34 0). 12/15 ep25는 271이었습니다. 훅·공개 시각보다 큰 변화라서 원인을 먼저 확인해야 합니다. Studio의 "피드에 표시된 횟수"는 API로 볼 수 없습니다.
+  - **제안(운영자 확인 전, 미적용):**
+    1. 주제는 누구나 가진 물건의 놀라운 위험·착각을 우선합니다.
+    2. 제목은 "물건 + 놀라운 주장 하나, 60자 이내, 쉬운 말"로 쓰고, 모델명은 뒤에 둡니다.
+    3. 표지 큰 글자를 제목 주장과 같게 맞춥니다.
+    4. 피드 노출이 끊긴 원인을 Studio에서 확인합니다.

@@ -28,6 +28,18 @@
         "pick": "CREAMi 7-in-1, model NC301 (or the NC351 \"2nd Gen\", the same machine in new colours). Not Walmart's NC300WMWH, a 5-in-1 without the smoothie-bowl program",
         "check": "NC301 or NC351 in the title, two 16-oz pints in the box, sold by Amazon.com or SharkNinja; skip \"renewed\" listings unless you accept a shorter warranty",
         "label": "See today's price"
+      },
+      "photo": {
+        "file": "brand/photos/ninja-creami-7-in-1.jpg",
+        "kind": "brand",
+        "credit": "Photo: TaurusEmerald, CC BY-SA 4.0, Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Ninja_Creami_Ice_Cream_Maker.jpg",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "uses": [
+          "web",
+          "social"
+        ],
+        "checked": "2026-12-31"
       }
     },
     {

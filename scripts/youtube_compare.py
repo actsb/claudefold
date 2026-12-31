@@ -16,6 +16,10 @@ import youtube_upload as U
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 AN = "https://youtubeanalytics.googleapis.com/v2/reports?"
+from zoneinfo import ZoneInfo
+NY = ZoneInfo("America/New_York")
+# 18:00 Shorts from the two-a-day weeks (Dec 6-11) are not part of the 2026-12-31 publish-time test
+EARLY_18 = {"ep8", "ep10", "ep13", "ep16", "ep18", "ep21", "ep23", "ep25"}
 
 def report(tok, **q):
     q = {"ids": "channel==MINE", "startDate": "2026-08-01", "endDate": datetime.date.today().isoformat(), **q}
@@ -34,6 +38,9 @@ def videos():
         m = json.loads(meta.read_text(encoding="utf-8")) if meta.exists() else {}
         v["_new"] = bool(v.get("plan") or m.get("plan"))
         v["_hook"] = v.get("hook_type") or m.get("hook_type") or ""
+        at = v.get("publish_at")   # publish-time test (2026-12-31): Shorts published at 18:00 New York get "@18"
+        if kind == "short" and at and datetime.datetime.fromisoformat(at.replace("Z", "+00:00")).astimezone(NY).hour == 18 and k not in EARLY_18:
+            v["_hook"] += "@18"
     return out
 
 def measure(tok, vid, start):

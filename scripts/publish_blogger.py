@@ -50,8 +50,8 @@ POSTS = {
     "glasses": {
         "dir": "posts/2026-09-best-smart-glasses",
         "url": "https://acts39.blogspot.com/2026/09/best-smart-glasses-2026.html",
-        "title": "Best Smart Glasses of 2026: Ray-Ban Meta vs Meta Display, Rokid, Xreal, Even Realities",
-        "aliases": ["Best Smart Glasses of 2026: Meta Ray-Ban Display vs Ray-Ban Meta Gen 2, Rokid, Xreal, Even Realities — and the AI-Glasses Exam Scandal"],   # title it was first published under
+        "title": "Best Smart Glasses 2026: Buy Now or Wait for CES? Real Battery, Lens and Case Cost",
+        "aliases": ["Best Smart Glasses of 2026: Ray-Ban Meta vs Meta Display, Rokid, Xreal, Even Realities", "Best Smart Glasses of 2026: Meta Ray-Ban Display vs Ray-Ban Meta Gen 2, Rokid, Xreal, Even Realities — and the AI-Glasses Exam Scandal"],   # title it was first published under
         "slug_title": "Best Smart Glasses 2026",
         "labels": ["Smart Glasses", "AI Glasses", "Buying Guide", "Ray-Ban Meta", "XR Glasses", "Wearable Tech", "Premium", "Under $500", "Privacy", "Amazon Finds"],
     },

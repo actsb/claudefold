@@ -256,7 +256,8 @@
    "seconds": 402.6,
    "url": "https://youtu.be/BjAu3txKrm8",
    "uploaded": "2026-12-30",
-   "publish_at": "2026-12-30T15:00:00Z"
+   "publish_at": "2026-12-30T15:00:00Z",
+   "comment": "UgzwuxK_zVGOPrewF2R4AaABAg"
   }
  },
  "ep16": {
@@ -563,7 +564,8 @@
   "hook_type": "trap",
   "url": "https://youtube.com/shorts/Hch5N_wyEOc",
   "uploaded": "2026-12-30",
-  "publish_at": "2026-12-30T16:00:00Z"
+  "publish_at": "2026-12-30T16:00:00Z",
+  "comment": "UgxAq0RQizYdM8qIXGd4AaABAg"
  },
  "ep38": {
   "id": "Gz3HE4XcZRQ",
@@ -579,12 +581,25 @@
   "publish_at": "2026-12-31T16:00:00Z"
  },
  "ep39": {
-  "id": null,
+  "id": "7KwW6MnUUA0",
   "post": "air-fryer-recalls-2026",
   "title": "Cosori & Gourmia Air Fryer Recalls: Flip Yours Over First! 🍟🔥",
   "caption": "Verdict Picks Toon, Episode 39: Goodbye, Gerald, in 35 seconds.",
   "seconds": 34.8,
   "built": "2026-12-30",
+  "plan": "content rules 2026-12-06; moving panels (owner request, 2026-12-30)",
+  "hook_type": "trap",
+  "url": "https://youtube.com/shorts/7KwW6MnUUA0",
+  "uploaded": "2027-01-01",
+  "publish_at": "2027-01-01T23:00:00Z"
+ },
+ "ep40": {
+  "id": null,
+  "post": "glasses",
+  "title": "Ray-Ban Meta Glasses: They Can Keep Your Voice for a Year! 🕶️🤫",
+  "caption": "Verdict Picks Toon, Episode 40: What the Glasses Heard, in 36 seconds.",
+  "seconds": 36.7,
+  "built": "2026-12-31",
   "plan": "content rules 2026-12-06; moving panels (owner request, 2026-12-30)",
   "hook_type": "trap"
  }
