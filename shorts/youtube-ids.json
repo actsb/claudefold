@@ -581,17 +581,19 @@
   "publish_at": "2026-12-31T16:00:00Z"
  },
  "ep39": {
-  "id": "7KwW6MnUUA0",
+  "id": "3p_S0yXfc_E",
   "post": "air-fryer-recalls-2026",
-  "title": "Cosori & Gourmia Air Fryer Recalls: Flip Yours Over First! 🍟🔥",
+  "title": "Your Air Fryer Could Be on a Recall List 🍟 Cosori & Gourmia",
   "caption": "Verdict Picks Toon, Episode 39: Goodbye, Gerald, in 35 seconds.",
   "seconds": 34.8,
   "built": "2026-12-30",
   "plan": "content rules 2026-12-06; moving panels (owner request, 2026-12-30)",
   "hook_type": "trap",
-  "url": "https://youtube.com/shorts/7KwW6MnUUA0",
+  "url": "https://youtube.com/shorts/3p_S0yXfc_E",
   "uploaded": "2027-01-01",
-  "publish_at": "2027-01-01T23:00:00Z"
+  "publish_at": "2027-01-01T23:00:00Z",
+  "replaced": "7KwW6MnUUA0",
+  "finished": false
  },
  "ep40": {
   "id": null,
