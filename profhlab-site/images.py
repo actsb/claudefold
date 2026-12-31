@@ -5,6 +5,11 @@ BASE='https://profhlab.com/wp-content/uploads/'
 _C='https://commons.wikimedia.org/wiki/File:';_L='https://creativecommons.org/licenses/'
 def _p(f,ph,credit,page,lic,ln): return dict(img=BASE+'2026/12/'+f,ph=ph,credit=credit,src=_C+page,lic=_L+lic,licname=ln)
 PHOTO={
+'Apple AirPods Pro 3':_p('real26-airpods-pro-3.jpg','AirPods Pro 3','Burkhard Mücke','Airpods_Modell_Pro_3.jpg','by-sa/4.0/','CC BY-SA 4.0'),
+'Samsung Galaxy Buds4 Pro':_p('real26-galaxy-buds4-pro.jpg','Galaxy Buds4 Pro','Dinkun Chen','SAMSUNG_Galaxy_S26_Ultra_%26_SAMSUNG_Galaxy_Buds4_Pro.jpg','by-sa/4.0/','CC BY-SA 4.0'),
+'Apple AirPods 5':_p('real26-airpods-5.jpg','AirPods 5','Cheeseburgahhh','Fifth-generation_AirPods_in_their_charging_case.jpg','by-sa/4.0/','CC BY-SA 4.0'),
+'Bose QuietComfort Ultra Earbuds (2nd Gen)':dict(img=BASE+'2026/12/real26-bose-qc-ultra-2.jpg',credit='Bose press kit'),
+'Google Pixel Buds Pro 2':dict(img=BASE+'2026/12/real26-pixel-buds-pro-2.jpg',credit='Google press kit'),
 # maker photo, permission not confirmed, chosen by Woo 2027-01-01; remove the same day if Sonos asks. Source: newsroom.sonos.com/en/assets/239412/
 'Sonos Era 100 SL':dict(img=BASE+'2026/12/mk27-sonos-era-100-sl.jpg',credit='Sonos'),
 'Bissell SpotClean Pro (3624)':_p('real26-tile-carpet.jpg','Bissell SpotClean Pro','Artoria2e5','Bissell_spot_clean_pro.jpg','by/3.0/','CC BY 3.0'),
@@ -15,6 +20,7 @@ PHOTO={
 }
 H='hqdefault'
 VIDEO={
+'Sony WF-1000XM6':('26UuyFQBOaU','hq1','Sony Europe'),'Anker Soundcore Liberty 4 NC':('Z3FvEPS5sfw','hqdefault','Anker soundcore'),
 'TCL QM7L (55QM7L)':('sFSHIoy3iOo','hq2','The Display Guy'),'Roku Select Series (2026)':('9A0yIUbIt_M',H,'Dave Banter'),'LG C6 OLED (OLED55C6PUA)':('G_A5LsDxoHw','hq1','LG USA'),'Samsung S90H OLED (QN55S90HAEXZA)':('Whh_-qLwUuA',H,'Samsung'),'Sony Bravia 7 II (K55XR70M2)':('F5jQf549PPU',H,'Sony'),
 'Kindle Paperwhite (2026, 16 GB)':('r5cWecDu_vQ','hq1','Good e-Reader'),'Kobo Clara BW':('-bPWRbrOzTk',H,'The eBook Reader'),'Kindle (2026, 6-inch)':('_P8Ey1lv8d8', 'hq3', 'Good e-Reader'),'Kindle Colorsoft (2026, 16 GB)':('H4WkFfIZxNU',H,'The eBook Reader'),
 'TP-Link Tapo D225':('so4uHOxubnM', 'hq3', 'Eric Hernandez'),'eufy Video Doorbell E340':('OY09RhABNXM',H,'eufy'),'Aqara Doorbell Camera Hub G410':('Sg-sgHj4qc8',H,'Aqara'),'Reolink Video Doorbell PoE':('j5X2AOK0s2w',H,'Reolink'),'Ring Battery Doorbell 2K':('sFkrApiSHtw',H,'Ring'),
@@ -28,9 +34,9 @@ VIDEO={
 'Apple AirTag 2 (4-pack)':('7tpeNjOyOvk',H,'Apple Support'),'O-Cedar EasyWring spin mop':('HQ7_jN2CGXc', 'hq1', 'JJ ASMR Unboxing'),'Rubbermaid Brilliance 10-piece set':('rwcm6P2CH38','hq3','Tesa Nicolanti'),'ChomChom Roller':('H5WwDAECcrU','hq3','ChomChomRoller'),'Carex Day-Light Classic Plus lamp':('peJdwqVVno4',H,'Carex'),
 }
 _T='2026/12/real26-tile-'
-TILES={'tvs':_T+'tv.jpg','e-readers':_T+'ereader.jpg','video-doorbells':_T+'doorbell.jpg','robot-vacuums':_T+'robot.jpg','smart-speakers':_T+'speaker.jpg','carpet-cleaners':_T+'carpet.jpg','bidets':_T+'bidet.jpg','ice-cream-makers':_T+'creami.jpg','meat-thermometers':_T+'thermometer.jpg','jump-starters':_T+'jump.jpg'}
+TILES={'wireless-earbuds':_T+'earbuds.jpg','tvs':_T+'tv.jpg','e-readers':_T+'ereader.jpg','video-doorbells':_T+'doorbell.jpg','robot-vacuums':_T+'robot.jpg','smart-speakers':_T+'speaker.jpg','carpet-cleaners':_T+'carpet.jpg','bidets':_T+'bidet.jpg','ice-cream-makers':_T+'creami.jpg','meat-thermometers':_T+'thermometer.jpg','jump-starters':_T+'jump.jpg'}
 def _a(t,page,who,lic,ln): return f'<a href="{_C}{page}" target="_blank" rel="noopener">{t}</a> by {who} (<a href="{_L}{lic}" target="_blank" rel="noopener">{ln}</a>)'
-TILECRED='; '.join([_a('TV','Samsung_LED_TV.jpg','Kskhh','by-sa/4.0/','CC BY-SA 4.0'),_a('Kobo Libra Colour','Kobo_Libra_Colour.jpg','Kyu3a','by-sa/4.0/','CC BY-SA 4.0'),_a('Bissell SpotClean Pro','Bissell_spot_clean_pro.jpg','Artoria2e5','by/3.0/','CC BY 3.0'),_a('Ninja CREAMi','Ninja_Creami_Ice_Cream_Maker.jpg','TaurusEmerald','by-sa/4.0/','CC BY-SA 4.0'),_a('NOCO GB40','NOCO_Genius_Boost_GB40_-_Car_Battery_Booster_Jump_Starter_(27189494027).jpg','Tony Webster','by/2.0/','CC BY 2.0')])+'; Google, Roborock, LUXE Bidet and ThermoWorks press pictures. All cropped.'
+TILECRED='; '.join([_a('AirPods Pro 3','Airpods_Modell_Pro_3.jpg','Burkhard Mücke','by-sa/4.0/','CC BY-SA 4.0'),_a('TV','Samsung_LED_TV.jpg','Kskhh','by-sa/4.0/','CC BY-SA 4.0'),_a('Kobo Libra Colour','Kobo_Libra_Colour.jpg','Kyu3a','by-sa/4.0/','CC BY-SA 4.0'),_a('Bissell SpotClean Pro','Bissell_spot_clean_pro.jpg','Artoria2e5','by/3.0/','CC BY 3.0'),_a('Ninja CREAMi','Ninja_Creami_Ice_Cream_Maker.jpg','TaurusEmerald','by-sa/4.0/','CC BY-SA 4.0'),_a('NOCO GB40','NOCO_Genius_Boost_GB40_-_Car_Battery_Booster_Jump_Starter_(27189494027).jpg','Tony Webster','by/2.0/','CC BY 2.0')])+'; Google, Roborock, LUXE Bidet and ThermoWorks press pictures. All cropped.'
 def apply(items,pages):
     names={i['name'] for i in items}
     assert not (set(VIDEO)|set(PHOTO))-names,(set(VIDEO)|set(PHOTO))-names

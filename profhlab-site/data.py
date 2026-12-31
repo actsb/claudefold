@@ -1,4 +1,4 @@
-BUILT='2026-12-30'; CHECKED_US='December 29, 2026'; ASOF='2026-12-29'
+BUILT='2027-01-01'; CHECKED_US='December 29 to 30, 2026'; ASOF='2026-12-30'
 VP='https://acts39.blogspot.com/'
 TV=VP+'2026/11/tvs-with-fewest-ai-features-2026.html'; ER=VP+'2026/11/kindle-vs-paperwhite-vs-colorsoft-vs.html'; DB=VP+'2026/11/video-doorbells-without-subscription.html'; RV=VP+'2026/09/best-robot-vacuums-2026_0205504732.html'
 C='https://profhlab.com/compare/'
@@ -93,7 +93,7 @@ for q,ic,t in ((tv,'tv','Good price now: TCL QM7L'),(er,'book','Best for most: K
 PAGES+=NEW
 # Hub and price-page singles: products that have no side-by-side page. Everything else on the hub is pulled from PAGES through REFS (category, page slug, item number).
 SINGLES=[p for p in PICKS if p['name'].split()[0] in ('Rubbermaid','Litter-Robot','Apple','Levoit','O-Cedar','KONG','ChomChom','Carex')]
-REFS=[('TV and audio','tvs',0),('TV and audio','tvs',4),('TV and audio','smart-speakers',0),('TV and audio','smart-speakers',1),('TV and audio','smart-speakers',3),('Reading and travel','e-readers',0),('Reading and travel','e-readers',1),('Home and cleaning','video-doorbells',1),('Home and cleaning','video-doorbells',0),('Home and cleaning','robot-vacuums',0),('Home and cleaning','carpet-cleaners',0),('Home and cleaning','carpet-cleaners',1),('Bath and health','bidets',0),('Bath and health','bidets',2),('Kitchen','ice-cream-makers',0),('Kitchen','meat-thermometers',0),('Kitchen','meat-thermometers',3),('Car','jump-starters',0),('Car','jump-starters',3)]
+REFS=[('TV and audio','tvs',0),('TV and audio','tvs',4),('TV and audio','smart-speakers',0),('TV and audio','smart-speakers',1),('TV and audio','smart-speakers',3),('TV and audio','wireless-earbuds',0),('TV and audio','wireless-earbuds',2),('Reading and travel','e-readers',0),('Reading and travel','e-readers',1),('Home and cleaning','video-doorbells',1),('Home and cleaning','video-doorbells',0),('Home and cleaning','robot-vacuums',0),('Home and cleaning','carpet-cleaners',0),('Home and cleaning','carpet-cleaners',1),('Bath and health','bidets',0),('Bath and health','bidets',2),('Kitchen','ice-cream-makers',0),('Kitchen','meat-thermometers',0),('Kitchen','meat-thermometers',3),('Car','jump-starters',0),('Car','jump-starters',3)]
 for p in SINGLES:
     if p['cat']=='Cleaning': p['cat']='Home and cleaning'
 # Can you turn it off? (product, AI or assistant, ads, monthly fee, guide slug). First letter: y yes, p partly, n no, q not checked.

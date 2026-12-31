@@ -3,6 +3,7 @@ Add a Short after its publish time has passed: episode number, YouTube id, KST-i
 (20-45 words, one source named, no Amazon prices or ratings), comparison slug or '', guide URL on Verdict Picks."""
 V='https://acts39.blogspot.com/2026/'
 SHORTS=[
+(38,'Gz3HE4XcZRQ','2026-12-31',34,'Why does one earbud keep falling out?','Your two ears may need different tip sizes. Apple says to try a different size in each ear. The AirPods Pro 3 come with five sizes, the Sony WF-1000XM6 with four and the Galaxy Buds4 Pro with three.','wireless-earbuds',V+'09/best-wireless-earbuds-2026.html','earbud guide'),
 (37,'Hch5N_wyEOc','2026-12-30',36,'How high a door sill can a robot vacuum climb?','It depends on the robot: from about 0.8 to 2.2 inches among the six we compare. Roborock’s Q7 M5+ and Curv 2 Flow stop at 0.79 inch, while the Saros 20 was measured at 2.24. Measure your tallest sill first.','robot-vacuums',V+'09/best-robot-vacuums-2026_0205504732.html','robot vacuum guide'),
 (36,'30EEBsxduoI','2026-12-29',34,'Can a small space heater warm a whole room?','No. TechGearLab measured the Dreo Atom One at 16.5°F warmer in five minutes up close, but only 4.7°F warmer after an hour across a 200-square-foot room. Use it to warm one person.','',V+'10/dreo-space-heater-review-2026.html','Dreo heater guide'),
 (35,'GFpKWW8Q23s','2026-12-28',35,'Are all Rubbermaid Brilliance 10-piece sets the same?','No. Two sets share the name. One holds 18.6 cups in all, the other 13.7. Check the biggest container on the listing: it should say 9.6 cups, not 4.7.','',V+'10/rubbermaid-brilliance-review-2026.html','Rubbermaid Brilliance guide'),
@@ -50,4 +51,4 @@ LONG=[
 ('VXqBhjOERLk','2026-11-24',8,'Three episodes: robot vacuums, space heaters, doorbells','Episodes 1 to 3'),
 ]
 # Which Shorts sit on which comparison page (first one is the player, others are linked)
-ON={'robot-vacuums':[37,4,1],'video-doorbells':[3],'e-readers':[5],'jump-starters':[30,6],'ice-cream-makers':[13],'carpet-cleaners':[19,18],'bidets':[32]}
+ON={'wireless-earbuds':[38],'robot-vacuums':[37,4,1],'video-doorbells':[3],'e-readers':[5],'jump-starters':[30,6],'ice-cream-makers':[13],'carpet-cleaners':[19,18],'bidets':[32]}
