@@ -1,321 +1,167 @@
 {
- "id": "ep12",
+ "id": "ep40",
  "series": "Verdict Picks Toon",
- "episode": "Episode 12 · Best smart glasses of 2026",
+ "episode": "Episode 40 · Best smart glasses",
  "ai_art": true,
- "title": "Three Kinds of Glasses",
- "subtitle": "Sam wants to film Biscuit without a phone in his hand. The first question is which kind of smart glasses.",
- "end": "Which kind is yours? Ten pairs, compared below.",
+ "title": "What the Glasses Heard",
+ "subtitle": "Grandma June asks her new glasses a few private questions. They remember every one.",
+ "end": "Which pair to buy, what to wait for, and the settings to change first: all below.",
+ "style": "Cozy winter palette: butter yellow, warm cream, coral red, soft lavender, a little navy.",
  "panels": [
   {
    "gap": 120,
    "full": true,
    "art": {
     "size": "1024x1536",
-    "prompt": "A sunny autumn dog park with orange leaves. Sam stands holding a plain smartphone up at arm's length, trying to film, frowning, while Biscuit the beagle puppy leaps mid-air after a ball, already half out of frame. Medium-wide shot, the upper third is soft blue sky and tree tops. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
     "cast": [
-     "sam",
-     "biscuit"
-    ]
-   },
-   "items": [
-    {
-     "t": "narr",
-     "text": "Saturday at the dog park.",
-     "x": 30,
-     "y": 30,
-     "w": 380,
-     "dark": true
-    },
-    {
-     "t": "say",
-     "who": "sam",
-     "text": "Every great jump, I'm still unlocking my phone.",
-     "x": 480,
-     "y": 150,
-     "w": 440
-    }
-   ]
-  },
-  {
-   "gap": 220,
-   "full": true,
-   "art": {
-    "size": "1536x1024",
-    "prompt": "Evening, a cozy apartment. Close-up on a wooden coffee table: three different generic unbranded pairs of eyeglasses laid side by side: one with thick plain black frames and a tiny round lens dot at one corner, one thin wire frame with clear lenses, one chunky pair with dark tinted lenses and a thin short cable coiled next to it. Warm lamp light, shallow depth of field. No people, no logos. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color)."
-   },
-   "items": [
-    {
-     "t": "narr",
-     "text": "The search said \"smart glasses.\" The results showed three very different things.",
-     "x": 30,
-     "y": 24,
-     "w": 660
-    }
-   ]
-  },
-  {
-   "gap": 200,
-   "full": true,
-   "art": {
-    "size": "1024x1536",
-    "prompt": "Sam sits on a sofa with a plain laptop on his knees (the back of the lid matte gray, no emblem), seen from the side so the blank screen glow lights his confused face, one hand scratching his head. Biscuit sleeps curled on a cushion beside him. Cozy evening room; the upper third is a plain warm wall. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
-    "cast": [
-     "sam",
-     "biscuit"
-    ]
+     "june",
+     "jo"
+    ],
+    "prompt": "In a cozy old-fashioned kitchen with a plain soft butter-yellow wall above: Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan) who WEARS big bold thick black square eyeglasses ON HER FACE, both eyes looking through the lenses (the black frames are the most important object in the picture, plain, unbranded; no other glasses or chain hang from her neck), whispers a secret behind her cupped hand, leaning over a freshly baked apple pie, sly smile, eyes sideways; behind her Jo (exactly as in her character sheet: fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) stands in the doorway staring at a plain phone in her hand with a completely blank screen, mouth wide open in shock, one hand gripping her own hair. Funny, dramatic low angle. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
    },
    "items": [
     {
      "t": "say",
-     "who": "sam",
-     "text": "This pair has a camera. This one has a screen. This one plays movies?",
-     "x": 420,
+     "who": "jo",
+     "text": "Grandma! It SAVED that!",
+     "x": 400,
      "y": 40,
-     "w": 460
-    },
-    {
-     "t": "say",
-     "who": "sam",
-     "text": "Which one films a beagle?",
-     "x": 470,
-     "y": 240,
-     "w": 380
+     "w": 560,
+     "size": 36,
+     "kind": "shout"
     }
-   ]
-  },
-  {
-   "gap": 560,
-   "full": true,
-   "art": {
-    "size": "1024x1024",
-    "prompt": "Comedic super-deformed chibi version of Sam in shock, eyes as huge white circles, mouth wide open, hands on cheeks, tiny body, bright yellow background with radiating burst lines. Funny reaction panel. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
-    "cast": [
-     "sam"
-    ]
-   },
-   "items": [
-    {
-     "t": "say",
-     "who": "sam",
-     "kind": "shout",
-     "text": "THERE ARE THREE KINDS?!",
-     "x": 380,
-     "y": 40,
-     "w": 580,
-     "size": 42
-    }
-   ]
-  },
-  {
-   "gap": 160,
-   "full": true,
-   "art": {
-    "size": "1024x1536",
-    "prompt": "Vera makes a confident entrance in a bright tidy living room, one hand raised presenting three glowing holographic icons floating in a row: a simple eyeglasses outline with a small camera dot, an eyeglasses outline with a small glowing rectangle in one lens, and an eyeglasses outline with a large floating screen rectangle in front of it. Dynamic pose, sparkles of light. The top third is a plain bright wall. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
-    "cast": [
-     "vera"
-    ]
-   },
-   "items": [
-    {
-     "t": "say",
-     "who": "vera",
-     "text": "Camera glasses take photos and answer out loud. No screen.",
-     "x": 420,
-     "y": 50,
-     "w": 460
-    },
-    {
-     "t": "say",
-     "who": "vera",
-     "text": "Display glasses add text in the lens. XR glasses are a movie screen on a cable.",
-     "x": 420,
-     "y": 240,
-     "w": 470,
-     "size": 24
-    }
-   ]
-  },
-  {
-   "gap": 160,
-   "h": 440,
-   "bg": "board",
-   "items": [
-    {
-     "t": "card",
-     "x": 40,
-     "y": 40,
-     "w": 640,
-     "size": 23,
-     "title": "Pick the kind first, then the pair",
-     "color": "#1B2A41",
-     "rows": [
-      [
-       "Camera + AI",
-       "Ray-Ban Meta Gen 2, $379 list",
-       "#1E8E5A"
-      ],
-      [
-       "Text in the lens",
-       "Rokid Glasses, $699",
-       "#1E8E5A"
-      ],
-      [
-       "Movie screen",
-       "Viture Luma Pro, $499 list",
-       "#1E8E5A"
-      ],
-      [
-       "No camera at all",
-       "Even Realities G2, $599",
-       "#1B2A41"
-      ]
-     ]
-    },
-    {
-     "t": "text",
-     "text": "Makers' list prices; Rokid's store price on Nov 29, 2026.",
-     "x": 360,
-     "y": 350,
-     "w": 640,
-     "size": 19,
-     "color": "#555"
-    }
-   ]
-  },
-  {
-   "gap": 160,
-   "full": true,
-   "art": {
-    "size": "1024x1024",
-    "prompt": "Sam stands holding his plain closed laptop against his chest, hopeful; Vera stands beside him with a calm half-smile, one finger raised as if making a point. Biscuit sits at their feet looking up. Bright living room, the upper part is calm empty wall space of the same room. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
-    "cast": [
-     "sam",
-     "vera",
-     "biscuit"
-    ]
-   },
-   "items": [
-    {
-     "t": "say",
-     "who": "sam",
-     "text": "So for Biscuit videos, camera glasses.",
-     "x": 200,
-     "y": 14,
-     "w": 360
-    },
-    {
-     "t": "say",
-     "who": "vera",
-     "text": "Right. And this week, check the sale price against the list price.",
-     "x": 590,
-     "y": 14,
-     "w": 380,
-     "size": 25
-    }
-   ]
-  },
-  {
-   "gap": 160,
-   "h": 440,
-   "bg": "board",
-   "items": [
-    {
-     "t": "card",
-     "x": 40,
-     "y": 40,
-     "w": 640,
-     "size": 23,
-     "title": "Cyber Monday week: list vs. seen",
-     "color": "#1B2A41",
-     "rows": [
-      [
-       "Ray-Ban Meta Gen 2",
-       "$379 → $284",
-       "#1E8E5A"
-      ],
-      [
-       "Oakley Meta Vanguard",
-       "$499 → $424",
-       "#1E8E5A"
-      ],
-      [
-       "Ray-Ban Meta Gen 3",
-       "$449, no cut",
-       "#C9781B"
-      ]
-     ]
-    },
-    {
-     "t": "text",
-     "text": "Meta.com sale Nov 20–30 (vr.org, Nov 28); Gen 3 excluded (9to5Google, Nov 17, 2026).",
-     "x": 360,
-     "y": 330,
-     "w": 640,
-     "size": 19,
-     "color": "#555"
-    }
-   ]
+   ],
+   "motion": "Grandma June whispers behind her cupped hand and wiggles her eyebrows; behind her Jo looks up from the phone, freezes, and slaps a hand to her head."
   },
   {
    "gap": 520,
    "full": true,
    "art": {
     "size": "1536x1024",
-    "prompt": "A few days later, inside a small bright neighborhood cafe. Sam, wearing generic plain thick black eyeglasses frames, stands at the counter holding Biscuit on a leash; a friendly barista behind the counter points politely at her own eye with a questioning smile. Sam touches the frame, slightly embarrassed. Warm morning light, the upper third is the cafe's plain wall. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
     "cast": [
-     "sam",
-     "biscuit"
-    ]
+     "june"
+    ],
+    "prompt": "Morning in a cozy old-fashioned kitchen with a plain soft butter-yellow wall above: Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan) who WEARS big bold thick black square eyeglasses ON HER FACE, both eyes looking through the lenses (the black frames are the most important object in the picture, plain, unbranded; no other glasses or chain hang from her neck), hides behind a lace curtain at the window, peeking out like a spy, one finger on the temple of her eyeglasses frames, whispering; a watering can forgotten in her other hand is dripping on the floor. No other people. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
    },
    "items": [
     {
      "t": "narr",
-     "text": "A few days later.",
+     "text": "That morning.",
      "x": 30,
-     "y": 30,
-     "w": 280,
-     "dark": true
+     "y": 18,
+     "w": 300
     },
     {
      "t": "say",
-     "who": "sam",
-     "text": "Oh! They're not recording. I'll take them off.",
-     "x": 560,
-     "y": 40,
-     "w": 400
+     "who": "june",
+     "text": "Hey, glasses. Is Walter next door single?",
+     "x": 590,
+     "y": 12,
+     "w": 400,
+     "size": 23
     }
-   ]
+   ],
+   "motion": "Grandma June peeks around the curtain, ducks back quickly, then peeks again; the watering can drips on the floor."
   },
   {
-   "gap": 160,
+   "gap": 220,
    "full": true,
    "art": {
     "size": "1536x1024",
-    "prompt": "Vera sits at a tidy desk explaining with an open palm, friendly and patient. On the desk: a pair of generic plain thick black eyeglasses frames lying folded next to a small plain charging case, and a closed plain notebook. Soft daylight, the upper part is calm empty wall space. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
+    "cast": [
+     "june"
+    ],
+    "prompt": "In a cozy old-fashioned kitchen with a plain soft butter-yellow wall above: Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan) who WEARS big bold thick black square eyeglasses ON HER FACE, both eyes looking through the lenses (the black frames are the most important object in the picture, plain, unbranded; no other glasses or chain hang from her neck), practices a flirty wave in front of a small round hand mirror propped on the table next to a freshly baked pie, chin on her hand, dreamy, cheeks very pink. No other people. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "june",
+     "text": "And does he like pie?",
+     "x": 590,
+     "y": 18,
+     "w": 340,
+     "size": 23
+    }
+   ],
+   "motion": "Grandma June gives the mirror a tiny flirty wave, giggles, and pats her curls into place."
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
     "cast": [
      "vera"
-    ]
+    ],
+    "prompt": "Dynamic impact panel, square: Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top, light fair skin, no glasses) seen from the waist up, leaning in, playful but firm, holding up plain generic thick black eyeglasses frames, unbranded, by one temple between two fingers like a piece of evidence, eyebrow raised. Behind her one single uninterrupted radial burst of warm yellow and coral light lines spreading from the center to every edge, the burst reaching all the way to the top edge; her head is in the middle of the picture with only burst lines above it. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos."
    },
    "items": [
     {
      "t": "say",
      "who": "vera",
-     "text": "Change the privacy settings on day one. And carry the case.",
-     "x": 30,
-     "y": 16,
-     "w": 360,
-     "size": 24
+     "text": "It can keep your voice for a YEAR!",
+     "x": 400,
+     "y": 52,
+     "w": 660,
+     "size": 27,
+     "kind": "shout"
     },
     {
-     "t": "say",
-     "who": "vera",
-     "text": "Meta rates the Gen 2 at up to 8 hours. The warranty is one year.",
-     "x": 30,
-     "y": 136,
-     "w": 360,
-     "size": 22
+     "t": "sfx",
+     "text": "!!",
+     "x": 90,
+     "y": 660,
+     "size": 100,
+     "rot": -8
+    }
+   ],
+   "motion": "Vera dangles the glasses by one temple and lets them swing like a pendulum, raises an eyebrow at the viewer; the light rays spin slowly behind her."
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "What Meta keeps from its glasses (US)",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Your talks with Meta AI",
+       "up to 1 year",
+       "#C9781B"
+      ],
+      [
+       "A switch to stop that",
+       "none",
+       "#C9781B"
+      ],
+      [
+       "Cloud copies of photos",
+       "up to 30 days",
+       "#C9781B"
+      ],
+      [
+       "Photos you just take",
+       "stay on the glasses",
+       "#1E8E5A"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Meta voice privacy notice, effective Dec 16, 2026; Engadget, Oct 25, 2026. Photos stay on the glasses until you import them.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
     }
    ]
   },
@@ -323,62 +169,254 @@
    "gap": 560,
    "full": true,
    "art": {
-    "size": "1024x1536",
-    "prompt": "Golden late-afternoon light at the autumn dog park. Sam, wearing generic plain thick black eyeglasses frames, both hands free and open in delight, laughs as Biscuit the beagle puppy leaps joyfully toward him through a pile of orange leaves. The upper third is sky and tree tops. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
+    "size": "1536x1024",
     "cast": [
-     "sam",
-     "biscuit"
-    ]
+     "jo",
+     "june"
+    ],
+    "prompt": "In a cozy living room with a plain soft butter-yellow wall above: Jo (exactly as in her character sheet: fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) sits on a sofa reading aloud from a plain phone with a blank screen, trying very hard not to laugh; next to her Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan), without any eyeglasses on her face, hides behind a big sofa cushion with only her curls and mortified eyes showing over it. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
    },
    "items": [
     {
      "t": "say",
-     "who": "sam",
-     "text": "Got the whole jump. Both hands free.",
-     "x": 420,
-     "y": 40,
-     "w": 420
+     "who": "jo",
+     "text": "\"What does Walter smell like?\"",
+     "x": 215,
+     "y": 14,
+     "w": 370,
+     "size": 23
     },
     {
-     "t": "narr",
-     "text": "Outdoors and in public: fine. Indoors: ask first.",
-     "x": 30,
-     "y": 1080,
-     "w": 440,
-     "dark": true
+     "t": "say",
+     "who": "june",
+     "text": "I was gathering facts!",
+     "x": 650,
+     "y": 18,
+     "w": 280,
+     "size": 23
     }
-   ]
+   ],
+   "motion": "Jo reads from the phone and her shoulders shake with laughter; Grandma June sinks lower and lower behind the cushion."
   },
   {
    "gap": 220,
    "full": true,
    "art": {
     "size": "1536x1024",
-    "prompt": "Wide warm group shot in Sam's living room at dusk: Sam (warm brown skin, short dark curly hair, mustard-yellow hoodie, exactly as in his character sheet) sits on the sofa smiling at a plain phone, Biscuit the beagle puppy asleep on his lap; Vera stands nearby giving a friendly wave to the viewer. String lights in the window. Full-bleed single image, edge to edge, no split frames, no bands. The upper part of the picture is calm empty space that belongs to the same room or sky (it continues upward without any line, band, frame or change of color).",
     "cast": [
-     "sam",
-     "biscuit",
+     "june",
      "vera"
-    ]
+    ],
+    "prompt": "In a cozy old-fashioned kitchen with a plain soft butter-yellow wall above: Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan), without any eyeglasses on her face, stuffs plain generic thick black eyeglasses frames deep into a big plain cookie jar full of cookies, looking around like a thief; Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top, light fair skin, no glasses) stands beside her with arms folded, amused, shaking her head. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
    },
    "items": [
     {
-     "t": "narr",
-     "text": "Kind first, rules second, price third. Verdict Picks compares ten smart glasses below.",
-     "x": 30,
-     "y": 24,
-     "w": 740
+     "t": "say",
+     "who": "june",
+     "text": "There. They can't hear me now.",
+     "x": 225,
+     "y": 12,
+     "w": 380,
+     "size": 23
     },
     {
      "t": "say",
      "who": "vera",
-     "text": "Find your row in the table.",
-     "x": 640,
-     "y": 340,
-     "w": 300,
-     "size": 24
+     "text": "The log isn't in there.",
+     "x": 655,
+     "y": 18,
+     "w": 280,
+     "size": 23
+    }
+   ],
+   "motion": "Grandma June pushes the glasses deeper into the cookie jar and presses the lid down with both hands; Vera slowly shakes her head and smiles."
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Four fixes in the Meta AI app",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "\"Hey Meta\"",
+       "turn it off",
+       "#1E8E5A"
+      ],
+      [
+       "Voice activity log",
+       "delete it",
+       "#1E8E5A"
+      ],
+      [
+       "Store visual data",
+       "turn it off",
+       "#1E8E5A"
+      ],
+      [
+       "Cloud media",
+       "turn it off",
+       "#1E8E5A"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Paths as Engadget lists them, Oct 25, 2026. With the wake word off, you can still use the buttons to take photos.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
     }
    ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "june",
+     "jo",
+     "vera"
+    ],
+    "prompt": "In a cozy old-fashioned kitchen with a plain soft butter-yellow wall above: Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan), without any eyeglasses on her face, dramatically raises one finger high above a plain phone with a blank screen lying on the table, like a pianist before the last note, eyes shut; Jo (exactly as in her character sheet: fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) and Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top, light fair skin, no glasses) lean in on both sides, holding their breath, fists clenched in excitement. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Goodbye, evidence.",
+     "x": 225,
+     "y": 18,
+     "w": 300,
+     "size": 23
+    },
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "Every last pie question!",
+     "x": 650,
+     "y": 16,
+     "w": 300,
+     "size": 23
+    }
+   ],
+   "motion": "Grandma June brings her finger down onto the phone with great drama; Jo and Vera throw their arms up and cheer."
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Still worth wearing? The short version",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Ray-Ban Meta Gen 2",
+       "12MP photos, 3K video",
+       "#1E8E5A"
+      ],
+      [
+       "Meta's battery claim",
+       "8 hours, mixed use",
+       "#1E8E5A"
+      ],
+      [
+       "Reviewers, heavy use",
+       "about 5 hours",
+       "#C9781B"
+      ],
+      [
+       "Weak spot",
+       "charging faults",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Meta's spec page; Android Central, Oct 26, 2025, and Gizmodo, Oct 7, 2026; Best Buy review summary, Nov 2026, and Meta's forum.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "june",
+     "jo",
+     "vera"
+    ],
+    "prompt": "A snowy front garden path with a plain pale winter sky above: Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan), without any eyeglasses on her face, wearing a red scarf, stands proudly on the doorstep of a plain wooden front door holding a pie with both hands, about to ring; behind a snowy hedge at the side Jo (exactly as in her character sheet: fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) and Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top, light fair skin, no glasses) crouch and spy on her, delighted. Nobody else. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "june",
+     "text": "This one, I ask in person.",
+     "x": 590,
+     "y": 12,
+     "w": 340,
+     "size": 23
+    }
+   ],
+   "motion": "Grandma June straightens her scarf, lifts her chin and rings the doorbell; behind the hedge Jo and Vera duck down and pop up again."
+  },
+  {
+   "gap": 520,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "vera",
+     "june",
+     "jo"
+    ],
+    "prompt": "Happy ending, medium shot, the characters in the lower two thirds. In a cozy old-fashioned kitchen with a plain soft butter-yellow wall above: Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top, light fair skin, no glasses) smiles and points toward the viewer; Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan), without any eyeglasses on her face, twirls in the middle holding up a completely empty pie dish like a trophy, blushing, overjoyed; Jo (exactly as in her character sheet: fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) laughs and claps behind them. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Send this to anyone with new smart glasses!",
+     "x": 225,
+     "y": 8,
+     "w": 390,
+     "size": 21
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "He likes apple!",
+     "x": 650,
+     "y": 18,
+     "w": 240,
+     "size": 21
+    }
+   ],
+   "motion": "Grandma June twirls once with the empty pie dish held high; Vera points at the viewer and winks; Jo claps."
   }
  ]
 }

@@ -1,32 +1,36 @@
 {
- "music_seed": 52,
+ "music_seed": 40,
  "words": 80,
- "title": "Which Smart Glasses Film a Beagle? There Are THREE Kinds 🕶️ | Verdict Picks Toon Ep.12 #Shorts",
- "description": "Sam keeps missing Biscuit's best jumps while he unlocks his phone.\nHe searches \"smart glasses\" and finds three very different things.\n\nVerdict Picks Toon, Episode 12. Our full smart glasses guide (Ray-Ban Meta vs Meta Display, Rokid, Xreal, Even Realities), with the Cyber Monday price table and the privacy checklist:\nhttps://acts39.blogspot.com/2026/09/best-smart-glasses-2026.html\n\nFacts in this Short: camera glasses take photos and answer out loud with no screen; display glasses add text in the lens; XR glasses are a movie screen on a cable. One pair per kind: Ray-Ban Meta Gen 2 ($379 list), Rokid Glasses ($699 at Rokid's store, November 29, 2026), Viture Luma Pro ($499 list) and, with no camera at all, Even Realities G2 ($599) (makers' list prices). Cyber Monday week on Meta.com (sale November 20 to 30, per vr.org, November 28): Ray-Ban Meta Gen 2 $379 to $284, Oakley Meta Vanguard $499 to $424; the Ray-Ban Meta Gen 3 stays at $449, excluded from the sale (9to5Google, November 17, 2026). Meta rates the Gen 2 at up to 8 hours; the warranty is one year.\n\nCharacters and scenes are fictional. Art and voices generated with Google Gemini (AI); story, lettering and facts by Verdict Picks. Not sponsored by any brand. Our guides contain affiliate links: as an Amazon Associate we earn from qualifying purchases.\n\n#Shorts #SmartGlasses #RayBanMeta #CyberMonday #Webtoon",
+ "title": "Ray-Ban Meta Glasses: They Can Keep Your Voice for a Year! 🕶️🤫",
+ "description": "Grandma June asks her new smart glasses about the man next door. Then Jo finds the list.\n\nWhich smart glasses to buy, which to wait for, and the settings to change on day one:\nhttps://acts39.blogspot.com/2026/09/best-smart-glasses-2026.html\n\nFacts in this Short: Meta's voice privacy notice (effective December 16, 2026) says voice interactions with its AI glasses, audio included, are stored for up to one year unless you delete them sooner. US users can't turn that storage off (Engadget, October 25, 2026), but can delete recordings under Glasses privacy > Voice activity log and turn off \"Hey Meta\". Photos you take stay on the glasses until you import them. Ray-Ban Meta Gen 2: 12MP photos, 3K video, 8 hours of mixed use by Meta's claim, about 5 hours in reviewers' heavy use (Android Central, Gizmodo).\n\nCharacters and scenes are fictional. Art and voices generated with Google Gemini (AI); story, lettering and facts by Verdict Picks. Not sponsored by any brand. Our guides contain affiliate links: as an Amazon Associate we earn from qualifying purchases.\n\n#Shorts #SmartGlasses #RayBanMeta #Privacy #TechTips",
  "band": "Full review & today's price: acts39.blogspot.com",
  "thumb": {
-  "art": "Comic scene in a sunny autumn dog park with orange leaves. The top 40 percent of the image is only a plain soft sky-blue autumn sky with no objects. Below that: Sam (a man with warm brown skin and short dark curly hair, clean-shaven, in his mustard-yellow hoodie, exactly as in his character sheet), seen from the waist up, his whole face visible, eyes huge in comic shock, holds up three different generic unbranded pairs of eyeglasses fanned out in one hand like playing cards (one thick black frame with a tiny round dot at the corner, one thin frame with a faint green glow in one lens, one dark sunglasses pair with a short cable dangling); Biscuit the beagle puppy leaps mid-air after a ball beside him, ears flying. Bright warm colors, dynamic diagonal composition, funny. No logos. Keep the upper 40 percent of the image simpler.",
+  "art": "Comic scene in a cozy old-fashioned kitchen. The top 40 percent of the image is only a plain soft butter-yellow wall with no objects. Below that: Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan) who WEARS big bold thick black square eyeglasses ON HER FACE, both eyes looking through the lenses (the black frames are the most important object in the picture, plain, unbranded; no other glasses or chain hang from her neck), whispers a secret behind her cupped hand with a sly smile, looking at the viewer; behind her Jo (exactly as in her character sheet: fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) stares at a plain phone with a blank screen in total shock, mouth wide open. Funny, dramatic. No logos, no text.",
   "cast": [
-   "sam",
-   "biscuit"
+   "june",
+   "jo"
   ],
   "lines": [
-   "THREE KINDS",
-   "OF GLASSES?!"
+   "YOUR GLASSES",
+   "KEPT THAT!"
   ],
   "accent": "#FFD23F",
-  "badge": "EP.12"
+  "badge": "EP.40",
+  "motion": "Grandma June whispers behind her cupped hand and glances around slyly; Jo behind her looks at the phone, jumps in shock and points at the glasses."
  },
  "tags": [
-  "smart glasses",
-  "best smart glasses 2026",
   "Ray-Ban Meta",
+  "smart glasses",
+  "Meta glasses privacy",
   "Ray-Ban Meta Gen 2",
-  "Meta Ray-Ban Display",
-  "Rokid Glasses",
-  "Even Realities G2",
-  "XR glasses",
-  "Cyber Monday smart glasses",
+  "best smart glasses 2026",
+  "Hey Meta off",
+  "voice recordings",
+  "AI glasses",
+  "smart glasses settings",
+  "Meta AI",
+  "privacy settings",
+  "tech tips",
   "webtoon",
   "buying guide",
   "스마트 안경",
@@ -35,26 +39,26 @@
   "gafas inteligentes",
   "lunettes connectées",
   "smarte Brille",
-  "óculos inteligentes",
-  "智能眼镜"
+  "óculos inteligentes"
  ],
- "hook": "Ray-Ban Meta glasses for $284, but there are three kinds, and the wrong one is the top regret.",
+ "hook": "Your smart glasses can keep your voice for a year!",
  "short_facts": [
-  "In Best Buy's review summary for the Ray-Ban Meta Gen 2, the first praise theme is the photos and video.",
-  "Comfort and battery both show up as loved in those Best Buy summaries.",
-  "The most common gripe is charging, with Best Buy flagging charging/case issues and warranty frustrations.",
-  "The Ray-Ban Meta Gen 2 is $284 at Meta.com, Best Buy and Sunglass Hut through Cyber Monday, November 30, 2026.",
-  "That sale price is $165 less than the Gen 3."
+  "Meta stores what you say to the assistant in its glasses for up to one year.",
+  "In the US there is no switch to stop that storage, but you can delete the voice activity log.",
+  "You can turn off \"Hey Meta\" and still take photos with the button.",
+  "The Ray-Ban Meta Gen 2 takes 12 megapixel photos; Meta claims 8 hours, reviewers got about 5 in heavy use."
  ],
  "short_panels": [
   1,
   2,
+  3,
   4,
-  5,
+  6,
   7,
   8,
-  11,
+  9,
   12
  ],
- "plan": "content rules 2026-12-06 (daily/toon-episodes.md)"
+ "plan": "content rules 2026-12-06 (daily/toon-episodes.md); moving panels",
+ "hook_type": "trap"
 }

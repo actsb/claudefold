@@ -2,51 +2,71 @@
  [
   {
    "who": "narrator",
-   "text": "Which kind of smart glasses? Ray-Ban Meta Gen 2 is $284 at Best Buy, $165 less than the Gen 3!"
+   "text": "Your glasses can keep your voice for a year!"
   }
  ],
  [
   {
-   "who": "sam",
-   "text": "I'm still unlocking my phone!"
-  }
- ],
- [],
- [
-  {
-   "who": "sam",
-   "text": "There are three kinds?!"
+   "who": "jo",
+   "text": "Grandma! It saved that!"
   }
  ],
  [
   {
-   "who": "vera",
-   "text": "Camera glasses take photos. No screen."
+   "who": "june",
+   "text": "Is Walter next door single?"
   }
  ],
  [
   {
-   "who": "sam",
-   "text": "Perfect for Biscuit videos."
+   "who": "june",
+   "text": "And does he like pie?"
   }
  ],
  [
   {
    "who": "narrator",
-   "text": "Best Buy owners praise the video and comfort, but flag charging case issues."
+   "text": "Meta stores what you say for up to one year."
   }
  ],
  [
   {
-   "who": "sam",
-   "text": "Got the jump!"
+   "who": "jo",
+   "text": "What does Walter smell like?"
+  },
+  {
+   "who": "june",
+   "text": "I was gathering facts!"
   }
  ],
- [],
+ [
+  {
+   "who": "june",
+   "text": "There. They can't hear me."
+  }
+ ],
  [
   {
    "who": "narrator",
-   "text": "See the full table and our pick on Verdict Picks: tap Prof H Lab, then the Verdict Picks link, to ask..."
+   "text": "Just delete the voice activity log."
+  }
+ ],
+ [
+  {
+   "who": "jo",
+   "text": "Goodbye, evidence."
+  }
+ ],
+ [
+  {
+   "who": "june",
+   "text": "He likes apple!"
+  }
+ ],
+ [
+  {
+   "who": "narrator",
+   "text": "See the full table and our pick on Verdict Picks: tap Prof H Lab, then the Verdict Picks link. Because..."
   }
  ]
 ]

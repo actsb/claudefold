@@ -10,6 +10,14 @@ Blogger uses this text for each post's `<meta name="description">` and its share
 
 Every description is 150 characters or fewer (Blogger's limit). Newest first; the daily Routine adds each new post at the top of the list.
 
+## Best Smart Glasses 2026: Buy Now or Wait for CES? Real Battery, Lens and Case Cost
+
+https://acts39.blogspot.com/2026/09/best-smart-glasses-2026.html
+
+```text
+Which smart glasses to buy now, which to wait on until CES, real battery hours, cost with prescription lenses, and four settings to change.
+```
+
 ## Is My Air Fryer Recalled? 2026 Model List: Cosori, Gourmia, Insignia, PowerXL, Ninja
 
 https://acts39.blogspot.com/2026/12/air-fryer-recalls-2026.html
@@ -409,13 +417,5 @@ https://acts39.blogspot.com/2026/09/best-portable-power-stations-2026.html
 
 ```text
 Anker SOLIX C1000 Gen 2 vs EcoFlow, Jackery, BLUETTI: measured watt-hours, cost per usable Wh, what fails first and a December buy-or-wait call.
-```
-
-## Best Smart Glasses of 2026: Ray-Ban Meta vs Meta Display, Rokid, Xreal, Even Realities
-
-https://acts39.blogspot.com/2026/09/best-smart-glasses-2026.html
-
-```text
-Best smart glasses of 2026: Ray-Ban Meta for photos and AI, Rokid Glasses for a screen in the lens, Xreal One Pro for movies on a plane.
 ```
 

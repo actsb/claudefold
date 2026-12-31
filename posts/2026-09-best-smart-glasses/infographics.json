@@ -1,1 +1,116 @@
-[]
+[
+ {
+  "type": "steps",
+  "name": "settings",
+  "title": "Meta glasses: fix these on day one",
+  "sub": "In the Meta AI app, about five minutes",
+  "footer": "Menu names: Engadget, Oct 25, 2026. Voice storage: Meta notice effective Dec 16, 2026.",
+  "items": [
+   {
+    "head": "Hey Meta",
+    "body": "Your glasses, Meta AI, Hey Meta: off."
+   },
+   {
+    "head": "Voice log",
+    "body": "Glasses privacy, Voice activity log: delete."
+   },
+   {
+    "head": "Visual data",
+    "body": "Meta AI, Store visual data from AI experiences: off."
+   },
+   {
+    "head": "Cloud media",
+    "body": "Glasses privacy, Cloud media: off."
+   },
+   {
+    "head": "Update",
+    "body": "Device settings, Updates: check."
+   },
+   {
+    "head": "Calendar",
+    "body": "Delete the voice log again every month."
+   }
+  ]
+ },
+ {
+  "type": "matrix",
+  "name": "battery",
+  "title": "Claimed vs reported battery",
+  "sub": "Hours on one charge, and what the reviewer was doing",
+  "footer": "Android Central, Gizmodo, TestDevLab, Notebookcheck, IBTimes and DC Rainmaker; makers' claims. Read Dec 31, 2026.",
+  "columns": [
+   {
+    "head": "Glasses",
+    "w": 330
+   },
+   {
+    "head": "Claimed",
+    "w": 200
+   },
+   {
+    "head": "Reported",
+    "w": 250
+   },
+   {
+    "head": "Doing what",
+    "w": 280
+   }
+  ],
+  "rows": [
+   {
+    "verdict": "ok",
+    "cells": [
+     "Ray-Ban Meta Gen 2",
+     "8 h",
+     "About 5 h",
+     "Heavy mixed use"
+    ]
+   },
+   {
+    "verdict": "ok",
+    "cells": [
+     "Ray-Ban Meta Gen 3",
+     "9 h",
+     "Over 6 h",
+     "Music"
+    ]
+   },
+   {
+    "verdict": "ok",
+    "cells": [
+     "Meta Ray-Ban Display",
+     "6 h",
+     "4.9 h",
+     "Audio only"
+    ]
+   },
+   {
+    "verdict": "ok",
+    "cells": [
+     "Rokid Style",
+     "12 h",
+     "6 h",
+     "Music"
+    ]
+   },
+   {
+    "verdict": "ok",
+    "cells": [
+     "Even Realities G2",
+     "Up to 2 days",
+     "About 11 h",
+     "Nonstop translation"
+    ]
+   },
+   {
+    "verdict": "no",
+    "cells": [
+     "Oakley Vanguard",
+     "9 h",
+     "About 90 min",
+     "Heavy 3K filming"
+    ]
+   }
+  ]
+ }
+]
