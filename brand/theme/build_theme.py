@@ -134,7 +134,7 @@ def baked(ps):
     rows = [[p["url"].replace(SITE, ""), p["title"], p["img"].replace(PAGES + "brand/photos/", "~"), p["cat"], p["sort"], [l for l in p["labels"] if l not in ("Amazon Finds", "Best Sellers")], p["dir"], p["fit"], p.get("at", 0)] for p in ps]
     return json.dumps(rows, ensure_ascii=True, separators=(",", ":"))
 
-def js(ps=None): return (HERE / "theme.js").read_text("utf-8").replace("__POSTS__", baked(ps or posts())).replace("__PAGES__", PAGES).replace("__CATS__", json.dumps([{k: c[k] for k in ("id", "name", "labels")} for c in CATS], ensure_ascii=True))
+def js(ps=None): return (HERE / "theme.js").read_text("utf-8").replace("__POSTS__", baked(ps or posts())).replace("__PAGES__", PAGES).replace("__COVERS__", json.dumps(json.loads((ROOT / "brand/real-covers.json").read_text("utf-8"))["covers"], ensure_ascii=True, separators=(",", ":"))).replace("__CATS__", json.dumps([{k: c[k] for k in ("id", "name", "labels")} for c in CATS], ensure_ascii=True))
 FONT = "<link href='https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&amp;display=swap' rel='stylesheet'/>"
 
 def theme():

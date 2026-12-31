@@ -16,10 +16,11 @@ function catOf(labels){
   return byId('tech')}
 
 /* pictures are real photos only: a cover listed in brand/real-covers.json, or a photo chosen in photos.json; otherwise none */
-var RC={};
+var RC=__COVERS__;
 function shot(p){
   var c=p.dir&&RC['posts/'+p.dir];
-  if(c)return {s:PG+'posts/'+p.dir+'/images/cover.jpg?v='+encodeURIComponent(c.v||1),f:'',c:c.credit||''};
+  /* our own photo of the exact product beats a cover that only shows the topic */
+  if(c&&!(c.subject==='topic'&&p.img))return {s:PG+'posts/'+p.dir+'/images/cover.jpg?v='+encodeURIComponent(c.v||1),f:'',c:c.credit||''};
   return p.img?{s:p.img,f:p.fit||'',c:''}:null}
 function pic(p){
   var x=shot(p);if(!x)return null;
@@ -186,11 +187,12 @@ if(post){var onS=function(){var p=$('.post-body').getBoundingClientRect(),f=$('.
 $('.hd-find').addEventListener('click',function(e){var s=$('.hd-s');e.preventDefault();s.hidden=!s.hidden;if(!s.hidden)$('input',s).focus()});
 var q=$('.srch input[data-q]');if(q)q.value=q.getAttribute('data-q');
 
-/* start once the list of real covers is known, or after 0.6 seconds without it */
-(function(){var ran=0,c;function run(){if(!ran++)go()}
-  try{c=JSON.parse(sessionStorage.getItem('vp-rc'))}catch(e){}
-  if(c&&Date.now()-c.t<9e5){RC=c.d;return run()}
-  setTimeout(run,600);
-  fetch(PG+'brand/real-covers.json').then(function(r){return r.ok?r.json():{}}).then(function(j){RC=j.covers||{};
-    try{sessionStorage.setItem('vp-rc',JSON.stringify({t:Date.now(),d:RC}))}catch(e){}if(ran)go();else run()}).catch(run)})();
+/* start with the covers known when the theme was built, then look for newer ones.
+   GitHub Pages serves media only, so the list is read from the public repository itself */
+go();
+(function(){var c;try{c=JSON.parse(sessionStorage.getItem('vp-rc'))}catch(e){}
+  function use(d){if(d&&Object.keys(d).length&&JSON.stringify(d)!==JSON.stringify(RC)){RC=d;go()}}
+  if(c&&Date.now()-c.t<9e5)return use(c.d);
+  fetch('https://raw.githubusercontent.com/actsb/claudefold/claude/sharp-lovelace-n7vhzq/brand/real-covers.json').then(function(r){return r.ok?r.json():{}}).then(function(j){
+    try{sessionStorage.setItem('vp-rc',JSON.stringify({t:Date.now(),d:j.covers}))}catch(e){}use(j.covers)}).catch(function(){})})();
 })();
