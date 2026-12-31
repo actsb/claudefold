@@ -7,7 +7,7 @@
 <b:include data='blog' name='all-head-content'/>
 <meta content='max-image-preview:large' name='robots'/>
 <meta content='summary_large_image' name='twitter:card'/>
-<meta content='#1B2A41' name='theme-color'/>
+<meta content='#15171C' name='theme-color'/>
 <!--VP-HEAD-EXTRA-->
 <link href='https://fonts.gstatic.com' rel='preconnect'/>
 {{FONT}}
@@ -15,7 +15,7 @@
 {{CSS}}
 ]]></b:skin>
 <b:template-skin><![CDATA[
-body#layout .hd,body#layout .follow,body#layout .ft,body#layout .hero>.wrap>div:first-child,body#layout .only-live{display:none}
+body#layout .hd,body#layout .follow,body#layout .ft,body#layout .only-live{display:none}
 body#layout .wrap{max-width:none}
 ]]></b:template-skin>
 </head>
@@ -23,21 +23,23 @@ body#layout .wrap{max-width:none}
 {{HEADER}}
 <main id='main'>
 <b:if cond='data:view.isHomepage or data:view.isLayoutMode'>
-<section class='hero'><div class='wrap'>
+<div class='only-live'>
 {{HERO_TEXT}}
+{{TILES}}
+</div>
+<section class='fe'><div class='wrap'><div class='fe-t'><h2 class='big'>Start with this one</h2>
 <b:section class='lead-slot' id='featured' maxwidgets='1' name='Featured guide' showaddelement='yes'>
 <b:widget id='FeaturedPost1' locked='false' title='Featured guide' type='FeaturedPost' version='2' visible='true'>
 <b:includable id='main'>
 <b:loop index='i' values='data:posts' var='post'><b:if cond='data:i == 0'>
-<a class='lead' expr:href='data:post.url'><b:if cond='data:post.featuredImage'><img alt='' expr:src='data:post.featuredImage' fetchpriority='high' height='630' width='1200'/></b:if><div><span class='meta'><b>Featured guide</b></span><b><data:post.title/></b></div></a>
+<a class='lead' expr:href='data:post.url'><data:post.title/></a>
 </b:if></b:loop>
 </b:includable>
 </b:widget>
 </b:section>
-</div></section>
+</div></div></section>
 <div class='only-live'>
 {{SAVED}}
-{{TILES}}
 </div>
 </b:if>
 <b:section class='page-body' id='page_body' name='Page Body' preferred='yes' showaddelement='yes'>
@@ -59,7 +61,6 @@ body#layout .wrap{max-width:none}
 <b:if cond='not data:view.isHomepage or data:n lt 7'>
 <article class='card' expr:data-pub='data:post.date.iso8601'>
 <span class='lb' hidden='hidden'><b:loop values='data:post.labels' var='l'><i><data:l.name/></i></b:loop></span>
-<b:if cond='data:post.featuredImage'><img alt='' expr:src='data:post.featuredImage.isResizable ? resizeImage(data:post.featuredImage, 640, &quot;1200:630&quot;) : data:post.featuredImage' height='630' loading='lazy' width='1200'/><b:else/><span class='ph'/></b:if>
 <h3><a expr:href='data:post.url'><data:post.title/></a></h3>
 <span class='meta'><b/> &#183; <data:post.date/></span>
 </article>
@@ -73,13 +74,15 @@ body#layout .wrap{max-width:none}
 </section>
 <b:elseif cond='data:view.isPost'/>
 <b:loop values='data:posts' var='post'>
-<div class='wrap art'>
+<div class='top' id='top'><div class='wrap'>
 <span class='lb' hidden='hidden'><b:loop values='data:post.labels' var='l'><i><data:l.name/></i></b:loop></span>
-<article>
 <b:include data='post' name='postMetadataJSON'/>
 <p class='crumb'><a href='/'>Home</a> / <a class='c' href='/p/all-guides.html'>Guides</a></p>
 <h1><data:post.title/></h1>
 <div class='byl'><span class='meta'>Published <time expr:datetime='data:post.date.iso8601'><data:post.date/></time></span></div>
+</div></div>
+<div class='wrap art'>
+<article>
 <div class='post-body entry-content' expr:id='&quot;post-body-&quot; + data:post.id'><data:post.body/></div>
 {{MORE}}
 <b:include cond='data:post.allowComments or data:post.numberOfComments &gt; 0' data='post' name='commentPicker'/>
@@ -89,8 +92,8 @@ body#layout .wrap{max-width:none}
 </b:loop>
 <b:else/>
 <b:loop values='data:posts' var='post'>
+<div class='top'><div class='wrap'><h1><data:post.title/></h1></div></div>
 <div class='wrap art wide'><article>
-<h1><data:post.title/></h1>
 <div class='post-body entry-content'><data:post.body/></div>
 </article></div>
 </b:loop>

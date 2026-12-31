@@ -7,197 +7,219 @@
 <b:include data='blog' name='all-head-content'/>
 <meta content='max-image-preview:large' name='robots'/>
 <meta content='summary_large_image' name='twitter:card'/>
-<meta content='#1B2A41' name='theme-color'/>
+<meta content='#15171C' name='theme-color'/>
 <!--VP-HEAD-EXTRA-->
 <link href='https://fonts.gstatic.com' rel='preconnect'/>
-<link href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap' rel='stylesheet'/>
+<link href='https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&amp;display=swap' rel='stylesheet'/>
 <b:skin version='1.3.3'><![CDATA[
-:root{--ink:#1B2A41;--body:#2b3440;--mut:#5a6675;--green:#1E8E5A;--green-d:#14683F;--mint:#E6F4EC;--cream:#FBF6EA;--line:#DDE3EA;--amber:#8A4B0C;--amber-bg:#FBEFE2;--r:14px;--w:1200px}
+:root{--ink:#15171C;--body:#2A2D35;--mut:#5C626D;--green:#0E7C4A;--green-d:#0B6A3F;--mint:#E4F3EA;--line:#DFE2E7;--soft:#F4F5F7;--w:1240px;--dis:Archivo,"Arial Black",Impact,sans-serif}
+.c-cleaning{--c:#1D5FD1;--i:#fff;--t:#E9F0FC}.c-kitchen{--c:#D0301B;--i:#fff;--t:#FCEBE8}.c-comfort{--c:#6C3FB4;--i:#fff;--t:#F0EAF9}.c-tech{--c:#FFC420;--i:#15171C;--t:#FFF5D6}
+.c-car{--c:#F5842B;--i:#15171C;--t:#FEEFE2}.c-pets{--c:#0E7C4A;--i:#fff;--t:#E4F3EA}.c-deals{--c:#FF9DB8;--i:#15171C;--t:#FFEDF2}.c-travel{--c:#0A7688;--i:#fff;--t:#E2F2F5}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-padding-top:130px}
-body{margin:0;background:#fff;color:var(--body);font:400 17px/1.6 Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:96px}
+body{margin:0;background:#fff;color:var(--body);font:400 17px/1.6 Archivo,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:clip}
 a{color:var(--green-d)}
 img{max-width:100%;height:auto}
-h1,h2,h3{color:var(--ink);line-height:1.2;letter-spacing:-.015em;text-wrap:balance}
-:focus-visible{outline:3px solid var(--green);outline-offset:2px;border-radius:6px}
-.wrap{max-width:var(--w);margin:0 auto;padding:0 20px}
+h1,h2,h3{color:var(--ink);line-height:1.2;text-wrap:balance}
+h1,.sec-h h2,.big,.brand,.toolbox h2,.fl-card h2,.follow h2,.fl-dlg h2,.pn b,.txt h3 b,.ft-n{font-family:var(--dis);font-weight:900;font-stretch:115%;letter-spacing:-.025em;line-height:1.08}
+:focus-visible{outline:3px solid #1D5FD1;outline-offset:2px;border-radius:4px}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:8px;background:#fff;padding:8px 12px;z-index:99}
 .section,.widget{margin:0}
 /* header */
 .hd{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
-.hd-top{display:flex;align-items:center;gap:20px;height:68px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:22px;letter-spacing:-.02em;white-space:nowrap}
-.brand svg{width:36px;height:36px;flex:none}
-.srch{flex:1;max-width:440px;display:flex;margin-left:auto}
-.srch input{flex:1;min-width:0;height:44px;border:1px solid #B9C3CF;border-right:0;border-radius:10px 0 0 10px;padding:0 14px;font:inherit;font-size:16px;color:var(--ink);background:#fff}
-.srch button{height:44px;border:0;border-radius:0 10px 10px 0;background:var(--ink);color:#fff;font:inherit;font-size:15px;font-weight:700;padding:0 16px;cursor:pointer}
-.hd-find{display:none}
-.hd-saved,.hd-find{white-space:nowrap;font-weight:700;font-size:15px;text-decoration:none;color:var(--ink);padding:10px 0}
-.cats{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:0 -10px;padding:0;list-style:none}
+.hd::before{content:"";display:block;height:6px;background:linear-gradient(90deg,#1D5FD1 12.5%,#D0301B 0 25%,#6C3FB4 0 37.5%,#FFC420 0 50%,#F5842B 0 62.5%,#0E7C4A 0 75%,#FF9DB8 0 87.5%,#0A7688 0)}
+.hd .wrap{display:flex;align-items:center;gap:18px;min-height:64px}
+.brand{text-decoration:none;color:var(--ink);font-size:23px;white-space:nowrap}.brand i{font-style:normal;color:var(--green)}
+.hd nav{flex:1;min-width:0}
+.cats{display:flex;justify-content:flex-end;gap:2px;overflow-x:auto;scrollbar-width:none;margin:0;padding:0;list-style:none}
 .cats::-webkit-scrollbar{display:none}
-.cats a{display:block;white-space:nowrap;padding:10px 10px 11px;font-size:15px;font-weight:600;color:var(--ink);text-decoration:none;border-bottom:3px solid transparent}
-.cats a:hover{color:var(--green-d)}
-.cats a.on{border-color:var(--green);color:var(--green-d)}
-.cats .tool{margin-left:auto}.cats .tool+.tool{margin-left:0}
-.cats .tool a{color:var(--amber)}
-/* hero */
-.hero{background:var(--cream)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center;padding-top:44px;padding-bottom:48px}
-.hero h1{font-size:clamp(32px,4.4vw,52px);font-weight:800;margin:0 0 14px;line-height:1.08;letter-spacing:-.03em}
-.hero p{font-size:18px;margin:0 0 20px;max-width:34em}
-.hero .srch{margin:0 0 16px;max-width:520px}
-.hero .srch input,.hero .srch button{height:52px}
-.hero .srch button{background:var(--green-d);padding:0 22px}
-.quick{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
-.quick a{display:block;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:15px;font-weight:600;color:var(--ink);text-decoration:none}
-.quick a:hover{border-color:var(--green)}
-.lead{display:block;background:#fff;border-radius:18px;overflow:hidden;text-decoration:none;color:var(--ink);box-shadow:0 10px 34px rgba(27,42,65,.12)}
-.lead img{display:block;width:100%;aspect-ratio:1200/630;object-fit:cover}
-.lead div{padding:16px 20px 20px}
-.lead b{display:block;font-size:21px;line-height:1.3;margin-top:4px}
-.lead:hover b{text-decoration:underline;text-decoration-color:var(--green);text-underline-offset:3px}
-.meta{font-size:14px;color:var(--mut)}
-.meta b{color:var(--green-d);font-weight:700}
-.lead .meta b{display:inline;font-size:14px}
-.shorts .card img{aspect-ratio:9/16;max-width:270px}
+.cats a{display:block;white-space:nowrap;padding:20px 9px 17px;font-size:15.5px;font-weight:600;color:var(--ink);text-decoration:none;border-bottom:4px solid transparent}
+.cats a:hover{border-color:var(--line)}
+.cats a.on{border-color:var(--c,var(--ink))}
+.hd-t{display:flex;align-items:center;gap:4px;flex:none}
+.hd-find,.hd-saved{position:relative;display:grid;place-items:center;width:44px;height:44px;color:var(--ink);text-decoration:none;border-radius:50%}
+.hd-find:hover,.hd-saved:hover{background:var(--soft)}
+.hd-saved .t{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.hd-saved .n{position:absolute;right:2px;top:2px;min-width:18px;border-radius:9px;background:var(--ink);color:#fff;font-size:11px;font-weight:700;line-height:18px;text-align:center}.hd-saved .n:empty{display:none}
+.hd-s{border-top:1px solid var(--line);padding:12px 24px;background:#fff}.hd-s .srch{max-width:760px;margin:0 auto}
+.srch{display:flex}
+.srch input{flex:1;min-width:0;height:54px;border:2px solid var(--ink);border-right:0;border-radius:27px 0 0 27px;padding:0 20px;font:inherit;color:var(--ink);background:#fff}
+.srch button{height:54px;border:0;border-radius:0 27px 27px 0;background:var(--ink);color:#fff;font:inherit;font-weight:700;padding:0 24px;cursor:pointer}
+/* home opening */
+.open{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px 56px;align-items:end;padding-top:40px;padding-bottom:34px}
+.open h1{font-size:clamp(38px,5.4vw,72px);margin:0;line-height:.98;letter-spacing:-.04em}
+.open p{margin:0 0 14px;color:var(--mut)}
+.pns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.pn{position:relative;display:flex;flex-direction:column;background:var(--c);color:var(--i);text-decoration:none;overflow:hidden}
+.pn .im{display:block;aspect-ratio:4/3;overflow:hidden;background:var(--c)}
+.pn img{display:block;width:100%;height:100%;object-fit:cover}
+.pn .tx{display:block;padding:16px 20px 20px;font-size:16px;line-height:1.4}
+.pn b{display:block;font-size:clamp(22px,2.1vw,31px);margin-bottom:5px}
+.pn small{display:block;font-size:11.5px;margin-top:10px;opacity:.85}
+.pn:hover b{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
+.pn.no .im{display:flex;align-items:flex-end;padding:20px;aspect-ratio:4/3}
+.pn.no .im span{font:900 clamp(30px,3.6vw,54px)/.95 var(--dis);font-stretch:115%;letter-spacing:-.04em}
+/* feature band */
+.fe{background:var(--ink);color:#fff}
+.fe .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:52px;align-items:center;padding-top:60px;padding-bottom:60px}
+.fe .pic{display:block;border-radius:14px;overflow:hidden;background:#fff}
+.fe .pic img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}.fe .pic img.fit{object-fit:contain;padding:24px}
+.fe h2{color:#fff}.fe .big{font-size:clamp(32px,3.6vw,50px);margin:0 0 16px}
+.fe .lead{color:#fff;text-decoration:none;font-size:21px;font-weight:600;line-height:1.4;display:block;margin:0 0 6px}.fe .lead:hover{text-decoration:underline}
+.fe .meta{color:#B9BEC8}
+.fe .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.fe .one{grid-column:1/-1}
 /* sections */
-.sec{padding-top:44px}
-.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:0 0 18px}
-.sec-h h2{font-size:27px;font-weight:800;margin:0}
-.sec-h a{font-weight:700;font-size:16px;white-space:nowrap}
-.sec-h+p{margin:-10px 0 18px;color:var(--mut)}
-.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.tile{display:flex;gap:14px;align-items:flex-start;padding:18px;border:1px solid var(--line);border-radius:var(--r);text-decoration:none;color:var(--body);font-size:15px;line-height:1.45;background:#fff}
-.tile:hover{border-color:var(--green);background:var(--mint)}
-.tile svg{flex:none;width:34px;height:34px;fill:none;stroke:var(--green-d);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.tile b{display:block;color:var(--ink);font-size:17px;line-height:1.3}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 22px}
+.meta{font-size:14.5px;color:var(--mut)}.meta b{color:var(--ink);font-weight:700}
+.sec{padding-top:64px}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:0 0 22px}
+.sec-h h1,.sec-h h2{font-size:clamp(27px,3vw,40px);margin:0}
+.sec-h a{font-weight:700;font-size:16px;white-space:nowrap;color:inherit;text-underline-offset:4px}
+.sec-h+p{margin:-14px 0 22px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 22px}
 .grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}
-.card{position:relative;min-width:0}
-.card img,.ph{display:block;width:100%;aspect-ratio:1200/630;object-fit:cover;border-radius:12px;border:1px solid var(--line);background:var(--cream)}
-.card h3{font-size:18px;font-weight:700;line-height:1.35;margin:10px 0 4px}
-.four .card h3{font-size:16.5px}
-.card h3 a{color:var(--ink);text-decoration:none}
+.card{position:relative;min-width:0;display:flex;flex-direction:column}
+.card>img{display:block;width:100%;aspect-ratio:1200/630;object-fit:cover;border-radius:12px;background:var(--soft)}
+.card>img.fit{object-fit:contain;background:#fff;border:1px solid var(--line);padding:10px}
+.card h3{font-size:16.5px;font-weight:500;line-height:1.42;margin:12px 0 6px;color:var(--mut);text-wrap:pretty}
+.card h3 b{display:block;font-size:20px;font-weight:800;line-height:1.25;color:var(--ink);margin-bottom:3px;letter-spacing:-.01em}
+.card h3 a{color:inherit;text-decoration:none}
 .card h3 a::after{content:"";position:absolute;inset:0}
-.card:hover h3 a{text-decoration:underline;text-decoration-color:var(--green);text-underline-offset:3px}
-.card .meta{display:block}
-.new{display:inline-block;background:var(--green-d);color:#fff;border-radius:999px;font-size:12px;font-weight:700;padding:1px 9px;margin-right:6px}
-.sv{position:absolute;right:8px;top:8px;z-index:2;border:0;border-radius:999px;background:rgba(255,255,255,.95);color:var(--ink);font:700 13px/1 Inter,-apple-system,"Segoe UI",sans-serif;padding:9px 12px;cursor:pointer;box-shadow:0 1px 5px rgba(27,42,65,.25)}
-.sv[aria-pressed=true]{background:var(--green-d);color:#fff}
-.tools{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.toolbox{border-radius:18px;padding:26px 28px;background:var(--mint);color:var(--body)}
-.toolbox.warn{background:var(--amber-bg)}
-.toolbox h2{margin:0 0 6px;font-size:24px}
-.toolbox p{margin:0 0 16px}
-.btn{display:inline-block;background:var(--green-d);color:#fff;text-decoration:none;font-weight:700;border-radius:10px;padding:12px 20px;border:0;font-size:16px;cursor:pointer;font-family:inherit}
-.btn:hover{background:var(--ink)}
-.warn .btn{background:var(--amber)}.warn .btn:hover{background:var(--ink)}
-.rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 40px}
-.rowsec{border-top:3px solid var(--ink);padding-top:14px;min-width:0}
-.rowsec .sec-h{margin-bottom:12px}.rowsec .sec-h h2{font-size:22px}
-.li{position:relative;display:grid;grid-template-columns:128px minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--line);align-items:center}
-.li:first-of-type{border-top:0}
-.li img,.li .ph{width:128px;aspect-ratio:1200/630;object-fit:cover;border-radius:8px;border:1px solid var(--line);display:block}
-.li h3{font-size:16.5px;font-weight:700;line-height:1.35;margin:0 0 2px}
-.li h3 a{color:var(--ink);text-decoration:none}.li h3 a::after{content:"";position:absolute;inset:0}
-.li:hover h3 a{text-decoration:underline;text-decoration-color:var(--green);text-underline-offset:3px}
-.follow{margin-top:56px;background:var(--ink);color:#fff}
-.follow .wrap{display:flex;align-items:center;gap:20px 40px;flex-wrap:wrap;justify-content:space-between;padding-top:30px;padding-bottom:30px}
-.follow h2{color:#fff;margin:0 0 4px;font-size:24px}.follow p{margin:0;color:#D6DEE8}
-.ft{padding:32px 0 40px;font-size:15px;color:var(--mut)}
-.ft nav{display:flex;flex-wrap:wrap;gap:8px 22px;margin-bottom:14px}.ft nav a{color:var(--ink);font-weight:600;text-decoration:none}.ft nav a:hover{text-decoration:underline}
-.ft p{margin:0 0 6px;max-width:70em}
+.card:hover h3 b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.txt h3{display:flex;flex-direction:column;justify-content:flex-end;flex:1;aspect-ratio:1200/630;margin:0 0 10px;padding:52px 20px 18px;border-radius:12px;background:var(--c);color:var(--i);font-size:16px}
+.txt h3 b{color:inherit;font-size:clamp(21px,2vw,27px);font-weight:900;letter-spacing:-.03em;line-height:1.08;margin-bottom:6px}
+.four .txt h3 b{font-size:21px}.four .txt h3{font-size:15px;padding:50px 16px 15px}
+.new{display:inline-block;background:var(--ink);color:#fff;border-radius:999px;font-size:12px;font-weight:700;padding:1px 9px;margin-right:6px}
+.sv{position:absolute;right:10px;top:10px;z-index:2;border:0;border-radius:999px;background:#fff;color:var(--ink);font:700 13.5px/1 Archivo,-apple-system,sans-serif;padding:10px 14px;cursor:pointer;box-shadow:0 1px 5px rgba(21,23,28,.25)}
+.sv[aria-pressed=true]{background:var(--ink);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;background:var(--ink);color:#fff;text-decoration:none;font:700 16px/1.2 Archivo,-apple-system,sans-serif;border-radius:999px;padding:12px 24px;border:2px solid transparent;cursor:pointer}
+.btn:hover{background:#3A3E48}
+.btn.y{background:#FFC420;color:var(--ink)}.btn.y:hover{background:#fff}
+.btn.o{background:transparent;border-color:#fff}.btn.o:hover{background:#fff;color:var(--ink)}
+.tools{display:grid;grid-template-columns:1fr 1fr;margin-top:72px}
+.toolbox{padding:56px max(24px,calc((100vw - var(--w))/2 + 24px));background:#0E7C4A;color:#fff}
+.toolbox+.toolbox{padding-left:56px}.toolbox.warn{background:#FFC420;color:var(--ink);padding-right:56px}
+.toolbox h2{margin:0 0 10px;font-size:clamp(30px,3.6vw,48px);color:inherit}
+.toolbox p{margin:0 0 22px;max-width:28em;font-size:18px}
+.toolbox .btn{background:#fff;color:var(--ink)}.toolbox.warn .btn{background:var(--ink);color:#fff}
+.rows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 34px}
+.rowsec{min-width:0}
+.rowsec .sec-h{align-items:center;margin:0 0 4px;padding:13px 16px;border-radius:12px;background:var(--c);color:var(--i)}
+.rowsec .sec-h h2{font-size:22px;color:inherit}.rowsec .sec-h a{font-size:15px}
+.li{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:14px;padding:15px 0;border-top:1px solid var(--line);align-items:center}
+.li.p{grid-template-columns:minmax(0,1fr) 92px}
+.sec-h+.li{border-top:0}
+.li img{order:2;width:92px;aspect-ratio:1;object-fit:cover;border-radius:10px;display:block;background:var(--soft)}.li img.fit{object-fit:contain;background:#fff;border:1px solid var(--line);padding:5px}
+.li h3{font-size:15.5px;font-weight:500;line-height:1.4;margin:0 0 3px;color:var(--mut);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.li h3 b{display:block;font-size:17.5px;font-weight:700;color:var(--ink);line-height:1.3}
+.li h3 a{color:inherit;text-decoration:none}.li h3 a::after{content:"";position:absolute;inset:0}
+.li:hover h3 b{text-decoration:underline;text-underline-offset:3px}
+.band{margin-top:76px;padding:60px 0 66px;background:var(--c);color:var(--i)}
+.band .sec-h h2{color:inherit}.band .card h3,.band .card h3 b,.band .meta,.band .meta b{color:inherit}
+.band .txt h3{background:#fff;color:var(--ink)}.band .txt h3 b{color:var(--ink)}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding:0 0 14px;scrollbar-width:thin}
+.rail .card{flex:0 0 232px;scroll-snap-align:start}.rail .card>img{aspect-ratio:3/4}
+.rail .txt h3{aspect-ratio:3/4;flex:none}
+.rail h3 b{font-size:18px}
 /* follow */
-.ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.hd-saved{display:flex;align-items:center;gap:6px}
-.fl-btn{display:inline-flex;align-items:center;gap:7px;height:44px;padding:0 17px;border-radius:999px;background:var(--green-d);color:#fff;font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap}
+.ic{width:21px;height:21px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fl-btn{display:inline-flex;align-items:center;height:42px;padding:0 20px;border-radius:999px;background:var(--green);color:#fff;font-weight:700;font-size:15.5px;text-decoration:none;white-space:nowrap;margin-left:4px}
 .fl-btn:hover{background:var(--ink)}
-.fl-open{display:inline-flex;align-items:center;gap:8px}
-.follow .btn{background:#fff;color:var(--ink)}.follow .btn:hover{background:var(--mint)}
-.fl-dlg{border:0;border-radius:18px;padding:26px;width:min(460px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;color:var(--body);box-shadow:0 20px 60px rgba(27,42,65,.35)}
-.fl-dlg::backdrop{background:rgba(27,42,65,.55)}
-.fl-dlg h2{margin:0 44px 4px 0;font-size:24px}.fl-dlg p{margin:0 0 14px}
-.fl-x{position:absolute;right:14px;top:14px;width:44px;height:44px;border:0;border-radius:50%;background:#EEF1F5;color:var(--ink);font-size:26px;line-height:1;cursor:pointer}
-.ways{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.ways li{margin:0}
-.ways a{display:flex;align-items:center;gap:14px;min-height:60px;padding:9px 14px;border:1px solid var(--line);border-radius:12px;color:var(--mut);text-decoration:none;font-size:14.5px;line-height:1.35}
-.ways a:hover{border-color:var(--green);background:var(--mint)}
-.ways .ic{width:26px;height:26px;stroke:var(--green-d);stroke-width:1.8}
+.follow{margin-top:76px;background:var(--ink);color:#fff}
+.follow .wrap{display:flex;align-items:center;gap:20px 40px;flex-wrap:wrap;justify-content:space-between;padding-top:46px;padding-bottom:46px}
+.follow h2{color:#fff;margin:0 0 6px;font-size:clamp(28px,3.4vw,44px)}.follow p{margin:0;color:#C9CDD5}
+.fl-dlg{border:0;border-radius:18px;padding:26px;width:min(460px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;color:var(--body);box-shadow:0 20px 60px rgba(21,23,28,.4)}
+.fl-dlg::backdrop{background:rgba(21,23,28,.6)}
+.fl-dlg h2{margin:0 44px 6px 0;font-size:26px}.fl-dlg p{margin:0 0 14px}
+.fl-x{position:absolute;right:14px;top:14px;width:44px;height:44px;border:0;border-radius:50%;background:var(--soft);color:var(--ink);font-size:26px;line-height:1;cursor:pointer}
+.ways{list-style:none;margin:0;padding:0;display:grid;gap:8px}.ways li{margin:0}
+.ways a{display:flex;align-items:center;gap:14px;min-height:60px;padding:9px 16px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--mut);text-decoration:none;font-size:14.5px;line-height:1.35}
+.ways a:hover{border-color:var(--ink)}
+.ways .ic{width:25px;height:25px;stroke:var(--ink);stroke-width:1.8}
 .ways b{display:block;color:var(--ink);font-size:16.5px}
-.ways .w-blogger a{background:var(--green-d)!important;border-color:var(--green-d);color:#fff}.ways .w-blogger a:hover{background:var(--ink)!important}.ways .w-blogger b{color:#fff}.ways .w-blogger .ic{stroke:#fff}
-.fl-card .w-blogger{grid-column:1/-1}
-.fl-card{background:var(--mint);border-radius:18px;padding:24px;margin:36px 0 0}
-.fl-card h2{margin:0 0 4px;font-size:23px}.fl-card p{margin:0 0 14px}
-.fl-card .ways{grid-template-columns:repeat(2,minmax(0,1fr))}.fl-card .ways a{background:#fff;height:100%}
-.fl-bar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:30;display:flex;align-items:center;gap:14px;width:min(620px,calc(100vw - 20px));padding:12px 12px 12px 18px;border-radius:16px;background:var(--ink);color:#fff;font-size:15.5px;line-height:1.35;box-shadow:0 10px 34px rgba(27,42,65,.4)}
-.fl-bar>span{flex:1}.fl-bar .fl-btn{background:#fff;color:var(--ink)}.fl-bar .fl-btn:hover{background:var(--mint)}
+.ways .w-blogger a{background:var(--green);border-color:var(--green);color:#fff}.ways .w-blogger a:hover{background:var(--ink)}.ways .w-blogger b{color:#fff}.ways .w-blogger .ic{stroke:#fff}
+.fl-card{background:var(--t,var(--soft));border-radius:18px;padding:28px;margin:40px 0 0}
+.fl-card h2{margin:0 0 6px;font-size:28px}.fl-card p{margin:0 0 16px}
+.fl-card .ways{grid-template-columns:repeat(2,minmax(0,1fr))}.fl-card .ways a{height:100%}.fl-card .w-blogger{grid-column:1/-1}
+.fl-bar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:30;display:flex;align-items:center;gap:12px;width:min(620px,calc(100vw - 20px));padding:12px 12px 12px 20px;border-radius:16px;background:var(--ink);color:#fff;font-size:15.5px;line-height:1.35;box-shadow:0 10px 34px rgba(21,23,28,.45)}
+.fl-bar>span{flex:1}.fl-bar .fl-btn{background:#FFC420;color:var(--ink)}.fl-bar .fl-btn:hover{background:#fff}
 .fl-bar .fl-x{position:static;flex:none;background:transparent;color:#fff}
+.ft{padding:44px 0 48px;font-size:15px;color:var(--mut)}
+.ft-n{font-size:26px;color:var(--ink);margin:0 0 16px}
+.ft nav{display:flex;flex-wrap:wrap;gap:10px 24px;margin-bottom:18px}.ft nav a{color:var(--ink);font-weight:600;text-decoration:none}.ft nav a:hover{text-decoration:underline}
+.ft p{margin:0 0 6px;max-width:70em}
 /* article */
-.art{display:grid;grid-template-columns:minmax(0,760px) 300px;gap:56px;justify-content:space-between;padding-top:26px}
+.top{background:var(--c,var(--ink));color:var(--i,#fff)}
+.top .wrap{padding-top:34px;padding-bottom:34px}
+.top h1{color:inherit;font-size:clamp(31px,4.3vw,58px);margin:0;max-width:21em;letter-spacing:-.035em;line-height:1.03}
+.top h1 span{display:block;font:500 clamp(18px,1.8vw,24px)/1.4 Archivo,sans-serif;letter-spacing:0;margin-top:14px;text-wrap:pretty}
+.crumb{font-size:15.5px;margin:0 0 14px}.crumb a{color:inherit;font-weight:700;text-decoration:none}.crumb a:hover{text-decoration:underline}
+.byl{display:flex;align-items:center;gap:18px;margin:20px 0 0}.byl .meta{color:inherit}
+.byl .sv{position:static;box-shadow:none;font-size:15px;padding:12px 18px}
+.art{display:grid;grid-template-columns:minmax(0,760px) 320px;gap:64px;justify-content:space-between;padding-top:34px}
 .art.wide{grid-template-columns:minmax(0,1fr)}
-.crumb{font-size:15px;margin:0 0 10px;color:var(--mut)}.crumb a{font-weight:600;text-decoration:none}.crumb a:hover{text-decoration:underline}
-.art h1{font-size:clamp(28px,3.6vw,42px);font-weight:800;margin:0 0 12px;line-height:1.15;letter-spacing:-.025em}
-.byl{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 20px;padding-bottom:14px;border-bottom:1px solid var(--line)}
-.byl .sv{position:static;border:1px solid var(--line);box-shadow:none;font-size:14px;padding:11px 15px}
-.post-body{overflow-wrap:break-word}
-.post-body iframe{max-width:100%}
-.side>div{position:sticky;top:140px}
-.side h2{font-size:18px;margin:0 0 4px}
-.side .li{grid-template-columns:84px minmax(0,1fr);gap:12px}.side .li img,.side .li .ph{width:84px}.side .li h3{font-size:15px}.side .li .meta{display:none}
-.side .go{display:block;margin-top:14px;padding:14px 16px;background:var(--mint);border-radius:12px;font-weight:700;font-size:15px;text-decoration:none}
-.side .go.w{background:var(--amber-bg);color:var(--amber);margin-top:10px}
-.more{border-top:3px solid var(--ink);margin-top:48px;padding-top:20px}
-.pager{display:flex;justify-content:center;gap:12px;padding:34px 0 0}
-.empty{background:var(--cream);border-radius:var(--r);padding:26px}
-.guides-jump{position:relative}
-#comments{max-width:760px;margin-top:40px}
-#comments .avatar-image-container img{border-radius:50%}
+.post-body{overflow-wrap:break-word}.post-body iframe{max-width:100%}
+.post-body>.ways{margin-bottom:28px}
+.side>div{position:sticky;top:104px}
+.side h2{font:800 20px/1.2 var(--dis);margin:0 0 4px}
+.side .li.p{grid-template-columns:minmax(0,1fr) 72px}.side .li img{width:72px}.side .li h3{font-size:14.5px;-webkit-line-clamp:3}.side .li h3 b{font-size:16px}.side .li .meta{display:none}
+.side .go{display:block;margin-top:10px;padding:16px 18px;background:#0E7C4A;color:#fff;border-radius:12px;font-weight:700;font-size:16px;line-height:1.35;text-decoration:none}
+.side .go.w{background:#FFC420;color:var(--ink);margin-top:18px}.side .go:hover{text-decoration:underline}
+.more{margin-top:60px}.more .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.quick a{display:block;border-radius:999px;padding:9px 17px;font-size:15.5px;font-weight:700;background:var(--c,var(--soft));color:var(--i,var(--ink));text-decoration:none}
+.pager{display:flex;justify-content:center;gap:12px;padding:40px 0 0}
+.empty{background:var(--soft);border-radius:14px;padding:28px}
+#guides[data-static] .grid>.card:not(.ok){display:none}
+/* drawn covers, thumbnails and pins stay hidden until their file is a real photo (theme.js adds .real) */
+.post-body img[src*="/images/cover"]:not(.real),.post-body img[src*="/images/thumb"]:not(.real),.post-body img[src*="/images/pin"]:not(.real){display:none!important}
+#comments{max-width:760px;margin-top:40px}#comments .avatar-image-container img{border-radius:50%}
 [hidden]{display:none!important}
-@media (max-width:1040px){.art{grid-template-columns:minmax(0,760px);justify-content:center}.side{display:none}.tiles{grid-template-columns:repeat(2,1fr)}.grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}.cats .tool{margin-left:0}}
-@media (max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:26px;padding-top:28px;padding-bottom:32px}.rows,.tools{grid-template-columns:minmax(0,1fr)}.rows{gap:34px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}}
-@media (max-width:560px){
- html{scroll-padding-top:116px}
- .wrap{padding:0 16px}
- .hd-top{height:56px;gap:12px}.brand{font-size:19px}.brand svg{width:30px;height:30px}
- .hd .srch{display:none}.hd-find{display:block;margin-left:auto;padding:11px}.hd-saved{gap:3px;padding:11px 4px}.hd-saved .t{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.hd-find .ic,.hd-saved .ic{display:block;width:22px;height:22px}
- .hd-top{gap:6px!important}.fl-btn{padding:0 14px}.fl-card{padding:18px}.fl-card .ways{grid-template-columns:minmax(0,1fr)}
- .cats a{padding:8px 9px 10px}
- .sec{padding-top:34px}.sec-h h2{font-size:23px}
- .tiles{gap:10px}.tile{flex-direction:column;gap:8px;padding:14px}.tile svg{width:28px;height:28px}.tile b{font-size:16px}.tile span span{display:none}
- .grid:not(.four){grid-template-columns:minmax(0,1fr)}.grid.four{gap:20px 12px}.four .card h3{font-size:15px}
- .toolbox{padding:20px}
- .li{grid-template-columns:104px minmax(0,1fr)}.li img,.li .ph{width:104px}
- .four .sv{padding:8px 9px;font-size:12px}
+@media (max-width:1230px){.hd .wrap{flex-wrap:wrap;gap:0 12px;min-height:0}.hd-t{margin-left:auto;padding:8px 0 4px}.hd nav{flex:0 0 100%;order:3}.cats{justify-content:flex-start;margin:0 -9px}.cats a{padding:8px 9px 9px}html{scroll-padding-top:128px}}
+@media (max-width:1040px){.art{grid-template-columns:minmax(0,760px);justify-content:center}.side{display:none}.grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}.rows{grid-template-columns:repeat(2,minmax(0,1fr))}.fe .wrap{gap:32px}}
+@media (max-width:820px){.open{grid-template-columns:minmax(0,1fr);padding-top:28px;padding-bottom:26px}.pns{grid-template-columns:repeat(2,minmax(0,1fr))}.fe .wrap{grid-template-columns:minmax(0,1fr);padding-top:36px;padding-bottom:42px}.tools{grid-template-columns:minmax(0,1fr)}.toolbox,.toolbox+.toolbox,.toolbox.warn{padding:40px 24px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}}
+@media (max-width:600px){
+ .wrap{padding-left:16px;padding-right:16px}.brand{font-size:19px}
+ .sec{padding-top:48px}.band{margin-top:54px;padding:42px 0 46px}.tools{margin-top:54px}.follow{margin-top:54px}
+ .pn .tx{padding:12px 14px 16px;font-size:14px;line-height:1.35}.pn b{font-size:20px}.pn small{font-size:10.5px;margin-top:6px}.pn.no .im{padding:14px}
+ .rows{grid-template-columns:minmax(0,1fr);gap:34px}
+ .grid:not(.four),.more .grid{grid-template-columns:minmax(0,1fr)}.grid.four{gap:22px 12px}
+ .txt h3,.four .txt h3{aspect-ratio:auto;min-height:190px}
+ .rail .card{flex-basis:200px}
+ .fl-card{padding:20px}.fl-card .ways{grid-template-columns:minmax(0,1fr)}
+ .fl-btn{height:44px;padding:0 17px}.hd-s{padding:10px 16px}.top .wrap{padding-top:24px;padding-bottom:26px}.art{padding-top:22px}
 }
-@media (prefers-reduced-motion:no-preference){.card img{transition:transform .2s}.card:hover img{transform:translateY(-2px)}}
-@media (max-width:385px){.brand{font-size:17px;gap:7px}.fl-btn .ic{display:none}}
-@media (max-width:340px){.brand svg{display:none}}
+@media (max-width:350px){.hd .wrap{column-gap:6px}.brand{font-size:15px}.fl-btn{padding:0 11px;font-size:14px}.hero h1,h1{font-size:29px}}
+@media (prefers-reduced-motion:no-preference){.pn img{transition:transform .35s}.pn:hover img{transform:scale(1.04)}}
 
 ]]></b:skin>
 <b:template-skin><![CDATA[
-body#layout .hd,body#layout .follow,body#layout .ft,body#layout .hero>.wrap>div:first-child,body#layout .only-live{display:none}
+body#layout .hd,body#layout .follow,body#layout .ft,body#layout .only-live{display:none}
 body#layout .wrap{max-width:none}
 ]]></b:template-skin>
 </head>
 <body expr:data-view='data:view.isHomepage ? &quot;home&quot; : data:view.isPost ? &quot;post&quot; : data:view.isPage ? &quot;page&quot; : &quot;list&quot;'>
-<a class='skip' href='#main'>Skip to content</a><header class='hd'><div class='wrap'><div class='hd-top'><a class='brand' href='/'><svg viewBox='0 0 40 40' aria-hidden='true'><rect width='40' height='40' rx='10' fill='#1B2A41'/><circle cx='20' cy='20' r='13' fill='#1E8E5A'/><path d='M13.500 20.500l4.500 4.500 9-10' fill='none' stroke='#fff' stroke-width='3.600' stroke-linecap='round' stroke-linejoin='round'/></svg><span>Verdict Picks</span></a><form action='/search' class='srch' method='get' role='search'><input aria-label='Search guides' id='q1' name='q' expr:data-q='data:view.search.query' placeholder='Search guides' required='required' type='search'/><button type='submit'>Search</button></form><a aria-label='Search' class='hd-find' href='/#q2'><svg aria-hidden='true' class='ic' viewBox='0 0 24 24'><circle cx='11' cy='11' r='7'/><path d='M16.500 16.500L21 21'/></svg></a><a class='hd-saved' href='/#saved'><svg aria-hidden='true' class='ic' viewBox='0 0 24 24'><path d='M6 4h12v17l-6-4.500L6 21z'/></svg><span class='t'>Saved</span><span class='n'></span></a><a class='fl-btn' data-follow='1' href='/p/follow-verdict-picks.html'><svg aria-hidden='true' class='ic' viewBox='0 0 24 24'><path d='M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4'/></svg>Follow</a></div><nav aria-label='Categories'><ul class='cats'><li><a data-c='cleaning' href='/p/all-guides.html#cleaning'>Home &amp; Cleaning</a></li><li><a data-c='kitchen' href='/p/all-guides.html#kitchen'>Kitchen</a></li><li><a data-c='comfort' href='/p/all-guides.html#comfort'>Sleep &amp; Comfort</a></li><li><a data-c='tech' href='/p/all-guides.html#tech'>Tech &amp; Smart Home</a></li><li><a data-c='car' href='/p/all-guides.html#car'>Car</a></li><li><a data-c='pets' href='/p/all-guides.html#pets'>Pets</a></li><li><a data-c='deals' href='/p/all-guides.html#deals'>Deals &amp; Gifts</a></li><li><a data-c='travel' href='/p/all-guides.html#travel'>Travel</a></li><li class='tool'><a data-c='recall' href='/p/recall-check.html'>Recall Check</a></li><li class='tool'><a data-c='price' href='/p/price-check.html'>Price Check</a></li></ul></nav></div></header>
+<a class='skip' href='#main'>Skip to content</a><header class='hd'><div class='wrap'><a class='brand' href='/'><i>Verdict</i> Picks</a><nav aria-label='Categories'><ul class='cats'><li><a class='c-cleaning' data-c='cleaning' href='/p/all-guides.html#cleaning'>Cleaning</a></li><li><a class='c-kitchen' data-c='kitchen' href='/p/all-guides.html#kitchen'>Kitchen</a></li><li><a class='c-comfort' data-c='comfort' href='/p/all-guides.html#comfort'>Comfort</a></li><li><a class='c-tech' data-c='tech' href='/p/all-guides.html#tech'>Tech</a></li><li><a class='c-car' data-c='car' href='/p/all-guides.html#car'>Car</a></li><li><a class='c-pets' data-c='pets' href='/p/all-guides.html#pets'>Pets</a></li><li><a class='c-deals' data-c='deals' href='/p/all-guides.html#deals'>Deals</a></li><li><a class='c-travel' data-c='travel' href='/p/all-guides.html#travel'>Travel</a></li><li><a data-c='recall' href='/p/recall-check.html'>Recalls</a></li><li><a data-c='price' href='/p/price-check.html'>Prices</a></li></ul></nav><div class='hd-t'><a aria-label='Search' class='hd-find' href='/#q2'><svg aria-hidden='true' class='ic' viewBox='0 0 24 24'><circle cx='11' cy='11' r='7'/><path d='M16.500 16.500L21 21'/></svg></a><a class='hd-saved' href='/#saved'><svg aria-hidden='true' class='ic' viewBox='0 0 24 24'><path d='M6 4h12v17l-6-4.500L6 21z'/></svg><span class='t'>Saved guides</span><span class='n'></span></a><a class='fl-btn' data-follow='1' href='/p/follow-verdict-picks.html'>Follow</a></div></div><div class='hd-s' hidden='hidden'><form action='/search' class='srch' method='get' role='search'><input aria-label='Search guides' id='q1' name='q' expr:data-q='data:view.search.query' placeholder='Product, brand or model number' required='required' type='search'/><button type='submit'>Search</button></form></div></header>
 <main id='main'>
 <b:if cond='data:view.isHomepage or data:view.isLayoutMode'>
-<section class='hero'><div class='wrap'>
-<div><h1>Know which one to buy before you pay.</h1><p>We compare published lab tests, recalls, store prices and three-year costs, then name the model to buy and the one to skip.</p><form action='/search' class='srch' method='get' role='search'><input aria-label='Search guides' id='q2' name='q' placeholder='Try &quot;robot vacuum&quot; or a model number' required='required' type='search'/><button type='submit'>Search</button></form><ul class='quick'><li><a href='/p/robot-vacuums.html'>Robot vacuums</a></li><li><a href='/p/wireless-earbuds.html'>Earbuds</a></li><li><a href='/p/power-stations.html'>Power stations</a></li><li><a href='/p/best-sellers.html'>Best sellers</a></li></ul></div>
+<div class='only-live'>
+<div class='wrap open'><h1>Buy this one. Skip that one.</h1><div><p>We compare published lab tests, recalls, store prices and three-year costs, then name the model to buy.</p><form action='/search' class='srch' method='get' role='search'><input aria-label='Search guides' id='q2' name='q' placeholder='Product, brand or model number' required='required' type='search'/><button type='submit'>Search</button></form></div></div>
+<nav aria-label='Browse by category' class='pns'><a class='pn c-cleaning' href='/p/all-guides.html#cleaning'><span class='im'><img alt='' height='750' src='https://actsb.github.io/claudefold/brand/photos/roborock-saros-10r.jpg' width='1000'/></span><span class='tx'><b>Home &amp; Cleaning</b>Robot vacuums, spot cleaners, mops and bidets<small>PRNewsfoto/Roborock</small></span></a><a class='pn c-kitchen' href='/p/all-guides.html#kitchen'><span class='im'><img alt='' height='750' src='https://actsb.github.io/claudefold/brand/photos/kitchenaid-artisan-5-quart-tilt-head.jpg' width='1000'/></span><span class='tx'><b>Kitchen</b>Mixers, pressure cookers, storage and drinkware<small>Photo: BenFrantzDale, CC BY-SA 2.0</small></span></a><a class='pn c-comfort no' href='/p/all-guides.html#comfort'><span class='im'><span>Heaters</span></span><span class='tx'><b>Sleep &amp; Comfort</b>Heaters, blankets, pillows and clean air</span></a><a class='pn c-tech' href='/p/all-guides.html#tech'><span class='im'><img alt='' height='750' src='https://actsb.github.io/claudefold/brand/photos/meta-ray-ban-meta-gen-1.jpg' width='1000'/></span><span class='tx'><b>Tech &amp; Smart Home</b>TVs, doorbells, earbuds, e-readers and power<small>Photo: CCadio, CC BY 4.0</small></span></a><a class='pn c-car' href='/p/all-guides.html#car'><span class='im'><img alt='' height='750' src='https://actsb.github.io/claudefold/brand/photos/noco-boost-plus-gb40.jpg' width='1000'/></span><span class='tx'><b>Car</b>Batteries, jump starters, dash cams and wipers<small>Photo: Tony Webster, CC BY 2.0</small></span></a><a class='pn c-pets' href='/p/all-guides.html#pets'><span class='im'><img alt='' height='750' src='https://actsb.github.io/claudefold/brand/photos/kong-classic.jpg' width='1000'/></span><span class='tx'><b>Pets</b>Dog food costs, beds, harnesses and hair removal<small>Photo: Olgierd, CC BY 2.0</small></span></a><a class='pn c-deals' href='/p/all-guides.html#deals'><span class='im'><img alt='' height='750' src='https://actsb.github.io/claudefold/brand/photos/stanley-quencher.jpg' width='1000'/></span><span class='tx'><b>Deals &amp; Gifts</b>Sale checks, gift ideas and what to wait for<small>Photo: ajay_suresh, CC BY 2.0</small></span></a><a class='pn c-travel' href='/p/all-guides.html#travel'><span class='im'><img alt='' height='750' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCU95koeKXDgJdlzwSs35Rpe0tuxRctpsIJTt0M4Gml3nUp6dT5qvay_5xZ1sJvx70mXUf3htdDfRHbRcaRdacCDi5xR-T3fniM61u2cqpS4FUpEyCp1V5-ZDcZ3SFAWPalGzqhQ5YnDNKzKqVF8CBgLltnn519JUltr5HKfKb1kCSLRL3mQiFIoPwNopM/w1000/cappadocia_060.jpg' width='1000'/></span><span class='tx'><b>Travel</b>Georgia and Türkiye in winter, plus travel gear<small>Our own photo</small></span></a></nav>
+</div>
+<section class='fe'><div class='wrap'><div class='fe-t'><h2 class='big'>Start with this one</h2>
 <b:section class='lead-slot' id='featured' maxwidgets='1' name='Featured guide' showaddelement='yes'>
 <b:widget id='FeaturedPost1' locked='false' title='Featured guide' type='FeaturedPost' version='2' visible='true'>
 <b:includable id='main'>
 <b:loop index='i' values='data:posts' var='post'><b:if cond='data:i == 0'>
-<a class='lead' expr:href='data:post.url'><b:if cond='data:post.featuredImage'><img alt='' expr:src='data:post.featuredImage' fetchpriority='high' height='630' width='1200'/></b:if><div><span class='meta'><b>Featured guide</b></span><b><data:post.title/></b></div></a>
+<a class='lead' expr:href='data:post.url'><data:post.title/></a>
 </b:if></b:loop>
 </b:includable>
 </b:widget>
 </b:section>
-</div></section>
+</div></div></section>
 <div class='only-live'>
 <section class='wrap sec' hidden='hidden' id='saved'><div class='sec-h'><h2>Your saved guides</h2></div><p class='empty'>Nothing saved yet. Press Save on any guide and it will be here on your next visit, on this device only.</p><div class='grid four'></div></section>
-<section class='wrap sec'><div class='sec-h'><h2>Browse by category</h2><a href='/p/all-guides.html'>All guides</a></div><div class='tiles'><a class='tile' href='/p/all-guides.html#cleaning'><svg viewBox='0 0 24 24' aria-hidden='true'><circle cx='12' cy='12' r='9'/><circle cx='12' cy='9' r='2.5'/><path d='M7 16.5c3 1.8 7 1.8 10 0'/></svg><span><b>Home &amp; Cleaning</b><span>Robot vacuums, spot cleaners, mops and bidets</span></span></a><a class='tile' href='/p/all-guides.html#kitchen'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M4 10h16v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM2 10h20M9 6.500c0-1.500 1-1.500 1-3M14 6.500c0-1.500 1-1.500 1-3'/></svg><span><b>Kitchen</b><span>Mixers, pressure cookers, storage and drinkware</span></span></a><a class='tile' href='/p/all-guides.html#comfort'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M20 14.500A8.500 8.500 0 1 1 9.500 4a7 7 0 0 0 10.500 10.500z'/><path d='M15 4h4l-4 5h4'/></svg><span><b>Sleep &amp; Comfort</b><span>Heaters, blankets, pillows and clean air</span></span></a><a class='tile' href='/p/all-guides.html#tech'><svg viewBox='0 0 24 24' aria-hidden='true'><rect x='3' y='4' width='18' height='12' rx='2'/><path d='M8 20h8M12 16v4'/></svg><span><b>Tech &amp; Smart Home</b><span>TVs, doorbells, earbuds, e-readers and power</span></span></a><a class='tile' href='/p/all-guides.html#car'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M3 16v-3l2-5a2 2 0 0 1 2-1.500h10A2 2 0 0 1 19 8l2 5v3zM3 13h18M5 16v2.500M19 16v2.500'/></svg><span><b>Car</b><span>Batteries, jump starters, dash cams and wipers</span></span></a><a class='tile' href='/p/all-guides.html#pets'><svg viewBox='0 0 24 24' aria-hidden='true'><circle cx='6' cy='11' r='1.800'/><circle cx='10' cy='6.500' r='1.800'/><circle cx='14.500' cy='6.500' r='1.800'/><circle cx='18.500' cy='11' r='1.800'/><path d='M12 11.500c-2.500 0-5 3-5 5.500 0 3 3 2 5 2s5 1 5-2c0-2.500-2.500-5.500-5-5.500z'/></svg><span><b>Pets</b><span>Dog food costs, beds, harnesses and hair removal</span></span></a><a class='tile' href='/p/all-guides.html#deals'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M3 12V4h8l10 10-8 8z'/><circle cx='7.500' cy='8.500' r='1.300'/></svg><span><b>Deals &amp; Gifts</b><span>Sale checks, gift ideas and what to wait for</span></span></a><a class='tile' href='/p/all-guides.html#travel'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M3 19l6-11 4 6 2.500-3.500L21 19z'/><circle cx='17' cy='6' r='2'/></svg><span><b>Travel</b><span>Georgia and Türkiye in winter, plus travel gear</span></span></a></div></section>
 </div>
 </b:if>
 <b:section class='page-body' id='page_body' name='Page Body' preferred='yes' showaddelement='yes'>
@@ -219,7 +241,6 @@ body#layout .wrap{max-width:none}
 <b:if cond='not data:view.isHomepage or data:n lt 7'>
 <article class='card' expr:data-pub='data:post.date.iso8601'>
 <span class='lb' hidden='hidden'><b:loop values='data:post.labels' var='l'><i><data:l.name/></i></b:loop></span>
-<b:if cond='data:post.featuredImage'><img alt='' expr:src='data:post.featuredImage.isResizable ? resizeImage(data:post.featuredImage, 640, &quot;1200:630&quot;) : data:post.featuredImage' height='630' loading='lazy' width='1200'/><b:else/><span class='ph'/></b:if>
 <h3><a expr:href='data:post.url'><data:post.title/></a></h3>
 <span class='meta'><b/> &#183; <data:post.date/></span>
 </article>
@@ -233,13 +254,15 @@ body#layout .wrap{max-width:none}
 </section>
 <b:elseif cond='data:view.isPost'/>
 <b:loop values='data:posts' var='post'>
-<div class='wrap art'>
+<div class='top' id='top'><div class='wrap'>
 <span class='lb' hidden='hidden'><b:loop values='data:post.labels' var='l'><i><data:l.name/></i></b:loop></span>
-<article>
 <b:include data='post' name='postMetadataJSON'/>
 <p class='crumb'><a href='/'>Home</a> / <a class='c' href='/p/all-guides.html'>Guides</a></p>
 <h1><data:post.title/></h1>
 <div class='byl'><span class='meta'>Published <time expr:datetime='data:post.date.iso8601'><data:post.date/></time></span></div>
+</div></div>
+<div class='wrap art'>
+<article>
 <div class='post-body entry-content' expr:id='&quot;post-body-&quot; + data:post.id'><data:post.body/></div>
 <section class='more' hidden='hidden'><div class='sec-h'><h2 class='relname'>More guides</h2><a href='/p/all-guides.html'>All guides</a></div><div class='grid four'></div></section>
 <b:include cond='data:post.allowComments or data:post.numberOfComments &gt; 0' data='post' name='commentPicker'/>
@@ -249,8 +272,8 @@ body#layout .wrap{max-width:none}
 </b:loop>
 <b:else/>
 <b:loop values='data:posts' var='post'>
+<div class='top'><div class='wrap'><h1><data:post.title/></h1></div></div>
 <div class='wrap art wide'><article>
-<h1><data:post.title/></h1>
 <div class='post-body entry-content'><data:post.body/></div>
 </article></div>
 </b:loop>
@@ -260,30 +283,48 @@ body#layout .wrap{max-width:none}
 </b:section>
 <b:if cond='data:view.isError'><section class='wrap sec'><h1>That page isn&#8217;t here</h1><p>The link may be old. Search above or browse every guide.</p><a class='btn' href='/p/all-guides.html'>See all guides</a></section></b:if>
 <b:if cond='data:view.isHomepage'>
-<section class='wrap sec'><div class='tools'><div class='toolbox warn'><h2>Is yours recalled?</h2><p>Look up a brand or model in US safety recalls. Updated every Saturday.</p><a class='btn' href='/p/recall-check.html'>Check for a recall</a></div><div class='toolbox'><h2>Is that a good price?</h2><p>The price that makes each of our picks worth buying, with dated prices from US stores.</p><a class='btn' href='/p/price-check.html'>Check a price</a></div></div></section><section class='wrap sec'><div class='rows' data-home='1'><section class='rowsec' data-c='cleaning'><div class='sec-h'><h2>Home &amp; Cleaning</h2><a href='/p/all-guides.html#cleaning'>See all</a></div></section><section class='rowsec' data-c='kitchen'><div class='sec-h'><h2>Kitchen</h2><a href='/p/all-guides.html#kitchen'>See all</a></div></section><section class='rowsec' data-c='comfort'><div class='sec-h'><h2>Sleep &amp; Comfort</h2><a href='/p/all-guides.html#comfort'>See all</a></div></section><section class='rowsec' data-c='tech'><div class='sec-h'><h2>Tech &amp; Smart Home</h2><a href='/p/all-guides.html#tech'>See all</a></div></section><section class='rowsec' data-c='car'><div class='sec-h'><h2>Car</h2><a href='/p/all-guides.html#car'>See all</a></div></section><section class='rowsec' data-c='pets'><div class='sec-h'><h2>Pets</h2><a href='/p/all-guides.html#pets'>See all</a></div></section><section class='rowsec' data-c='deals'><div class='sec-h'><h2>Deals &amp; Gifts</h2><a href='/p/all-guides.html#deals'>See all</a></div></section><section class='rowsec' data-c='travel'><div class='sec-h'><h2>Travel</h2><a href='/p/all-guides.html#travel'>See all</a></div></section></div></section><section class='wrap sec'><div class='sec-h'><h2>One-minute versions</h2><a href='/p/verdict-picks-toon.html'>All episodes</a></div><div class='grid four shorts'><article class='card'><img alt='' height='1920' loading='lazy' src='https://actsb.github.io/claudefold/shorts/ep1-thumb.jpg' width='1080'/><h3><a href='/2026/11/robot-vacuums-without-camera-2026.html'>Is your robot vacuum filming you?</a></h3><span class='meta'>Short video and full guide</span></article><article class='card'><img alt='' height='1920' loading='lazy' src='https://actsb.github.io/claudefold/shorts/ep5-thumb.jpg' width='1080'/><h3><a href='/2026/11/kindle-vs-paperwhite-vs-colorsoft-vs.html'>Which Kindle survives the bath?</a></h3><span class='meta'>Short video and full guide</span></article><article class='card'><img alt='' height='1920' loading='lazy' src='https://actsb.github.io/claudefold/shorts/ep10-thumb.jpg' width='1080'/><h3><a href='/2026/11/kitchenaid-classic-vs-artisan-vs-mini.html'>Why does the small mixer cost more?</a></h3><span class='meta'>Short video and full guide</span></article><article class='card'><img alt='' height='1920' loading='lazy' src='https://actsb.github.io/claudefold/shorts/ep14-thumb.jpg' width='1080'/><h3><a href='/2026/09/apple-airtag-2-review-2026.html'>Which phones can use an AirTag?</a></h3><span class='meta'>Short video and full guide</span></article></div></section>
+<section class='tools'><div class='toolbox warn'><h2>Is yours recalled?</h2><p>Look up a brand or model in US safety recalls. Updated every Saturday.</p><a class='btn' href='/p/recall-check.html'>Check for a recall</a></div><div class='toolbox'><h2>Is that a good price?</h2><p>The price that makes each of our picks worth buying, with dated prices from US stores.</p><a class='btn' href='/p/price-check.html'>Check a price</a></div></section><section class='wrap sec'><div class='rows' data-home='1'><section class='rowsec c-cleaning' data-c='cleaning'><div class='sec-h'><h2>Home &amp; Cleaning</h2><a href='/p/all-guides.html#cleaning'>See all</a></div></section><section class='rowsec c-kitchen' data-c='kitchen'><div class='sec-h'><h2>Kitchen</h2><a href='/p/all-guides.html#kitchen'>See all</a></div></section><section class='rowsec c-comfort' data-c='comfort'><div class='sec-h'><h2>Sleep &amp; Comfort</h2><a href='/p/all-guides.html#comfort'>See all</a></div></section><section class='rowsec c-tech' data-c='tech'><div class='sec-h'><h2>Tech &amp; Smart Home</h2><a href='/p/all-guides.html#tech'>See all</a></div></section><section class='rowsec c-car' data-c='car'><div class='sec-h'><h2>Car</h2><a href='/p/all-guides.html#car'>See all</a></div></section><section class='rowsec c-pets' data-c='pets'><div class='sec-h'><h2>Pets</h2><a href='/p/all-guides.html#pets'>See all</a></div></section></div></section><section class='band c-deals' data-band='deals' hidden='hidden'><div class='wrap'><div class='sec-h'><h2>Deals and gifts</h2><a href='/p/all-guides.html#deals'>See all</a></div><div class='grid'></div></div></section><section class='wrap sec' data-band='travel' hidden='hidden'><div class='sec-h'><h2>Winter trips, timed</h2><a href='/p/all-guides.html#travel'>See all</a></div><p>Georgia and Türkiye, with our own photos and clock times.</p><div class='rail'></div></section>
 </b:if>
 <b:section class='wrap' id='extra' name='Extra gadgets' showaddelement='yes'/>
 </main>
-<section class='follow'><div class='wrap'><div><h2>Get the next guide</h2><p>New and updated guides every week. Recalls every Saturday.</p></div><a class='btn fl-open' data-follow='1' href='/p/follow-verdict-picks.html'><svg aria-hidden='true' class='ic' viewBox='0 0 24 24'><path d='M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4'/></svg>Follow Verdict Picks</a></div></section><dialog aria-labelledby='fl-h' class='fl-dlg' id='fl'><button aria-label='Close' class='fl-x' type='button'>&#215;</button><h2 id='fl-h'>Follow Verdict Picks</h2><p>Free. Pick the place you already look.</p><ul class='ways'><li class='w-blogger'><a data-way='blogger' href='https://www.blogger.com/follow.g?blogID=9072207571822466986' rel='noopener' target='_blank'><svg aria-hidden='true' class='ic' viewBox='0 0 24 24'><circle cx='10' cy='8' r='4'/><path d='M3 20c0-4 3-6 7-6s5 1 6 2M19 8v6M16 11h6'/></svg><span><b>Follow with your Google account</b><span>New guides in your Blogger reading list</span></span></a></li><li class='w-youtube'><a data-way='youtube' href='https://www.youtube.com/@profhlab?sub_confirmation=1' rel='noopener' target='_blank'><svg aria-hidden='true' class='ic' viewBox='0 0 24 24'><rect height='14' rx='4' width='20' x='2' y='5'/><path d='M10 9l5 3-5 3z'/></svg><span><b>Subscribe on YouTube</b><span>One-minute versions of the guides</span></span></a></li><li class='w-pinterest'><a data-way='pinterest' href='https://www.pinterest.com/profhlab/' rel='noopener' target='_blank'><svg aria-hidden='true' class='ic' viewBox='0 0 24 24'><path d='M9 3h6l-1 7 4 4H6l4-4zM12 14v7'/></svg><span><b>Follow on Pinterest</b><span>New guides as pins</span></span></a></li><li class='w-calendar'><a data-way='calendar' href='https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Verdict+Picks%3A+new+recalls+and+price+calls&amp;dates=20270102T150000Z/20270102T151500Z&amp;recur=RRULE:FREQ%3DWEEKLY%3BBYDAY%3DSA&amp;trp=false&amp;details=https%3A%2F%2Facts39.blogspot.com%2Fp%2Frecall-check.html' rel='noopener' target='_blank'><svg aria-hidden='true' class='ic' viewBox='0 0 24 24'><rect height='16' rx='2' width='18' x='3' y='5'/><path d='M3 10h18M8 3v4M16 3v4'/></svg><span><b>Saturday reminder</b><span>A weekly Google Calendar note for new recalls</span></span></a></li><li class='w-rss'><a data-way='rss' href='/feeds/posts/default' rel='noopener' target='_blank'><svg aria-hidden='true' class='ic' viewBox='0 0 24 24'><path d='M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14'/><circle cx='6' cy='18' r='1.500'/></svg><span><b>Copy the RSS address</b><span>Paste it into Feedly, Inoreader or any reader</span></span></a></li></ul></dialog>
-<footer class='ft'><div class='wrap'><nav aria-label='About this site'><a href='/p/all-guides.html'>All guides</a><a href='/p/about-verdict-picks.html'>About</a><a href='/p/how-we-rank-products.html'>How we rank</a><a href='/p/affiliate-disclosure.html'>Affiliate disclosure</a><a href='/p/privacy-cookie-policy.html'>Privacy</a><a href='/p/contact-us.html'>Contact</a></nav><p>As an Amazon Associate I earn from qualifying purchases.</p><p>Guides compare published tests, prices and owner reports. We did not test the products ourselves.</p></div></footer>
+<section class='follow'><div class='wrap'><div><h2>Get the next guide</h2><p>New and updated guides every week. Recalls every Saturday.</p></div><a class='btn y' data-follow='1' href='/p/follow-verdict-picks.html'>Follow Verdict Picks</a></div></section><dialog aria-labelledby='fl-h' class='fl-dlg' id='fl'><button aria-label='Close' class='fl-x' type='button'>&#215;</button><h2 id='fl-h'>Follow Verdict Picks</h2><p>Free. Pick the place you already look.</p><ul class='ways'><li class='w-blogger'><a data-way='blogger' href='https://www.blogger.com/follow.g?blogID=9072207571822466986' rel='noopener' target='_blank'><svg aria-hidden='true' class='ic' viewBox='0 0 24 24'><circle cx='10' cy='8' r='4'/><path d='M3 20c0-4 3-6 7-6s5 1 6 2M19 8v6M16 11h6'/></svg><span><b>Follow with your Google account</b><span>New guides in your Blogger reading list</span></span></a></li><li class='w-youtube'><a data-way='youtube' href='https://www.youtube.com/@profhlab?sub_confirmation=1' rel='noopener' target='_blank'><svg aria-hidden='true' class='ic' viewBox='0 0 24 24'><rect height='14' rx='4' width='20' x='2' y='5'/><path d='M10 9l5 3-5 3z'/></svg><span><b>Subscribe on YouTube</b><span>One-minute versions of the guides</span></span></a></li><li class='w-pinterest'><a data-way='pinterest' href='https://www.pinterest.com/profhlab/' rel='noopener' target='_blank'><svg aria-hidden='true' class='ic' viewBox='0 0 24 24'><path d='M9 3h6l-1 7 4 4H6l4-4zM12 14v7'/></svg><span><b>Follow on Pinterest</b><span>New guides as pins</span></span></a></li><li class='w-calendar'><a data-way='calendar' href='https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Verdict+Picks%3A+new+recalls+and+price+calls&amp;dates=20270102T150000Z/20270102T151500Z&amp;recur=RRULE:FREQ%3DWEEKLY%3BBYDAY%3DSA&amp;trp=false&amp;details=https%3A%2F%2Facts39.blogspot.com%2Fp%2Frecall-check.html' rel='noopener' target='_blank'><svg aria-hidden='true' class='ic' viewBox='0 0 24 24'><rect height='16' rx='2' width='18' x='3' y='5'/><path d='M3 10h18M8 3v4M16 3v4'/></svg><span><b>Saturday reminder</b><span>A weekly Google Calendar note for new recalls</span></span></a></li><li class='w-rss'><a data-way='rss' href='/feeds/posts/default' rel='noopener' target='_blank'><svg aria-hidden='true' class='ic' viewBox='0 0 24 24'><path d='M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14'/><circle cx='6' cy='18' r='1.500'/></svg><span><b>Copy the RSS address</b><span>Paste it into Feedly, Inoreader or any reader</span></span></a></li></ul></dialog>
+<footer class='ft'><div class='wrap'><p class='ft-n'>Verdict Picks</p><nav aria-label='About this site'><a href='/p/all-guides.html'>All guides</a><a href='/p/about-verdict-picks.html'>About</a><a href='/p/how-we-rank-products.html'>How we rank</a><a href='/p/affiliate-disclosure.html'>Affiliate disclosure</a><a href='/p/privacy-cookie-policy.html'>Privacy</a><a href='/p/contact-us.html'>Contact</a></nav><p>As an Amazon Associate I earn from qualifying purchases.</p><p>Guides compare published tests, prices and owner reports. We did not test the products ourselves.</p></div></footer>
 <script>//<![CDATA[
 (function(){
-var C=[{"id": "cleaning", "name": "Home & Cleaning", "labels": ["Robot Vacuums", "Home Cleaning", "Cleaning", "Carpet Cleaners", "Bathroom"]}, {"id": "kitchen", "name": "Kitchen", "labels": ["Kitchen", "Water Bottles"]}, {"id": "comfort", "name": "Sleep & Comfort", "labels": ["Home Comfort", "Sleep", "Bedding", "Air Purifiers", "Hand Warmers", "Light Therapy", "Humidifiers", "Winter"]}, {"id": "tech", "name": "Tech & Smart Home", "labels": ["Tech", "TVs", "Smart Home", "Wireless Earbuds", "Smart Glasses", "Power Stations", "Phones", "E-Readers", "AI Tools"]}, {"id": "car", "name": "Car", "labels": ["Car"]}, {"id": "pets", "name": "Pets", "labels": ["Pets", "Dogs"]}, {"id": "deals", "name": "Deals & Gifts", "labels": ["Deals", "Gift Guide"]}, {"id": "travel", "name": "Travel", "labels": ["Georgia and T\u00fcrkiye Trip", "Travel Gear"]}],D=document,W=window;
+var C=[{"id": "cleaning", "name": "Home & Cleaning", "labels": ["Robot Vacuums", "Home Cleaning", "Cleaning", "Carpet Cleaners", "Bathroom"]}, {"id": "kitchen", "name": "Kitchen", "labels": ["Kitchen", "Water Bottles"]}, {"id": "comfort", "name": "Sleep & Comfort", "labels": ["Home Comfort", "Sleep", "Bedding", "Air Purifiers", "Hand Warmers", "Light Therapy", "Humidifiers", "Winter"]}, {"id": "tech", "name": "Tech & Smart Home", "labels": ["Tech", "TVs", "Smart Home", "Wireless Earbuds", "Smart Glasses", "Power Stations", "Phones", "E-Readers", "AI Tools"]}, {"id": "car", "name": "Car", "labels": ["Car"]}, {"id": "pets", "name": "Pets", "labels": ["Pets", "Dogs"]}, {"id": "deals", "name": "Deals & Gifts", "labels": ["Deals", "Gift Guide"]}, {"id": "travel", "name": "Travel", "labels": ["Georgia and T\u00fcrkiye Trip", "Travel Gear"]}],D=document,W=window,PG='https://actsb.github.io/claudefold/';
 function $(s,r){return (r||D).querySelector(s)}
 function $$(s,r){return [].slice.call((r||D).querySelectorAll(s))}
 function labs(e){return $$('.lb i',e).map(function(i){return i.textContent.trim()})}
 function get(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}
 function put(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 function path(u){return String(u||'').replace(/^https?:\/\/[^\/]+/,'').split(/[?#]/)[0]}
-/* first match wins: sale and gift posts, then travel, then the product categories in this order */
-var ORDER=['travel','deals','car','kitchen','cleaning','pets','comfort','tech'];
-function catOf(labels){
-  for(var i=0;i<ORDER.length;i++){for(var j=0;j<C.length;j++){if(C[j].id===ORDER[i]){
-    for(var k=0;k<labels.length;k++)if(C[j].labels.indexOf(labels[k])>-1)return C[j]}}}
-  return C.filter(function(c){return c.id==='tech'})[0]}
 function el(t,cls,txt){var e=D.createElement(t);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
 function day(s){var d=new Date(s);return isNaN(d)?'':d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'America/New_York'})}
-function pic(p,small){if(!p.img)return el('span','ph');var i=el('img');i.src=small&&p.sm||p.img;i.alt='';i.width=1200;i.height=630;i.loading='lazy';i.decoding='async';return i}
+function byId(id){return C.filter(function(c){return c.id===id})[0]}
+/* first match wins: travel, then sale and gift posts, then the product categories in this order */
+var ORDER=['travel','deals','car','kitchen','cleaning','pets','comfort','tech'];
+function catOf(labels){
+  for(var i=0;i<ORDER.length;i++){var c=byId(ORDER[i]);if(labels.some(function(l){return c.labels.indexOf(l)>-1}))return c}
+  return byId('tech')}
+
+/* pictures are real photos only: a cover listed in brand/real-covers.json, or a photo chosen in photos.json; otherwise none */
+var RC={};
+function shot(p){
+  var c=p.dir&&RC['posts/'+p.dir];
+  if(c)return {s:PG+'posts/'+p.dir+'/images/cover.jpg?v='+encodeURIComponent(c.v||1),f:'',c:c.credit||''};
+  return p.img?{s:p.img,f:p.fit||'',c:''}:null}
+function pic(p){
+  var x=shot(p);if(!x)return null;
+  var i=el('img',x.f==='fit'?'fit':'');i.alt='';i.width=1200;i.height=630;i.loading='lazy';i.decoding='async';if(x.c)i.title=x.c;
+  i.addEventListener('error',function(){var d=i.parentNode;i.remove();if(d&&d.classList.contains('card'))d.classList.add('txt');if(d)d.classList.remove('p')});
+  i.src=x.s;return i}
+/* "Product: detail" becomes a headline and a second line */
+function split(a,t){
+  t=t.trim();var m=t.match(/^(.{8,58}?[:?])\s+(.+)$/);
+  a.textContent='';a.appendChild(el('b',null,m?m[1].replace(/:$/,''):t));
+  if(m){a.appendChild(D.createTextNode(' '));a.appendChild(el('span',null,m[2]))}}
+
+/* what this reader saw and saved, kept on this device only */
 var seen=get('vp-seen',0),saved=get('vp-saved',[]);
 if(!get('vp-now',0)||Date.now()-get('vp-now',0)>18e5){seen=get('vp-now',0);put('vp-seen',seen)}
 put('vp-now',Date.now());
@@ -291,98 +332,131 @@ function isSaved(u){return saved.some(function(s){return s.u===path(u)})}
 function saveBtn(p){var b=el('button','sv');b.type='button';
   function paint(){var on=isSaved(p.url);b.setAttribute('aria-pressed',on);b.textContent=on?'Saved':'Save';b.setAttribute('aria-label',(on?'Remove from saved: ':'Save for later: ')+p.title)}
   b.addEventListener('click',function(){var u=path(p.url);
-    if(isSaved(u))saved=saved.filter(function(s){return s.u!==u});else saved.unshift({u:u,t:p.title,i:p.img||''});
+    if(isSaved(u))saved=saved.filter(function(s){return s.u!==u});else saved.unshift({u:u,t:p.title});
     saved=saved.slice(0,40);put('vp-saved',saved);paint();count();if(isSaved(u))nudge('Saved on this device. Follow to get the next guide too.')});
   paint();return b}
-function count(){$$('.hd-saved').forEach(function(a){$('.n',a).textContent=saved.length||''});
-  var s=$('#saved');if(s){s.hidden=!saved.length&&location.hash!=='#saved';var g=$('.grid',s);g.textContent='';
-    saved.forEach(function(x){g.appendChild(card({url:x.u,title:x.t,img:x.i}))});$('.empty',s).hidden=!!saved.length}}
-function head(p){var h=el('h3'),a=el('a',null,p.title);a.href=path(p.url);h.appendChild(a);return h}
+function count(){
+  $$('.hd-saved .n').forEach(function(n){n.textContent=saved.length||''});
+  var s=$('#saved');if(!s)return;
+  s.hidden=!saved.length&&location.hash!=='#saved';var g=$('.grid',s);g.textContent='';
+  saved.forEach(function(x){g.appendChild(card(K[x.u]||{url:x.u,title:x.t}))});$('.empty',s).hidden=!!saved.length}
+
+/* cards */
+function head(p){var h=el('h3'),a=el('a');split(a,p.title);a.href=path(p.url);h.appendChild(a);return h}
 function meta(p){var m=el('span','meta');if(seen&&p.pub>seen)m.appendChild(el('span','new','New'));
   if(p.cat)m.appendChild(el('b',null,p.cat.name));if(p.date)m.appendChild(D.createTextNode((p.cat?' \u00b7 ':'')+p.date));return m}
-function card(p){var d=el('article','card');d.appendChild(pic(p));d.appendChild(saveBtn(p));d.appendChild(head(p));d.appendChild(meta(p));return d}
-function li(p){var d=el('article','li'),b=el('div');d.appendChild(pic(p,1));b.appendChild(head(p));var m=el('span','meta',p.date);if(seen&&p.pub>seen)m.insertBefore(el('span','new','New'),m.firstChild);b.appendChild(m);d.appendChild(b);return d}
-function byId(id){return C.filter(function(c){return c.id===id})[0]}
-/* posts known when the theme was built: [path, title, cover, category, date, labels]; newer posts come from the feed */
-var B=[["/2026/12/air-fryer-recalls-2026.html","Is My Air Fryer Recalled? 2026 Model List: Cosori, Gourmia, Insignia, PowerXL, Ninja","~2026-12-air-fryer-recalls-2026/images/cover.jpg","kitchen","2026-12-30",["Kitchen","Air Fryers","Recalls","Safety","Buying Guide"],0],["/2026/09/best-wireless-earbuds-2026.html","Best Wireless Earbuds 2026: Buy Now or Wait? Measured Battery, Fit, Lost-Bud Cost","~2026-09-best-wireless-earbuds/images/cover.jpg","tech","2026-12-30",["Wireless Earbuds","Buying Guide","AirPods","Sony","Bose","Noise Cancelling","Under $300","Under $100","Tech Gifts"],1],["/2026/09/best-robot-vacuums-2026_0205504732.html","Best Robot Vacuums 2026: Buy Now or Wait? Door-Sill Climb, Sofa Height, 3-Year Cost","~2026-09-best-robot-vacuums/images/cover.jpg","cleaning","2026-12-29",["Robot Vacuums","Buying Guide","Home Cleaning","For Pet Owners","Carpet","Hardwood Floors","Under $1000","Roborock","Dreame","Roomba","Smart Home"],0],["/2026/12/katskhi-pillar-georgia-country-can-you.html","Katskhi Pillar, Georgia (Country): Can You Climb It?","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhe3_C1QMMlCrxdrGyPrrUG37xXHelfnw1wKNAIEe0sFd7H6sKiszbqXgmbJEUPu5YroSmxr26-JTwZ7zj0EvXw-TSNPwo7hRcV8k-gPJfL9m-pGIBKSm8mGcWIC-SGGgiFMLU1kqaFV9a9q_IKhZfbCThc-KLBvltwi76Zxmxn_Q9MwOSY_u3TvdABH5mF/w640-h336-c/cover-katskhi-pillar.jpg","travel","2026-12-29",["Georgia and T\u00fcrkiye Trip"],0],["/2026/10/dreo-space-heater-review-2026.html","Dreo Atom One Review 2026 (DR-HSH004): Great Up Close, Weak on Rooms, Recall Check","~2026-10-dreo-space-heater/images/cover.jpg","comfort","2026-12-28",["Home Comfort","Review","Under $100","Product of the Day"],0],["/2026/10/rubbermaid-brilliance-review-2026.html","Rubbermaid Brilliance Review (2026): Two 10-Piece Sets, When They Crack, 3-Year Cost","~2026-10-rubbermaid-brilliance-food-storage/images/cover.jpg","kitchen","2026-12-27",["Kitchen","Storage","Review","Under $50","Product of the Day"],0],["/2026/12/batumi-in-winter-is-georgias-black-sea.html","Batumi in Winter: Is Georgia's Black Sea City Worth It?","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiA5NeI1Up1xDSnSBdrNr7LELgcyH5WASVALe7K0aXitYt0lrkyc_xjRh1O2lp1Tc6enr-lyjngkihGZe1L6A0hA3Oc_N4daLEhYAndzTF2_xji_joPCdEpna3pcYb7xcc5IMWHX0VYY4dw8sMAR2mEUzQUSZxsW-aeeXABwRWbLRiEFWG8hlozXAQmZfxC/w640-h336-c/cover-batumi-in-winter.jpg","travel","2026-12-27",["Georgia and T\u00fcrkiye Trip"],0],["/2026/12/prometheus-cave-georgia-country-is-boat.html","Prometheus Cave, Georgia (Country): Is the Boat Worth It?","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqg2lSJZ3aOLuVW1pz-N-nXq3ViiYSacRXr2iFdop0FuCkGp-tOh2bM_D64rXUGtbQ9ZSEvE_8PWc_q0J8NXbyU3RSXYpf1BajGOMWf81EGkplbzTmO2z72SjnB1KoxShZJfvPLEZ1YPEMhjBVJ_Uh0vPluAmo1PDSGW1NO_uL_SI6ErFpyk0Jn3nKiCGH/w640-h336-c/cover-prometheus-cave-boat.jpg","travel","2026-12-26",["Georgia and T\u00fcrkiye Trip"],0],["/2026/10/redtiger-f7np-dash-cam-review-2026.html","REDTIGER F7NP Review (2026): How Fast It Erases a Crash, 3-Year Cost, vs Viofo","~2026-10-redtiger-f7np-dash-cam/images/cover.jpg","car","2026-12-25",["Car","Tech","Review","Under $150","Product of the Day"],0],["/2026/10/instant-pot-duo-6-quart-review-2026.html","Instant Pot Duo 6-Quart Review 2026: Real Cook Times, What Fails First, Duo vs Rio","~2026-10-instant-pot-duo-6-quart/images/cover.jpg","kitchen","2026-12-24",["Kitchen","Review","Under $100","Product of the Day"],1],["/2026/12/uplistsikhe-georgia-country-is-one-hour.html","Uplistsikhe, Georgia (Country): Is One Hour Enough?","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPwlw7OUYM42x5u795I12g2htA_6GOx-4gDLwARfpcMJOFozApXzOqPz3uqYgks8R0kiCK6OWtynTpMyrm4a3qv3tU_z77Jn1bX8N9NW5n0MZ6bwkXm291O12JrdlnSrx1jnod77hOyMVfXA2WiGb31TACVwEEoiyPvMNGMAV6TmTihLWTqu8L1tuKp0N5/w640-h336-c/cover-uplistsikhe-cave-town.jpg","travel","2026-12-24",["Georgia and T\u00fcrkiye Trip"],0],["/2026/12/20-of-youtubes-most-watched-travel.html","20 of YouTube's Most-Watched Travel Videos and the Gear for Each","~2026-12-most-watched-travel-videos-gear/images/cover.jpg","travel","2026-12-24",["Travel Gear"],0],["/2026/10/best-bidet-2026.html","Best Bidet 2026: LUXE NEO 185 vs TUSHY vs KOHLER, 3-Year Cost and What Leaks First","~2026-10-best-bidet-2026/images/cover.jpg","cleaning","2026-12-23",["Bathroom","Bidets","Buying Guide","Under $50"],1],["/2026/10/beckham-hotel-pillows-review-2026.html","Beckham Hotel Pillows Review (2026): Do They Go Flat? 3-Year Cost vs Coop, Target","~2026-10-beckham-hotel-collection-pillows/images/cover.jpg","comfort","2026-12-22",["Sleep","Bedding","Review","Under $50","Product of the Day"],0],["/2026/12/mtskheta-day-trip-from-tbilisi-jvari.html","Mtskheta Day Trip From Tbilisi: Jvari Costs and Timing","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4cwKmYX4p9fGMj9cfZIK29FObrprQznzb_Ol2hvaeBjYtNPWLZCCNMo8HzNGTtEFio12f8cnv-6H_N1SXJYPNlEtI013PslZ-UYgy6HjSR4zyK_6Omrdoa4WO8Fy25fYLwfwDrl6Ccpje4sLKCmkx-_vabBwzBRLCZnH5w5FFlkJmsHLdz5AVgcGsmh2/w640-h336-c/cover-mtskheta-jvari-day-trip.jpg","travel","2026-12-22",["Georgia and T\u00fcrkiye Trip"],0],["/2026/10/noco-gb40-jump-starter-review-2026.html","NOCO GB40 Review (2026): What Fails First, the Charge Habit, GB40 vs GBX45 vs GB50","~2026-09-noco-boost-plus-gb40-jump-starter/images/cover.jpg","car","2026-12-21",["Car","Tools","Review","Under $150","Product of the Day"],1],["/2026/10/o-cedar-easywring-spin-mop-review-2026.html","O-Cedar EasyWring Spin Mop Review 2026: Still Worth About $35 With That Handle?","~2026-10-o-cedar-easywring-spin-mop/images/cover.jpg","cleaning","2026-12-20",["Home Cleaning","Review","Under $50","Product of the Day"],0],["/2026/12/tbilisi-georgia-country-one-winter-day.html","Tbilisi, Georgia (Country): One Winter Day, Timed","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglj5GKl3WfzADJfzKXtB0auYMyLR4-pGoME56OMZ81ey2AasQv61NQIp0DrkCBrbYv1tHYVmBhHtc6EZB7lPnQSG2FE1ZKvdX4ybb2_LTvaWQmJaW1doYTNJ1rdKU2lRda4n6_HO-otF-ITE4Y7W26nk_8F_diNACYiudQ06__qy_hC1M_30stktxLBCb7/w640-h336-c/cover-tbilisi-one-winter-day.jpg","travel","2026-12-20",["Georgia and T\u00fcrkiye Trip"],0],["/2026/12/humidifier-distilled-water-cost-2026.html","Humidifier Distilled Water Cost (2026): $26 to $130 a Month for a 6-Liter Ultrasonic","~2026-12-humidifier-distilled-water-monthly-cost/images/cover.jpg","comfort","2026-12-19",["Winter","Humidifiers","Running Cost","Home Comfort","Buying Guide"],0],["/2026/11/kitchenaid-classic-vs-artisan-vs-mini.html","KitchenAid Classic K45SS vs Artisan KSM150 vs Mini (2026): Real Bowl Size","~2026-11-kitchenaid-classic-vs-artisan-vs-artisan-mini/images/cover.jpg","kitchen","2026-12-19",["Kitchen","Stand Mixers","Comparison","Price Check","Buying Guide"],1],["/2026/11/video-doorbells-without-subscription.html","eufy E340 vs Ring 3-Year Cost: Video Doorbells Without a Subscription (2026)","~2026-11-video-doorbells-without-a-subscription/images/cover.jpg","tech","2026-12-19",["Video Doorbells","Smart Home","Privacy","Running Cost","Comparison"],0],["/2026/11/heated-mattress-pad-vs-electric-blanket.html","Heated Mattress Pad vs Electric Blanket vs Space Heater 2026: Cost per Night at Your Electricity Price","~2026-11-heated-pad-vs-electric-blanket-vs-space-heater-cost/images/cover.jpg","comfort","2026-12-19",["Home Comfort","Space Heaters","Heated Blankets","Running Cost","Comparison"],0],["/2026/11/tvs-with-fewest-ai-features-2026.html","TVs With the Fewest AI Features 2026: Samsung vs LG vs TCL vs Roku vs Sony, and Where Each Tracking Switch Is","~2026-11-tvs-with-the-fewest-ai-features/images/cover.jpg","tech","2026-12-19",["TVs","Privacy","Smart Home","Comparison","Black Friday"],0],["/2026/12/georgia-country-winter-itinerary-6-days.html","Georgia (Country) Winter Itinerary: 6 Days by Road","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxfx702SGl0UNUdNDM52V7e1kzmBtT-_sNrLy8ltdGFL_GOH_AwidivUNTr0995lajzmcrrCbK8QP_2ucyU65QBzc3Z6gREnhyphenhyphenEtS1_cvqA3WfJC4TUzqRLKyZVaU4Iml1VgZk6AxkR0NP1EKgKqct36UsNyGnVwacgz32UiLZIVQCxsrI6NuvocDb3gEw/w640-h336-c/cover-georgia-country-winter-6-days.jpg","travel","2026-12-19",["Georgia and T\u00fcrkiye Trip"],0],["/2026/12/costco-vs-walmart-car-battery-2026.html","Costco vs Walmart vs Sam's Club Car Batteries 2026: Price per Month of Free Replacement","~2026-12-car-battery-costco-vs-walmart-vs-sams-club/images/cover.jpg","car","2026-12-18",["Car","Car Batteries","Comparison","Save Money","Winter"],0],["/2026/10/bedsure-heated-throw-review-2026.html","Bedsure Heated Throw Review 2026: The Recall Check, Running Cost and Who It Suits","~2026-10-bedsure-heated-blanket-throw/images/cover.jpg","comfort","2026-12-17",["Home Comfort","Review","Under $50","Gifts","Product of the Day"],0],["/2026/12/winter-wiper-blades-2026.html","Winter Wiper Blades 2026: Bosch ICON vs Rain-X vs PIAA, Cost per Year","~2026-12-winter-wiper-blades-how-long-they-last/images/cover.jpg","car","2026-12-16",["Car","Wiper Blades","Winter","Running Cost","Comparison"],0],["/2026/09/levoit-core-300p-review-2026.html","Levoit Core 300-P Review 2026: Still Worth About $90? The Filter Is the Real Price","~2026-09-levoit-core-300p-air-purifier/images/cover.jpg","comfort","2026-12-15",["Air Purifiers","Home Comfort","Review","Under $100","Allergies","Product of the Day"],0],["/2026/09/best-value-dog-essentials-on-amazon-2026.html","Best-Value Dog Essentials 2026: Rabbitgoo Harness, KONG Classic, Earth Rated Bags","~2026-09-dog-essentials-on-amazon/images/cover.jpg","pets","2026-12-13",["Dogs","Dog Supplies","Pets","Pet Products","Buying Guide","For Pet Owners","Dog Harness","Dog Toys","Poop Bags","Under $30","Amazon vs Chewy"],1],["/2026/12/dog-food-price-per-pound-2026.html","Dog Food Price per Pound 2026: Pro Plan vs Blue Buffalo vs Kirkland, $202 to $540 a Year","~2026-12-dog-food-price-per-pound-chewy-walmart-target-costco/images/cover.jpg","pets","2026-12-11",["Pets","Dog Food","Price Check","Comparison","Save Money"],0],["/2026/09/best-pet-products-on-amazon-2026.html","Best Pet Products on Amazon 2026: ChomChom, Neakasa P2 Pro, Litter-Robot 4","~2026-09-best-pet-products-on-amazon/images/cover.jpg","pets","2026-12-10",["Pets","Pet Products","Buying Guide","For Pet Owners","Cat Litter","Robot Litter Box","Pet Grooming","Pet Hair Removal","Cats","Dogs","Under $100"],0],["/2026/12/power-bank-recalls-and-airline-rules.html","Is Your Power Bank Recalled or Banned on Your Flight? 2026 CPSC Recalls, Airline Limits and the Safer Picks","~2026-12-power-bank-recalls-airline-rules-2026/images/cover.jpg","tech","2026-12-09",["Tech","Power Banks","Recalls","Travel","Safety"],0],["/2026/09/best-portable-power-stations-2026.html","Best Portable Power Stations of 2026: Anker SOLIX vs EcoFlow vs Jackery vs Bluetti","~2026-09-best-portable-power-stations/images/cover.jpg","tech","2026-12-08",["Power Stations","Buying Guide","Home Backup","Camping","Emergency Prep","Anker SOLIX","EcoFlow","Jackery","Under $500","Solar"],0],["/2026/12/little-green-vs-cleanslate-vs-spotclean.html","Bissell Little Green vs Hoover CleanSlate vs SpotClean Pro 2026: Which Spot Cleaner for Pet Accidents?","~2026-12-bissell-little-green-vs-hoover-cleanslate-vs-spotclean-pro/images/cover.jpg","cleaning","2026-12-07",["Cleaning","Carpet Cleaners","Pets","Comparison","Buying Guide"],0],["/2026/09/bissell-little-green-review-2026.html","Bissell Little Green 1400B Review: What Fails First, Cost per Tank, Mini vs Classic","~2026-09-bissell-little-green/images/cover.jpg","cleaning","2026-12-06",["Review","Under $100","Carpet Cleaners","For Pet Owners","Home Cleaning","Carpet","Bissell","Stain Removal"],0],["/2026/12/10000-lux-sad-lamps-2026.html","10,000 Lux SAD Lamps: Only 7 of 24 Reached It at the Maker's Distance (2019 Lab Test)","~2026-12-sad-lamp-10000-lux-distance/images/cover.jpg","comfort","2026-12-04",["Winter","Light Therapy","Health","Comparison","Buying Guide"],0],["/2026/09/owala-freesip-review-2026.html","Owala FreeSip Review: Why One Lid Made It the Water Bottle to Beat","~2026-09-owala-freesip/images/cover.jpg","kitchen","2026-12-03",["Review","Under $100","Water Bottles","Hydration","Owala","Stanley","Fitness","Gifts"],1],["/2026/09/apple-airtag-2-review-2026.html","Apple AirTag 2 Review: Is the 4-Pack Worth It for Your iPhone?","~2026-09-apple-airtag-2/images/cover.jpg","tech","2026-12-01",["Review","Under $100","Trackers","Travel","Apple","Tech Gifts","Find My","Smart Home"],0],["/2026/11/ninja-creami-vs-deluxe-vs-swirl-2026.html","Ninja CREAMi NC301 vs NC601 XL vs NC701 Swirl (2026): The Pints Don't Fit","~2026-11-ninja-creami-vs-deluxe-vs-swirl/images/cover.jpg","kitchen","2026-11-30",["Kitchen","Ninja","Comparison","Price Check","Gift Ideas"],0],["/2026/09/best-smart-glasses-2026.html","Best Smart Glasses of 2026: Ray-Ban Meta vs Meta Display, Rokid, Xreal, Even Realities","~2026-09-best-smart-glasses/images/cover.jpg","tech","2026-11-29",["Smart Glasses","AI Glasses","Buying Guide","Ray-Ban Meta","XR Glasses","Wearable Tech","Premium","Under $500","Privacy"],1],["/2026/11/black-friday-2026-best-sellers.html","Black Friday 2026 Best Sellers: The Deals People Are Actually Buying","~2026-11-black-friday-2026-best-sellers/images/cover.jpg","deals","2026-11-27",["Black Friday","Deals","Gifts","Buying Guide"],0],["/2026/11/rechargeable-hand-warmer-recalls-2026.html","Rechargeable Hand Warmers: 1.58 Million Recalled in 2026. 8 Model Numbers to Check Before You Charge One","~2026-11-rechargeable-hand-warmer-recalls-2026/images/cover.jpg","comfort","2026-11-25",["Winter","Hand Warmers","Recalls","Safety","Buying Guide"],0],["/2026/11/robot-vacuums-without-camera-2026.html","Robot Vacuums Without a Camera (2026): Roborock Q10 S5+ vs Q7 M5+ vs Tapo RV30 Max Plus","~2026-11-robot-vacuums-without-a-camera/images/cover.jpg","cleaning","2026-11-23",["Robot Vacuums","Privacy","Smart Home","Comparison","Buying Guide"],0],["/2026/11/is-that-black-friday-deal-real-2026.html","Is That Black Friday Deal Real? How to Check a Sale Price in 2026 (With Our Price Lines)","~2026-11-how-to-tell-if-a-black-friday-deal-is-real/images/cover.jpg","deals","2026-11-20",["Black Friday","Deals","Price Check","Save Money","How To"],1],["/2026/11/pixel-vs-galaxy-black-friday-ai-bundles.html","Pixel vs Galaxy Black Friday 2026: What the Included Google AI Pro Is Really Worth (and When to Skip It)","~2026-11-pixel-galaxy-black-friday-ai-subscription-bundles/images/cover.jpg","tech","2026-11-18",["Phones","Black Friday","AI","Price Check","Comparison"],0],["/2026/11/black-friday-vs-cyber-monday-2026.html","Black Friday vs Cyber Monday 2026: Which Day to Buy Vacuums, Kitchen Appliances and Pet Supplies","~2026-11-black-friday-vs-cyber-monday-2026-which-day/images/cover.jpg","deals","2026-11-16",["Black Friday","Cyber Monday","Deals","Price Check","Buying Guide"],1],["/2026/11/kindle-vs-paperwhite-vs-colorsoft-vs.html","Kindle vs Paperwhite vs Colorsoft vs Kobo 2026: Which E-Reader, and What the AI Features Do","~2026-11-kindle-vs-paperwhite-vs-colorsoft-vs-kobo/images/cover.jpg","tech","2026-11-13",["E-Readers","Kindle","Gift Ideas","Comparison","Black Friday"],0],["/2026/11/echo-vs-homepod-vs-nest-vs-sonos-2026.html","Alexa+ Costs $719.64 Over 3 Years Without Prime: Echo vs HomePod mini 2 vs Sonos Era 100 SL","~2026-11-smart-speakers-alexa-plus-cost-and-alternatives/images/cover.jpg","tech","2026-11-06",["Smart Speakers","Alexa","Privacy","Smart Home","Comparison"],0],["/2026/11/heated-blanket-recalls-2026.html","Heated Blanket Recalls 2026: Check Your Model, Then What to Buy Instead","~2026-11-heated-blanket-recalls-2026/images/cover.jpg","comfort","2026-11-04",["Home Comfort","Heated Blankets","Recalls","Safety","Buying Guide"],0],["/2026/10/noco-gb40-vs-gb50-2026.html","NOCO GB40 vs GB50 vs GB70 vs GOOLOO (2026): Which Jump Starter Size for Your Engine","~2026-10-noco-gb40-vs-gb50-vs-gooloo/images/cover.jpg","car","2026-10-30",["Car","Jump Starters","Comparison","Buying Guide","Under $150"],1],["/2026/10/winter-car-emergency-kit.html","Winter Car Emergency Kit 2026: What to Keep in the Trunk (and What's Overkill)","~2026-10-winter-car-kit/images/cover.jpg","car","2026-10-28",["Car","Winter","Emergency Prep","Buying Guide"],1],["/2026/10/best-portable-tire-inflator-2026.html","Best Portable Tire Inflator 2026: Which Cordless Pump Is Worth It?","~2026-10-tire-inflator/images/cover.jpg","car","2026-10-26",["Car","Tools","Buying Guide","Under $100"],0],["/2026/10/thermopop-2-vs-thermapen-one-vs.html","ThermoPop 2 vs Thermapen ONE vs ThermoPro 2026: Which Instant-Read Thermometer Is Worth It?","~2026-10-meat-thermometer/images/cover.jpg","kitchen","2026-10-23",["Kitchen","Thanksgiving","Buying Guide","Under $100"],1],["/2026/10/instant-pot-duo-vs-duo-plus-vs-rio-2026.html","Instant Pot Duo vs Duo Plus vs Rio 2026: Which 6-Quart Model Should You Buy?","~2026-10-instant-pot-duo-vs-duo-plus-vs-rio/images/cover.jpg","kitchen","2026-10-21",["Kitchen","Instant Pot","Comparison","Buying Guide","Under $150"],1],["/2026/10/furhaven-orthopedic-dog-bed-review-2026.html","Furhaven Orthopedic Dog Bed Review 2026: How Close Does It Come to a Big Barker?","~2026-10-furhaven-orthopedic-dog-bed/images/cover.jpg","pets","2026-10-19",["Pets","Dog Supplies","Review","Under $60","For Pet Owners","Product of the Day"],0],["/2026/10/gifts-under-50.html","Gifts Under $50 for 2026: Useful Picks People Actually Keep","~2026-10-gifts-under-50/images/cover.jpg","deals","2026-10-16",["Gifts","Gift Guide","Under $50","Buying Guide"],1],["/2026/10/black-friday-tech-and-car-deals.html","Black Friday Tech and Car Deals 2026: The Ones Worth Waiting For","~2026-10-black-friday-tech-car/images/cover.jpg","deals","2026-10-14",["Deals","Black Friday","Car","Wireless Earbuds","Power Stations","Buying Guide"],0],["/2026/10/gifts-for-car-lovers.html","Gifts for Car Lovers 2026: Useful Picks From Under $25 to $150","~2026-10-gifts-car-lovers/images/cover.jpg","deals","2026-10-10",["Car","Gifts","Gift Guide","Buying Guide"],1],["/2026/10/black-friday-home-and-kitchen-deals.html","Black Friday Home and Kitchen Deals 2026: What's Worth Buying and the Price to Wait For","~2026-10-black-friday-home-kitchen/images/cover.jpg","deals","2026-10-09",["Deals","Black Friday","Kitchen","Home Cleaning","Buying Guide"],0],["/2026/10/thanksgiving-hosting-essentials.html","Thanksgiving Hosting Essentials 2026: The Kitchen Tools Worth Buying (and What to Skip)","~2026-10-thanksgiving-hosting/images/cover.jpg","kitchen","2026-10-06",["Kitchen","Thanksgiving","Hosting","Buying Guide"],1],["/2026/09/claude-higgsfield-mcp-workflow-2026.html","Claude + Higgsfield MCP: From One Photo to an AI Product Video (2026 Setup, Credits, 13 Uses, US Rules)","~2026-09-claude-higgsfield-mcp-ai-video/images/cover.jpg","tech","2026-10-05",["AI Tools","AI Video","Higgsfield","Claude","Workflow Guide","Creator Tools","YouTube","Small Business","Buying Guide","For Creators","ElevenLabs"],0],["/2026/09/prime-big-deal-days-2026.html","Prime Big Deal Days 2026: The 12 Deals Worth Waiting For (and the Price That Makes Each One Real)","~2026-09-prime-big-deal-days-2026/images/cover.jpg","deals","2026-10-05",["Deals","Prime Day","Buying Guide","Robot Vacuums","Wireless Earbuds","Power Stations","Smart Glasses","Price Tracking"],1]],K={};
-B=B.map(function(x){var p={url:x[0],title:x[1],img:x[2].replace(/^~/,'https://actsb.github.io/claudefold/posts/'),cat:byId(x[3]),pub:+new Date(x[4]+'T12:00:00Z'),date:day(x[4]+'T12:00:00Z'),labels:x[5]};p.sm=x[6]?p.img.replace('cover.jpg','thumb.jpg'):'';K[p.url]=p;return p});
-function thumb(u){
-  var y=u.match(/\/vi\/([\w-]+)\//);if(y)return 'https://i.ytimg.com/vi/'+y[1]+'/hqdefault.jpg';
-  return u.replace(/\/s\d+(-[a-z0-9-]+)?\//,'/w640-h336-c/').replace(/=s\d+[^&]*$/,'=w640-h336-c')}
+function card(p){var i=pic(p),d=el('article','card ok'+(i?'':' txt')+' c-'+(p.cat?p.cat.id:'cleaning'));
+  if(i)d.appendChild(i);d.appendChild(saveBtn(p));d.appendChild(head(p));d.appendChild(meta(p));return d}
+function li(p){var i=pic(p),d=el('article','li'+(i?' p':'')),b=el('div'),m=el('span','meta',p.date);
+  if(i)d.appendChild(i);b.appendChild(head(p));if(seen&&p.pub>seen)m.insertBefore(el('span','new','New'),m.firstChild);b.appendChild(m);d.appendChild(b);return d}
+
+/* posts known when the theme was built; newer posts come from the feed */
+var B=[["/2027/01/antalya-in-winter-is-one-evening-enough.html","Antalya in Winter: Is One Evening Enough?","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2_XSQpzRS-2Kg-s_LELMabU7ZvAzsNB4NtEVZ_fFFABuFk5HqN5RNP5R8rXxwUdirlRGSV7osz0OFJ2VB-NMwwf5LUmB5LWvFrCGeH1DgGhQnSC3uAhVGBFlWvkoZatLYAFOht9US_1upVEc2QIUe8AhIvEnRcWPN08ppi-cPWSnoeWYmjROQZWWc94eH/w800/antalya_020.jpg","travel","2027-01-09",["Georgia and T\u00fcrkiye Trip"],"2027-01-antalya-in-winter","",1799503200000],["/2027/01/pamukkale-in-winter-are-pools-dry.html","Pamukkale in Winter: Are the Pools Dry?","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3INwHe3u8PK52O9-MyvpZeTPgwYuHjEV2P5MpTtz5FZvt_QJKi4iMd7VYPBwfObZg4aluCH8FV9e5vpL2NCa4a7FSLJS8vs0d6IBWO5GWvXzpZ_2fexf4tNW7V02kmvIteUj2rB3fALlzM0_LCWwV0cEfVY-tDShn86UUKPHDGTzoaXfjD0ybrldaROk7/w800/pamukkale_065.jpg","travel","2027-01-07",["Georgia and T\u00fcrkiye Trip"],"2027-01-pamukkale-in-winter","",1799330400000],["/2027/01/are-ephesus-terrace-houses-worth-extra.html","Are the Ephesus Terrace Houses Worth the Extra Ticket?","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEBV5I6CfEgTos_sqWJllOpwLBba3Fc6HMm__iGd7c1bN5V_JzJShHWIeZJGqYF1PkRc_H8YFANh2qqClHmFGthNg05BYcRy3bRqXs2qa-Xrkai5vFGcXAqSpFpkP5SfrBaCo0xWtgxoDX3uAbSeLT0HV4gkx1SWcIcbC8uy0vSsjE_yKDOlBBtGUgYwvm/w800/ephesus_009.jpg","travel","2027-01-05",["Georgia and T\u00fcrkiye Trip"],"2027-01-ephesus-terrace-houses","",1799157600000],["/2027/01/is-istanbul-museum-pass-worth-it-prices.html","Is the Istanbul Museum Pass Worth It? Prices and Math","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqTGJEZkiCepeXxqcW1nn9eTuRe-hmOt4On7AZ31uT89P0zscsBzNfkDP8sMkXmFWWfJzhKGYDJCi7R0VsqUXgwmbZ_4zsQmr9N9YgobOht6crmttJt-LpvpQIgShvnhnYs9Xc5Gc_eONlfApcRAEkXoxbehA2zlWX27z5w63Hp1rXMMkxnmI41bG7lfpQ/w800/istanbul_011.jpg","travel","2027-01-03",["Georgia and T\u00fcrkiye Trip"],"2027-01-istanbul-museum-pass","",1798984800000],["/2027/01/cappadocia-in-winter-will-balloons-fly.html","Cappadocia in Winter: Will the Balloons Fly?","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCU95koeKXDgJdlzwSs35Rpe0tuxRctpsIJTt0M4Gml3nUp6dT5qvay_5xZ1sJvx70mXUf3htdDfRHbRcaRdacCDi5xR-T3fniM61u2cqpS4FUpEyCp1V5-ZDcZ3SFAWPalGzqhQ5YnDNKzKqVF8CBgLltnn519JUltr5HKfKb1kCSLRL3mQiFIoPwNopM/w800/cappadocia_060.jpg","travel","2027-01-02",["Georgia and T\u00fcrkiye Trip"],"2027-01-cappadocia-winter-balloons","",1798898400000],["/2026/09/best-smart-glasses-2026.html","Best Smart Glasses 2026: Buy Now or Wait for CES? Real Battery, Lens and Case Cost","~meta-ray-ban-meta-gen-2.jpg","tech","2026-12-31",["Smart Glasses","AI Glasses","Buying Guide","Ray-Ban Meta","XR Glasses","Wearable Tech","Premium","Under $500","Privacy"],"2026-09-best-smart-glasses","",0],["/2026/12/turkey-6-day-winter-itinerary-real-bus.html","Turkey 6-Day Winter Itinerary: Real Bus Times and Rules","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiP31wLX_dZKHkRdDdkVek3wA5i_e1HyugWPdziuJldCJ2V5lpp7HfaV9Hz3k1PHtzfGS1qCNwGakkgehPaY0f8_qQUA85DaX9lCGqhtfRSser8n7T6FRMOxhP0mdKKnCcvn3p-Vg12Otdz7lAYklv7AYXImGIP1FXwWQhD0HtRooavSr84xVB7GsnouhSg/w800/ephesus_033.jpg","travel","2026-12-31",["Georgia and T\u00fcrkiye Trip"],"2026-12-turkey-winter-6-days","",1798725600000],["/2026/12/air-fryer-recalls-2026.html","Is My Air Fryer Recalled? 2026 Model List: Cosori, Gourmia, Insignia, PowerXL, Ninja","","kitchen","2026-12-30",["Kitchen","Air Fryers","Recalls","Safety","Buying Guide"],"2026-12-air-fryer-recalls-2026","",0],["/2026/09/best-wireless-earbuds-2026.html","Best Wireless Earbuds 2026: Buy Now or Wait? Measured Battery, Fit, Lost-Bud Cost","~apple-airpods-pro-3.jpg","tech","2026-12-30",["Wireless Earbuds","Buying Guide","AirPods","Sony","Bose","Noise Cancelling","Under $300","Under $100","Tech Gifts"],"2026-09-best-wireless-earbuds","",0],["/2026/09/best-robot-vacuums-2026_0205504732.html","Best Robot Vacuums 2026: Buy Now or Wait? Door-Sill Climb, Sofa Height, 3-Year Cost","~dreame-x50-ultra.jpg","cleaning","2026-12-29",["Robot Vacuums","Buying Guide","Home Cleaning","For Pet Owners","Carpet","Hardwood Floors","Under $1000","Roborock","Dreame","Roomba","Smart Home"],"2026-09-best-robot-vacuums","",0],["/2026/12/katskhi-pillar-georgia-country-can-you.html","Katskhi Pillar, Georgia (Country): Can You Climb It?","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjirlDJE11R_LqfmItj5tohby-xphewpQXg4cm_cZEgNscvM4tC-4cx6O1LE2I0KXkV-ULGzWrFWNKFNqgMTwpALmmJ_iuUFyGU6mlF83r8YbJrS7EZi8j7lAulaNalMf7xvlRki7Czimeqm3hNPDRU0j7c6lk8rb47EWeJ7NMY0cFBz9jcE_TLUG54Nstq/w800/katskhi_025.jpg","travel","2026-12-29",["Georgia and T\u00fcrkiye Trip"],"2026-12-katskhi-pillar","",0],["/2026/10/dreo-space-heater-review-2026.html","Dreo Atom One Review 2026 (DR-HSH004): Great Up Close, Weak on Rooms, Recall Check","","comfort","2026-12-28",["Home Comfort","Review","Under $100","Product of the Day"],"2026-10-dreo-space-heater","",0],["/2026/10/rubbermaid-brilliance-review-2026.html","Rubbermaid Brilliance Review (2026): Two 10-Piece Sets, When They Crack, 3-Year Cost","","kitchen","2026-12-27",["Kitchen","Storage","Review","Under $50","Product of the Day"],"2026-10-rubbermaid-brilliance-food-storage","",0],["/2026/12/batumi-in-winter-is-georgias-black-sea.html","Batumi in Winter: Is Georgia's Black Sea City Worth It?","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6IJr69GtvaUJ3EkrEJ-g1oLOuIc8ut8kBcC1AbwTB1RqumVnlGPmciJWZErANLwrXyiB9BFKzp1z-grQccSIhq0EQMWmCqBfmX0idkrP8Ne2bbD-kuheJv61AUwQtCpv7I1BfqBsO9OOyJigTgWFPhKrc6fA_G4ikYdBy6hyEDY1eI_TdI3TlVGormhP1/w800/batumi_109.jpg","travel","2026-12-27",["Georgia and T\u00fcrkiye Trip"],"2026-12-batumi-in-winter","",0],["/2026/12/prometheus-cave-georgia-country-is-boat.html","Prometheus Cave, Georgia (Country): Is the Boat Worth It?","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6RWP4dX6pFo5lZUkjLmvftYbbDfqtRpxX3N-lC9hAVsR1GgriptL8mJpGYh26cQtE6vCjVFA3qZnAyDPyDPb-BovuIamxkzpFAwWqFIDnOKUe9cY-Xfb7Vh63UNpEOEFoFz-xa2IJqUg8K7_6qdorOEiFYkxpBPIGImT5CbEEg69g2VUVcBjPrK4duNLK/w800/kutaisi_020.jpg","travel","2026-12-26",["Georgia and T\u00fcrkiye Trip"],"2026-12-prometheus-cave-boat","",0],["/2026/10/redtiger-f7np-dash-cam-review-2026.html","REDTIGER F7NP Review (2026): How Fast It Erases a Crash, 3-Year Cost, vs Viofo","","car","2026-12-25",["Car","Tech","Review","Under $150","Product of the Day"],"2026-10-redtiger-f7np-dash-cam","",0],["/2026/10/instant-pot-duo-6-quart-review-2026.html","Instant Pot Duo 6-Quart Review 2026: Real Cook Times, What Fails First, Duo vs Rio","~instant-pot-duo-6-quart.jpg","kitchen","2026-12-24",["Kitchen","Review","Under $100","Product of the Day"],"2026-10-instant-pot-duo-6-quart","",0],["/2026/12/uplistsikhe-georgia-country-is-one-hour.html","Uplistsikhe, Georgia (Country): Is One Hour Enough?","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNZ26XER0iphLSlIVy9sF6pU7-1vLIhYccizo2VDik1rqM6GYH7GvjWKMspLdUiLOP-8J6LS-jM_HgOWGzsZrGCfCEoXAi3p1EB77Xm_dzPoLpYQ2YIlVkawNou8rcb0NHGiynboPrL4YmBCrpL5LPwWd8N-L6xaXpcNmjpswR7JkjZGbNYaOqACi9SmpV/w800/uplistsikhe_007.jpg","travel","2026-12-24",["Georgia and T\u00fcrkiye Trip"],"2026-12-uplistsikhe-cave-town","",0],["/2026/12/20-of-youtubes-most-watched-travel.html","20 of YouTube's Most-Watched Travel Videos and the Gear for Each","","travel","2026-12-24",["Travel Gear"],"2026-12-most-watched-travel-videos-gear","",0],["/2026/10/best-bidet-2026.html","Best Bidet 2026: LUXE NEO 185 vs TUSHY vs KOHLER, 3-Year Cost and What Leaks First","~luxe-bidet-neo-185.jpg","cleaning","2026-12-23",["Bathroom","Bidets","Buying Guide","Under $50"],"2026-10-best-bidet-2026","",0],["/2026/10/beckham-hotel-pillows-review-2026.html","Beckham Hotel Pillows Review (2026): Do They Go Flat? 3-Year Cost vs Coop, Target","","comfort","2026-12-22",["Sleep","Bedding","Review","Under $50","Product of the Day"],"2026-10-beckham-hotel-collection-pillows","",0],["/2026/12/mtskheta-day-trip-from-tbilisi-jvari.html","Mtskheta Day Trip From Tbilisi: Jvari Costs and Timing","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCAXz-qKuAY2Io-FEFVaLKs4nmOTMgIv0LzePf6ejZPAeVy6pE_2KdfgqkWglQaeznoJT7grdDVxTCikGn_1RQEbrgncmWyK7JxAJgOkMvGGyy1K-AECE5IAAL_k9DyE995ZfQ-x7sUwyFB2M7wZKsP8Jdy0O7ziSs1ryF0K1zGfrhGyZBvsB8gwXTrUH3/w800/mtskheta_063.jpg","travel","2026-12-22",["Georgia and T\u00fcrkiye Trip"],"2026-12-mtskheta-jvari-day-trip","",0],["/2026/10/noco-gb40-jump-starter-review-2026.html","NOCO GB40 Review (2026): What Fails First, the Charge Habit, GB40 vs GBX45 vs GB50","~noco-boost-plus-gb40.jpg","car","2026-12-21",["Car","Tools","Review","Under $150","Product of the Day"],"2026-09-noco-boost-plus-gb40-jump-starter","",0],["/2026/10/o-cedar-easywring-spin-mop-review-2026.html","O-Cedar EasyWring Spin Mop Review 2026: Still Worth About $35 With That Handle?","","cleaning","2026-12-20",["Home Cleaning","Review","Under $50","Product of the Day"],"2026-10-o-cedar-easywring-spin-mop","",0],["/2026/12/tbilisi-georgia-country-one-winter-day.html","Tbilisi, Georgia (Country): One Winter Day, Timed","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2ycPmNw1d37U6tM-An01bOUNq0SjW1l-tMKj6L83YTE844DIf6z8OiAR6dE6OHYPFRDU1fKa9liJSOJe1y2eHoxGg9cC31R8fvs3iQ2LMmmi3qm43fNKP8_0F7KIRUqD_Mf3In_8avsdXAlBXWNeshRKXnYiDYyPzdWbd-_WLkahJnVNLwbyS93hHHBjo/w800/tbilisi_071.jpg","travel","2026-12-20",["Georgia and T\u00fcrkiye Trip"],"2026-12-tbilisi-one-winter-day","",0],["/2026/12/humidifier-distilled-water-cost-2026.html","Humidifier Distilled Water Cost (2026): $26 to $130 a Month for a 6-Liter Ultrasonic","","comfort","2026-12-19",["Winter","Humidifiers","Running Cost","Home Comfort","Buying Guide"],"2026-12-humidifier-distilled-water-monthly-cost","",0],["/2026/11/kitchenaid-classic-vs-artisan-vs-mini.html","KitchenAid Classic K45SS vs Artisan KSM150 vs Mini (2026): Real Bowl Size","~kitchenaid-artisan-5-quart-tilt-head.jpg","kitchen","2026-12-19",["Kitchen","Stand Mixers","Comparison","Price Check","Buying Guide"],"2026-11-kitchenaid-classic-vs-artisan-vs-artisan-mini","",0],["/2026/11/video-doorbells-without-subscription.html","eufy E340 vs Ring 3-Year Cost: Video Doorbells Without a Subscription (2026)","","tech","2026-12-19",["Video Doorbells","Smart Home","Privacy","Running Cost","Comparison"],"2026-11-video-doorbells-without-a-subscription","",0],["/2026/11/heated-mattress-pad-vs-electric-blanket.html","Heated Mattress Pad vs Electric Blanket vs Space Heater 2026: Cost per Night at Your Electricity Price","","comfort","2026-12-19",["Home Comfort","Space Heaters","Heated Blankets","Running Cost","Comparison"],"2026-11-heated-pad-vs-electric-blanket-vs-space-heater-cost","",0],["/2026/11/tvs-with-fewest-ai-features-2026.html","TVs With the Fewest AI Features 2026: Samsung vs LG vs TCL vs Roku vs Sony, and Where Each Tracking Switch Is","","tech","2026-12-19",["TVs","Privacy","Smart Home","Comparison","Black Friday"],"2026-11-tvs-with-the-fewest-ai-features","",0],["/2026/12/georgia-country-winter-itinerary-6-days.html","Georgia (Country) Winter Itinerary: 6 Days by Road","https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGliD8mAs7GO3Cz2R9792bthhoznYnrDc-H48UrHYM8m0pbxGyysezUL6zdE5k29W9V_7EtUE95VjgnvKxqSXu8417NW2jmcdM1ulsovDTA2W22h3PsCDyrLcy5xhqaO4AA-F0yGonmFb4WzvxFz3vJU7nrws5K1NZdScBYOCElGkJLXO6Sz8MSHaoB4Kr/w800/tbilisi_067.jpg","travel","2026-12-19",["Georgia and T\u00fcrkiye Trip"],"2026-12-georgia-country-winter-6-days","",0],["/2026/12/costco-vs-walmart-car-battery-2026.html","Costco vs Walmart vs Sam's Club Car Batteries 2026: Price per Month of Free Replacement","","car","2026-12-18",["Car","Car Batteries","Comparison","Save Money","Winter"],"2026-12-car-battery-costco-vs-walmart-vs-sams-club","",0],["/2026/10/bedsure-heated-throw-review-2026.html","Bedsure Heated Throw Review 2026: The Recall Check, Running Cost and Who It Suits","","comfort","2026-12-17",["Home Comfort","Review","Under $50","Gifts","Product of the Day"],"2026-10-bedsure-heated-blanket-throw","",0],["/2026/12/winter-wiper-blades-2026.html","Winter Wiper Blades 2026: Bosch ICON vs Rain-X vs PIAA, Cost per Year","","car","2026-12-16",["Car","Wiper Blades","Winter","Running Cost","Comparison"],"2026-12-winter-wiper-blades-how-long-they-last","",0],["/2026/09/levoit-core-300p-review-2026.html","Levoit Core 300-P Review 2026: Still Worth About $90? The Filter Is the Real Price","","comfort","2026-12-15",["Air Purifiers","Home Comfort","Review","Under $100","Allergies","Product of the Day"],"2026-09-levoit-core-300p-air-purifier","",0],["/2026/09/best-value-dog-essentials-on-amazon-2026.html","Best-Value Dog Essentials 2026: Rabbitgoo Harness, KONG Classic, Earth Rated Bags","~kong-classic.jpg","pets","2026-12-13",["Dogs","Dog Supplies","Pets","Pet Products","Buying Guide","For Pet Owners","Dog Harness","Dog Toys","Poop Bags","Under $30","Amazon vs Chewy"],"2026-09-dog-essentials-on-amazon","",0],["/2026/12/dog-food-price-per-pound-2026.html","Dog Food Price per Pound 2026: Pro Plan vs Blue Buffalo vs Kirkland, $202 to $540 a Year","","pets","2026-12-11",["Pets","Dog Food","Price Check","Comparison","Save Money"],"2026-12-dog-food-price-per-pound-chewy-walmart-target-costco","",0],["/2026/09/best-pet-products-on-amazon-2026.html","Best Pet Products on Amazon 2026: ChomChom, Neakasa P2 Pro, Litter-Robot 4","~whisker-litter-robot-4.jpg","pets","2026-12-10",["Pets","Pet Products","Buying Guide","For Pet Owners","Cat Litter","Robot Litter Box","Pet Grooming","Pet Hair Removal","Cats","Dogs","Under $100"],"2026-09-best-pet-products-on-amazon","fit",0],["/2026/12/power-bank-recalls-and-airline-rules.html","Is Your Power Bank Recalled or Banned on Your Flight? 2026 CPSC Recalls, Airline Limits and the Safer Picks","","tech","2026-12-09",["Tech","Power Banks","Recalls","Travel","Safety"],"2026-12-power-bank-recalls-airline-rules-2026","",0],["/2026/09/best-portable-power-stations-2026.html","Best Portable Power Stations of 2026: Anker SOLIX vs EcoFlow vs Jackery vs Bluetti","~jackery-explorer-1000-v2.jpg","tech","2026-12-08",["Power Stations","Buying Guide","Home Backup","Camping","Emergency Prep","Anker SOLIX","EcoFlow","Jackery","Under $500","Solar"],"2026-09-best-portable-power-stations","",0],["/2026/12/little-green-vs-cleanslate-vs-spotclean.html","Bissell Little Green vs Hoover CleanSlate vs SpotClean Pro 2026: Which Spot Cleaner for Pet Accidents?","","cleaning","2026-12-07",["Cleaning","Carpet Cleaners","Pets","Comparison","Buying Guide"],"2026-12-bissell-little-green-vs-hoover-cleanslate-vs-spotclean-pro","",0],["/2026/09/bissell-little-green-review-2026.html","Bissell Little Green 1400B Review: What Fails First, Cost per Tank, Mini vs Classic","","cleaning","2026-12-06",["Review","Under $100","Carpet Cleaners","For Pet Owners","Home Cleaning","Carpet","Bissell","Stain Removal"],"2026-09-bissell-little-green","",0],["/2026/12/10000-lux-sad-lamps-2026.html","10,000 Lux SAD Lamps: Only 7 of 24 Reached It at the Maker's Distance (2019 Lab Test)","","comfort","2026-12-04",["Winter","Light Therapy","Health","Comparison","Buying Guide"],"2026-12-sad-lamp-10000-lux-distance","",0],["/2026/09/owala-freesip-review-2026.html","Owala FreeSip Review: Why One Lid Made It the Water Bottle to Beat","~owala-freesip.jpg","kitchen","2026-12-03",["Review","Under $100","Water Bottles","Hydration","Owala","Stanley","Fitness","Gifts"],"2026-09-owala-freesip","",0],["/2026/09/apple-airtag-2-review-2026.html","Apple AirTag 2 Review: Is the 4-Pack Worth It for Your iPhone?","","tech","2026-12-01",["Review","Under $100","Trackers","Travel","Apple","Tech Gifts","Find My","Smart Home"],"2026-09-apple-airtag-2","",0],["/2026/11/ninja-creami-vs-deluxe-vs-swirl-2026.html","Ninja CREAMi NC301 vs NC601 XL vs NC701 Swirl (2026): The Pints Don't Fit","","kitchen","2026-11-30",["Kitchen","Ninja","Comparison","Price Check","Gift Ideas"],"2026-11-ninja-creami-vs-deluxe-vs-swirl","",0],["/2026/11/black-friday-2026-best-sellers.html","Black Friday 2026 Best Sellers: The Deals People Are Actually Buying","~nespresso-vertuo-pop.jpg","deals","2026-11-27",["Black Friday","Deals","Gifts","Buying Guide"],"2026-11-black-friday-2026-best-sellers","",0],["/2026/11/rechargeable-hand-warmer-recalls-2026.html","Rechargeable Hand Warmers: 1.58 Million Recalled in 2026. 8 Model Numbers to Check Before You Charge One","","comfort","2026-11-25",["Winter","Hand Warmers","Recalls","Safety","Buying Guide"],"2026-11-rechargeable-hand-warmer-recalls-2026","",0],["/2026/11/robot-vacuums-without-camera-2026.html","Robot Vacuums Without a Camera (2026): Roborock Q10 S5+ vs Q7 M5+ vs Tapo RV30 Max Plus","~irobot-roomba-205-dustcompactor-vac.jpg","cleaning","2026-11-23",["Robot Vacuums","Privacy","Smart Home","Comparison","Buying Guide"],"2026-11-robot-vacuums-without-a-camera","fit",0],["/2026/11/is-that-black-friday-deal-real-2026.html","Is That Black Friday Deal Real? How to Check a Sale Price in 2026 (With Our Price Lines)","","deals","2026-11-20",["Black Friday","Deals","Price Check","Save Money","How To"],"2026-11-how-to-tell-if-a-black-friday-deal-is-real","",0],["/2026/11/pixel-vs-galaxy-black-friday-ai-bundles.html","Pixel vs Galaxy Black Friday 2026: What the Included Google AI Pro Is Really Worth (and When to Skip It)","~samsung-galaxy-s26-ultra.jpg","tech","2026-11-18",["Phones","Black Friday","AI","Price Check","Comparison"],"2026-11-pixel-galaxy-black-friday-ai-subscription-bundles","",0],["/2026/11/black-friday-vs-cyber-monday-2026.html","Black Friday vs Cyber Monday 2026: Which Day to Buy Vacuums, Kitchen Appliances and Pet Supplies","","deals","2026-11-16",["Black Friday","Cyber Monday","Deals","Price Check","Buying Guide"],"2026-11-black-friday-vs-cyber-monday-2026-which-day","",0],["/2026/11/kindle-vs-paperwhite-vs-colorsoft-vs.html","Kindle vs Paperwhite vs Colorsoft vs Kobo 2026: Which E-Reader, and What the AI Features Do","~kobo-libra-colour.jpg","tech","2026-11-13",["E-Readers","Kindle","Gift Ideas","Comparison","Black Friday"],"2026-11-kindle-vs-paperwhite-vs-colorsoft-vs-kobo","",0],["/2026/11/echo-vs-homepod-vs-nest-vs-sonos-2026.html","Alexa+ Costs $719.64 Over 3 Years Without Prime: Echo vs HomePod mini 2 vs Sonos Era 100 SL","~amazon-echo-dot-max.jpg","tech","2026-11-06",["Smart Speakers","Alexa","Privacy","Smart Home","Comparison"],"2026-11-smart-speakers-alexa-plus-cost-and-alternatives","",0],["/2026/11/heated-blanket-recalls-2026.html","Heated Blanket Recalls 2026: Check Your Model, Then What to Buy Instead","","comfort","2026-11-04",["Home Comfort","Heated Blankets","Recalls","Safety","Buying Guide"],"2026-11-heated-blanket-recalls-2026","",0],["/2026/10/noco-gb40-vs-gb50-2026.html","NOCO GB40 vs GB50 vs GB70 vs GOOLOO (2026): Which Jump Starter Size for Your Engine","~noco-boost-plus-gb40.jpg","car","2026-10-30",["Car","Jump Starters","Comparison","Buying Guide","Under $150"],"2026-10-noco-gb40-vs-gb50-vs-gooloo","",0],["/2026/10/winter-car-emergency-kit.html","Winter Car Emergency Kit 2026: What to Keep in the Trunk (and What's Overkill)","","car","2026-10-28",["Car","Winter","Emergency Prep","Buying Guide"],"2026-10-winter-car-kit","",0],["/2026/10/best-portable-tire-inflator-2026.html","Best Portable Tire Inflator 2026: Which Cordless Pump Is Worth It?","","car","2026-10-26",["Car","Tools","Buying Guide","Under $100"],"2026-10-tire-inflator","",0],["/2026/10/thermopop-2-vs-thermapen-one-vs.html","ThermoPop 2 vs Thermapen ONE vs ThermoPro 2026: Which Instant-Read Thermometer Is Worth It?","~thermoworks-thermapen-one.jpg","kitchen","2026-10-23",["Kitchen","Thanksgiving","Buying Guide","Under $100"],"2026-10-meat-thermometer","",0],["/2026/10/instant-pot-duo-vs-duo-plus-vs-rio-2026.html","Instant Pot Duo vs Duo Plus vs Rio 2026: Which 6-Quart Model Should You Buy?","~instant-pot-duo-6-quart.jpg","kitchen","2026-10-21",["Kitchen","Instant Pot","Comparison","Buying Guide","Under $150"],"2026-10-instant-pot-duo-vs-duo-plus-vs-rio","",0],["/2026/10/furhaven-orthopedic-dog-bed-review-2026.html","Furhaven Orthopedic Dog Bed Review 2026: How Close Does It Come to a Big Barker?","","pets","2026-10-19",["Pets","Dog Supplies","Review","Under $60","For Pet Owners","Product of the Day"],"2026-10-furhaven-orthopedic-dog-bed","",0],["/2026/10/gifts-under-50.html","Gifts Under $50 for 2026: Useful Picks People Actually Keep","~thermoworks-thermopop-2.jpg","deals","2026-10-16",["Gifts","Gift Guide","Under $50","Buying Guide"],"2026-10-gifts-under-50","fit",0],["/2026/10/black-friday-tech-and-car-deals.html","Black Friday Tech and Car Deals 2026: The Ones Worth Waiting For","","deals","2026-10-14",["Deals","Black Friday","Car","Wireless Earbuds","Power Stations","Buying Guide"],"2026-10-black-friday-tech-car","",0],["/2026/10/gifts-for-car-lovers.html","Gifts for Car Lovers 2026: Useful Picks From Under $25 to $150","~noco-boost-plus-gb40.jpg","deals","2026-10-10",["Car","Gifts","Gift Guide","Buying Guide"],"2026-10-gifts-car-lovers","",0],["/2026/10/black-friday-home-and-kitchen-deals.html","Black Friday Home and Kitchen Deals 2026: What's Worth Buying and the Price to Wait For","~kitchenaid-artisan-5-quart-tilt-head.jpg","deals","2026-10-09",["Deals","Black Friday","Kitchen","Home Cleaning","Buying Guide"],"2026-10-black-friday-home-kitchen","",0],["/2026/10/thanksgiving-hosting-essentials.html","Thanksgiving Hosting Essentials 2026: The Kitchen Tools Worth Buying (and What to Skip)","~thermoworks-thermapen-one.jpg","kitchen","2026-10-06",["Kitchen","Thanksgiving","Hosting","Buying Guide"],"2026-10-thanksgiving-hosting","",0],["/2026/09/claude-higgsfield-mcp-workflow-2026.html","Claude + Higgsfield MCP: From One Photo to an AI Product Video (2026 Setup, Credits, 13 Uses, US Rules)","","tech","2026-10-05",["AI Tools","AI Video","Higgsfield","Claude","Workflow Guide","Creator Tools","YouTube","Small Business","Buying Guide","For Creators","ElevenLabs"],"2026-09-claude-higgsfield-mcp-ai-video","",0],["/2026/09/prime-big-deal-days-2026.html","Prime Big Deal Days 2026: The 12 Deals Worth Waiting For (and the Price That Makes Each One Real)","~roborock-saros-10r.jpg","deals","2026-10-05",["Deals","Prime Day","Buying Guide","Robot Vacuums","Wireless Earbuds","Power Stations","Smart Glasses","Price Tracking"],"2026-09-prime-big-deal-days-2026","",0]],K={};
+B=B.map(function(x){return {url:x[0],title:x[1],img:x[2].replace(/^~/,PG+'brand/photos/'),cat:byId(x[3]),pub:+new Date(x[4]+'T12:00:00Z'),date:day(x[4]+'T12:00:00Z'),labels:x[5],dir:x[6],fit:x[7],at:x[8]}}).filter(function(p){return p.at<Date.now()});
+B.forEach(function(p){K[p.url]=p});
 function parse(j){return (j.feed.entry||[]).map(function(e){
-  var u=(e.link||[]).filter(function(l){return l.rel==='alternate'})[0],L=(e.category||[]).map(function(c){return c.term});
-  return {url:path(u?u.href:''),title:e.title.$t,labels:L,img:thumb(e.media$thumbnail&&e.media$thumbnail.url||''),pub:+new Date(e.published.$t),date:day(e.published.$t)}})}
+  var u=(e.link||[]).filter(function(l){return l.rel==='alternate'})[0],t=e.media$thumbnail&&e.media$thumbnail.url||'',m=t.match(/posts\/([\w-]+)\/images/);
+  return {url:path(u?u.href:''),title:e.title.$t,labels:(e.category||[]).map(function(c){return c.term}),img:'',dir:m?m[1]:'',pub:+new Date(e.published.$t),date:day(e.published.$t)}})}
 function load(cb){
-  var s;try{s=JSON.parse(sessionStorage.getItem('vp-new'))}catch(e){}
-  function done(n){n=n.filter(function(p){return !K[p.url]});n.forEach(function(p){p.cat=catOf(p.labels)});cb(n.concat(B).sort(function(a,b){return b.pub-a.pub}))}
+  var s,n=[];try{s=JSON.parse(sessionStorage.getItem('vp-new'))}catch(e){}
+  function done(l){l=l.filter(function(p){return !K[p.url]});l.forEach(function(p){p.cat=catOf(p.labels)});cb(l.concat(B).sort(function(a,b){return b.pub-a.pub}))}
   if(s&&Date.now()-s.t<9e5)return done(s.p);
-  cb(B.slice());
-  var n=[];
+  done([]);
   (function page(i){fetch('/feeds/posts/summary?alt=json&max-results=25&start-index='+i).then(function(r){return r.json()}).then(function(j){
     var l=parse(j),f=l.filter(function(p){return !K[p.url]});n=n.concat(f);
     if(l.length&&f.length===l.length&&i<200)return page(i+l.length);
-    try{sessionStorage.setItem('vp-new',JSON.stringify({t:Date.now(),p:n}))}catch(e){}done(n)}).catch(function(){done(n)})})(1)}
+    try{sessionStorage.setItem('vp-new',JSON.stringify({t:Date.now(),p:n}))}catch(e){}if(n.length)done(n)}).catch(function(){if(n.length)done(n)})})(1)}
+
+/* server-made cards: search, label pages, the first six on the home page */
+function dress(){$$('.card[data-pub]').forEach(function(d){
+  var a=$('h3 a',d),k=K[path(a.href)],c=catOf(labs(d)),t=d.getAttribute('data-t')||a.textContent.trim(),h=$('h3',d),b=$('.meta b',d);
+  var x={url:a.href,title:t,cat:c,pub:+new Date(d.getAttribute('data-pub')),img:k?k.img:'',fit:k?k.fit:'',dir:k?k.dir:''},i=pic(x);
+  d.setAttribute('data-t',t);$$('img,.sv',d).forEach(function(e){e.remove()});
+  d.className='card'+(i?'':' txt')+' c-'+c.id;if(i)d.insertBefore(i,h);d.insertBefore(saveBtn(x),h);split(a,t);
+  if(b)b.textContent=c.name;
+  if(seen&&x.pub>seen&&!$('.new',d)){var m=$('.meta',d);m.insertBefore(el('span','new','New'),m.firstChild)}})}
+
 /* highlight where the reader is */
-function mark(id){$$('.cats a').forEach(function(a){var on=a.getAttribute('data-c')===id;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}
-var body=D.body,view=body.getAttribute('data-view');
-if(path(location.href)==='/p/all-guides.html'){var hm=function(){mark(location.hash.slice(1))};hm();W.addEventListener('hashchange',hm)}
-if(path(location.href)==='/p/recall-check.html')mark('recall');
-if(path(location.href)==='/p/price-check.html')mark('price');
-/* the featured guide is not repeated under Latest; six cards stay */
-var f0=$('.lead'),lc=$$('main .grid>.card[data-pub]');if(f0&&lc.length>6){var dup=lc.filter(function(c){return path($('h3 a',c).href)===path(f0.href)})[0]||lc[lc.length-1];dup.remove()}
-/* server-made cards: add category name, save button */
-$$('.card[data-pub]').forEach(function(d){var a=$('h3 a',d),i=$('img',d),L=labs(d),c=catOf(L),b=$('.meta b',d);
-  var k=K[path(a.href)];if(k&&k.img){if(!i){i=el('img');i.alt='';var h=$('.ph',d);if(h)h.replaceWith(i)}i.src=k.img}
-  if(b)b.textContent=c.name;var t=+new Date(d.getAttribute('data-pub'));if(seen&&t>seen)$('.meta',d).insertBefore(el('span','new','New'),$('.meta',d).firstChild);
-  d.insertBefore(saveBtn({url:a.href,title:a.textContent,img:i?i.src:''}),d.firstChild)});
-count();W.addEventListener('hashchange',count);
-var ld=$('.lead');if(ld){var lk=K[path(ld.href)],lm=$('img',ld);if(lk&&lk.img){if(!lm){lm=el('img');lm.alt='';ld.insertBefore(lm,ld.firstChild)}lm.src=lk.img}}
-var post=$('.art>.lb')&&$('.art'),pc;
-if(post){pc=catOf(labs(post));mark(pc.id);
+var body=D.body,view=body.getAttribute('data-view'),here=path(location.href),FP='/p/follow-verdict-picks.html';
+function mark(id){$$('.cats a').forEach(function(a){var on=a.getAttribute('data-c')===id;a.classList.toggle('on',on);
+  if(on){a.setAttribute('aria-current','true');var u=a.closest('ul');u.scrollLeft=Math.max(0,a.offsetLeft-u.offsetLeft-40)}else a.removeAttribute('aria-current')})}
+if(here==='/p/all-guides.html'){var hm=function(){mark(location.hash.slice(1))};hm();W.addEventListener('hashchange',hm)}
+if(here==='/p/recall-check.html')mark('recall');
+if(here==='/p/price-check.html')mark('price');
+
+var post=$('.top>.wrap>.lb')&&$('.top'),pc,ttl;
+if(post){pc=catOf(labs(post));mark(pc.id);ttl=$('h1',post).textContent.trim();
+  post.classList.add('c-'+pc.id);$('.art').classList.add('c-'+pc.id);split($('h1',post),ttl);
   var cr=$('.crumb a.c');cr.textContent=pc.name;cr.href='/p/all-guides.html#'+pc.id;
-  var im=$('meta[property="og:image"]'),kp=K[path(location.href)];
-  $('.byl').appendChild(saveBtn({url:location.pathname,title:$('.art h1').textContent.trim(),img:kp?kp.img:im?im.content:''}))}
-if($('.rows[data-home]')||post||$('#guides[data-static]')){load(function(P){
-  if($('.rows[data-home]')){
-    /* newest or most recently updated six, with one travel post at most */
-    var g6=$('main .grid[data-latest]'),tr=0,fu=f0?path(f0.href):'';
-    if(g6){var six=P.filter(function(p){return p.url!==fu&&(p.cat.id!=='travel'||tr++<1)}).slice(0,6);g6.textContent='';six.forEach(function(p){g6.appendChild(card(p))})}
-    $$('.rowsec[data-c]').forEach(function(s){var id=s.getAttribute('data-c'),l=P.filter(function(p){return p.cat.id===id});
-      $$('.li',s).forEach(function(e){e.remove()});l.slice(0,4).forEach(function(p){s.appendChild(li(p))});var a=$('.sec-h a',s);if(l.length)a.textContent='All '+l.length;s.hidden=!l.length})}
-  if(post){var here=path(location.href),same=P.filter(function(p){return p.cat.id===pc.id&&path(p.url)!==here});
-    var L=labs(post);
-    same.forEach(function(p){p.s=p.labels.filter(function(x){return L.indexOf(x)>-1&&x!=='Amazon Finds'&&x!=='Best Sellers'}).length});
-    same.sort(function(a,b){return b.s-a.s||b.pub-a.pub});
-    var sd=$('.side .rel'),m=$('.more .grid');
-    $$('.relname').forEach(function(e){e.textContent='More in '+pc.name});
-    $$('.li',sd).forEach(function(e){e.remove()});m.textContent='';
-    same.slice(0,4).forEach(function(p){sd.appendChild(li(p))});
-    same.slice(0,4).forEach(function(p){m.appendChild(card(p))});
-    if(same.length){$('.more').hidden=false;sd.hidden=false}}
-  var g=$('#guides[data-static]');
-  if(g){var have={};$$('h3 a',g).forEach(function(a){have[path(a.href)]=1});
-    P.slice().reverse().forEach(function(p){if(have[path(p.url)])return;var t=$('#'+p.cat.id+' .grid',g);if(t)t.insertBefore(card(p),t.firstChild)})}
-})}
+  $('.byl').appendChild(saveBtn({url:location.pathname,title:ttl}))}
+
+/* home */
+var turn=Math.floor(Date.now()/864e5);
+function home(P){
+  /* featured: a different guide with a real photo each day, and on request */
+  var fe=$('.fe .wrap'),ft=$('.fe-t'),fu='',pool=P.filter(function(p){return shot(p)&&shot(p).f!=='fit'&&p.cat.id!=='deals'});
+  if(fe&&pool.length){
+    var fl=$('.lead',fe);if(!fl){fl=el('a','lead');ft.appendChild(fl)}
+    $$('.pic,.acts,.fm',fe).forEach(function(e){e.remove()});
+    var fp=el('a','pic'),fm=el('span','meta fm'),ac=el('div','acts'),go=el('a','btn y','Read the guide'),nx=el('button','btn o','Show another');
+    nx.type='button';fp.tabIndex=-1;fp.setAttribute('aria-hidden','true');ac.appendChild(go);ac.appendChild(nx);ft.appendChild(fm);ft.appendChild(ac);fe.insertBefore(fp,ft);
+    var show=function(){var p=pool[turn%pool.length],i=pic(p);i.loading='eager';fp.textContent='';fp.appendChild(i);fp.href=fl.href=go.href=p.url;fl.textContent=p.title;fm.textContent=p.cat.name+' \u00b7 '+p.date;fu=p.url};
+    show();nx.addEventListener('click',function(){turn+=pool.length%7?7:5;show()})}
+  /* newest or most recently updated six, with one travel post at most */
+  var g=$('main .grid[data-latest]'),tr=0;
+  if(g){g.textContent='';P.filter(function(p){return p.url!==fu&&(p.cat.id!=='travel'||tr++<1)}).slice(0,6).forEach(function(p){g.appendChild(card(p))})}
+  $$('.rowsec[data-c]').forEach(function(s){var l=P.filter(function(p){return p.cat.id===s.getAttribute('data-c')});
+    $$('.li',s).forEach(function(e){e.remove()});l.slice(0,4).forEach(function(p){s.appendChild(li(p))});
+    if(l.length)$('.sec-h a',s).textContent='All '+l.length;s.hidden=!l.length});
+  [['deals',3,'.grid'],['travel',9,'.rail']].forEach(function(z){
+    var s=$('[data-band='+z[0]+']'),l=P.filter(function(p){return p.cat.id===z[0]});if(!s||!l.length)return;
+    if(z[0]==='travel')l=l.filter(shot);
+    s.hidden=false;var g=$(z[2],s);g.textContent='';l.slice(0,z[1]).forEach(function(p){g.appendChild(card(p))})})}
+/* below and beside an article */
+function related(P){
+  var L=labs(post),l=P.filter(function(p){return p.cat.id===pc.id&&p.url!==here}),sd=$('.side .rel'),m=$('.more .grid');
+  l.forEach(function(p){p.s=p.labels.filter(function(x){return L.indexOf(x)>-1&&x!=='Amazon Finds'&&x!=='Best Sellers'}).length});
+  l.sort(function(a,b){return b.s-a.s||b.pub-a.pub});
+  $$('.relname').forEach(function(e){e.textContent='More in '+pc.name});
+  $$('.li',sd).forEach(function(e){e.remove()});m.textContent='';
+  l.slice(0,4).forEach(function(p){sd.appendChild(li(p));m.appendChild(card(p))});
+  if(l.length){$('.more').hidden=false;sd.hidden=false}}
+/* the All Guides page */
+function guides(P){
+  C.forEach(function(c){var t=D.getElementById(c.id),g=t&&$('.grid',t);if(!g)return;g.textContent='';P.forEach(function(p){if(p.cat.id===c.id)g.appendChild(card(p))})});
+  $$('#guides .quick a').forEach(function(a){a.classList.add('c-'+a.getAttribute('href').slice(1))});
+  if(!guides.ran&&location.hash.length>1){var h=D.getElementById(location.hash.slice(1));if(h)h.scrollIntoView()}guides.ran=1}
+/* inside articles and pages: show a post's own cover or thumbnail only when it is a real photo */
+function real(){$$('.post-body img').forEach(function(i){
+  var m=i.src.match(/posts\/([\w-]+)\/images\/(cover|thumb|pin)/);if(!m)return;
+  var ok=m[2]!=='pin'&&RC['posts/'+m[1]],w=i.parentNode;i.classList.toggle('real',!!ok);
+  while(w&&!w.classList.contains('post-body')&&!w.textContent.trim()&&w.querySelectorAll('img,svg,iframe,video').length===1){w.hidden=!ok;w=w.parentNode}})}
+function go(){real();dress();count();
+  var isH=$('.rows[data-home]'),isG=$('#guides[data-static]');
+  if(isH||post||isG)load(function(P){if(isH)home(P);if(post)related(P);if(isG)guides(P)})}
+W.addEventListener('hashchange',count);
+
 /* follow: panel from any Follow button, box after every article, one quiet reminder */
-var dlg=$('#fl'),here0=path(location.href),FP='/p/follow-verdict-picks.html';
+var dlg=$('#fl');
 /* Google favorites answers "no results" for this blog (checked 2026-12-31), so its buttons are taken out of posts and the follow page */
 $$('a[href*="google.com/preferences/"]').forEach(function(a){var p=a.closest('p');if(!p)return;var q1=p.previousElementSibling,h=q1&&q1.previousElementSibling;
   if(h&&h.tagName==='H3'&&/favorites/i.test(h.textContent)){h.remove();q1.remove()}p.remove()});
 function ways(){return $('.ways',dlg).cloneNode(true)}
 function openF(){var b=$('.fl-bar');if(b)b.remove();dlg.showModal()}
 D.addEventListener('click',function(e){var t=e.target;if(!t.closest)return;
-  var w=t.closest('[data-way]');if(w){put('vp-followed',1);var b=$('.fl-bar');if(b)b.remove();if(W.gtag)W.gtag('event','follow_click',{method:w.getAttribute('data-way')});
+  var w=t.closest('[data-way]');
+  if(w){put('vp-followed',1);var b=$('.fl-bar');if(b)b.remove();if(W.gtag)W.gtag('event','follow_click',{method:w.getAttribute('data-way')});
     if(w.getAttribute('data-way')==='rss'&&navigator.clipboard){e.preventDefault();var d=$('span span',w);navigator.clipboard.writeText(w.href).then(function(){d.textContent='Copied. Now paste it into your reader'},function(){location.href=w.href})}return}
   if(t.closest('[data-follow]')&&dlg.showModal&&!e.ctrlKey&&!e.metaKey){e.preventDefault();openF();return}
   if(t===dlg||t.closest('#fl .fl-x'))dlg.close()});
 function fcard(title,text){var c=el('section','fl-card');c.id='follow';c.appendChild(el('h2',null,title));c.appendChild(el('p',null,text));c.appendChild(ways());return c}
 if(post){var old=$('.post-body .vp-follow'),fc=fcard('Get the next '+pc.name+' guide','Free. Pick the place you already look.');
   if(old)old.replaceWith(fc);else $('.more').before(fc)}
-else if(view==='page'){var pb=$('.post-body');if(here0===FP)pb.insertBefore(ways(),pb.firstChild);
-  else if(here0==='/p/recall-check.html')pb.appendChild(fcard('Hear about the next recall','We update this page every Saturday.'));
-  else if(here0==='/p/price-check.html')pb.appendChild(fcard('Know when a price turns good','We update these calls every Saturday.'))}
+else if(view==='page'){var pb=$('.post-body');if(here===FP)pb.insertBefore(ways(),pb.firstChild);
+  else if(here==='/p/recall-check.html')pb.appendChild(fcard('Hear about the next recall','We update this page every Saturday.'));
+  else if(here==='/p/price-check.html')pb.appendChild(fcard('Know when a price turns good','We update these calls every Saturday.'))}
 function nudge(text){
-  if(get('vp-followed',0)||$('.fl-bar')||dlg.open||here0===FP||Date.now()-get('vp-nudge',0)<12096e5)return;
+  if(get('vp-followed',0)||$('.fl-bar')||dlg.open||here===FP||Date.now()-get('vp-nudge',0)<12096e5)return;
   put('vp-nudge',Date.now());
   var b=el('div','fl-bar'),a=el('a','fl-btn','Follow'),x=el('button','fl-x','\u00d7');b.setAttribute('role','status');
   a.href=FP;a.setAttribute('data-follow','1');x.type='button';x.setAttribute('aria-label','Close');
@@ -393,7 +467,18 @@ function nudge(text){
 if(post){var onS=function(){var p=$('.post-body').getBoundingClientRect(),f=$('.fl-card').getBoundingClientRect();
   if(innerHeight-p.top>p.height*.45&&f.top>innerHeight){W.removeEventListener('scroll',onS);nudge('Useful so far? Follow for the next '+pc.name+' guide.')}};
   W.addEventListener('scroll',onS,{passive:true})}
+
+/* the search icon opens a search row under the header */
+$('.hd-find').addEventListener('click',function(e){var s=$('.hd-s');e.preventDefault();s.hidden=!s.hidden;if(!s.hidden)$('input',s).focus()});
 var q=$('.srch input[data-q]');if(q)q.value=q.getAttribute('data-q');
+
+/* start once the list of real covers is known, or after 0.6 seconds without it */
+(function(){var ran=0,c;function run(){if(!ran++)go()}
+  try{c=JSON.parse(sessionStorage.getItem('vp-rc'))}catch(e){}
+  if(c&&Date.now()-c.t<9e5){RC=c.d;return run()}
+  setTimeout(run,600);
+  fetch(PG+'brand/real-covers.json').then(function(r){return r.ok?r.json():{}}).then(function(j){RC=j.covers||{};
+    try{sessionStorage.setItem('vp-rc',JSON.stringify({t:Date.now(),d:RC}))}catch(e){}if(ran)go();else run()}).catch(run)})();
 })();
 
 //]]></script>
