@@ -22,5 +22,15 @@
   "style": "bright",
   "products": [
     "carex-classic-plus"
-  ]
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-morning-kitchen-window.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Matt Bango / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/farmhouse-kitchen-QSX4WH8BDB",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "daylight through a kitchen window",
+    "checked": "2026-12-31"
+  }
 }

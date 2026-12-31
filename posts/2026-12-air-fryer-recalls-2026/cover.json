@@ -24,5 +24,15 @@
     "ninja-af141",
     "cosori-turboblaze",
     "cuisinart-afc4"
-  ]
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-french-fries.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/frenchfries-salt-966XKB59F2",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "french fries with coarse salt",
+    "checked": "2026-12-31"
+  }
 }

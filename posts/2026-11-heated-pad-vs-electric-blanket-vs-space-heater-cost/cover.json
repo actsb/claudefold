@@ -22,5 +22,15 @@
   "style": "bright",
   "products": [
     "sunbeam-pad"
-  ]
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-ceramic-space-heater.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Tony Webster / Wikimedia Commons, CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Electric_Ceramic_Space_Heater_(32569563908).jpg",
+    "terms": "https://creativecommons.org/licenses/by/2.0/",
+    "shows": "close-up of a ceramic space heater",
+    "checked": "2026-12-31"
+  }
 }

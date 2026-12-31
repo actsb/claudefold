@@ -23,5 +23,15 @@
   "products": [
     "bosch-icon",
     "rainx-latitude-wr"
-  ]
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-rain-on-glass.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "FOCA Stock / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/window-rain-HJXMP631VZ",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "rain drops on glass",
+    "checked": "2026-12-31"
+  }
 }

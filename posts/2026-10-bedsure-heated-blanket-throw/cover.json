@@ -22,5 +22,15 @@
   "style": "bright",
   "products": [
     "bedsure-throw"
-  ]
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-cat-on-blanket.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Kelly Ishmael / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/sleeping-cat-HCLLPLCTG9",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "cat asleep on a blanket",
+    "checked": "2026-12-31"
+  }
 }

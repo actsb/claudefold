@@ -24,5 +24,15 @@
     "thermapen-one",
     "javelin",
     "tp19h"
-  ]
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-roast-and-knife.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Benjamin Faust / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/roast-meat-D89ESH3WK7",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "sliced roast with a carving knife",
+    "checked": "2026-12-31"
+  }
 }

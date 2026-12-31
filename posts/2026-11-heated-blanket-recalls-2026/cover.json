@@ -22,5 +22,15 @@
   "style": "bright",
   "products": [
     "sunbeam-luxe"
-  ]
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-cat-under-blanket.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Mikhail Vasilyev / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/pillow-case-JY0HVUL7V6",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "cat under a blanket",
+    "checked": "2026-12-31"
+  }
 }

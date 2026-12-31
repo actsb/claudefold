@@ -22,5 +22,15 @@
   "style": "bright",
   "products": [
     "rubbermaid-brilliance"
-  ]
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-watermelon-clear-container.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Jeffrey Betts / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/watermelon-fruits-AE3F359626",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "watermelon in a clear food container",
+    "checked": "2026-12-31"
+  }
 }

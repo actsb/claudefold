@@ -22,5 +22,15 @@
   "style": "bright",
   "products": [
     "thaw-2k"
-  ]
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-hands-coffee-cups.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Senior Living / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/coffee-cup-KBPLPXZBRB",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "hands holding hot drinks in winter coats",
+    "checked": "2026-12-31"
+  }
 }

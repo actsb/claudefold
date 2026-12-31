@@ -1,29 +1,39 @@
 {
- "hero": "eufy-e340",
- "title_size": 60,
- "title": [
-  "Doorbells with",
-  "no monthly fee:",
-  "the 3-year cost"
- ],
- "subtitle": [
-  "Ring vs eufy vs Aqara vs Reolink: what works",
-  "without a plan, what each costs over three",
-  "years, and which to buy before Black Friday."
- ],
- "footer": "Buying guide · Video doorbells 2026 · Verdict Picks",
- "alt": "Video doorbells without a subscription in 2026: Ring vs eufy vs Aqara vs Reolink, what works without a plan and the three-year cost (Verdict Picks)",
- "pin": [
-  "Ring + plan: $190 to $640 over 3 years",
-  "eufy E340 records with no plan",
-  "What works on Ring without paying"
- ],
- "url": "https://acts39.blogspot.com/2026/11/video-doorbells-without-subscription.html",
- "style": "bright",
- "products": [
-  "reolink-doorbell-poe",
-  "aqara-g410",
-  "tapo-d225",
-  "ring-battery-doorbell-2k"
- ]
+  "hero": "eufy-e340",
+  "title_size": 60,
+  "title": [
+    "Doorbells with",
+    "no monthly fee:",
+    "the 3-year cost"
+  ],
+  "subtitle": [
+    "Ring vs eufy vs Aqara vs Reolink: what works",
+    "without a plan, what each costs over three",
+    "years, and which to buy before Black Friday."
+  ],
+  "footer": "Buying guide · Video doorbells 2026 · Verdict Picks",
+  "alt": "Video doorbells without a subscription in 2026: Ring vs eufy vs Aqara vs Reolink, what works without a plan and the three-year cost (Verdict Picks)",
+  "pin": [
+    "Ring + plan: $190 to $640 over 3 years",
+    "eufy E340 records with no plan",
+    "What works on Ring without paying"
+  ],
+  "url": "https://acts39.blogspot.com/2026/11/video-doorbells-without-subscription.html",
+  "style": "bright",
+  "products": [
+    "reolink-doorbell-poe",
+    "aqara-g410",
+    "tapo-d225",
+    "ring-battery-doorbell-2k"
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-front-door-keys.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "WDnet Studio / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/keys-door-Z1TKDI29FZ",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "keys in an open front door",
+    "checked": "2026-12-31"
+  }
 }

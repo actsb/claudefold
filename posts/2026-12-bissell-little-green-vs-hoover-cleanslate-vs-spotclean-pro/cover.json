@@ -22,5 +22,19 @@
   "style": "bright",
   "products": [
     "pet-pro"
-  ]
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-dog-on-sofa.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Kristin Hardwick / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/man-dog-ILPCT4ZZ9K",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "dog on a sofa beside its owner",
+    "checked": "2026-12-31",
+    "focus": [
+      0.5,
+      0.35
+    ]
+  }
 }

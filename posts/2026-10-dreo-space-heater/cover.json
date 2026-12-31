@@ -22,5 +22,15 @@
   "style": "bright",
   "products": [
     "dreo-heater"
-  ]
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-warm-living-room.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Travel Adventures / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/room-interior-WKMVXACB6C",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "living room in lamp light",
+    "checked": "2026-12-31"
+  }
 }

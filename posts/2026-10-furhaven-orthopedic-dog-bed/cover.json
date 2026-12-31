@@ -22,5 +22,15 @@
   "style": "bright",
   "products": [
     "furhaven-bed"
-  ]
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-dog-on-carpet.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Ken Cooper / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/dog-sad-2SQMYBPQGK",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "dog lying on a carpet",
+    "checked": "2026-12-31"
+  }
 }

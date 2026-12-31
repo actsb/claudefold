@@ -1,29 +1,39 @@
 {
- "hero": "airtag2",
- "scale": 1.0,
- "tx": 590,
- "ty": 120,
- "title": [
-  "Apple AirTag 2",
-  "The 4-Pack",
-  "Everyone Buys"
- ],
- "subtitle": [
-  "Louder, farther, Apple Watch finding — $99 for four",
-  "at Apple, often less on sale. Worth it? Here's the answer."
- ],
- "footer": "Our top pick for iPhone · Chipolo and Samsung for everyone else",
- "alt": "Apple AirTag 2 review — Verdict Picks",
- "pin": [
-  "Louder, farther, Apple Watch finding",
-  "$80 or less is the 4-pack price to wait for",
-  "iPhone only — alternatives inside"
- ],
- "url": "https://acts39.blogspot.com/2026/09/apple-airtag-2-review-2026.html",
- "style": "bright",
- "products": [
-  "airtag2",
-  "chipolo",
-  "smarttag3"
- ]
+  "hero": "airtag2",
+  "scale": 1.0,
+  "tx": 590,
+  "ty": 120,
+  "title": [
+    "Apple AirTag 2",
+    "The 4-Pack",
+    "Everyone Buys"
+  ],
+  "subtitle": [
+    "Louder, farther, Apple Watch finding — $99 for four",
+    "at Apple, often less on sale. Worth it? Here's the answer."
+  ],
+  "footer": "Our top pick for iPhone · Chipolo and Samsung for everyone else",
+  "alt": "Apple AirTag 2 review — Verdict Picks",
+  "pin": [
+    "Louder, farther, Apple Watch finding",
+    "$80 or less is the 4-pack price to wait for",
+    "iPhone only — alternatives inside"
+  ],
+  "url": "https://acts39.blogspot.com/2026/09/apple-airtag-2-review-2026.html",
+  "style": "bright",
+  "products": [
+    "airtag2",
+    "chipolo",
+    "smarttag3"
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-duffel-bag.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Erol Ahmed / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/luggage-dufflebag-B3KGCPF50Y",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "brown duffel bag on a wooden floor",
+    "checked": "2026-12-31"
+  }
 }

@@ -1,29 +1,39 @@
 {
- "hero": "roborock-q10-s5-plus",
- "title_size": 60,
- "title": [
-  "Robot vacuums",
-  "without a camera:",
-  "what you give up"
- ],
- "subtitle": [
-  "Six LiDAR robots that map by laser, not by photo,",
-  "what each one bumps into, the three-year cost,",
-  "and which to buy this Black Friday week."
- ],
- "footer": "Buying guide · Robot vacuums without a camera 2026 · Verdict Picks",
- "alt": "Robot vacuums without a camera in 2026: six LiDAR models compared on obstacles, privacy settings and three-year cost (Verdict Picks)",
- "pin": [
-  "Q10 S5+: $229.99 at Roborock, no camera",
-  "What LiDAR robots run over",
-  "Privacy settings to change on day one"
- ],
- "url": "https://acts39.blogspot.com/2026/11/robot-vacuums-without-camera-2026.html",
- "style": "bright",
- "products": [
-  "roborock-q7-m5-plus",
-  "tapo-rv30-max-plus",
-  "ecovacs-n30-pro-omni",
-  "eufy-omni-c28"
- ]
+  "hero": "roborock-q10-s5-plus",
+  "title_size": 60,
+  "title": [
+    "Robot vacuums",
+    "without a camera:",
+    "what you give up"
+  ],
+  "subtitle": [
+    "Six LiDAR robots that map by laser, not by photo,",
+    "what each one bumps into, the three-year cost,",
+    "and which to buy this Black Friday week."
+  ],
+  "footer": "Buying guide · Robot vacuums without a camera 2026 · Verdict Picks",
+  "alt": "Robot vacuums without a camera in 2026: six LiDAR models compared on obstacles, privacy settings and three-year cost (Verdict Picks)",
+  "pin": [
+    "Q10 S5+: $229.99 at Roborock, no camera",
+    "What LiDAR robots run over",
+    "Privacy settings to change on day one"
+  ],
+  "url": "https://acts39.blogspot.com/2026/11/robot-vacuums-without-camera-2026.html",
+  "style": "bright",
+  "products": [
+    "roborock-q7-m5-plus",
+    "tapo-rv30-max-plus",
+    "ecovacs-n30-pro-omni",
+    "eufy-omni-c28"
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-living-room-rug.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Kristin Hardwick / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/interior-design-HIH67XC5G0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "living room with a rug",
+    "checked": "2026-12-31"
+  }
 }
