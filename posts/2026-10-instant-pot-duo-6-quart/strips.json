@@ -8,7 +8,7 @@
         {
           "glyph": "clock",
           "head": "6:00, pot in first",
-          "text": "Vera checks the steel pot is in the base, then adds chili and at least 1½ cups of thin liquid.",
+          "text": "Check the steel pot is in the base, then add chili and at least 1½ cups of thin liquid.",
           "host": {
             "pose": "present"
           }

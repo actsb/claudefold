@@ -106,6 +106,9 @@ def render(d, text, whole=None, log=None):
         return ('<div class="vp-short" style="background:#F7F5F0;border-left:5px solid #1E8E5A;border-radius:0 10px 10px 0;padding:14px 18px;margin:1em 0 1.4em;font-size:18px;line-height:1.5;color:#1B2A41;">'
                 + "<br>".join(f"<strong>{l}</strong>" if i == 0 else l for i, l in enumerate(lines)) + "</div>\n")
     text = re.sub(r"<!--SVG:([a-z0-9\-]+)(?:\|(.*?))?-->\n?", fig, text, flags=re.S)
+    def lone(m):   # a heading that held only a strip goes with it
+        out = strip(re.match(r"<!--STRIP:([a-z0-9\-]+)(?:\|(.*?))?-->", m.group(2), re.S)); return m.group(1) + out if out else ""
+    text = re.sub(r"(<h([23])[^>]*>(?:(?!</h).)*</h\2>\s*)(<!--STRIP:[^>]*?-->\n?)(?=\s*(?:<h[23]|$))", lambda m: lone(re.match(r"(.*?)(<!--STRIP:.*)", m.group(0), re.S)), text, flags=re.S)
     text = re.sub(r"<!--STRIP:([a-z0-9\-]+)(?:\|(.*?))?-->\n?", strip, text, flags=re.S)
     text = re.sub(r"<!--HOST:([a-z]+)\|(.*?)-->\n?", host, text, flags=re.S)
     return re.sub(r"<!--TOON:[a-z0-9\-]+-->\n?", "", text)
