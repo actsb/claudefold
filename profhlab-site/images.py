@@ -1,28 +1,40 @@
-"""Product pictures added 2026-12-30. name -> (slug, type) for made pictures; REAL overrides with a licensed photo.
-Files live in the profhlab.com media library as px26-<slug>.jpg. Made pictures are generic and labeled as illustrations."""
-BASE='https://profhlab.com/wp-content/uploads/2026/12/px26-'
-MADE={
-'TCL QM7L (55QM7L)':('tcl-qm7l','TV'),'Roku Select Series (2026)':('roku-select','TV'),'LG C6 OLED (OLED55C6PUA)':('lg-c6','OLED TV'),'Samsung S90H OLED (QN55S90HAEXZA)':('samsung-s90h','OLED TV'),'Sony Bravia 7 II (K55XR70M2)':('sony-bravia7','TV'),
-'Kindle Paperwhite (2026, 16 GB)':('kindle-paperwhite','e-reader'),'Kobo Clara BW':('kobo-clara-bw','e-reader'),'Kindle (2026, 6-inch)':('kindle','e-reader'),'Kindle Colorsoft (2026, 16 GB)':('kindle-colorsoft','color e-reader'),'Kobo Libra Colour':('kobo-libra-colour-v2','color e-reader'),
-'TP-Link Tapo D225':('tapo-d225','video doorbell'),'eufy Video Doorbell E340':('eufy-e340','video doorbell'),'Aqara Doorbell Camera Hub G410':('aqara-g410','video doorbell'),'Reolink Video Doorbell PoE':('reolink-poe','video doorbell'),'Ring Battery Doorbell 2K':('ring-battery-2k','video doorbell'),
-'eufy Omni S2':('eufy-omni-s2','robot vacuum'),'Roborock Qrevo Curv 2 Flow':('curv-2-flow','robot vacuum'),'Dreame L50 Ultra':('dreame-l50','robot vacuum'),'Roborock Q7 M5+':('q7-m5','robot vacuum'),
-'Sonos Era 100 SL':('sonos-era-100-sl','speaker'),'Apple HomePod mini (2nd generation)':('homepod-mini-2','smart speaker'),'Amazon Echo Dot Max (2025)':('echo-dot-max','smart speaker'),'Amazon Echo Studio (2025)':('echo-studio','smart speaker'),'Sonos Era 100':('sonos-era-100','smart speaker'),
-'Bissell Little Green 1400B':('little-green','carpet spot cleaner'),'Bissell Little Green Pet Pro (3909, or 3908 at Target)':('little-green-pet-pro','carpet spot cleaner'),'Bissell SpotClean Pro (3624)':('spotclean-pro','carpet spot cleaner'),'Hoover CleanSlate Pet (FH14000V)':('cleanslate','carpet spot cleaner'),
-'TUSHY Classic 3.0':('tushy-classic','bidet attachment'),'KOHLER PureWash M300 seat':('kohler-m300','bidet seat'),'TOTO Washlet S2 (electric)':('toto-s2','electric bidet seat'),
-'Ninja CREAMi 7-in-1 (NC301)':('creami-7-in-1','frozen dessert machine'),'Ninja CREAMi XL (NC601)':('creami-xl','frozen dessert machine'),'Ninja CREAMi Scoop & Swirl (NC701)':('scoop-swirl','soft-serve machine'),'Ninja CREAMi Deluxe (NC501)':('creami-deluxe','frozen dessert machine'),
-'ThermoWorks Thermapen NANO':('thermapen-nano','meat thermometer'),'Lavatools Javelin PRO Duo':('javelin-pro-duo','meat thermometer'),'TempPro (was ThermoPro) TP19H':('tp19h','meat thermometer'),
-'NOCO Boost XL GB50':('gb50','jump starter'),'NOCO Boost HD GB70':('gb70','jump starter'),'GOOLOO GP4000':('gp4000','jump starter'),
-'Apple AirTag 2 (4-pack)':('airtag','set of trackers'),'Levoit Core 300-P air purifier':('levoit-300','air purifier'),'O-Cedar EasyWring spin mop':('spin-mop','spin mop'),'Rubbermaid Brilliance 10-piece set':('brilliance','set of food containers'),'ChomChom Roller':('chomchom','pet hair roller'),'Carex Day-Light Classic Plus lamp':('carex','light therapy lamp'),
+"""Product pictures. Woo, 2026-12-31: real pictures only, never a drawn or AI-made one.
+PHOTO = licensed photo in the profhlab.com media library. VIDEO = click-to-play YouTube video of that exact model
+(id, poster frame, channel): the poster is a frame of the real product. No picture found: leave the name out, the card shows text only."""
+BASE='https://profhlab.com/wp-content/uploads/'
+_C='https://commons.wikimedia.org/wiki/File:';_L='https://creativecommons.org/licenses/'
+def _p(f,ph,credit,page,lic,ln): return dict(img=BASE+'2026/12/'+f,ph=ph,credit=credit,src=_C+page,lic=_L+lic,licname=ln)
+PHOTO={
+'Amazon Echo Dot Max (2025)':_p('px26-echo-dot-max.jpg','Amazon Echo Dot Max','TaurusEmerald','Amazon_Echo_Dot_Max.jpg','by-sa/4.0/','CC BY-SA 4.0'),
+'Kobo Libra Colour':_p('real26-kobo-libra-colour.jpg','Kobo Libra Colour','Kyu3a','Kobo_Libra_Colour.jpg','by-sa/4.0/','CC BY-SA 4.0'),
+'Ninja CREAMi 7-in-1 (NC301)':_p('real26-ninja-creami.jpg','Ninja CREAMi','TaurusEmerald','Ninja_Creami_Ice_Cream_Maker.jpg','by-sa/4.0/','CC BY-SA 4.0'),
+'Levoit Core 300-P air purifier':_p('real26-levoit-core-300.jpg','Levoit Core 300','Home Air Quality Guides','Air_Purifier_(Levoit_Core_300)_(49317752928).jpg','by-sa/2.0/','CC BY-SA 2.0'),
 }
-REAL={'Amazon Echo Dot Max (2025)':dict(img=BASE+'echo-dot-max.jpg',ph='Amazon Echo Dot Max',credit='TaurusEmerald',src='https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_Max.jpg',lic='https://creativecommons.org/licenses/by-sa/4.0/',licname='CC BY-SA 4.0')}  # name -> dict(img=<full URL>,credit=,src=,lic=,licname=,ph=)
-TILES={'tvs':'tcl-qm7l','e-readers':'kindle-paperwhite','video-doorbells':'eufy-e340','robot-vacuums':'curv-2-flow','smart-speakers':'homepod-mini-2','carpet-cleaners':'little-green','bidets':'kohler-m300','ice-cream-makers':'creami-7-in-1','meat-thermometers':'thermapen-nano','jump-starters':'gb50'}
-VER=''
+H='hqdefault'
+VIDEO={
+'TCL QM7L (55QM7L)':('sFSHIoy3iOo','hq2','The Display Guy'),'Roku Select Series (2026)':('9A0yIUbIt_M',H,'Dave Banter'),'LG C6 OLED (OLED55C6PUA)':('G_A5LsDxoHw','hq1','LG USA'),'Samsung S90H OLED (QN55S90HAEXZA)':('Whh_-qLwUuA',H,'Samsung'),'Sony Bravia 7 II (K55XR70M2)':('F5jQf549PPU',H,'Sony'),
+'Kindle Paperwhite (2026, 16 GB)':('r5cWecDu_vQ','hq1','Good e-Reader'),'Kobo Clara BW':('-bPWRbrOzTk',H,'The eBook Reader'),'Kindle (2026, 6-inch)':('7BGFYKeer2U',H,'Tech Spurt'),'Kindle Colorsoft (2026, 16 GB)':('H4WkFfIZxNU',H,'The eBook Reader'),
+'TP-Link Tapo D225':('bclt9aOA1Sc',H,'LifeHackster'),'eufy Video Doorbell E340':('OY09RhABNXM',H,'eufy'),'Aqara Doorbell Camera Hub G410':('Sg-sgHj4qc8',H,'Aqara'),'Reolink Video Doorbell PoE':('j5X2AOK0s2w',H,'Reolink'),'Ring Battery Doorbell 2K':('sFkrApiSHtw',H,'Ring'),
+'eufy Omni S2':('0kZZWTQEO_I',H,'eufy'),'Roborock Qrevo Curv 2 Flow':('rk1HNKZwpvA',H,'Roborock Global'),'Dreame L50 Ultra':('cjryvaNYado',H,'Vacuum Wars'),'Roborock Q7 M5+':('BoxKAOXbWYc',H,'The French Glow'),
+'Sonos Era 100 SL':('Ax3jd1rOWSE',H,'Eamonn Reviews'),'Apple HomePod mini (2nd generation)':('xLL4UnrLNWs','hq2','Apple'),'Amazon Echo Studio (2025)':('eXd3J0Fsq0Y',H,'TechRadar'),'Sonos Era 100':('8b0fuaPT9Kc',H,'Sonos'),
+'Bissell Little Green 1400B':('gxueq3IVnt0','hq3','Vacuum Wars'),'Bissell Little Green Pet Pro (3909, or 3908 at Target)':('C_pMJxdjsjA',H,'BISSELL'),'Bissell SpotClean Pro (3624)':('3Lcq0PCaW6g',H,'Vacuum Wars'),'Hoover CleanSlate Pet (FH14000V)':('CVUnlZvt94w','hq1','Hoover Canada'),
+'TUSHY Classic 3.0':('mQ6pMBecxYw','hq3','CD Unboxing'),'KOHLER PureWash M300 seat':('kZGKijIQh64','hq2','KOHLER'),'TOTO Washlet S2 (electric)':('cOGpHzmH1qg',H,'BidetKing'),
+'Ninja CREAMi XL (NC601)':('-6FolNhCV_Y',H,'Lilly'),'Ninja CREAMi Scoop & Swirl (NC701)':('szZG_TAFkss',H,'Ninja Kitchen'),'Ninja CREAMi Deluxe (NC501)':('jtWMhR31V-I',H,'Just A Dad Approved'),
+'ThermoWorks Thermapen NANO':('E9wzUa3ZzNo',H,'ThermoWorks'),'Lavatools Javelin PRO Duo':('yy-7nldwTLs',H,'Everything Practical'),'TempPro (was ThermoPro) TP19H':('WVVh_MxATq8',H,'TempPro'),
+'NOCO Boost XL GB50':('Z0t6CfYOXYE','hq2','NOCO'),'NOCO Boost HD GB70':('MmpUQ1Otv1M','hq2','NOCO'),'GOOLOO GP4000':('Pxr955DQbA0',H,'GOOLOO'),
+'Apple AirTag 2 (4-pack)':('7tpeNjOyOvk',H,'Apple Support'),'O-Cedar EasyWring spin mop':('Tr0nk9_abTs',H,'O-Cedar'),'Rubbermaid Brilliance 10-piece set':('rwcm6P2CH38','hq3','Tesa Nicolanti'),'ChomChom Roller':('H5WwDAECcrU','hq3','ChomChomRoller'),'Carex Day-Light Classic Plus lamp':('peJdwqVVno4',H,'Carex'),
+}
+_T='2026/12/real26-tile-'
+TILES={'tvs':_T+'tv.jpg','e-readers':_T+'ereader.jpg','video-doorbells':_T+'doorbell.jpg','robot-vacuums':_T+'robot.jpg','smart-speakers':_T+'speaker.jpg','carpet-cleaners':_T+'carpet.jpg','bidets':_T+'bidet.jpg','ice-cream-makers':_T+'creami.jpg','meat-thermometers':_T+'thermometer.jpg','jump-starters':_T+'jump.jpg'}
+def _a(t,page,who,lic,ln): return f'<a href="{_C}{page}" target="_blank" rel="noopener">{t}</a> by {who} (<a href="{_L}{lic}" target="_blank" rel="noopener">{ln}</a>)'
+TILECRED='; '.join([_a('TV','Samsung_LED_TV.jpg','Kskhh','by-sa/4.0/','CC BY-SA 4.0'),_a('Kobo Libra Colour','Kobo_Libra_Colour.jpg','Kyu3a','by-sa/4.0/','CC BY-SA 4.0'),_a('Bissell SpotClean Pro','Bissell_spot_clean_pro.jpg','Artoria2e5','by/3.0/','CC BY 3.0'),_a('Ninja CREAMi','Ninja_Creami_Ice_Cream_Maker.jpg','TaurusEmerald','by-sa/4.0/','CC BY-SA 4.0'),_a('NOCO GB40','NOCO_Genius_Boost_GB40_-_Car_Battery_Booster_Jump_Starter_(27189494027).jpg','Tony Webster','by/2.0/','CC BY 2.0')])+'; Google, Roborock, LUXE Bidet and ThermoWorks press pictures. All cropped.'
 def apply(items,pages):
     names={i['name'] for i in items}
-    assert not set(MADE)-names,set(MADE)-names
+    assert not (set(VIDEO)|set(PHOTO))-names,(set(VIDEO)|set(PHOTO))-names
     for i in items:
-        if i.get('img') and not i['img'].startswith('http'): continue
-        if i['name'] in REAL: i.update(REAL[i['name']]); i.pop('mk',None)
-        else:
-            s,t=MADE[i['name']]; i['mk']=BASE+s+VER+'.jpg'; i['ty']=t
-    for p in pages: p['tim']=BASE+TILES[p['slug']]+VER+'.jpg'
+        i.pop('mk',None);i.pop('ty',None)
+        if i['name'] in PHOTO: i.update(PHOTO[i['name']])
+        elif i.get('img'): pass
+        elif i['name'] in VIDEO: i['vd']=VIDEO[i['name']]
+        else: print('text only:',i['name'])
+    for p in pages: p['tim']=BASE+TILES[p['slug']] if p['slug'] in TILES else None

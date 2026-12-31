@@ -8,5 +8,5 @@ for p in d.PAGES: p.pop('tease',None);p.pop('own',None)
 for p in d.SINGLES: p.pop('cmp',None)
 import images,videos
 images.apply([i for p in d.PAGES for i in p['items']]+d.SINGLES,d.PAGES)
-json.dump(dict(asof=d.ASOF,checked=d.CHECKED_US,built=d.BUILT,pages=d.PAGES,singles=d.SINGLES,refs=d.REFS,off=d.OFF,shorts=videos.SHORTS,long=videos.LONG,on=videos.ON),open(h+'/data.json','w'),ensure_ascii=False,separators=(',',':'))
+json.dump(dict(asof=d.ASOF,checked=d.CHECKED_US,built=d.BUILT,pages=d.PAGES,singles=d.SINGLES,refs=d.REFS,off=d.OFF,shorts=videos.SHORTS,long=videos.LONG,on=videos.ON,tilecred=images.TILECRED),open(h+'/data.json','w'),ensure_ascii=False,separators=(',',':'))
 subprocess.run(['node',h+'/site.js'],check=True)
