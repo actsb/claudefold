@@ -47,6 +47,18 @@
       "art": {
         "shape": "tile",
         "label": "Cosori TurboBlaze"
+      },
+      "photo": {
+        "file": "brand/photos/cosori-turboblaze-6-quart.jpg",
+        "kind": "brand",
+        "credit": "COSORI press image (PR Newswire)",
+        "source": "https://www.prnewswire.com/news-releases/cosori-unveils-the-next-generation-6-quart-turboblaze-air-fryer-301961219.html",
+        "terms": "https://www.prnewswire.com/terms-of-use/",
+        "uses": [
+          "web"
+        ],
+        "checked": "2026-12-31",
+        "permission": "owner-approved 2026-12-31, permission not confirmed. Verdict Picks post bodies only: no covers, no pins, no other site."
       }
     },
     {

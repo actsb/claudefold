@@ -1,57 +1,69 @@
 {
- "category": "purifier",
- "buy_title": "The exact Levoit Core 300-P to order, and the filter that keeps it honest",
- "buy_total": "Two paid links, one purifier and one refill. The buttons show today's price; as an Amazon Associate we earn from qualifying purchases, and it never changes what you pay. Other stores' prices quoted in the guide were seen on December 15, 2026 and move with sales.",
- "cards": [
-  {
-   "id": "levoit300",
-   "category": "purifier",
-   "name": "Levoit Core 300-P Air Purifier",
-   "short": "Levoit Core 300-P",
-   "badge": "Product of the day · the value pick in air purifiers",
-   "chip": "222 sq ft · 143 CFM · 24 dB sleep",
-   "art": {
-    "shape": "tile",
-    "label": "Levoit Core 300-P"
-   },
-   "price": "About $85–$100 at US retailers ($84.99 at Levoit, $99.99 at Target, December 15, 2026; $99.99 list)",
-   "buy_if": "you want one bedroom, nursery or home office (about 220 sq ft) cleaned quietly all night for the price of a month of allergy pills.",
-   "skip_if": "you want to clean an open-plan floor, will not budget for a filter every 6–8 months, or want a sensor and a two-year filter (the Eleva 300X, $104.99 at Levoit, Dec 15, 2026).",
-   "owners": "Best Buy owners rate it 4.8 of 5 from 548 reviews and Target owners 4.6 of 5 from 581 ratings (December 15, 2026); they praise the quiet Sleep mode and how fast smells go, and fault the filter bill and the room size.",
-   "cta": "https://www.amazon.com/dp/B07VVK39F7?tag=verdictpicks-20",
-   "video": "",
-   "video_title": "",
-   "video_channel": "",
-   "video_why": "",
-   "buy": {
-    "tier": "The pick",
-    "pick": "Core 300-P in white (the black one does the same job); one Original 3-in-1 filter is already inside the base",
-    "check": "The seller is Amazon.com or Levoit (Levoit's warranty excludes unauthorized sellers); the title reads Core 300-P; skip offers above the $99.99 list",
-    "label": "See today's price"
-   }
-  },
-  {
-   "id": "core300rf",
-   "category": "generic",
-   "name": "Levoit Core 300-RF Replacement Filter (genuine Original 3-in-1)",
-   "short": "Core 300-RF filter",
-   "badge": "The refill · every 6–8 months",
-   "chip": "Fits 300 · 300-P · 300S",
-   "art": {
-    "shape": "tile",
-    "label": "Core 300-RF filter"
-   },
-   "price": "About $26–$30 for a genuine filter ($25.99 at Target, $29.99 at Levoit, $54.99 for Levoit's 2-pack, December 15, 2026)",
-   "buy_if": "you keep the purifier: one or two a year, on Subscribe & Save so the delivery lands about when the light comes on.",
-   "skip_if": "you are tempted by a no-name 'compatible' filter at $11–$21; Levoit's warranty excludes damage from accessories it does not recommend.",
-   "owners": "the most asked owner question is the reset light staying on after a change; it is a timer, and a three-second hold on Check Filter clears it (Best Buy Q&A; the Core 300-P manual).",
-   "cta": "https://www.amazon.com/dp/B07RSZSYNC?tag=verdictpicks-20",
-   "buy": {
-    "tier": "The refill",
-    "pick": "Genuine Core 300-RF Original 3-in-1 (newer boxes say Core 300-P-RF); Pet Allergy, Toxin Absorber and Smoke Remover versions fit the same slot",
-    "check": "Sold by Amazon.com or Levoit; Levoit's checklist: the Levoit logo, a model number that matches your purifier and a 'Made by Levoit' Genuine badge; the 2-pack is usually the better price per filter",
-    "label": "See filter price"
-   }
-  }
- ]
+  "category": "purifier",
+  "buy_title": "The exact Levoit Core 300-P to order, and the filter that keeps it honest",
+  "buy_total": "Two paid links, one purifier and one refill. The buttons show today's price; as an Amazon Associate we earn from qualifying purchases, and it never changes what you pay. Other stores' prices quoted in the guide were seen on December 15, 2026 and move with sales.",
+  "cards": [
+    {
+      "id": "levoit300",
+      "category": "purifier",
+      "name": "Levoit Core 300-P Air Purifier",
+      "short": "Levoit Core 300-P",
+      "badge": "Product of the day · the value pick in air purifiers",
+      "chip": "222 sq ft · 143 CFM · 24 dB sleep",
+      "art": {
+        "shape": "tile",
+        "label": "Levoit Core 300-P"
+      },
+      "price": "About $85–$100 at US retailers ($84.99 at Levoit, $99.99 at Target, December 15, 2026; $99.99 list)",
+      "buy_if": "you want one bedroom, nursery or home office (about 220 sq ft) cleaned quietly all night for the price of a month of allergy pills.",
+      "skip_if": "you want to clean an open-plan floor, will not budget for a filter every 6–8 months, or want a sensor and a two-year filter (the Eleva 300X, $104.99 at Levoit, Dec 15, 2026).",
+      "owners": "Best Buy owners rate it 4.8 of 5 from 548 reviews and Target owners 4.6 of 5 from 581 ratings (December 15, 2026); they praise the quiet Sleep mode and how fast smells go, and fault the filter bill and the room size.",
+      "cta": "https://www.amazon.com/dp/B07VVK39F7?tag=verdictpicks-20",
+      "video": "",
+      "video_title": "",
+      "video_channel": "",
+      "video_why": "",
+      "buy": {
+        "tier": "The pick",
+        "pick": "Core 300-P in white (the black one does the same job); one Original 3-in-1 filter is already inside the base",
+        "check": "The seller is Amazon.com or Levoit (Levoit's warranty excludes unauthorized sellers); the title reads Core 300-P; skip offers above the $99.99 list",
+        "label": "See today's price"
+      },
+      "photo": {
+        "file": "brand/photos/levoit-core-300.jpg",
+        "kind": "brand",
+        "credit": "Photo: Home Air Quality Guides, CC BY-SA 2.0, Wikimedia Commons (Levoit Core 300, rotated)",
+        "source": "https://commons.wikimedia.org/wiki/File:Air_Purifier_(Levoit_Core_300)_(49317752928).jpg",
+        "terms": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "uses": [
+          "web",
+          "social"
+        ],
+        "checked": "2026-12-31"
+      }
+    },
+    {
+      "id": "core300rf",
+      "category": "generic",
+      "name": "Levoit Core 300-RF Replacement Filter (genuine Original 3-in-1)",
+      "short": "Core 300-RF filter",
+      "badge": "The refill · every 6–8 months",
+      "chip": "Fits 300 · 300-P · 300S",
+      "art": {
+        "shape": "tile",
+        "label": "Core 300-RF filter"
+      },
+      "price": "About $26–$30 for a genuine filter ($25.99 at Target, $29.99 at Levoit, $54.99 for Levoit's 2-pack, December 15, 2026)",
+      "buy_if": "you keep the purifier: one or two a year, on Subscribe & Save so the delivery lands about when the light comes on.",
+      "skip_if": "you are tempted by a no-name 'compatible' filter at $11–$21; Levoit's warranty excludes damage from accessories it does not recommend.",
+      "owners": "the most asked owner question is the reset light staying on after a change; it is a timer, and a three-second hold on Check Filter clears it (Best Buy Q&A; the Core 300-P manual).",
+      "cta": "https://www.amazon.com/dp/B07RSZSYNC?tag=verdictpicks-20",
+      "buy": {
+        "tier": "The refill",
+        "pick": "Genuine Core 300-RF Original 3-in-1 (newer boxes say Core 300-P-RF); Pet Allergy, Toxin Absorber and Smoke Remover versions fit the same slot",
+        "check": "Sold by Amazon.com or Levoit; Levoit's checklist: the Levoit logo, a model number that matches your purifier and a 'Made by Levoit' Genuine badge; the 2-pack is usually the better price per filter",
+        "label": "See filter price"
+      }
+    }
+  ]
 }

@@ -28,6 +28,18 @@
         "pick": "Pixel 11 Pro, 256 GB, unlocked (not the Pixel 11, which has no AI Pro offer, and not the Pixel 10 Pro, whose offer closed Oct 31, 2026).",
         "check": "\"Pixel 11 Pro\" and \"unlocked\" in the title; sold by Google or a named retailer. The AI Pro months are redeemed in the Google One or Gemini app after activation, by Oct 31, 2027.",
         "label": "See today's price"
+      },
+      "photo": {
+        "file": "brand/photos/google-pixel-11-pro.jpg",
+        "kind": "brand",
+        "credit": "Google (Pixel 11 Pro and 11 Pro XL)",
+        "source": "https://blog.google/products-and-platforms/devices/pixel/google-pixel-11-pro-xl/",
+        "terms": "https://blog.google/image-library/",
+        "uses": [
+          "web"
+        ],
+        "checked": "2026-12-31",
+        "permission": "owner-approved 2026-12-31, permission not confirmed. Verdict Picks post bodies only: no covers, no pins, no other site."
       }
     },
     {
@@ -133,6 +145,18 @@
         "pick": "Pixel 11, 256 GB, unlocked, only if it is clearly cheaper than the Pixel 11 Pro.",
         "check": "Compare the Pixel 11 Pro price the same day; the base model comes with no Google AI Pro offer.",
         "label": "See today's price"
+      },
+      "photo": {
+        "file": "brand/photos/google-pixel-11.jpg",
+        "kind": "brand",
+        "credit": "Google",
+        "source": "https://blog.google/products-and-platforms/devices/pixel/google-pixel-11-pro-xl/",
+        "terms": "https://blog.google/image-library/",
+        "uses": [
+          "web"
+        ],
+        "checked": "2026-12-31",
+        "permission": "owner-approved 2026-12-31, permission not confirmed. Verdict Picks post bodies only: no covers, no pins, no other site."
       }
     },
     {

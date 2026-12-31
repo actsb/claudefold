@@ -150,7 +150,19 @@
         "shape": "tile",
         "label": "Sony WF-1000XM6"
       },
-      "category": "earbuds"
+      "category": "earbuds",
+      "photo": {
+        "file": "brand/photos/sony-wf-1000xm6.jpg",
+        "kind": "brand",
+        "credit": "Sony Electronics press image (PR Newswire)",
+        "source": "https://www.prnewswire.com/news-releases/sony-electronics-launches-wf-1000xm6-truly-wireless-earbuds--the-best-noise-canceling1-with-premium-sound-302685878.html",
+        "terms": "https://www.prnewswire.com/terms-of-use/",
+        "uses": [
+          "web"
+        ],
+        "checked": "2026-12-31",
+        "permission": "owner-approved 2026-12-31, permission not confirmed. Verdict Picks post bodies only: no covers, no pins, no other site."
+      }
     },
     {
       "id": "c1000",

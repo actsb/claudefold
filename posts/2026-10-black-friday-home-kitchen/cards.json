@@ -81,7 +81,19 @@
       "video": "",
       "video_title": "",
       "video_channel": "",
-      "video_why": ""
+      "video_why": "",
+      "photo": {
+        "file": "brand/photos/levoit-core-300.jpg",
+        "kind": "brand",
+        "credit": "Photo: Home Air Quality Guides, CC BY-SA 2.0, Wikimedia Commons (Levoit Core 300, rotated)",
+        "source": "https://commons.wikimedia.org/wiki/File:Air_Purifier_(Levoit_Core_300)_(49317752928).jpg",
+        "terms": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "uses": [
+          "web",
+          "social"
+        ],
+        "checked": "2026-12-31"
+      }
     },
     {
       "id": "ocedar-mop",
@@ -238,7 +250,19 @@
       "buy_if": "you want a second vacuum for hard floors and quick jobs, and the price is a real 35–45% below list.",
       "skip_if": "it is your only vacuum: Consumer Reports says it does not currently recommend cordless sticks for battery reliability (page date unconfirmed), and owners report dead batteries near two years.",
       "owners": "Dyson Community and Slickdeals owners report batteries dying at about two years; Dyson lists a V6 battery at $129.99. Check the warranty, which is two years at Dyson.",
-      "cta": "https://www.amazon.com/s?k=Shark+cordless+stick+vacuum&tag=verdictpicks-20"
+      "cta": "https://www.amazon.com/s?k=Shark+cordless+stick+vacuum&tag=verdictpicks-20",
+      "photo": {
+        "file": "brand/photos/dyson-v8.jpg",
+        "kind": "brand",
+        "credit": "Dyson V8 shown. Photo: Your Best Digs, CC BY 2.0, Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Dyson_V8_handstick_vacuum.jpg",
+        "terms": "https://creativecommons.org/licenses/by/2.0/",
+        "uses": [
+          "web",
+          "social"
+        ],
+        "checked": "2026-12-31"
+      }
     },
     {
       "id": "tramontina-12",

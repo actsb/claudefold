@@ -1,220 +1,232 @@
 {
- "category": "glasses",
- "cards": [
-  {
-   "id": "gen2",
-   "name": "Ray-Ban Meta (Gen 2)",
-   "short": "Ray-Ban Meta (Gen 2)",
-   "badge": "Best for photos and AI",
-   "price": "$284.25 at Meta, Dec 30, 2026; $379 list. Great at $284",
-   "chip": "12MP · 3K video · 8 h claimed, about 5 h heavy use",
-   "buy_if": "you want hands-free photos, calls and spoken answers in frames that look normal.",
-   "skip_if": "you need text in the lens, or stored voice recordings bother you.",
-   "owners": "Best Buy showed 4.7 stars from about 1,080 reviews (Nov 29, 2026). Praise: video and comfort. Complaint: charging and case faults.",
-   "cta": "https://www.amazon.com/s?k=Ray-Ban+Meta+Gen+2+smart+glasses&tag=verdictpicks-20",
-   "video": "dZmZz7chNVg",
-   "video_title": "Ray Ban Meta Gen 2 Review - 1 YEAR LATER! Still Worth it in 2026?",
-   "art": {
-    "style": "wayfarer",
-    "frame": "#111",
-    "lens": "#3B3B3B",
-    "camera": true,
-    "display": "none"
-   },
-   "photo": {
-    "file": "brand/photos/meta-ray-ban-meta-gen-2.jpg",
-    "kind": "brand",
-    "credit": "Photo: ItzANormalFioko, CC BY-SA 3.0, Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Rayban_x_Meta_glasses_Generazione_2_con_lenti_Polaroid,_wayfarer.jpg",
-    "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "uses": [
-     "web",
-     "social"
-    ],
-    "checked": "2026-11-01"
-   },
-   "buy": {
-    "tier": "The pick",
-    "pick": "Ray-Ban Meta Gen 2, Wayfarer (RW4012)",
-    "check": "The title must say Gen 2. The Gen 1 films in 1080p, and the Gen 3 costs $165 more at Meta.",
-    "label": "See today's price"
-   }
-  },
-  {
-   "id": "audio",
-   "name": "Ray-Ban Meta Audio",
-   "short": "Ray-Ban Meta Audio",
-   "badge": "Best without a camera",
-   "price": "$349 at Meta, Dec 30, 2026. No sale so far",
-   "chip": "No camera · 12 h claimed · 43 g",
-   "buy_if": "you want calls, music and an assistant, and no lens pointed at your friends.",
-   "skip_if": "you want photos, or no microphones at all.",
-   "owners": "No owner counts yet. Engadget named them its best smart glasses of 2026 (Nov 20) for comfort and value.",
-   "cta": "https://www.amazon.com/s?k=Ray-Ban+Meta+Audio+glasses&tag=verdictpicks-20",
-   "art": {
-    "shape": "tile",
-    "label": "Ray-Ban Meta Audio"
-   }
-  },
-  {
-   "id": "hstn",
-   "name": "Oakley Meta HSTN",
-   "short": "Oakley Meta HSTN",
-   "badge": "Best sporty frame on sale",
-   "price": "$299.25 at Meta, Dec 30, 2026; $399 list. Great at $299",
-   "chip": "12MP camera · 8 h claimed · bold frame",
-   "buy_if": "you like the Ray-Ban Meta idea but want an Oakley look.",
-   "skip_if": "you want it to pass for ordinary glasses.",
-   "owners": "Same maker, app and assistant as the Ray-Bans, so expect the same voice storage. We found no separate owner count.",
-   "cta": "https://www.amazon.com/s?k=Oakley+Meta+HSTN+smart+glasses&tag=verdictpicks-20",
-   "art": {
-    "shape": "tile",
-    "label": "Oakley Meta HSTN"
-   }
-  },
-  {
-   "id": "xreal",
-   "name": "Xreal One Pro",
-   "short": "Xreal One Pro",
-   "badge": "Best for movies and games",
-   "price": "$499 at Xreal, Dec 31, 2026; $489 on Dec 10",
-   "chip": "57° view · 120 Hz · no battery, no camera",
-   "buy_if": "you fly often or play on a handheld, and can't wait for January 5.",
-   "skip_if": "your phone has no USB-C video output.",
-   "owners": "Xreal's 18 Trustpilot reviews are mostly about orders and refunds (11 of 18), not the glasses. Its page scores 1.8 of 5.",
-   "cta": "https://www.amazon.com/s?k=XREAL+One+Pro+AR+glasses&tag=verdictpicks-20",
-   "video": "PZbaQYJr1Gk",
-   "video_title": "Viture Luma Pro vs XReal One Pro vs RayNeo Air 3S Pro - Comparison Review 400 Hours Later",
-   "art": {
-    "shape": "tile",
-    "label": "Xreal One Pro"
-   },
-   "buy": {
-    "tier": "For movies",
-    "pick": "Xreal One Pro, size M or L by the distance between your pupils",
-    "check": "M is 57 to 66 mm, L is 66 to 75 mm. The Xreal One and 1 Pro+ are other models.",
-    "label": "See today's price"
-   }
-  },
-  {
-   "id": "display",
-   "name": "Meta Ray-Ban Display",
-   "short": "Meta Ray-Ban Display",
-   "badge": "Best color screen in the lens",
-   "price": "$799 at Meta, Dec 30, 2026. No discount found",
-   "chip": "Color, right eye only · 69 g · 6 h claimed",
-   "buy_if": "you want maps, captions and messages in color today.",
-   "skip_if": "your prescription is beyond −4 or +4, or you want movies.",
-   "owners": "Owners report pairing trouble and wristbands that won't charge (Meta forum, Dec 2025 to Oct 2026).",
-   "cta": "https://www.amazon.com/s?k=Meta+Ray-Ban+Display+glasses&tag=verdictpicks-20",
-   "video": "0Cmfc50tJok",
-   "video_title": "Meta Ray-Ban Display Glasses Review: The Most Futuristic (and Frustrating) Wearable Yet",
-   "art": {
-    "shape": "tile",
-    "label": "Meta Ray-Ban Display"
-   }
-  },
-  {
-   "id": "even",
-   "name": "Even Realities G2",
-   "short": "Even Realities G2",
-   "badge": "Best text display without a camera",
-   "price": "$599 at Even Realities, Dec 31, 2026",
-   "chip": "No camera · 36 g · up to 2 days claimed",
-   "buy_if": "you want translation, notes and directions in light, quiet frames.",
-   "skip_if": "you may need to return them after 14 days, or want sound.",
-   "owners": "40 recent low Trustpilot reviews: 9 late or missing items, 6 refused warranty claims, 4 display faults.",
-   "cta": "https://www.amazon.com/s?k=Even+Realities+G2+smart+glasses&tag=verdictpicks-20",
-   "video": "jVo26-JGqGY",
-   "video_title": "Even Realities G2 smart glasses review — I wore them every day for 3 months as my only glasses!",
-   "art": {
-    "shape": "tile",
-    "label": "Even Realities G2"
-   },
-   "buy": {
-    "tier": "No camera",
-    "pick": "Even Realities G2, A or B frame shape",
-    "check": "Not the older G1. The R1 ring is sold separately.",
-    "label": "See today's price"
-   }
-  },
-  {
-   "id": "rokid",
-   "name": "Rokid Glasses",
-   "short": "Rokid Glasses",
-   "badge": "Wait for the next one",
-   "price": "$699 at Rokid, sold out, Dec 31, 2026; $599 at launch",
-   "chip": "Green text, both eyes · 49 g · 12MP camera",
-   "buy_if": "you find one at $599 and like green text in both eyes.",
-   "skip_if": "you can wait: Rokid shows new models from January 5.",
-   "owners": "40 newest Trustpilot reviews: 17 late or missing orders, 11 refund problems, 5 device faults.",
-   "cta": "https://www.amazon.com/s?k=Rokid+Glasses+AI+AR+display&tag=verdictpicks-20",
-   "video": "9Hh7-5pzTEA",
-   "video_title": "Rokid Glasses vs Meta Display After 6 Months — The One I'd Keep Isn't the One I Wear",
-   "art": {
-    "shape": "tile",
-    "label": "Rokid Glasses"
-   }
-  },
-  {
-   "id": "rokid-style",
-   "name": "Rokid AI Glasses Style",
-   "short": "Rokid AI Glasses Style",
-   "badge": "Lowest price here",
-   "price": "$199 at Rokid, Dec 31, 2026; $150 in November",
-   "chip": "12MP camera · no screen · 6 h of music in a test",
-   "buy_if": "you want camera glasses without a Meta account.",
-   "skip_if": "you want a charging case in the box: Rokid sells it for $99.",
-   "owners": "Notebookcheck got 6 hours of music but only 40 to 45 minutes of video. One owner lost the special charger.",
-   "cta": "https://www.amazon.com/s?k=Rokid+AI+Glasses+Style&tag=verdictpicks-20",
-   "video": "tzjl1uiUvEs",
-   "video_title": "I Was Wrong About the Rokid AI glasses Style - 3 Months Later",
-   "art": {
-    "shape": "tile",
-    "label": "Rokid AI Glasses Style"
-   },
-   "buy": {
-    "tier": "Lowest price",
-    "pick": "Rokid AI Glasses Style",
-    "check": "Style has no screen. The similar name, Rokid Glasses, is the display pair.",
-    "label": "See today's price"
-   }
-  },
-  {
-   "id": "viture",
-   "name": "Viture Luma Pro",
-   "short": "Viture Luma Pro",
-   "badge": "Wait for the sale price",
-   "price": "$499 at Viture, Dec 31, 2026; $339 in November",
-   "chip": "1200p · 52° view · focus dials to −4",
-   "buy_if": "you are nearsighted and want a big screen without inserts.",
-   "skip_if": "you can wait for January 5, or for $379 or less.",
-   "owners": "Viture scores 4.1 of 5 on Trustpilot from 317 reviews. Its recent low reviews are mostly late orders and blurry edges.",
-   "cta": "https://www.amazon.com/s?k=VITURE+Luma+Pro+XR+glasses&tag=verdictpicks-20",
-   "video": "2hvJgK3LyzY",
-   "video_title": "Viture Luma Pro Review - 200 Hours Later!",
-   "art": {
-    "shape": "tile",
-    "label": "Viture Luma Pro"
-   }
-  },
-  {
-   "id": "vanguard",
-   "name": "Oakley Meta Vanguard",
-   "short": "Oakley Meta Vanguard",
-   "badge": "Best for sports, at $424",
-   "price": "$499 at Meta, Dec 30, 2026; $424 until Dec 27",
-   "chip": "Center camera · IP67 · 9 h claimed",
-   "buy_if": "you ride or run and want video from between your eyes.",
-   "skip_if": "you need prescription lenses, or plan to film for hours.",
-   "owners": "Owners report microphone and video-sound faults after updates (Meta forum, Oct to Dec 2026).",
-   "cta": "https://www.amazon.com/s?k=Oakley+Meta+Vanguard&tag=verdictpicks-20",
-   "video": "NGntgCsxStI",
-   "video_title": "I Rode 200+ Hours in the Oakley Meta Vanguard — Honest Cyclist's Review",
-   "art": {
-    "shape": "tile",
-    "label": "Oakley Meta Vanguard"
-   }
-  }
- ]
+  "category": "glasses",
+  "cards": [
+    {
+      "id": "gen2",
+      "name": "Ray-Ban Meta (Gen 2)",
+      "short": "Ray-Ban Meta (Gen 2)",
+      "badge": "Best for photos and AI",
+      "price": "$284.25 at Meta, Dec 30, 2026; $379 list. Great at $284",
+      "chip": "12MP · 3K video · 8 h claimed, about 5 h heavy use",
+      "buy_if": "you want hands-free photos, calls and spoken answers in frames that look normal.",
+      "skip_if": "you need text in the lens, or stored voice recordings bother you.",
+      "owners": "Best Buy showed 4.7 stars from about 1,080 reviews (Nov 29, 2026). Praise: video and comfort. Complaint: charging and case faults.",
+      "cta": "https://www.amazon.com/s?k=Ray-Ban+Meta+Gen+2+smart+glasses&tag=verdictpicks-20",
+      "video": "dZmZz7chNVg",
+      "video_title": "Ray Ban Meta Gen 2 Review - 1 YEAR LATER! Still Worth it in 2026?",
+      "art": {
+        "style": "wayfarer",
+        "frame": "#111",
+        "lens": "#3B3B3B",
+        "camera": true,
+        "display": "none"
+      },
+      "photo": {
+        "file": "brand/photos/meta-ray-ban-meta-gen-2.jpg",
+        "kind": "brand",
+        "credit": "Photo: ItzANormalFioko, CC BY-SA 3.0, Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Rayban_x_Meta_glasses_Generazione_2_con_lenti_Polaroid,_wayfarer.jpg",
+        "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "uses": [
+          "web",
+          "social"
+        ],
+        "checked": "2026-11-01"
+      },
+      "buy": {
+        "tier": "The pick",
+        "pick": "Ray-Ban Meta Gen 2, Wayfarer (RW4012)",
+        "check": "The title must say Gen 2. The Gen 1 films in 1080p, and the Gen 3 costs $165 more at Meta.",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "audio",
+      "name": "Ray-Ban Meta Audio",
+      "short": "Ray-Ban Meta Audio",
+      "badge": "Best without a camera",
+      "price": "$349 at Meta, Dec 30, 2026. No sale so far",
+      "chip": "No camera · 12 h claimed · 43 g",
+      "buy_if": "you want calls, music and an assistant, and no lens pointed at your friends.",
+      "skip_if": "you want photos, or no microphones at all.",
+      "owners": "No owner counts yet. Engadget named them its best smart glasses of 2026 (Nov 20) for comfort and value.",
+      "cta": "https://www.amazon.com/s?k=Ray-Ban+Meta+Audio+glasses&tag=verdictpicks-20",
+      "art": {
+        "shape": "tile",
+        "label": "Ray-Ban Meta Audio"
+      }
+    },
+    {
+      "id": "hstn",
+      "name": "Oakley Meta HSTN",
+      "short": "Oakley Meta HSTN",
+      "badge": "Best sporty frame on sale",
+      "price": "$299.25 at Meta, Dec 30, 2026; $399 list. Great at $299",
+      "chip": "12MP camera · 8 h claimed · bold frame",
+      "buy_if": "you like the Ray-Ban Meta idea but want an Oakley look.",
+      "skip_if": "you want it to pass for ordinary glasses.",
+      "owners": "Same maker, app and assistant as the Ray-Bans, so expect the same voice storage. We found no separate owner count.",
+      "cta": "https://www.amazon.com/s?k=Oakley+Meta+HSTN+smart+glasses&tag=verdictpicks-20",
+      "art": {
+        "shape": "tile",
+        "label": "Oakley Meta HSTN"
+      }
+    },
+    {
+      "id": "xreal",
+      "name": "Xreal One Pro",
+      "short": "Xreal One Pro",
+      "badge": "Best for movies and games",
+      "price": "$499 at Xreal, Dec 31, 2026; $489 on Dec 10",
+      "chip": "57° view · 120 Hz · no battery, no camera",
+      "buy_if": "you fly often or play on a handheld, and can't wait for January 5.",
+      "skip_if": "your phone has no USB-C video output.",
+      "owners": "Xreal's 18 Trustpilot reviews are mostly about orders and refunds (11 of 18), not the glasses. Its page scores 1.8 of 5.",
+      "cta": "https://www.amazon.com/s?k=XREAL+One+Pro+AR+glasses&tag=verdictpicks-20",
+      "video": "PZbaQYJr1Gk",
+      "video_title": "Viture Luma Pro vs XReal One Pro vs RayNeo Air 3S Pro - Comparison Review 400 Hours Later",
+      "art": {
+        "shape": "tile",
+        "label": "Xreal One Pro"
+      },
+      "buy": {
+        "tier": "For movies",
+        "pick": "Xreal One Pro, size M or L by the distance between your pupils",
+        "check": "M is 57 to 66 mm, L is 66 to 75 mm. The Xreal One and 1 Pro+ are other models.",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "display",
+      "name": "Meta Ray-Ban Display",
+      "short": "Meta Ray-Ban Display",
+      "badge": "Best color screen in the lens",
+      "price": "$799 at Meta, Dec 30, 2026. No discount found",
+      "chip": "Color, right eye only · 69 g · 6 h claimed",
+      "buy_if": "you want maps, captions and messages in color today.",
+      "skip_if": "your prescription is beyond −4 or +4, or you want movies.",
+      "owners": "Owners report pairing trouble and wristbands that won't charge (Meta forum, Dec 2025 to Oct 2026).",
+      "cta": "https://www.amazon.com/s?k=Meta+Ray-Ban+Display+glasses&tag=verdictpicks-20",
+      "video": "0Cmfc50tJok",
+      "video_title": "Meta Ray-Ban Display Glasses Review: The Most Futuristic (and Frustrating) Wearable Yet",
+      "art": {
+        "shape": "tile",
+        "label": "Meta Ray-Ban Display"
+      }
+    },
+    {
+      "id": "even",
+      "name": "Even Realities G2",
+      "short": "Even Realities G2",
+      "badge": "Best text display without a camera",
+      "price": "$599 at Even Realities, Dec 31, 2026",
+      "chip": "No camera · 36 g · up to 2 days claimed",
+      "buy_if": "you want translation, notes and directions in light, quiet frames.",
+      "skip_if": "you may need to return them after 14 days, or want sound.",
+      "owners": "40 recent low Trustpilot reviews: 9 late or missing items, 6 refused warranty claims, 4 display faults.",
+      "cta": "https://www.amazon.com/s?k=Even+Realities+G2+smart+glasses&tag=verdictpicks-20",
+      "video": "jVo26-JGqGY",
+      "video_title": "Even Realities G2 smart glasses review — I wore them every day for 3 months as my only glasses!",
+      "art": {
+        "shape": "tile",
+        "label": "Even Realities G2"
+      },
+      "buy": {
+        "tier": "No camera",
+        "pick": "Even Realities G2, A or B frame shape",
+        "check": "Not the older G1. The R1 ring is sold separately.",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "rokid",
+      "name": "Rokid Glasses",
+      "short": "Rokid Glasses",
+      "badge": "Wait for the next one",
+      "price": "$699 at Rokid, sold out, Dec 31, 2026; $599 at launch",
+      "chip": "Green text, both eyes · 49 g · 12MP camera",
+      "buy_if": "you find one at $599 and like green text in both eyes.",
+      "skip_if": "you can wait: Rokid shows new models from January 5.",
+      "owners": "40 newest Trustpilot reviews: 17 late or missing orders, 11 refund problems, 5 device faults.",
+      "cta": "https://www.amazon.com/s?k=Rokid+Glasses+AI+AR+display&tag=verdictpicks-20",
+      "video": "9Hh7-5pzTEA",
+      "video_title": "Rokid Glasses vs Meta Display After 6 Months — The One I'd Keep Isn't the One I Wear",
+      "art": {
+        "shape": "tile",
+        "label": "Rokid Glasses"
+      }
+    },
+    {
+      "id": "rokid-style",
+      "name": "Rokid AI Glasses Style",
+      "short": "Rokid AI Glasses Style",
+      "badge": "Lowest price here",
+      "price": "$199 at Rokid, Dec 31, 2026; $150 in November",
+      "chip": "12MP camera · no screen · 6 h of music in a test",
+      "buy_if": "you want camera glasses without a Meta account.",
+      "skip_if": "you want a charging case in the box: Rokid sells it for $99.",
+      "owners": "Notebookcheck got 6 hours of music but only 40 to 45 minutes of video. One owner lost the special charger.",
+      "cta": "https://www.amazon.com/s?k=Rokid+AI+Glasses+Style&tag=verdictpicks-20",
+      "video": "tzjl1uiUvEs",
+      "video_title": "I Was Wrong About the Rokid AI glasses Style - 3 Months Later",
+      "art": {
+        "shape": "tile",
+        "label": "Rokid AI Glasses Style"
+      },
+      "buy": {
+        "tier": "Lowest price",
+        "pick": "Rokid AI Glasses Style",
+        "check": "Style has no screen. The similar name, Rokid Glasses, is the display pair.",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "viture",
+      "name": "Viture Luma Pro",
+      "short": "Viture Luma Pro",
+      "badge": "Wait for the sale price",
+      "price": "$499 at Viture, Dec 31, 2026; $339 in November",
+      "chip": "1200p · 52° view · focus dials to −4",
+      "buy_if": "you are nearsighted and want a big screen without inserts.",
+      "skip_if": "you can wait for January 5, or for $379 or less.",
+      "owners": "Viture scores 4.1 of 5 on Trustpilot from 317 reviews. Its recent low reviews are mostly late orders and blurry edges.",
+      "cta": "https://www.amazon.com/s?k=VITURE+Luma+Pro+XR+glasses&tag=verdictpicks-20",
+      "video": "2hvJgK3LyzY",
+      "video_title": "Viture Luma Pro Review - 200 Hours Later!",
+      "art": {
+        "shape": "tile",
+        "label": "Viture Luma Pro"
+      }
+    },
+    {
+      "id": "vanguard",
+      "name": "Oakley Meta Vanguard",
+      "short": "Oakley Meta Vanguard",
+      "badge": "Best for sports, at $424",
+      "price": "$499 at Meta, Dec 30, 2026; $424 until Dec 27",
+      "chip": "Center camera · IP67 · 9 h claimed",
+      "buy_if": "you ride or run and want video from between your eyes.",
+      "skip_if": "you need prescription lenses, or plan to film for hours.",
+      "owners": "Owners report microphone and video-sound faults after updates (Meta forum, Oct to Dec 2026).",
+      "cta": "https://www.amazon.com/s?k=Oakley+Meta+Vanguard&tag=verdictpicks-20",
+      "video": "NGntgCsxStI",
+      "video_title": "I Rode 200+ Hours in the Oakley Meta Vanguard — Honest Cyclist's Review",
+      "art": {
+        "shape": "tile",
+        "label": "Oakley Meta Vanguard"
+      },
+      "photo": {
+        "file": "brand/photos/oakley-meta-vanguard.jpg",
+        "kind": "brand",
+        "credit": "Oakley media hub",
+        "source": "https://oakley-media-hub.prezly.com/essilorluxottica-and-meta-build-on-their-successful-partnershipwith-new-ai-glasses-that-offer-a-glimpse-into-the-future",
+        "terms": "https://oakley-media-hub.prezly.com/",
+        "uses": [
+          "web"
+        ],
+        "checked": "2026-12-31",
+        "permission": "owner-approved 2026-12-31, permission not confirmed. Verdict Picks post bodies only: no covers, no pins, no other site."
+      }
+    }
+  ]
 }

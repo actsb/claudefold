@@ -15,32 +15,6 @@ DESC = "We matched 20 of YouTube's most-watched travel videos with the one item 
 S = lambda q: "https://www.amazon.com/s?k=" + urllib.parse.quote_plus(q) + "&tag=verdictpicks-20"
 DP = lambda a: f"https://www.amazon.com/dp/{a}?tag=verdictpicks-20"
 A = lambda u, t: f'<a href="{u}" style="color:#1B2A41;font-weight:600;"' + ("" if u.startswith(("/", "#")) else ' target="_blank" rel="noopener"') + f">{t}</a>"
-def icon(b): return f'<svg viewBox="0 0 120 80" style="width:100%;height:100%;display:block;" aria-hidden="true"><rect width="120" height="80" fill="#F4F2EC"/>{b}</svg>'
-N, G, O, L, W = "#1B2A41", "#1E8E5A", "#C9781B", "#C9D3DF", "#fff"
-R = lambda x, y, w, h, f, r=4, e="": f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{f}" {e}/>'
-C = lambda x, y, r, f, e="": f'<circle cx="{x}" cy="{y}" r="{r}" fill="{f}" {e}/>'
-P = lambda d, w=4, c=N, f="none": f'<path d="{d}" fill="{f}" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round"/>'
-I = {
- "cubes": R(24, 26, 34, 40, G) + R(62, 34, 34, 32, O) + P("M29 33h24M67 41h24", 2.5, W) + P("M29 38h24", 2.5, W),
- "case": R(42, 22, 36, 44, N, 6) + P("M52 22V10h16v12") + P("M52 30v28M60 30v28M68 30v28", 2, L) + C(48, 70, 4, O) + C(72, 70, 4, O),
- "daypack": R(40, 22, 40, 46, G, 14) + R(46, 44, 28, 18, W, 5) + P("M50 22c0-12 20-12 20 0"),
- "scale": P("M60 40v14c0 8 10 8 10 2") + R(34, 20, 52, 20, N, 9) + R(46, 25, 28, 10, L, 2),
- "stopper": C(60, 46, 22, L) + C(60, 46, 14, O) + C(60, 46, 5, W) + P("M60 40V14"),
- "bottles": R(30, 34, 16, 32, G) + R(52, 34, 16, 32, O) + R(74, 34, 16, 32, N) + R(34, 26, 8, 8, N, 1) + R(56, 26, 8, 8, N, 1) + R(78, 26, 8, 8, G, 1),
- "mask": P("M22 40c12-22 64-22 76 0-6 24-26 22-34 8-3-4-5-4-8 0-8 14-28 16-34-8z", 3, N, N) + C(44, 42, 8, L) + C(76, 42, 8, L),
- "sock": P("M50 14h18v32l18 12c6 6-2 12-10 10L52 58z", 3, G, G) + P("M50 24h18M50 32h18", 2.5, W),
- "pillow": P("M34 60C20 20 100 20 86 60", 20, O) + P("M48 66h24", 4),
- "phones": P("M32 50C30 10 90 10 88 50", 6) + R(24, 44, 16, 24, G, 7) + R(80, 44, 16, 24, G, 7),
- "airfly": R(48, 24, 24, 34, N, 8) + P("M60 58v12", 5, L) + P("M82 30c6 6 6 16 0 22M92 24c10 10 10 24 0 34", 3, G),
- "bank": R(38, 14, 44, 54, N, 9) + P("M62 24l-10 18h14l-8 18", 4, O),
- "lamp": P("M22 48C24 14 96 14 98 48", 7, L) + R(44, 34, 32, 26, N, 7) + C(60, 47, 8, "#FFD23F"),
- "station": R(28, 22, 64, 44, N, 7) + P("M44 22v-8h32v8") + R(36, 30, 22, 14, G, 2) + C(72, 37, 6, O) + C(72, 54, 4, L) + C(46, 54, 4, L),
- "mount": R(46, 12, 28, 42, N, 5) + R(50, 17, 20, 30, L, 2) + P("M60 54v12M42 68h36", 5, G),
- "tag": C(60, 42, 24, W, 'stroke="#C9D3DF" stroke-width="4"') + C(60, 42, 14, L),
- "bino": R(32, 26, 22, 38, N, 7) + R(66, 26, 22, 38, N, 7) + R(52, 32, 16, 12, G, 2) + C(43, 62, 8, L) + C(77, 62, 8, L),
- "plugs": P("M40 60V34c0-14 16-14 16 0v26z", 3, O, O) + P("M66 60V34c0-14 16-14 16 0v26z", 3, O, O),
- "pump": R(40, 18, 34, 48, N, 6) + R(46, 24, 22, 12, L, 2) + P("M74 28c22 0 20 34 6 36", 4, G) + C(57, 50, 6, O),
- "plug": R(36, 24, 48, 40, N, 8) + R(56, 32, 8, 12, L, 1) + R(44, 48, 12, 6, L, 1) + R(64, 48, 12, 6, L, 1)}
 # key: icon, pill, name, highlight, detail, link, label
 GEAR = {
  1: ("cubes", "Not closing?", "Eagle Creek Pack-It compression cubes", "Squeezes the air out of soft clothes.", "Saves space, not weight. Two or three cubes are enough for one week of clothes.", S("eagle creek pack-it compression cube set")),
@@ -72,7 +46,7 @@ def gear(a, b):
     out = []
     for n in range(a, b + 1):
         i, pill, name, hl, det, u = GEAR[n]
-        out.append(LC.card(name, u, img=icon(I[i]), pill=pill, highlight=hl, detail=det, meta=f"For video no. {n} · checked December 2026"))
+        out.append(LC.card(name, u, pill=pill, highlight=hl, detail=det, meta=f"For video no. {n} · checked December 2026"))
     return LC.grid(out)
 def yt(k, title, short=False):
     v = V.get(k, k if len(k) == 11 else "")

@@ -3,12 +3,14 @@
 
 Usage: python3 scripts/assemble_post.py posts/<slug>
 Reads  src/00-easy.html (placeholders: <!--TOPPICK-->, <!--CARDS-->, <!--CARD:id-->),
-       cards.json, images/cards/<id>.svg, src/01..06 (the deep-dive parts)
-Writes post.src.html (then run build_post.py to inline the remaining <!--SVG:...--> figures).
+       cards.json, src/01..06 (the deep-dive parts)
+Writes post.src.html. No drawings (owner, December 31, 2026): figures, strips and host lines become tables, lists and
+notes (plain_facts.py), comics stay out, and a product without a real photo shows no picture (product_photos.py).
 """
 import json, re, sys, pathlib, html, urllib.parse
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from host import host_banner
+import plain_facts
+import product_photos
 import link_cards as LC
 
 BADGE = ('display:inline-block;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.02em;'
@@ -34,10 +36,6 @@ STYLE = """<style>
   .vp-post .vp-grid td{display:block;border:0!important;border-top:1px solid #eee!important;padding:9px 12px!important}
   .vp-post .vp-grid td:first-child{border-top:0!important;background:#1B2A41!important;color:#fff;font-size:1.05em}
   .vp-post .vp-moment>div:first-child{margin:0 auto}
-  .vp-post .vp-host-text{display:block!important}
-  .vp-post .vp-figure,.vp-post .vp-strip{overflow-x:auto;-webkit-overflow-scrolling:touch}
-  .vp-post .vp-figure svg[viewBox^="0 0 1200"],.vp-post .vp-strip svg[viewBox^="0 0 1200"]{width:820px;max-width:none;display:block}
-  .vp-post .vp-figure .vp-source,.vp-post .vp-strip .vp-source{position:sticky;left:0}
   .vp-post .vp-grid td[data-col]:not(:first-child)::before{content:attr(data-col);display:block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:#1E8E5A;margin-bottom:2px}
 }
 """ + LC.CSS + """</style>
@@ -91,10 +89,10 @@ def with_more_guides(d, html_text):
     rel = d.resolve().relative_to(site_index.ROOT).as_posix()
     return site_index.inject(html_text, site_index.block(rel, site_index.build_index()))
 
-def card_svg(d, cid):
-    f = d / "images" / "cards" / f"{cid}.svg"
-    svg = f.read_text(encoding="utf-8").strip()
-    return re.sub(r"^<\?xml[^>]*\?>\s*", "", svg)
+def picture(d, c, style):
+    """The card's real photo with its credit, or nothing at all when there is no photo we may show (no tile, no drawing)."""
+    p = product_photos.photo(d, c)
+    return f'<div class="vp-photo" style="{style}">{product_photos.figure(d, c, p)}</div>\n' if p else ""
 
 def is_paid(c):
     return "amazon.com" in c.get("cta", "") or c.get("paid", False)
@@ -160,8 +158,7 @@ def owners_line(text):
 
 def top_pick(d, c):
     return f'''<div class="vp-top" id="top-pick" style="display:flex;flex-wrap:wrap;gap:22px;align-items:center;border:3px solid #1E8E5A;border-radius:16px;padding:20px;background:#fff;margin:1.2em 0 1.6em;">
-<div style="flex:1 1 280px;min-width:0;">{card_svg(d, c["id"])}</div>
-<div style="flex:1.2 1 300px;min-width:0;">
+{picture(d, c, "flex:1 1 280px;min-width:0;")}<div style="flex:1.2 1 300px;min-width:0;">
 <span style="{BADGE.format(bg='#1E8E5A')}">{esc(c["badge"])}</span>
 <h3 style="font-size:1.7em;line-height:1.2;margin:.35em 0 .2em;color:#1B2A41;">{esc(c["name"])}</h3>
 <p style="font-size:1.25em;font-weight:700;color:#1E8E5A;margin:0 0 .6em;">{esc(c["price"])}</p>
@@ -204,7 +201,7 @@ def pick_cta(c, label):
             + (LC.PAID if is_paid(c) else "") + '</div>')
 
 def pick_card(d, c, n, with_video=True, in_grid=False):
-    """One pick: the render, a light pill, the name, the price line in colour, who should buy or skip it, what owners say,
+    """One pick: the photo (when we have one), a light pill, the name, the price line in colour, who should buy or skip it, what owners say,
     then the round-arrow call to action and the video panel, both held at the bottom of the card so cards side by side line
     up. The call to action follows the owners line, never the video note: a price there would read as Amazon's. Cards that
     follow each other share a grid (pick_grid), where the text runs a size smaller."""
@@ -212,8 +209,7 @@ def pick_card(d, c, n, with_video=True, in_grid=False):
     size = "font-size:17px;" if in_grid else ""
     return f'''<div class="vp-card" id="card-{c["id"]}" style="display:flex;flex-direction:column;min-width:0;box-sizing:border-box;{size}border:1px solid #DDE3EA;border-left:5px solid #1E8E5A;border-radius:14px;padding:18px;background:#fff;margin:{"0" if in_grid else "1.2em 0"};box-shadow:0 1px 3px rgba(16,24,40,.05);">
 <div style="display:flex;flex-wrap:wrap;gap:18px;align-items:center;">
-<div style="flex:1 1 240px;min-width:0;max-width:420px;">{card_svg(d, c["id"])}</div>
-<div style="flex:1.4 1 280px;min-width:0;">
+{picture(d, c, "flex:1 1 240px;min-width:0;max-width:420px;")}<div style="flex:1.4 1 280px;min-width:0;">
 <span style="display:inline-block;font-size:13px;font-weight:700;line-height:1.45;padding:3px 11px;border-radius:999px;background:#E6F4EC;color:#146C43;">{n}. {esc(c["badge"])}</span>
 <h3 style="font-size:{"1.3em" if in_grid else "1.45em"};line-height:1.22;margin:.35em 0 .2em;color:#1B2A41;">{esc(c["name"])}</h3>
 <p style="font-size:1.05em;font-weight:700;line-height:1.45;color:#146C43;margin:0 0 .5em;">{esc(c["price"])}</p>
@@ -269,13 +265,9 @@ def card_month(d):
     except ValueError:
         return checked_month(d)
 
-def thumb(d, cid):
-    f = d / "images" / "cards" / f"{cid}.svg"
-    return LC.art_thumb(f.read_text(encoding="utf-8")) if f.exists() else ""
-
 def product_link_card(d, c, *, pill="", highlight="", detail="", label=None, size=(120, 80)):
-    """A card from cards.json as a link card: the render, the price band and the month the prices were checked."""
-    return LC.card(esc(c["name"]), html.unescape(html.unescape(c["cta"])), img=thumb(d, c["id"]), pill=esc(pill),
+    """A card from cards.json as a link card: the photo, the price band and the month the prices were checked."""
+    return LC.card(esc(c["name"]), html.unescape(html.unescape(c["cta"])), img=product_photos.thumb(d, c), pill=esc(pill),
                    highlight=highlight, detail=detail, meta=price_meta(d, c),
                    cta=esc(label or "See today's price"), paid=is_paid(c),
                    rel=c.get("rel", "nofollow sponsored noopener" if is_paid(c) else "nofollow noopener"), thumb=size)
@@ -325,7 +317,7 @@ def match_card(cards, item):
 
 def linkcard_lists(d, cards, text):
     """Lists the writer marked <ul class="vp-linkcards"> become link cards, two or three to a row: product links (with the
-    render when the product has a card), links to our own guides (from the site index), and link-less notes ("Skip", "Wait")."""
+    photo when the product has a card), links to our own guides (from the site index), and link-less notes ("Skip", "Wait")."""
     def convert(m):
         items = []
         index = None
@@ -353,7 +345,7 @@ def linkcard_lists(d, cards, text):
             hl, det = LC.split_highlight(it["text"])
             spec = esc(it["spec"]) if it["spec"] else ""
             detail = " · ".join(x for x in (spec, det) if x)
-            items.append(LC.card(it["name"], href, img=thumb(d, c["id"]) if c else "", pill=esc(it["pill"]), highlight=LC.sentence(hl), detail=LC.sentence(det) if not spec else detail,
+            items.append(LC.card(it["name"], href, img=product_photos.thumb(d, c) if c else "", pill=esc(it["pill"]), highlight=LC.sentence(hl), detail=LC.sentence(det) if not spec else detail,
                                  meta=price_meta(d, c) if c else "",
                                  cta="See today's price" if "amazon." in href else esc(it["label"] or "See it"), paid="amazon." in href))
         guides = all('class="vp-lc"' in x and "Read the guide" in x for x in items)
@@ -388,7 +380,8 @@ def main(post_dir):
     spec = json.loads((d / "cards.json").read_text(encoding="utf-8"))
     cards = spec["cards"]; by_id = {c["id"]: c for c in cards}
     easy = (d / "src" / "00-easy.html").read_text(encoding="utf-8")
-    easy = responsive_grid(easy)
+    whole = "\n".join([easy] + [p.read_text(encoding="utf-8") for p in sorted((d / "src").glob("0[1-9]-*.html"))])
+    easy = responsive_grid(plain_facts.render(d, easy, whole))
     easy = easy.replace('<div class="vp-post"', STYLE + '<div class="vp-post"', 1)
     strip = ('<p class="vp-nav" style="font-size:15px;margin:0 0 .8em;color:#555;"><strong style="color:#1B2A41;">Guides:</strong> '
              '<a href="/p/robot-vacuums.html" style="color:#1B2A41;">Robot Vacuums</a> · <a href="/p/wireless-earbuds.html" style="color:#1B2A41;">Wireless Earbuds</a> · '
@@ -412,16 +405,6 @@ def main(post_dir):
     if pc:
         easy = easy.replace("<!--BUYBOX-->", pc + "<!--BUYBOX-->", 1) if "<!--BUYBOX-->" in easy else easy.replace("<!--PIN-->", pc + "<!--PIN-->", 1)
     easy = easy.replace("<!--BUYBOX-->", buy_box(d, cards))
-    def host_fig(m):
-        pose, lines = m.group(1), [html.escape(x) for x in m.group(2).split("|") if x.strip()]
-        art = cards[0].get("art", {})
-        gl = {"frame": art.get("frame", "#111"), "style": "round" if art.get("style") == "round" else "wayfarer"} if spec["category"] == "glasses" else None
-        eb = art.get("bud", "#222") if spec["category"] == "earbuds" else None
-        # phones shrink the banner until the speech bubble is unreadable, so the same lines follow as text (shown by the phone CSS only)
-        text = ('<div class="vp-host-text" style="display:none;background:#F7F5F0;border-left:5px solid #1E8E5A;padding:12px 14px;margin:-.4em 0 1.2em;font-size:16px;line-height:1.45;color:#222;">'
-                + "<br>".join(f"<strong>{l}</strong>" if i == 0 else l for i, l in enumerate(lines)) + '</div>')
-        return '<div class="vp-host" style="margin:1em 0 1.2em;">' + host_banner("hb", lines, pose=pose, glasses=gl, earbud=eb) + '</div>' + text
-    easy = re.sub(r"<!--HOST:([a-z]+)\|(.*?)-->", host_fig, easy)
     def pin_block(m):
         cov = json.loads((d / "cover.json").read_text(encoding="utf-8")) if (d / "cover.json").exists() else {}
         rel = d.resolve().relative_to(pathlib.Path(__file__).resolve().parent.parent).as_posix()   # repo-relative even when called with an absolute path
@@ -434,34 +417,6 @@ def main(post_dir):
                 f'<p style="margin:0 0 .8em;font-size:17px;">Pin it to your Pinterest board and it will be there when the sale hits.</p>'
                 f'<a href="{save}" rel="noopener nofollow" target="_blank" style="display:inline-block;background:#E60023;color:#fff;text-decoration:none;font-weight:700;font-size:17px;padding:11px 18px;border-radius:8px;">Save to Pinterest</a></div></div>')
     easy = re.sub(r"<!--PIN-->", lambda m: pin_block(m) + follow_block(), easy)
-    def strip_fig(m):
-        sid, cap = m.group(1), m.group(2) or ""
-        f = d / "images" / "strips" / f"{sid}.svg"
-        if not f.exists(): return ""
-        svg = re.sub(r"^<\?xml[^>]*\?>\s*", "", f.read_text(encoding="utf-8").strip())
-        capt = f'<div style="font-size:14px;color:#555;margin-top:6px;">{cap}</div>' if cap else ""
-        return f'<div class="vp-strip" style="margin:1.2em 0;">{svg}{capt}</div>'
-    def toon_fig(m):
-        """<!--TOON:id--> -> the comic's WebP slices, a skip link, a label above it and a text transcript (webtoon.py writes toon-<id>.json)."""
-        f = d / f"toon-{m.group(1)}.json"
-        if not f.exists(): return ""
-        t = json.loads(f.read_text(encoding="utf-8"))
-        rel = d.resolve().relative_to(pathlib.Path(__file__).resolve().parent.parent).as_posix()
-        base = f"https://actsb.github.io/claudefold/{rel}/images/toon/"
-        imgs = "".join(f'<img src="{base}{s["file"]}" alt="{html.escape(s["alt"])}" width="{s["w"]}" height="{s["h"]}" style="width:100%;height:auto;display:block;margin:0;" loading="lazy" decoding="async">' for s in t["slices"])
-        lines = "".join(f"<li>{html.escape(x)}</li>" for x in t["transcript"] if x)
-        vid = pathlib.Path(__file__).resolve().parent.parent / "shorts" / f"{t['id']}.mp4"
-        video = (f'<details style="margin:.5em 0 0;font-size:15px;"><summary style="cursor:pointer;color:#1B2A41;font-weight:700;">Watch it as a 1-minute video</summary>'
-                 f'<video controls preload="none" playsinline poster="https://actsb.github.io/claudefold/shorts/{t["id"]}-thumb.jpg" style="display:block;width:100%;max-width:340px;margin:.6em auto 0;border-radius:10px;background:#000;">'
-                 f'<source src="https://actsb.github.io/claudefold/shorts/{t["id"]}.mp4" type="video/mp4"></video></details>') if vid.exists() else ""
-        return (f'<div class="vp-toon" id="toon" style="max-width:640px;margin:1.6em auto;">'
-                f'<p style="font-size:14px;color:#555;margin:0 0 .5em;"><strong>Comic ({t.get("panels", len(t["slices"]))} panels, about 1 minute):</strong> an illustrated story before the picks. '
-                'Characters and scenes are fictional; the facts are sourced in the guide. ' + ('The art was generated with Google Gemini (AI) from our script; the lettering and every fact are ours. ' if t.get("ai_art") else '') + 'Not sponsored by any brand; the Amazon links further down are paid links. '
-                '<a href="#picker">Skip the comic ↓</a></p>'
-                f'<div style="border-radius:10px;overflow:hidden;border:1px solid #e3e3e3;">{imgs}</div>'
-                f'<details style="margin:.6em 0 0;font-size:15px;"><summary style="cursor:pointer;color:#1B2A41;font-weight:700;">Read the comic as text</summary><ol style="margin:.5em 0 0;padding-left:22px;">{lines}</ol></details>{video}</div>')
-    easy = re.sub(r"<!--TOON:([a-z0-9\-]+)-->", toon_fig, easy)
-    easy = re.sub(r"<!--STRIP:([a-z0-9\-]+)(?:\|(.*?))?-->", strip_fig, easy)
     easy = easy.replace("<!--CARDS-->", pick_grid(d, [(c, i + 1, i > 0) for i, c in enumerate(cards)]))
     # card markers that follow each other share one grid; a marker on its own stays a full-width card
     easy = re.sub(r"(?:<!--CARD:[a-z0-9\-]+-->\s*)+", lambda m: pick_grid(d, [(by_id[k], cards.index(by_id[k]) + 1, True) for k in re.findall(r"<!--CARD:([a-z0-9\-]+)-->", m.group(0))]) + "\n", easy)
@@ -473,7 +428,7 @@ def main(post_dir):
         out = with_more_guides(d, teaser_first(label_paid_links(out)))
         (d / "post.src.html").write_text(out, encoding="utf-8")
         print(f"assembled {d/'post.src.html'} ({len(out):,} bytes, {len(cards)} cards, no deep-dive)"); return
-    deep = "\n".join(p.read_text(encoding="utf-8") for p in parts)
+    deep = plain_facts.render(d, "\n".join(p.read_text(encoding="utf-8") for p in parts), whole)
     # strip the wrapper, byline and cover the deep-dive parts open with, and the wrapper close at the end
     deep = re.sub(r'^\s*<div class="vp-post"[^>]*>\s*<p[^>]*><em>.*?</em></p>\s*<p[^>]*><img[^>]*></p>', "", deep, count=1, flags=re.S)
     deep = re.sub(r"</div>\s*$", "", deep.rstrip(), count=1)

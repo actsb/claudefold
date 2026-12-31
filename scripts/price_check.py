@@ -51,10 +51,10 @@ def card(e, link_guide=True):
     d, cid = e["card"]
     cards = {c["id"]: c for c in json.loads((ROOT / d / "cards.json").read_text(encoding="utf-8"))["cards"]}
     c = cards[cid]
-    svg = (ROOT / d / "images" / "cards" / f"{cid}.svg").read_text(encoding="utf-8")
+    import product_photos
     pill, palette = VERDICT[e["verdict"]]
     href = html.unescape(html.unescape(c["cta"]))
-    return LC.card(esc(e["name"]), href, img=LC.art_thumb(svg), pill=pill, palette=palette,
+    return LC.card(esc(e["name"]), href, img=product_photos.thumb(ROOT / d, c), pill=pill, palette=palette,
                    highlight=f'Good price: {esc(e["good"])} · Great: {esc(e["great"])}',
                    detail=f'<strong>Model:</strong> {esc(e["model"])} {esc(e["why"])}',
                    meta=f'Seen at other stores: {esc(e["street"])} · checked {day(e["checked"])}',

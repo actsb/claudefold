@@ -17,9 +17,10 @@ def main(post_dir, cfg_path):
     # 1. byline
     m = re.search(r'<p style="font-size:15px;color:#555;"><em>(Published|Updated) ([A-Z][a-z]+ \d{1,2}, \d{4}) · By Verdict Picks staff ·', t)
     if m:
-        t = t.replace(m.group(0), f'<p style="font-size:15px;color:#555;"><em>Published {m.group(2)} · Updated {cfg["updated"]} · {author.BYLINE} (Vera, our host, is an illustrated persona) ·', 1)
+        t = t.replace(m.group(0), f'<p style="font-size:15px;color:#555;"><em>Published {m.group(2)} · Updated {cfg["updated"]} · {author.BYLINE} ·', 1)
     else:
         t = re.sub(r'· Updated [A-Z][a-z]+ \d{1,2}, \d{4} ·', f'· Updated {cfg["updated"]} ·', t, count=1)
+    t = t.replace(" (Vera, our host, is an illustrated persona)", "")
     # 2. no manual jump break (the assembler adds one after the lead)
     t = t.replace("<!--more-->\n", "").replace("<!--more-->", "")
     # 3. key takeaways + Korean summary before the first H2
