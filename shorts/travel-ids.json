@@ -357,9 +357,17 @@
   "at": "2027-01-06T14:30:00-05:00",
   "post": "ephesus",
   "captions": [
+   "ar",
+   "de",
    "en",
    "es",
-   "pt"
+   "fr",
+   "hi",
+   "id",
+   "it",
+   "pt",
+   "ru",
+   "tr"
   ]
  },
  "s19-pamukkale-barefoot": {
@@ -368,7 +376,19 @@
   "title": "Pamukkale in Winter: 14 Minutes Barefoot",
   "at": "2027-01-07T14:30:00-05:00",
   "post": "pamukkale",
-  "captions": []
+  "captions": [
+   "ar",
+   "de",
+   "en",
+   "es",
+   "fr",
+   "hi",
+   "id",
+   "it",
+   "pt",
+   "ru",
+   "tr"
+  ]
  },
  "s20-pamukkale-balloons": {
   "video": "wo6shIgKeAk",
@@ -376,7 +396,19 @@
   "title": "Pamukkale Has Balloons Too",
   "at": "2027-01-08T14:30:00-05:00",
   "post": "pamukkale",
-  "captions": []
+  "captions": [
+   "ar",
+   "de",
+   "en",
+   "es",
+   "fr",
+   "hi",
+   "id",
+   "it",
+   "pt",
+   "ru",
+   "tr"
+  ]
  },
  "s21-antalya-boat": {
   "video": "ayHDiYDwfro",
@@ -384,7 +416,12 @@
   "title": "Antalya Boat Tour: Ask These 3 Things First",
   "at": "2027-01-09T14:30:00-05:00",
   "post": "antalya",
-  "captions": []
+  "captions": [
+   "en",
+   "es",
+   "fr",
+   "pt"
+  ]
  },
  "long1-georgia": {
   "video": "a8U013e7YgE",
