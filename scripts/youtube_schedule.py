@@ -22,6 +22,10 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 IDS = ROOT / "shorts" / "youtube-ids.json"
 NY = ZoneInfo("America/New_York")
+# Daily Short slot(s), New York time. One Short a day has always landed at 11:00 (the first free slot). Publish-time test
+# (owner, 2026-12-31; daily/toon-episodes.md): the next four Shorts (ep39-ep42) publish at 18:00; youtube_compare.py groups
+# them as "@18". After the test, set the winner here.
+SHORT_SLOTS = "18:00"
 
 def entry(ids, x): return ids["seasons"][x] if x.startswith("season") else ids[x]
 
@@ -66,7 +70,7 @@ def main(a):
     ids = json.loads(IDS.read_text(encoding="utf-8"))
     start = datetime.date.fromisoformat(opt("--start", (datetime.datetime.now(NY).date() + datetime.timedelta(days=1)).isoformat()))
     only = [x for x in opt("--only", "").split(",") if x]
-    rows = plan(ids, pending(ids, only), start, opt("--short", "11:00,18:00").split(","), opt("--long", "10:00"))
+    rows = plan(ids, pending(ids, only), start, opt("--short", SHORT_SLOTS).split(","), opt("--long", "10:00"))
     for x, utc, t in rows: print(f"{x:8} publish {t:%Y-%m-%d %H:%M} New York ({utc})")
     if "--plan" in a or not rows: return
     import youtube_upload as U, youtube_localize as L
