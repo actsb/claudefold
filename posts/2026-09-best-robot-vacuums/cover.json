@@ -1,26 +1,40 @@
 {
- "hero": "curv2flow",
- "title_size": 64,
- "title": [
-  "Robot vacuums:",
-  "measure this",
-  "before you buy"
- ],
- "subtitle": [
-  "Door sill and sofa gap come first.",
-  "Which robot fits, what fails first,",
-  "and which prices to wait out."
- ],
- "footer": "Guide · Best robot vacuums of 2026 · Verdict Picks",
- "alt": "Best robot vacuums of 2026: measure your door sill and your sofa first, then decide whether to buy now or wait (Verdict Picks)",
- "pin": [
-  "How high each robot climbs",
-  "How low a sofa it fits under",
-  "Buy now or wait, with dates"
- ],
- "url": "https://acts39.blogspot.com/2026/09/best-robot-vacuums-2026_0205504732.html",
- "style": "bright",
- "products": [
-  "curv2flow"
- ]
+  "hero": "curv2flow",
+  "title_size": 64,
+  "title": [
+    "Robot vacuums:",
+    "measure this",
+    "before you buy"
+  ],
+  "subtitle": [
+    "Door sill and sofa gap come first.",
+    "Which robot fits, what fails first,",
+    "and which prices to wait out."
+  ],
+  "footer": "Guide · Best robot vacuums of 2026 · Verdict Picks",
+  "alt": "Best robot vacuums of 2026: measure your door sill and your sofa first, then decide whether to buy now or wait (Verdict Picks)",
+  "pin": [
+    "How high each robot climbs",
+    "How low a sofa it fits under",
+    "Buy now or wait, with dates"
+  ],
+  "url": "https://acts39.blogspot.com/2026/09/best-robot-vacuums-2026_0205504732.html",
+  "style": "bright",
+  "products": [
+    "curv2flow"
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-living-room-wood-floor.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Breather / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/interior-table-BN4W83DV5X",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "living and dining room with a wooden floor",
+    "checked": "2026-12-31",
+    "focus": [
+      0.45,
+      0.75
+    ]
+  }
 }

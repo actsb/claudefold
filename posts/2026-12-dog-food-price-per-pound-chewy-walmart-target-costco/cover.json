@@ -23,5 +23,19 @@
   "products": [
     "pro-plan-complete-essentials",
     "blue-life-protection"
-  ]
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-three-dogs.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Nancy Guth / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/boxerdog-portrait-KBZCTLSNWU",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "three dogs looking up",
+    "checked": "2026-12-31",
+    "focus": [
+      0.5,
+      0.45
+    ]
+  }
 }

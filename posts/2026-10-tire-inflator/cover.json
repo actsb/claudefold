@@ -11,7 +11,7 @@
     "owner complaints, and the battery trap",
     "that adds $60+ to tool-only pumps."
   ],
-  "footer": "Buying guide \u00b7 Cordless tire inflators 2026 \u00b7 Verdict Picks",
+  "footer": "Buying guide · Cordless tire inflators 2026 · Verdict Picks",
   "alt": "Best portable tire inflator of 2026: Fanttik X8 Apex vs Milwaukee M18, DeWalt DCC020IB and AstroAI, with independent fill times and the bare-tool battery trap (Verdict Picks)",
   "pin": [
     "Tool-only pumps need a $60+ battery",
@@ -24,5 +24,15 @@
     "m18",
     "dcc020",
     "l7"
-  ]
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-tire-tread.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Matt Bango / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/tire-thread-MUVDMYQQXF",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "close-up of a tire tread",
+    "checked": "2026-12-31"
+  }
 }

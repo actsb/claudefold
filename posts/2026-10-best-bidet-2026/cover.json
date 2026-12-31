@@ -24,5 +24,15 @@
     "neo320",
     "m300",
     "totos2"
-  ]
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-bathroom-robes.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Candace McDaniel / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/bath-towels-AXKFEL7HBL",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "bathroom with robes on hooks",
+    "checked": "2026-12-31"
+  }
 }

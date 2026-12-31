@@ -1,32 +1,38 @@
 {
- "hero": "p2pro",
- "title_size": 70,
- "scale": 0.85,
- "tx": 700,
- "ty": 150,
- "title": [
-  "Best Pet Products",
-  "on Amazon 2026:",
-  "Good · Better · Best"
- ],
- "subtitle": [
-  "ChomChom Roller, Neakasa P2 Pro and",
-  "Litter-Robot 4: December prices, three-year",
-  "costs and what fails first."
- ],
- "footer": "Pets · Buying guide · Owner themes, delivery and returns explained · Starring Noeul the Jindo",
- "alt": "Best pet products on Amazon in 2026 at three prices: ChomChom Roller, Neakasa P2 Pro and Litter-Robot 4 (Verdict Picks)",
- "pin": [
-  "A $20 roller with no refills",
-  "The grooming vacuum with the 2 L cup",
-  "Litter-Robot 4: what fails first"
- ],
- "url": "https://acts39.blogspot.com/2026/09/best-pet-products-on-amazon-2026.html",
- "style": "bright",
- "photo": "images/noeul/noeul-grass-front.jpg",
- "products": [
-  "chomchom",
-  "p2pro",
-  "lr4"
- ]
+  "hero": "p2pro",
+  "title_size": 70,
+  "scale": 0.85,
+  "tx": 700,
+  "ty": 150,
+  "title": [
+    "Best Pet Products",
+    "on Amazon 2026:",
+    "Good · Better · Best"
+  ],
+  "subtitle": [
+    "ChomChom Roller, Neakasa P2 Pro and",
+    "Litter-Robot 4: December prices, three-year",
+    "costs and what fails first."
+  ],
+  "footer": "Pets · Buying guide · Owner themes, delivery and returns explained · Starring Noeul the Jindo",
+  "alt": "Best pet products on Amazon in 2026 at three prices: ChomChom Roller, Neakasa P2 Pro and Litter-Robot 4 (Verdict Picks)",
+  "pin": [
+    "A $20 roller with no refills",
+    "The grooming vacuum with the 2 L cup",
+    "Litter-Robot 4: what fails first"
+  ],
+  "url": "https://acts39.blogspot.com/2026/09/best-pet-products-on-amazon-2026.html",
+  "style": "bright",
+  "photo": "images/noeul/noeul-grass-front.jpg",
+  "products": [
+    "chomchom",
+    "p2pro",
+    "lr4"
+  ],
+  "cover_photo": {
+    "file": "images/noeul/noeul-grass-front.jpg",
+    "kind": "own",
+    "subject": "topic",
+    "credit": "Our photo"
+  }
 }

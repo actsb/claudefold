@@ -22,5 +22,15 @@
   "style": "bright",
   "products": [
     "redtiger-f7np"
-  ]
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-highway-windshield.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Markus Spiske / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/highway-road-AOEI2XN99G",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "highway seen through a windshield",
+    "checked": "2026-12-31"
+  }
 }

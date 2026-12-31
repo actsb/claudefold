@@ -22,5 +22,15 @@
   "style": "bright",
   "products": [
     "anker-nano"
-  ]
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-airplane-cabin-window.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Matt Bango / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/airplane-seats-WFYZCWVLBC",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "airplane seats and window",
+    "checked": "2026-12-31"
+  }
 }

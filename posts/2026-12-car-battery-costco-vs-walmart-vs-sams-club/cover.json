@@ -23,5 +23,15 @@
   "products": [
     "noco-gb40",
     "topdon-bt100"
-  ]
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-battery-warning-light.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Travis Soule / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/speedometer-car-OOQKOP7VK2",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "battery warning light on a dashboard",
+    "checked": "2026-12-31"
+  }
 }

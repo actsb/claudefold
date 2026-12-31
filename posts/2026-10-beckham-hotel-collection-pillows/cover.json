@@ -22,5 +22,15 @@
   "style": "bright",
   "products": [
     "beckham-pillows"
-  ]
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-bedroom-pillows.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Mary Whitney / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/bedroom-bed-XWI13131WH",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "bedroom with pillows on the bed",
+    "checked": "2026-12-31"
+  }
 }

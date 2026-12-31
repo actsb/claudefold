@@ -1,26 +1,30 @@
 {
- "hero": "gen2",
- "title_size": 64,
- "title": [
-  "Smart glasses:",
-  "buy now,",
-  "or wait?"
- ],
- "subtitle": [
-  "What reviewers got from the battery,",
-  "the real cost with lenses,",
-  "and four settings to change."
- ],
- "footer": "Guide · Best smart glasses of 2026 · Verdict Picks",
- "alt": "Best smart glasses of 2026: buy now or wait for CES, claimed and reported battery life, and the cost with prescription lenses (Verdict Picks)",
- "pin": [
-  "Battery: claimed vs reported",
-  "Total cost with your lenses",
-  "Four settings for day one"
- ],
- "url": "https://acts39.blogspot.com/2026/09/best-smart-glasses-2026.html",
- "style": "bright",
- "products": [
-  "gen2"
- ]
+  "hero": "gen2",
+  "title_size": 64,
+  "title": [
+    "Smart glasses:",
+    "buy now,",
+    "or wait?"
+  ],
+  "subtitle": [
+    "What reviewers got from the battery,",
+    "the real cost with lenses,",
+    "and four settings to change."
+  ],
+  "footer": "Guide · Best smart glasses of 2026 · Verdict Picks",
+  "alt": "Best smart glasses of 2026: buy now or wait for CES, claimed and reported battery life, and the cost with prescription lenses (Verdict Picks)",
+  "pin": [
+    "Battery: claimed vs reported",
+    "Total cost with your lenses",
+    "Four settings for day one"
+  ],
+  "url": "https://acts39.blogspot.com/2026/09/best-smart-glasses-2026.html",
+  "style": "bright",
+  "products": [
+    "gen2"
+  ],
+  "cover_focus": [
+    0.5,
+    0.45
+  ]
 }

@@ -1,29 +1,39 @@
 {
- "hero": "roku-select",
- "title_size": 62,
- "title": [
-  "TVs with the",
-  "fewest AI features:",
-  "where each switch is"
- ],
- "subtitle": [
-  "Samsung, LG, TCL, Roku and Sony compared",
-  "on assistants, viewing-data tracking and",
-  "the ads no menu can turn off."
- ],
- "footer": "Buying guide · TVs 2026 · Verdict Picks",
- "alt": "TVs with the fewest AI features in 2026: Samsung, LG, TCL, Roku and Sony compared on assistants, viewing-data tracking and ads, with the menu path for each switch (Verdict Picks)",
- "pin": [
-  "5 TVs, 5 tracking switches",
-  "What each maker says you can't turn off",
-  "Buy now or wait for Black Friday?"
- ],
- "url": "https://acts39.blogspot.com/2026/11/tvs-with-fewest-ai-features-2026.html",
- "style": "bright",
- "products": [
-  "lg-c6",
-  "sony-bravia7",
-  "samsung-s90h",
-  "tcl-qm7l"
- ]
+  "hero": "roku-select",
+  "title_size": 62,
+  "title": [
+    "TVs with the",
+    "fewest AI features:",
+    "where each switch is"
+  ],
+  "subtitle": [
+    "Samsung, LG, TCL, Roku and Sony compared",
+    "on assistants, viewing-data tracking and",
+    "the ads no menu can turn off."
+  ],
+  "footer": "Buying guide · TVs 2026 · Verdict Picks",
+  "alt": "TVs with the fewest AI features in 2026: Samsung, LG, TCL, Roku and Sony compared on assistants, viewing-data tracking and ads, with the menu path for each switch (Verdict Picks)",
+  "pin": [
+    "5 TVs, 5 tracking switches",
+    "What each maker says you can't turn off",
+    "Buy now or wait for Black Friday?"
+  ],
+  "url": "https://acts39.blogspot.com/2026/11/tvs-with-fewest-ai-features-2026.html",
+  "style": "bright",
+  "products": [
+    "lg-c6",
+    "sony-bravia7",
+    "samsung-s90h",
+    "tcl-qm7l"
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-living-room-tv.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Dan Gold / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/livingroom-house-PQBKOX33PD",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "living room with a TV on the wall",
+    "checked": "2026-12-31"
+  }
 }

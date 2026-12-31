@@ -22,5 +22,15 @@
   "style": "bright",
   "products": [
     "honeywell-hev320b"
-  ]
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-bright-bedroom.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Burst / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/bedroom-clean-OE0F9BHXJQ",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "bright bedroom in the morning",
+    "checked": "2026-12-31"
+  }
 }

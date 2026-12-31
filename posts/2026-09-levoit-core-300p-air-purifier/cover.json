@@ -22,5 +22,15 @@
   "style": "bright",
   "products": [
     "core300rf"
-  ]
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-living-room-plant.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "Dan Gold / StockSnap, CC0",
+    "source": "https://stocksnap.io/photo/living-room-BI0P6D3WL9",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "shows": "living room with a plant",
+    "checked": "2026-12-31"
+  }
 }
