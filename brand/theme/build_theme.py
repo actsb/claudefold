@@ -129,9 +129,19 @@ def all_guides(ps):
     return "\n".join(out) + "\n</div>\n"
 
 def css(): return (HERE / "theme.css").read_text("utf-8")
+def credits():
+    """file name -> credit line, from the licence records"""
+    out = {}
+    for f in sorted((ROOT / "research/photo-manifests").glob("*.json")):
+        d = json.loads(f.read_text("utf-8"))
+        for e in d if isinstance(d, list) else [x for v in d.values() if isinstance(v, list) for x in v]:
+            if isinstance(e, dict) and e.get("file") and e.get("credit") and e.get("status", "ok") == "ok": out[e["file"].split("/")[-1]] = e["credit"]
+    return out
+
 def baked(ps):
-    """[path, title, photo, category, date, labels, folder, how to show the photo, time it goes live]"""
-    rows = [[p["url"].replace(SITE, ""), p["title"], p["img"].replace(PAGES + "brand/photos/", "~"), p["cat"], p["sort"], [l for l in p["labels"] if l not in ("Amazon Finds", "Best Sellers")], p["dir"], p["fit"], p.get("at", 0)] for p in ps]
+    """[path, title, photo, category, date, labels, folder, how to show the photo, time it goes live, photo credit]"""
+    cr = credits()
+    rows = [[p["url"].replace(SITE, ""), p["title"], p["img"].replace(PAGES + "brand/photos/", "~"), p["cat"], p["sort"], [l for l in p["labels"] if l not in ("Amazon Finds", "Best Sellers")], p["dir"], p["fit"], p.get("at", 0), cr.get(p["img"].split("/")[-1], "")] for p in ps]
     return json.dumps(rows, ensure_ascii=True, separators=(",", ":"))
 
 def js(ps=None): return (HERE / "theme.js").read_text("utf-8").replace("__POSTS__", baked(ps or posts())).replace("__PAGES__", PAGES).replace("__COVERS__", json.dumps(json.loads((ROOT / "brand/real-covers.json").read_text("utf-8"))["covers"], ensure_ascii=True, separators=(",", ":"))).replace("__CATS__", json.dumps([{k: c[k] for k in ("id", "name", "labels")} for c in CATS], ensure_ascii=True))

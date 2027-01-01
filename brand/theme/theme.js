@@ -21,7 +21,7 @@ function shot(p){
   var c=p.dir&&RC['posts/'+p.dir];
   /* our own photo of the exact product beats a cover that only shows the topic */
   if(c&&!(c.subject==='topic'&&p.img))return {s:PG+'posts/'+p.dir+'/images/cover.jpg?v='+encodeURIComponent(c.v||1),f:'',c:c.credit||''};
-  return p.img?{s:p.img,f:p.fit||'',c:''}:null}
+  return p.img?{s:p.img,f:p.fit||'',c:p.credit||''}:null}
 function pic(p){
   var x=shot(p);if(!x)return null;
   var i=el('img',x.f==='fit'?'real fit':'real');i.alt='';i.width=1200;i.height=630;i.loading='lazy';i.decoding='async';if(x.c)i.title=x.c;
@@ -61,7 +61,7 @@ function li(p){var i=pic(p),d=el('article','li'+(i?' p':'')),b=el('div'),m=el('s
 
 /* posts known when the theme was built; newer posts come from the feed */
 var B=__POSTS__,K={};
-B=B.map(function(x){return {url:x[0],title:x[1],img:x[2].replace(/^~/,PG+'brand/photos/'),cat:byId(x[3]),pub:+new Date(x[4]+'T12:00:00Z'),date:day(x[4]+'T12:00:00Z'),labels:x[5],dir:x[6],fit:x[7],at:x[8]}}).filter(function(p){return p.at<Date.now()});
+B=B.map(function(x){return {url:x[0],title:x[1],img:x[2].replace(/^~/,PG+'brand/photos/'),cat:byId(x[3]),pub:+new Date(x[4]+'T12:00:00Z'),date:day(x[4]+'T12:00:00Z'),labels:x[5],dir:x[6],fit:x[7],at:x[8],credit:x[9]}}).filter(function(p){return p.at<Date.now()});
 B.forEach(function(p){K[p.url]=p});
 function parse(j){return (j.feed.entry||[]).map(function(e){
   var u=(e.link||[]).filter(function(l){return l.rel==='alternate'})[0],t=e.media$thumbnail&&e.media$thumbnail.url||'',m=t.match(/posts\/([\w-]+)\/images/);
