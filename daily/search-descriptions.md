@@ -11,7 +11,7 @@ Blogger uses this text for each post's `<meta name="description">` and its share
 Every description is 150 characters or fewer (Blogger's limit). Newest first; the daily Routine adds each new post at the top of the list.
 
 ## Litter-Robot 4 vs PETKIT PuraMax 2 vs Purobot Max 3 (2027): The Real 3-Year Cost
-https://acts39.blogspot.com/2027/01/litter-robot-4-vs-petkit-3-year-cost-2027.html
+https://acts39.blogspot.com/2027/01/litter-robot-4-vs-petkit-3-year-cost.html
 ```text
 Litter-Robot 4 costs about $1,110 over 3 years with one cat, PETKIT Purobot Max 3 about $815. Bags, filters, litter and repairs compared.
 ```

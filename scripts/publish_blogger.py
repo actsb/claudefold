@@ -437,6 +437,7 @@ POSTS = {
     },
     "litter-box-3-year-cost": {
         "dir": "posts/2027-01-litter-robot-4-vs-petkit-3-year-cost",
+        "url": "https://acts39.blogspot.com/2027/01/litter-robot-4-vs-petkit-3-year-cost.html",
         "title": "Litter-Robot 4 vs PETKIT PuraMax 2 vs Purobot Max 3 (2027): The Real 3-Year Cost",
         "slug_title": "Litter-Robot 4 vs PETKIT 3-Year Cost 2027",
         "labels": ["Pets", "Cats", "Litter Boxes", "Comparison", "Running Cost", "Amazon Finds"],
