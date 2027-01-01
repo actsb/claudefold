@@ -24,6 +24,17 @@
     "ocedar-mop"
   ],
   "cover_photo": {
+    "file": "brand/photos/o-cedar-easywring-spin-mop.jpg",
+    "kind": "brand",
+    "subject": "product",
+    "credit": "O-Cedar / PRNewswire",
+    "source": "https://www.prnewswire.com/news-releases/o-cedar-puts-a-new-spin-on-back-to-school-cleaning-300308587.html",
+    "terms": "https://www.prnewswire.com/terms-of-use/",
+    "permission": "owner-approved 2027-01-01, permission not confirmed",
+    "shows": "spin mop, bucket and 2016 retail box on white",
+    "checked": "2027-01-01"
+  },
+  "pin_photo": {
     "file": "brand/photos/topic-mop-wood-floor.jpg",
     "kind": "licensed",
     "subject": "topic",

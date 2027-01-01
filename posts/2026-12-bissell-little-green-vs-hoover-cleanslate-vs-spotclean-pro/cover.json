@@ -24,6 +24,17 @@
     "pet-pro"
   ],
   "cover_photo": {
+    "file": "brand/photos/hoover-cleanslate-pet-fh14000v.jpg",
+    "kind": "brand",
+    "subject": "product",
+    "credit": "Hoover",
+    "source": "https://hoover.com/products/cleanslate-pet",
+    "terms": "https://hoover.com/policies/terms-of-service",
+    "permission": "owner-approved 2027-01-01, permission not confirmed",
+    "shows": "spot cleaner with hose and wide tool, whole, on white",
+    "checked": "2027-01-01"
+  },
+  "pin_photo": {
     "file": "brand/photos/topic-dog-on-sofa.jpg",
     "kind": "licensed",
     "subject": "topic",
