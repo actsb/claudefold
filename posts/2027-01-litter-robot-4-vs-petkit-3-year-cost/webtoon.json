@@ -1,0 +1,420 @@
+{
+ "id": "ep41",
+ "series": "Verdict Picks Toon",
+ "episode": "Episode 41 · Litter-Robot 4 vs PETKIT",
+ "ai_art": true,
+ "title": "Waffles Picks the Free One",
+ "subtitle": "Grandma June buys a robot litter box. Then the receipts start unrolling.",
+ "end": "The full three-year table, and which one to buy: in the guide.",
+ "style": "Cozy winter palette: soft peach, warm cream, mint green, coral, a little navy.",
+ "panels": [
+  {
+   "gap": 120,
+   "full": true,
+   "art": {
+    "size": "1024x1536",
+    "cast": [
+     "jo",
+     "june"
+    ],
+    "prompt": "In a cozy old-fashioned living room with a plain soft peach wall above: Jo (exactly as in her character sheet: fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) holds up an absurdly long blank white paper receipt that unrolls across the floor, mouth wide open in horror, glasses sliding down her nose; beside her Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan) clutches her cheeks in shock; Waffles, one very fluffy round orange tabby cat with a white chest, a permanently unimpressed face and no collar sits like a king on top of a made-up boxy pale mint-green cube-shaped automatic litter box machine about knee-high, with one round dark opening in front (clean, generic, unbranded, no screen). Funny, dramatic low angle. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "For a LITTER BOX?!",
+     "x": 400,
+     "y": 40,
+     "w": 560,
+     "size": 36,
+     "kind": "shout"
+    }
+   ],
+   "motion": "Jo pulls the endless receipt higher and higher in horror; Grandma June grabs her own cheeks; the orange cat slowly blinks, unimpressed."
+  },
+  {
+   "gap": 520,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "june"
+    ],
+    "prompt": "In a cozy old-fashioned living room with a plain soft peach wall above: Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan) wearing a glittery party hat proudly pulls a sheet off a made-up boxy pale mint-green cube-shaped automatic litter box machine about knee-high, with one round dark opening in front (clean, generic, unbranded, no screen) like a magician's reveal, arms wide; Waffles, one very fluffy round orange tabby cat with a white chest, a permanently unimpressed face and no collar sits in front of it with his back to it, bored, looking at the viewer. No other people. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "narr",
+     "text": "New Year's morning.",
+     "x": 30,
+     "y": 18,
+     "w": 340
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Ta-da! No more scooping!",
+     "x": 590,
+     "y": 14,
+     "w": 360,
+     "size": 23
+    }
+   ],
+   "motion": "Grandma June whips the sheet away with a flourish and wiggles her fingers; the cat yawns."
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "jo"
+    ],
+    "prompt": "In a cozy old-fashioned living room with a plain soft peach wall above: Jo (exactly as in her character sheet: fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) staggers in through a doorway carrying a wobbling tower of plain blank cardboard boxes and plain litter sacks taller than she is, only her legs, glasses and worried eyes visible; Waffles, one very fluffy round orange tabby cat with a white chest, a permanently unimpressed face and no collar sits on the floor watching the tower tilt. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "And its bags. And filters. And litter...",
+     "x": 590,
+     "y": 12,
+     "w": 400,
+     "size": 23
+    }
+   ],
+   "motion": "Jo wobbles left and right under the tilting tower of boxes; the cat's head follows the tower from side to side."
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1024x1024",
+    "cast": [
+     "vera"
+    ],
+    "prompt": "Dynamic impact panel, square: Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top, light fair skin, no glasses) seen from the waist up, leaning in, playful but firm, holding a long blank white paper receipt stretched between both hands. Behind her one single uninterrupted radial burst of warm yellow and coral light lines spreading from the center to every edge; her head is in the middle of the picture with only burst lines above it. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "The box is only the START!",
+     "x": 400,
+     "y": 52,
+     "w": 640,
+     "size": 27,
+     "kind": "shout"
+    },
+    {
+     "t": "sfx",
+     "text": "!!",
+     "x": 90,
+     "y": 660,
+     "size": 100,
+     "rot": -8
+    }
+   ],
+   "motion": "Vera snaps the receipt tight between her hands, then raises an eyebrow at the viewer; the light rays spin slowly behind her."
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Litter-Robot 4, one cat, three years",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "The box",
+       "$699",
+       "#1E8E5A"
+      ],
+      [
+       "All maker's supplies",
+       "$2,122 in total",
+       "#C9781B"
+      ],
+      [
+       "Any bag + store litter",
+       "$1,110 in total",
+       "#1E8E5A"
+      ],
+      [
+       "The difference",
+       "about $1,000",
+       "#1E8E5A"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Our math from Whisker, PetSmart and Home Depot prices, Jan 1, 2027. Includes electricity; no repairs.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "june",
+     "vera"
+    ],
+    "prompt": "In a cozy old-fashioned living room with a plain soft peach wall above: Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan) triumphantly pulls a giant roll of plain white kitchen trash bags out of a cupboard, bags streaming behind her like a superhero cape; Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top, light fair skin, no glasses) gives a thumbs up beside her, laughing; Waffles, one very fluffy round orange tabby cat with a white chest, a permanently unimpressed face and no collar is draped under one trash bag with only his annoyed face showing. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "june",
+     "text": "I own two hundred of these!",
+     "x": 225,
+     "y": 12,
+     "w": 360,
+     "size": 23
+    },
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Any bag that fits works.",
+     "x": 655,
+     "y": 16,
+     "w": 290,
+     "size": 23
+    }
+   ],
+   "motion": "Grandma June swings the trash bags like a cape and strikes a superhero pose; Vera laughs; the cat shakes the bag off his head."
+  },
+  {
+   "gap": 220,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "june",
+     "jo"
+    ],
+    "prompt": "In a cozy old-fashioned living room with a plain soft peach wall above: Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan) kneels and peers into the round opening of a made-up boxy pale mint-green cube-shaped automatic litter box machine about knee-high, with one round dark opening in front (clean, generic, unbranded, no screen) with a magnifying glass, puzzled; Jo (exactly as in her character sheet: fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) scratches her head; behind them, unseen by both, Waffles, one very fluffy round orange tabby cat with a white chest, a permanently unimpressed face and no collar walks away on tiptoe looking guilty. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "june",
+     "text": "It says a cat's inside. Ghost cat?",
+     "x": 225,
+     "y": 12,
+     "w": 400,
+     "size": 23
+    },
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "Wipe the sensors!",
+     "x": 660,
+     "y": 18,
+     "w": 270,
+     "size": 23
+    }
+   ],
+   "motion": "Grandma June moves the magnifying glass closer and jumps back; the orange cat tiptoes past behind them."
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "What owners should know",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Carbon filter",
+       "optional, says Whisker",
+       "#1E8E5A"
+      ],
+      [
+       "Spare parts",
+       "motor $55, base $449",
+       "#1E8E5A"
+      ],
+      [
+       "WIRED's gripe",
+       "\"ghost cats\" stop cycles",
+       "#C9781B"
+      ],
+      [
+       "Warranty",
+       "1 year (PETKIT: 2)",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Whisker support, parts and warranty pages, Jan 1, 2027; WIRED, Nov 6, 2026; PETKIT warranty page.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "vera",
+     "jo"
+    ],
+    "prompt": "In a cozy old-fashioned living room with a plain soft peach wall above: Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top, light fair skin, no glasses) points at a made-up boxy pale mint-green cube-shaped automatic litter box machine about knee-high, with one round dark opening in front (clean, generic, unbranded, no screen) on the left and at a second made-up machine, a plain round-cornered white box with one round dark opening, on the right, like a game show host; Jo (exactly as in her character sheet: fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) holds a calculator with a blank display, eyes shining; Waffles, one very fluffy round orange tabby cat with a white chest, a permanently unimpressed face and no collar sits exactly in the middle, refusing to choose. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "The newer PETKIT? About $300 less.",
+     "x": 225,
+     "y": 10,
+     "w": 400,
+     "size": 23
+    },
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "Over three years?!",
+     "x": 660,
+     "y": 18,
+     "w": 260,
+     "size": 23
+    }
+   ],
+   "motion": "Vera sweeps her arm from one machine to the other like a game show host; Jo taps the calculator and gasps; the cat looks left, then right."
+  },
+  {
+   "gap": 160,
+   "h": 560,
+   "bg": "board",
+   "items": [
+    {
+     "t": "card",
+     "x": 40,
+     "y": 40,
+     "w": 640,
+     "size": 23,
+     "title": "Same bags math, same litter, three years",
+     "color": "#1B2A41",
+     "rows": [
+      [
+       "Litter-Robot 4",
+       "$1,110",
+       "#C9781B"
+      ],
+      [
+       "PETKIT Purobot Max 3",
+       "$815",
+       "#1E8E5A"
+      ],
+      [
+       "Gap",
+       "$295",
+       "#1E8E5A"
+      ],
+      [
+       "But",
+       "on sale only since Aug 2026",
+       "#C9781B"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "text": "Our math, one cat: PETKIT at $375.99 with a code on its store, Jan 1, 2027. Launch date: Cool Curation.",
+     "x": 360,
+     "y": 460,
+     "w": 640,
+     "size": 19,
+     "color": "#555"
+    }
+   ]
+  },
+  {
+   "gap": 560,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "june",
+     "jo"
+    ],
+    "prompt": "In a cozy old-fashioned living room with a plain soft peach wall above: a made-up boxy pale mint-green cube-shaped automatic litter box machine about knee-high, with one round dark opening in front (clean, generic, unbranded, no screen) stands shiny and unused on the left; on the right Waffles, one very fluffy round orange tabby cat with a white chest, a permanently unimpressed face and no collar sits smugly squeezed inside the plain brown cardboard shipping box it came in, overflowing it on all sides, utterly content; Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan) and Jo (exactly as in her character sheet: fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) stare at him, arms hanging, defeated. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "jo",
+     "text": "He picked the free one.",
+     "x": 590,
+     "y": 14,
+     "w": 330,
+     "size": 23
+    }
+   ],
+   "motion": "The orange cat wriggles deeper into the cardboard box and closes his eyes in bliss; Jo slowly facepalms; Grandma June starts to giggle."
+  },
+  {
+   "gap": 520,
+   "full": true,
+   "art": {
+    "size": "1536x1024",
+    "cast": [
+     "vera",
+     "june",
+     "jo"
+    ],
+    "prompt": "In a cozy old-fashioned living room with a plain soft peach wall above: Happy ending, medium shot. Vera (exactly as in her character sheet: long straight dark-brown hair with side-swept bangs, navy blazer over an emerald-green top, light fair skin, no glasses) smiles and points toward the viewer; Grandma June (exactly as in her character sheet: about 80, short silver curly hair, rosy cheeks, lavender knit cardigan) wears a white trash bag as a cape and laughs; Jo (exactly as in her character sheet: fair skin, auburn chin-length bob, round tortoiseshell glasses, teal cardigan over a white tee) hugs Waffles, one very fluffy round orange tabby cat with a white chest, a permanently unimpressed face and no collar, who looks at the viewer, deeply unimpressed. a made-up boxy pale mint-green cube-shaped automatic litter box machine about knee-high, with one round dark opening in front (clean, generic, unbranded, no screen) stands behind them. The scene fills the whole image from the very top edge to the bottom: the upper part is plain simple background in the same colors and light, continuing without any line, border, pale strip or change of color. Full-bleed single image, edge to edge, no split frames, no bands, no text, no numbers, no logos. COMPOSITION: camera pulled back, the characters are small enough that every head stays entirely in the lower 60 percent of the picture; the top 40 percent is empty background only."
+   },
+   "items": [
+    {
+     "t": "say",
+     "who": "vera",
+     "text": "Send this to a friend with a cat!",
+     "x": 225,
+     "y": 10,
+     "w": 370,
+     "size": 21
+    },
+    {
+     "t": "say",
+     "who": "june",
+     "text": "Keep the receipt short!",
+     "x": 655,
+     "y": 16,
+     "w": 280,
+     "size": 21
+    }
+   ],
+   "motion": "Grandma June swishes her trash-bag cape; Vera points at the viewer and winks; Jo squeezes the cat, who rolls his eyes."
+  }
+ ]
+}

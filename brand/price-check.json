@@ -1047,28 +1047,78 @@
     "lr4"
    ],
    "model": "Litter-Robot 4 (the EVO is a cheaper, different machine).",
-   "street": "$699 at litter-robot.com; $753 with the 3-year warranty (regular $828); $664 reconditioned; $699.99 at PetSmart with $50 back in points through Dec 27 (all Dec 10, 2026); Costco members' LitterHopper bundle with 3-year warranty $699.99 (Slickdeals, Dec 9, 2026)",
-   "good": "$699 new",
-   "great": "$699.99 bundle with the 3-year warranty, or $664 reconditioned",
+   "street": "$699 at litter-robot.com; $753 with the 3-year warranty (regular $828); $664 reconditioned; $699.99 at PetSmart (all Jan 1, 2027)",
+   "good": "$699 alone, or $753 with the 3-year warranty",
+   "great": "$679 alone, or $699.99 with the 3-year warranty",
    "verdict": "buy",
-   "why": "Whisker held the robot at $699 through Black Friday and December; the warranty bundle fell from $798 (Nov 12, 2026, 9to5Toys) to $753, and PetSmart adds $50 back through Dec 27. Waiting has not lowered the price this year.",
-   "sources": "litter-robot.com product and sale pages, Dec 10, 2026; PetSmart, Dec 10, 2026; 9to5Toys, Nov 12, 2026; Slickdeals, Dec 9, 2026",
-   "checked": "2026-12-10",
+   "why": "Whisker held the robot at $699 through Labor Day, Black Friday and December. The lowest prices we found were $679 at Best Buy (Mar 11, 2026) and a Costco members' bundle with 3-year cover at $699.99 (Dec 9, 2026, ended).",
+   "sources": "litter-robot.com product and offer pages, PetSmart, Jan 1, 2027; Slickdeals, Mar 11 and Dec 9, 2026",
+   "checked": "2027-01-01",
    "stores": [
     {
      "name": "Whisker (Litter-Robot)",
      "url": "https://www.litter-robot.com/litter-robot-4.html",
-     "seen": "$699; $753 with 3-year warranty, Dec 10, 2026"
+     "seen": "$699; $753 with 3-year warranty, Jan 1, 2027"
     },
     {
      "name": "PetSmart",
      "url": "https://www.petsmart.com/cat/litter-and-waste-disposal/litter-boxes/litter-robot-4-automatic-self-cleaning-cat-litter-box-by-whisker-5348052.html",
-     "seen": "$699.99 + $50 back in points, Dec 10, 2026"
+     "seen": "$699.99, Jan 1, 2027"
     },
     {
      "name": "Chewy",
      "url": "https://www.chewy.com/whisker-litter-robot-4-automatic-self/dp/617582",
      "seen": "$699.99 (search result), Dec 10, 2026"
+    }
+   ]
+  },
+  {
+   "key": "petkit-purobot-max-3",
+   "category": "pets",
+   "name": "PETKIT Purobot Max 3",
+   "guide": "litter-box-3-year-cost",
+   "card": [
+    "posts/2027-01-litter-robot-4-vs-petkit-3-year-cost",
+    "max3"
+   ],
+   "model": "P9906. It replaced the PuraMax 2 and Pura X at PETKIT's US store; the Max Pro 2 is a pricier camera model.",
+   "street": "$375.99 at petkit.com with code BF124 (regular $499.99), Jan 1, 2027",
+   "good": "$376",
+   "great": "no lower price found yet",
+   "verdict": "buy",
+   "why": "$375.99 matches its Nov 23, 2026 price, and we found no lower one. Without the code it is $499.99: then wait.",
+   "sources": "petkit.com product and collection pages, Jan 1, 2027; Find Subscription Boxes, Nov 23, 2026",
+   "checked": "2027-01-01",
+   "stores": [
+    {
+     "name": "PETKIT",
+     "url": "https://www.petkit.com/products/purobot-max-3-automatic-cat-litter-box",
+     "seen": "$375.99 with code BF124, Jan 1, 2027"
+    }
+   ]
+  },
+  {
+   "key": "petkit-puramax-2",
+   "category": "pets",
+   "name": "PETKIT PuraMax 2",
+   "guide": "litter-box-3-year-cost",
+   "card": [
+    "posts/2027-01-litter-robot-4-vs-petkit-3-year-cost",
+    "puramax2"
+   ],
+   "model": "P9902; the first PuraMax looks the same. No longer sold at PETKIT's US store.",
+   "street": "$395.99 at Chewy (search result, Jan 1, 2027); $279 at Wellbots, sold out (Jan 1, 2027)",
+   "good": "under $350",
+   "great": "about $280",
+   "verdict": "wait",
+   "why": "At $395.99 it costs more than its successor, the Purobot Max 3 at $375.99. Buy it only on clearance.",
+   "sources": "Chewy search result and wellbots.com, Jan 1, 2027",
+   "checked": "2027-01-01",
+   "stores": [
+    {
+     "name": "Chewy",
+     "url": "https://www.chewy.com/petkit-puramax-2-self-cleaning-cat/dp/1459598",
+     "seen": "$395.99 (search result), Jan 1, 2027"
     }
    ]
   },
@@ -4999,6 +5049,7 @@
   }
  ],
  "changelog": [
+  "January 1, 2027: added the PETKIT Purobot Max 3 (buy at $375.99) and PuraMax 2 (wait); re-checked the Litter-Robot 4 ($699, buy).",
   "Dec 31, 2026: ten smart glasses re-checked for the improve day. Buy: Ray-Ban Meta Gen 2 ($284.25) and Oakley Meta HSTN ($299.25, new), still on sale at Meta; Xreal One Pro ($499) if you can't wait for CES. Now wait: Viture Luma Pro ($499, was $339) and Oakley Meta Vanguard ($499, was $424), along with Rokid Glasses (sold out). Fair: Rokid AI Glasses Style ($199, was $150), Meta Ray-Ban Display, Even Realities G2 and Ray-Ban Meta Audio ($349, new). Correction: the Xreal One Pro \"sold out\" note of Nov 29 looks wrong; the store lists both sizes in stock.",
   "Dec 30, 2026: three air fryers added with the recall guide. Ninja AF141, $89.99 at Home Depot and Abt, buy. Cosori TurboBlaze, $119.99, and Cuisinart ClearView AFC-4, $139.99, wait: both were at least $30 cheaper this month. Ninja AF101 re-checked: $119.95 at Home Depot, still wait, and the bigger AF141 costs less.",
   "Dec 30, 2026: ten earbuds re-checked for the improve day. Most holiday prices are gone: AirPods Pro 3 $199.99 at Target (was $149), Pixel Buds Pro 2 $229.99 at Target (was $169), Technics AZ100 $299.99 (was $149.99): wait, along with the Sony WF-1000XM6, whose current sale price we could not confirm. Bose QC Ultra Earbuds (2nd Gen) still $229 at Bose: buy by January 3. New: AirPods 5, Powerbeats Pro 2 and Shokz OpenFit 2+, all wait. Correction: Costco members paid $169.99 for the Galaxy Buds4 Pro in October, below the $179.99 we had called the lowest.",

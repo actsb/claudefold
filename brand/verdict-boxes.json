@@ -615,5 +615,25 @@
   ],
   "checked": "December 31, 2026",
   "anchor": "compare"
+ },
+ "2027-01-litter-robot-4-vs-petkit-3-year-cost": {
+  "pick": "PETKIT Purobot Max 3 (P9906)",
+  "why": "the lowest three-year cost of the three, with a two-year US warranty.",
+  "lines": [
+   [
+    "Price line",
+    "$375.99 at PETKIT with code BF124 (January 1, 2027); skip it at $499.99."
+   ],
+   [
+    "Three-year cost",
+    "about $815 with one cat, against $1,110 for the Litter-Robot 4 (our math)."
+   ],
+   [
+    "Model trap",
+    "PETKIT's US store no longer sells the Pura X or PuraMax 2. Check that the listing says Max 3."
+   ]
+  ],
+  "checked": "January 1, 2027",
+  "anchor": "cost"
  }
 }

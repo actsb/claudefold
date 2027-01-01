@@ -1,0 +1,18 @@
+{
+ "items": [
+  {
+   "file": "brand/photos/topic-kitten-litter-box.jpg",
+   "kind": "licensed",
+   "subject": "topic",
+   "credit": "MiNe / Wikimedia Commons, CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2008-11-28_Calico_kitten_on_the_litter_box.jpg",
+   "terms": "https://creativecommons.org/licenses/by/2.0",
+   "shows": "calico kitten digging in a plain open litter box",
+   "checked": "2027-01-01",
+   "used_in": ["posts/2027-01-litter-robot-4-vs-petkit-puramax-2-cost"],
+   "license": "CC BY 2.0",
+   "faces": "none (a kitten)",
+   "size": [1280, 853]
+  }
+ ]
+}

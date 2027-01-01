@@ -1,0 +1,75 @@
+{
+  "category": "generic",
+  "buy_title": "The exact litter box to order, and what to check on the listing",
+  "buy_total": "The buttons show today's price; as an Amazon Associate we earn from qualifying purchases, and it never changes what you pay.",
+  "cards": [
+    {
+      "id": "max3",
+      "category": "generic",
+      "name": "PETKIT Purobot Max 3 (P9906)",
+      "short": "Purobot Max 3",
+      "badge": "Value pick · cheapest to own",
+      "chip": "76 L drum · clay or tofu · 2-year warranty",
+      "price": "$375.99 at PETKIT with code BF124 (Jan 1, 2027; $499.99 without); good at $376",
+      "buy_if": "three-year cost decides: about $815 with one cat, bags, litter and power included.",
+      "skip_if": "you want years of owner history. It went on sale in August 2026, and we found no US spare motor or base.",
+      "owners": "Cool Curation (Aug 2026): strong odor seal, easy setup, slow deep clean. PETKIT store complaints: leaks, and weight sensors that fail on carpet.",
+      "cta": "https://www.amazon.com/s?k=PETKIT+Purobot+Max+3+litter+box&tag=verdictpicks-20",
+      "buy": {
+        "tier": "Value pick",
+        "pick": "Purobot Max 3, model P9906, the box alone",
+        "check": "The listing says Max 3, not Max Pro or PuraMax. Ask if the seller is authorized: PETKIT's 2-year warranty depends on it.",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "lr4",
+      "category": "generic",
+      "name": "Whisker Litter-Robot 4",
+      "short": "Litter-Robot 4",
+      "badge": "Longest track record · parts you can order",
+      "chip": "15.75 in opening · 1-year warranty",
+      "price": "$699 at Whisker; $753 with 3-year cover (Jan 1, 2027)",
+      "buy_if": "you have a large cat, or want a box with years of owner reports and spare parts on sale.",
+      "skip_if": "price decides. It costs about $1,110 over three years, $295 more than the Max 3.",
+      "owners": "4.5 of 5 from 14,164 reviews at Whisker's store; 3.1 of 5 from 662 on Trustpilot (Jan 1, 2027). Main complaint: sensor and base faults after year one.",
+      "cta": "https://www.amazon.com/s?k=Litter-Robot+4+Whisker+self-cleaning+litter+box&tag=verdictpicks-20",
+      "buy": {
+        "tier": "Track record",
+        "pick": "Litter-Robot 4, the robot alone or with the 3-year cover",
+        "check": "Sold by Whisker or a seller it names. The listing says 4, not 3, 5 or EVO. Activate the warranty with your receipt.",
+        "label": "See today's price"
+      },
+      "photo": {
+        "file": "brand/photos/whisker-litter-robot-4.jpg",
+        "kind": "brand",
+        "credit": "Whisker press kit",
+        "source": "https://www.whisker.com/newsroom",
+        "terms": "https://www.whisker.com/newsroom",
+        "uses": [
+          "web"
+        ],
+        "checked": "2026-10-23"
+      }
+    },
+    {
+      "id": "puramax2",
+      "category": "generic",
+      "name": "PETKIT PuraMax 2 (P9902)",
+      "short": "PuraMax 2",
+      "badge": "Only on clearance",
+      "chip": "76 L drum · clay or tofu · last stock",
+      "price": "$395.99 in a Chewy listing (Jan 1, 2027); good well under $376",
+      "buy_if": "you find it clearly cheaper than the Max 3. WIRED named it best for most people (Nov 6, 2026).",
+      "skip_if": "it costs as much as the newer Max 3, or your cat is large: the opening is 7.87 by 8.85 inches.",
+      "owners": "Chewy and Sam's Club snippets show about 4 of 5. Recurring complaint: urine under the drum. One owner replaced the mat yearly.",
+      "cta": "https://www.amazon.com/dp/B0DFYF2D7D?tag=verdictpicks-20",
+      "buy": {
+        "tier": "Clearance only",
+        "pick": "PuraMax 2, model P9902",
+        "check": "The title has the 2 in it: the first PuraMax looks the same. Compare with the Max 3 price first.",
+        "label": "See today's price"
+      }
+    }
+  ]
+}

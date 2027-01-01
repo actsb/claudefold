@@ -1767,21 +1767,21 @@
   },
   {
    "key": "litter-box-3-year-cost",
-   "slug": "litter-robot-4-vs-petkit-puramax-2-cost",
-   "date": "2026-12-11",
-   "status": "queued",
+   "slug": "litter-robot-4-vs-petkit-3-year-cost",
+   "date": "2027-01-01",
+   "status": "writing",
    "format": "roundup",
    "model": "posts/2026-10-best-bidet-2026",
-   "name": "Litter-Robot 4 vs PETKIT PuraMax 2 vs Pura X 3-year cost",
+   "name": "Litter-Robot 4 vs PETKIT PuraMax 2 vs Purobot Max 3: 3-year cost",
    "short": "litter box 3-year cost",
    "category": "generic",
    "art": {
     "shape": "tile",
     "label": "litter box 3-year cost"
    },
-   "search": "PETKIT PuraMax 2",
-   "title": "Litter-Robot 4 vs PETKIT PuraMax 2 vs Pura X 2026: The Real 3-Year Cost (Liners, Filters, Litter)",
-   "slug_title": "Litter-Robot 4 vs PuraMax 2 vs Pura X 2026",
+   "search": "PETKIT Purobot Max 3",
+   "title": "Litter-Robot 4 vs PETKIT PuraMax 2 vs Purobot Max 3 (2027): The Real 3-Year Cost",
+   "slug_title": "Litter-Robot 4 vs PETKIT 3-Year Cost 2027",
    "labels": [
     "Pets",
     "Cats",
@@ -1793,7 +1793,10 @@
    "hook": "the 'worth it' query is crowded but nobody totals liners, filters, litter and warranty over 3 years; we have the Whisker press photo; links our pet products guide",
    "picks": "LR4, PuraMax 2, Pura X: price at maker stores and Chewy/Petco/Best Buy (dated), consumables per month, litter type, app and sensor complaints from non-Amazon reviews, warranty, a 3-year total table",
    "cluster": "pets",
-   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
+   "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)",
+   "note": "2027-01-01: PETKIT's US store no longer sells the Pura X or PuraMax 2 (their pages show the Purobot Max 3), so the third column became the Purobot Max 3.",
+   "url": "https://acts39.blogspot.com/2027/01/litter-robot-4-vs-petkit-3-year-cost-2027.html",
+   "dir": "posts/2027-01-litter-robot-4-vs-petkit-3-year-cost"
   },
   {
    "key": "coffee-pod-cost-per-cup",

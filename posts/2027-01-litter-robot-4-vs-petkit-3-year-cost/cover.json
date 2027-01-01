@@ -1,0 +1,37 @@
+{
+  "hero": "max3",
+  "title_size": 66,
+  "title": [
+    "Robot litter boxes:",
+    "the real 3-year cost"
+  ],
+  "subtitle": [
+    "Litter-Robot 4 vs PuraMax 2",
+    "vs Purobot Max 3, with bags,",
+    "filters and litter."
+  ],
+  "footer": "Buying guide · Litter-Robot 4 vs PETKIT · Verdict Picks",
+  "alt": "Litter-Robot 4 vs PETKIT PuraMax 2 vs Purobot Max 3: the real three-year cost with bags, filters and litter (Verdict Picks)",
+  "pin": [
+    "Litter-Robot 4: about $1,110 over 3 years",
+    "PETKIT Purobot Max 3: about $815",
+    "Ordinary bags and litter save about $1,000"
+  ],
+  "url": "https://acts39.blogspot.com/2027/01/litter-robot-4-vs-petkit-3-year-cost-2027.html",
+  "style": "bright",
+  "products": [
+    "max3",
+    "lr4",
+    "puramax2"
+  ],
+  "cover_photo": {
+    "file": "brand/photos/topic-kitten-litter-box.jpg",
+    "kind": "licensed",
+    "subject": "topic",
+    "credit": "MiNe / Wikimedia Commons, CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2008-11-28_Calico_kitten_on_the_litter_box.jpg",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "shows": "calico kitten digging in a plain open litter box",
+    "checked": "2027-01-01"
+  }
+}

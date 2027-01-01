@@ -44,6 +44,7 @@ Art: Google Gemini (gemini-2.5-flash-image) from our scripts, via `scripts/toon_
 | 38 | Biscuit Plays Fetch | posts/2026-09-best-wireless-earbuds | 13 | 2026-12-30 (improve day; replaces the ep9 comic in that folder, kept as webtoon-ep9.json); Short 2026-12-30 (trap hook) |
 | 39 | Goodbye, Gerald | posts/2026-12-air-fryer-recalls-2026 | 12 | 2026-12-30 (new guide); Short 2026-12-30 (trap hook, first Short with moving panels) |
 | 40 | What the Glasses Heard | posts/2026-09-best-smart-glasses | 12 | 2026-12-31 (improve day; replaces the ep12 comic in that folder, kept as webtoon-ep12.json); Short 2026-12-31 (trap hook, moving panels) |
+| 41 | Waffles Picks the Free One | posts/2027-01-litter-robot-4-vs-petkit-3-year-cost | 12 | 2027-01-01 (new guide); Short 2027-01-01 (trap hook, moving panels) |
 
 Videos (shorts/): ep1.mp4, ep2.mp4, ep3.mp4, ep5.mp4, ep6.mp4, ep7.mp4, ep8.mp4 to ep13.mp4 (built 2026-11-30), ep14.mp4 (built 2026-12-01), ep15.mp4 (built 2026-12-02), ep16.mp4 (built 2026-12-03), ep17.mp4 (built 2026-12-04), ep18.mp4 (built 2026-12-06), ep19.mp4 (built 2026-12-07), ep20.mp4 (built 2026-12-08), ep21.mp4 (built 2026-12-09; YouTube IDs in shorts/youtube-ids.json) (YouTube Shorts, 1080x1920) season1.mp4 (episodes 1-3, 1920x1080, 4:13, chapters) and season2.mp4 (episodes 8-13, 1920x1080, 18:43, chapters, built 2026-11-30; upload request in daily/youtube-upload-2026-11-30.md), each with 11-language subtitles and metadata; Blogger page "Verdict Picks Toon" (brand/pages/toon.html, scripts/toon_page.py).
 

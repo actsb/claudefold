@@ -1,0 +1,112 @@
+{
+ "id": "ep41",
+ "title": "Waffles Picks the Free One",
+ "panels": 12,
+ "ai_art": true,
+ "series": "Verdict Picks Toon",
+ "slices": [
+  {
+   "file": "ep41-1.webp",
+   "w": 800,
+   "h": 620,
+   "alt": "Comic, part 1 of 13: Verdict Picks Toon: Waffles Picks the Free One"
+  },
+  {
+   "file": "ep41-2.webp",
+   "w": 800,
+   "h": 1520,
+   "alt": "Comic, part 2 of 13: Jo: For a LITTER BOX?!"
+  },
+  {
+   "file": "ep41-3.webp",
+   "w": 800,
+   "h": 903,
+   "alt": "Comic, part 3 of 13: Caption: New Year's morning. Grandma June: Ta-da! No more scooping!"
+  },
+  {
+   "file": "ep41-4.webp",
+   "w": 800,
+   "h": 923,
+   "alt": "Comic, part 4 of 13: Jo: And its bags. And filters. And litter..."
+  },
+  {
+   "file": "ep41-5.webp",
+   "w": 800,
+   "h": 1160,
+   "alt": "Comic, part 5 of 13: Vera: The box is only the START! (Sound: !!)"
+  },
+  {
+   "file": "ep41-6.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 6 of 13: Board, Litter-Robot 4, one cat, three years: The box $699; All maker's supplies $2,122 in total; Any bag + store litter $1,110 in total; The difference about $1,000 Our math from Whisker, PetSmart and Home Depot prices, Jan 1, 2027. Includes electricity; no repairs."
+  },
+  {
+   "file": "ep41-7.webp",
+   "w": 800,
+   "h": 923,
+   "alt": "Comic, part 7 of 13: Grandma June: I own two hundred of these! Vera: Any bag that fits works."
+  },
+  {
+   "file": "ep41-8.webp",
+   "w": 800,
+   "h": 723,
+   "alt": "Comic, part 8 of 13: Grandma June: It says a cat's inside. Ghost cat? Jo: Wipe the sensors!"
+  },
+  {
+   "file": "ep41-9.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 9 of 13: Board, What owners should know: Carbon filter optional, says Whisker; Spare parts motor $55, base $449; WIRED's gripe \"ghost cats\" stop cycles; Warranty 1 year (PETKIT: 2) Whisker support, parts and warranty pages, Jan 1, 2027; WIRED, Nov 6, 2026; PETKIT warranty page."
+  },
+  {
+   "file": "ep41-10.webp",
+   "w": 800,
+   "h": 893,
+   "alt": "Comic, part 10 of 13: Vera: The newer PETKIT? About $300 less. Jo: Over three years?!"
+  },
+  {
+   "file": "ep41-11.webp",
+   "w": 800,
+   "h": 920,
+   "alt": "Comic, part 11 of 13: Board, Same bags math, same litter, three years: Litter-Robot 4 $1,110; PETKIT Purobot Max 3 $815; Gap $295; But on sale only since Aug 2026 Our math, one cat: PETKIT at $375.99 with a code on its store, Jan 1, 2027. Launch date: Cool Curation."
+  },
+  {
+   "file": "ep41-12.webp",
+   "w": 800,
+   "h": 1073,
+   "alt": "Comic, part 12 of 13: Jo: He picked the free one."
+  },
+  {
+   "file": "ep41-13.webp",
+   "w": 800,
+   "h": 1241,
+   "alt": "Comic, part 13 of 13: Vera: Send this to a friend with a cat! Grandma June: Keep the receipt short! The full three-year table, and which one to buy: in the guide."
+  }
+ ],
+ "transcript": [
+  "Verdict Picks Toon: Waffles Picks the Free One",
+  "Jo: For a LITTER BOX?!",
+  "Caption: New Year's morning.",
+  "Grandma June: Ta-da! No more scooping!",
+  "Jo: And its bags. And filters. And litter...",
+  "Vera: The box is only the START!",
+  "(Sound: !!)",
+  "Board, Litter-Robot 4, one cat, three years: The box $699; All maker's supplies $2,122 in total; Any bag + store litter $1,110 in total; The difference about $1,000",
+  "Our math from Whisker, PetSmart and Home Depot prices, Jan 1, 2027. Includes electricity; no repairs.",
+  "Grandma June: I own two hundred of these!",
+  "Vera: Any bag that fits works.",
+  "Grandma June: It says a cat's inside. Ghost cat?",
+  "Jo: Wipe the sensors!",
+  "Board, What owners should know: Carbon filter optional, says Whisker; Spare parts motor $55, base $449; WIRED's gripe \"ghost cats\" stop cycles; Warranty 1 year (PETKIT: 2)",
+  "Whisker support, parts and warranty pages, Jan 1, 2027; WIRED, Nov 6, 2026; PETKIT warranty page.",
+  "Vera: The newer PETKIT? About $300 less.",
+  "Jo: Over three years?!",
+  "Board, Same bags math, same litter, three years: Litter-Robot 4 $1,110; PETKIT Purobot Max 3 $815; Gap $295; But on sale only since Aug 2026",
+  "Our math, one cat: PETKIT at $375.99 with a code on its store, Jan 1, 2027. Launch date: Cool Curation.",
+  "Jo: He picked the free one.",
+  "Vera: Send this to a friend with a cat!",
+  "Grandma June: Keep the receipt short!",
+  "The full three-year table, and which one to buy: in the guide."
+ ]
+}
