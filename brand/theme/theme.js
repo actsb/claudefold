@@ -24,7 +24,7 @@ function shot(p){
   return p.img?{s:p.img,f:p.fit||'',c:''}:null}
 function pic(p){
   var x=shot(p);if(!x)return null;
-  var i=el('img',x.f==='fit'?'fit':'');i.alt='';i.width=1200;i.height=630;i.loading='lazy';i.decoding='async';if(x.c)i.title=x.c;
+  var i=el('img',x.f==='fit'?'real fit':'real');i.alt='';i.width=1200;i.height=630;i.loading='lazy';i.decoding='async';if(x.c)i.title=x.c;
   i.addEventListener('error',function(){var d=i.parentNode;i.remove();if(d&&d.classList.contains('card'))d.classList.add('txt');if(d)d.classList.remove('p')});
   i.src=x.s;return i}
 /* "Product: detail" becomes a headline and a second line */
@@ -137,6 +137,7 @@ function guides(P){
   if(!guides.ran&&location.hash.length>1){var h=D.getElementById(location.hash.slice(1));if(h)h.scrollIntoView()}guides.ran=1}
 /* inside articles and pages: show a post's own cover or thumbnail only when it is a real photo */
 function real(){$$('.post-body img').forEach(function(i){
+  if(i.closest('.card,.li'))return;
   var m=i.src.match(/posts\/([\w-]+)\/images\/(cover|thumb|pin)/);if(!m)return;
   var ok=m[2]!=='pin'&&RC['posts/'+m[1]]&&!$('.top .ph'),w=i.parentNode;i.classList.toggle('real',!!ok);
   while(w&&!w.classList.contains('post-body')&&!w.textContent.trim()&&w.querySelectorAll('img,svg,iframe,video').length===1){w.hidden=!ok;w=w.parentNode}})}
