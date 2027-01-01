@@ -377,3 +377,21 @@ Uploaded private with a publish time. Studio-only items:
   * Playlist: Verdict Picks Toon.
   * Related video: Season 6 (https://youtu.be/BjAu3txKrm8).
   * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.
+
+
+## Pin the Prof H Lab comment (2027-01-01)
+YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep38 (https://youtu.be/Gz3HE4XcZRQ)
+
+## Google Gemini credits are used up (2027-01-01)
+Every Gemini call answers HTTP 402, "Your prepayment credits are depleted". Comic art, moving panels, voices and translations need it, so no new Short can be built until credits are added at https://aistudio.google.com/billing. Short ep41 was finished without it: its ten translations were written in the daily session.
+
+## Shorts ep40 and ep41 (2027-01-01)
+Uploaded private with a publish time. No other video is waiting (ep11 stays on hold until the next deal event). Studio-only items:
+* **ep40** https://youtu.be/1EibyxX4x3M, "Ray-Ban Meta Glasses: They Can Keep Your Voice for a Year! 🕶️🤫", publishes Jan 2, 2027 18:00 New York.
+  * Playlist: Verdict Picks Toon.
+  * Related video: Season 6 (https://youtu.be/BjAu3txKrm8).
+  * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.
+* **ep41** https://youtu.be/ySTGhDPZyq8, "A $699 Litter Box Can Cost You $2,100! 🐱💸 Litter-Robot 4 vs PETKIT", publishes Jan 3, 2027 18:00 New York.
+  * Playlist: Verdict Picks Toon.
+  * Related video: Season 6 (https://youtu.be/BjAu3txKrm8).
+  * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.
