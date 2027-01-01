@@ -142,9 +142,11 @@ function real(){$$('.post-body img').forEach(function(i){
   var ok=m[2]!=='pin'&&RC['posts/'+m[1]]&&!$('.top .ph'),w=i.parentNode;i.classList.toggle('real',!!ok);
   while(w&&!w.classList.contains('post-body')&&!w.textContent.trim()&&w.querySelectorAll('img,svg,iframe,video').length===1){w.hidden=!ok;w=w.parentNode}})}
 /* article header: the real photo beside the headline */
-function face(){if(!post||$('.ph',post))return;var k=K[here];if(!k)return;
-  var i=pic(k),x=shot(k);if(!i)return;i.loading='eager';i.alt=ttl.split(/[:?]/)[0];
-  var f=el('figure','ph'+(x.f==='fit'?' w':''));f.appendChild(i);if(x.c)f.appendChild(el('figcaption',null,x.c));
+function face(){if(!post)return;var k=K[here];if(!k)return;
+  /* runs again when a newer list of covers arrives: picture and credit always change together */
+  var x=shot(k),o=$('.ph',post),key=x&&x.s+'|'+x.c;if(o){if(o.getAttribute('data-k')===key)return;o.remove();post.classList.remove('has')}
+  var i=pic(k);if(!i)return;i.loading='eager';i.alt=ttl.split(/[:?]/)[0];
+  var f=el('figure','ph'+(x.f==='fit'?' w':''));f.setAttribute('data-k',key);f.appendChild(i);if(x.c)f.appendChild(el('figcaption',null,x.c));
   i.addEventListener('error',function(){f.remove();post.classList.remove('has')});
   post.classList.add('has');$('.wrap',post).appendChild(f)}
 function go(){face();real();dress();count();

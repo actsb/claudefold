@@ -146,7 +146,8 @@ h1,.sec-h h2,.big,.brand,.toolbox h2,.fl-card h2,.follow h2,.fl-dlg h2,.pn b,.tx
 .top.has .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);column-gap:48px;grid-template-rows:auto auto auto 1fr;padding-top:0;padding-bottom:0}.top.has .wrap>:not(.ph){grid-column:1}
 .top.has .crumb{padding-top:34px}.top.has .byl{padding-bottom:34px;align-self:start}.top.has h1{font-size:clamp(31px,3.7vw,52px)}
 .ph{grid-column:2;grid-row:1/6;margin:0;position:relative;min-height:300px}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.ph.w{background:#fff}.ph.w img{object-fit:contain;padding:22px;box-sizing:border-box}
-.ph figcaption{position:absolute;left:0;bottom:0;background:rgba(21,23,28,.82);color:#fff;font-size:11.5px;line-height:1.4;padding:4px 9px}
+/* the credit sits under the picture, so it never covers the credit printed on it */
+.ph figcaption{position:absolute;left:0;right:0;bottom:0;height:24px;box-sizing:border-box;background:#15171C;color:#fff;font-size:11.5px;line-height:24px;padding:0 9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ph:has(figcaption) img{height:calc(100% - 24px)}
 .comments,.comment-content{overflow-wrap:anywhere}
 .art{display:grid;grid-template-columns:minmax(0,760px) 320px;gap:64px;justify-content:space-between;padding-top:34px}
 .art.wide{grid-template-columns:minmax(0,1fr)}
