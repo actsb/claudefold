@@ -24,6 +24,17 @@
     "furhaven-bed"
   ],
   "cover_photo": {
+    "file": "brand/photos/furhaven-quilted-orthopedic-sofa-bed.jpg",
+    "kind": "brand",
+    "subject": "product",
+    "credit": "Furhaven",
+    "source": "https://furhaven.com/products/furhaven-quilted-sofa-dog-bed-pet-bed",
+    "terms": "https://furhaven.com/",
+    "permission": "owner-approved 2027-01-01, permission not confirmed",
+    "shows": "gray quilted sofa dog bed, whole, on white",
+    "checked": "2027-01-01"
+  },
+  "pin_photo": {
     "file": "brand/photos/topic-dog-on-carpet.jpg",
     "kind": "licensed",
     "subject": "topic",

@@ -25,6 +25,17 @@
     "rainx-latitude-wr"
   ],
   "cover_photo": {
+    "file": "brand/photos/piaa-si-tech-97055.jpg",
+    "kind": "brand",
+    "subject": "product",
+    "credit": "© PIAA Corporation",
+    "source": "https://www.piaa.com/store/p/121-22-550Mm-Si-Tech-Silicone-Wiper-Blade.aspx",
+    "terms": "https://www.piaa.com/",
+    "permission": "owner-approved 2027-01-01, permission not confirmed",
+    "shows": "one beam wiper blade, whole, on white",
+    "checked": "2027-01-01"
+  },
+  "pin_photo": {
     "file": "brand/photos/topic-rain-on-glass.jpg",
     "kind": "licensed",
     "subject": "topic",

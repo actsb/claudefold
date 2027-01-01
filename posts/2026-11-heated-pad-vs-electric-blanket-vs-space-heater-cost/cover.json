@@ -24,6 +24,17 @@
     "sunbeam-pad"
   ],
   "cover_photo": {
+    "file": "brand/photos/pelonis-ho-0279.jpg",
+    "kind": "brand",
+    "subject": "product",
+    "credit": "Pelonis",
+    "source": "https://us.pelonis.com/shop/1500-watt-oil-filled-radiant-electric-space-heater-with-thermostat/",
+    "terms": "https://us.pelonis.com/",
+    "permission": "owner-approved 2027-01-01, permission not confirmed",
+    "shows": "black oil-filled radiator, whole, on white",
+    "checked": "2027-01-01"
+  },
+  "pin_photo": {
     "file": "brand/photos/topic-ceramic-space-heater.jpg",
     "kind": "licensed",
     "subject": "topic",

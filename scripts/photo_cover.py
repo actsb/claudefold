@@ -11,7 +11,10 @@ The picture comes from cover.json's "cover_photo" when set:
    "focus": [0.5, 0.5]}                          # optional: the point the crop keeps, as fractions of width and height
 else the hero card's photo, else the first card with a photo cleared for social use (product_photos.py). With no such photo
 the build stops: find an openly licensed photo first (daily/README.md section 0, "Images"). Photos the owner approved
-without a confirmed permission are for post bodies only and are never picked here.
+without a confirmed permission are for post bodies only and are never picked here, with one exception: the five guides in
+OWNER_COVERS (the owner's decision card, January 1, 2027 15:29 KST: the maker's official photo as the cover). There
+"cover_photo" carries "permission": "owner-approved 2027-01-01, permission not confirmed" and "pin_photo" keeps the
+openly licensed topic photo for the Pinterest pin, which the approval does not cover.
 
 The cover carries no title (the theme prints it beside the picture and crops from the center), only a small credit line."""
 import base64, hashlib, html, io, json, pathlib, sys
@@ -23,6 +26,14 @@ REAL = ROOT / "brand" / "real-covers.json"
 NAVY, GREEN = (27, 42, 65), (20, 108, 67)
 FONTS = {False: ("arial.ttf", "DejaVuSans.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "/System/Library/Fonts/Supplemental/Arial.ttf"),
          True: ("arialbd.ttf", "DejaVuSans-Bold.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "/System/Library/Fonts/Supplemental/Arial Bold.ttf")}
+
+
+OWNER_COVERS = {      # the owner approved exactly these five; adding one needs the owner's own approval
+    "2026-10-furhaven-orthopedic-dog-bed",                                  # Furhaven
+    "2026-12-bissell-little-green-vs-hoover-cleanslate-vs-spotclean-pro",   # Hoover CleanSlate Pet
+    "2026-12-winter-wiper-blades-how-long-they-last",                       # PIAA
+    "2026-11-heated-pad-vs-electric-blanket-vs-space-heater-cost",          # Pelonis
+    "2026-10-o-cedar-easywring-spin-mop"}                                   # O-Cedar
 
 
 class NoRealPhoto(SystemExit):
@@ -39,12 +50,12 @@ def font(size, bold=False):
     return ImageFont.load_default(size)
 
 
-def pick(d):
-    """The photo for the cover: (dict, path). Raises NoRealPhoto when the post has none we may use."""
+def pick(d, key="cover_photo"):
+    """The photo for the cover (key="pin_photo": for the pin): (dict, path). Raises NoRealPhoto when the post has none we may use."""
     d = pathlib.Path(d)
     cfg = json.loads((d / "cover.json").read_text(encoding="utf-8")) if (d / "cover.json").exists() else {}
     cards = json.loads((d / "cards.json").read_text(encoding="utf-8"))["cards"] if (d / "cards.json").exists() else []
-    p = cfg.get("cover_photo")
+    p = cfg.get(key) or cfg.get("cover_photo")
     if p:
         f = ROOT / p["file"] if p["file"].startswith("brand/") else d / p["file"]
         if not f.exists():
@@ -52,7 +63,10 @@ def pick(d):
         if p.get("kind") not in ("own", "licensed", "brand") or p.get("subject") not in ("product", "topic") or \
                 (p["kind"] != "own" and not all(p.get(k) for k in ("credit", "source", "terms"))):
             raise NoRealPhoto(f"NO REAL PHOTO for {d.name}: cover_photo needs kind, subject, credit, source and terms")
-        if p.get("ai") or p.get("permission") == "not confirmed":
+        unconfirmed = "not confirmed" in str(p.get("permission", ""))
+        if unconfirmed and not p.get("ai") and key == "cover_photo" and d.name in OWNER_COVERS and cfg.get("pin_photo"):
+            return p, f
+        if p.get("ai") or unconfirmed:
             raise NoRealPhoto(f"NO REAL PHOTO for {d.name}: AI-made pictures and photos without a confirmed permission are not allowed on covers")
         return p, f
     hero = [c for c in cards if c["id"] == cfg.get("hero")]
@@ -160,6 +174,9 @@ def write(d):
     # older live posts link thumb.svg: the same photo inside an SVG wrapper, so they show it without being republished
     (out / "thumb.svg").write_bytes(('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400"><image width="600" height="400" href="data:image/jpeg;base64,'
                                      + base64.b64encode(b.getvalue()).decode() + '"/></svg>\n').encode())
+    if cfg.get("pin_photo"):
+        p2, f2 = pick(d, "pin_photo"); im = Image.open(f2).convert("RGB"); focus = p2.get("focus") or cfg.get("cover_focus")
+        line = credit(p2) + (". Topic photo, not a product in this guide" if p2["subject"] == "topic" else "")
     pin(im, cfg, line, focus).quantize(256, dither=Image.Dither.FLOYDSTEINBERG).save(out / "pin.png", optimize=True)
     for old in ("cover.svg", "cover.png", "pin.svg", "thumb.png"):      # the drawn versions
         (out / old).unlink(missing_ok=True)
