@@ -11,7 +11,8 @@ A card in cards.json may carry a photo we are allowed to publish:
             "checked": "2026-10-23"}
 Amazon product images are never downloaded, stored, cropped or hosted here (Associates Program Policies, IP License 2(h)
 and Participation Requirement 6(a)); once the Creators API opens they may be shown only as live API links (the plan's
-phase 2). When a product has no allowed photo, it gets a plain name tile, not a drawing pretending to be the product.
+phase 2). When a product has no allowed photo, its card shows no picture at all: no drawing, no name tile
+(owner, December 31, 2026).
 
   python3 scripts/product_photos.py posts/<dir>     # shrink photos to 1400 px, strip metadata, report what is missing
 """
@@ -66,37 +67,28 @@ def credit_svg(text):
     return f'<text x="578" y="397" text-anchor="end" font-size="10" fill="#8a8a8a">{esc(text[:110])}</text>'
 
 
-def card_svg(d, c, chip_w, chip, short):
-    """The 600x400 card picture with the photo contained (never cropped), the chip and name, and the credit."""
+def size(d, p):
+    from PIL import Image
+    with Image.open(path(d, p)) as im:
+        return im.size
+
+
+def figure(d, c, p):
+    """The photo whole on white, with its credit below. Plain <img>: search engines and screen readers read it."""
+    w, h = size(d, p)
+    return (f'<img src="{esc(url(d, p))}" alt="{esc(c["name"])}" width="{w}" height="{h}" loading="lazy" '
+            'style="display:block;width:100%;height:auto;max-height:320px;object-fit:contain;background:#fff;border-radius:10px;">'
+            f'<div class="vp-credit" style="font-size:11px;line-height:1.4;color:#767676;margin-top:4px;text-align:right;">{esc(credit_text(p))}</div>')
+
+
+def thumb(d, c):
+    """The photo for a small link card, or "" (the card then shows no picture box)."""
     p = photo(d, c)
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="{esc(c["name"])} ({esc(credit_text(p).lower())})">
-<rect width="600" height="400" rx="18" fill="#ffffff"/>
-<image href="{esc(url(d, p))}" x="40" y="54" width="520" height="300" preserveAspectRatio="xMidYMid meet"/>
-<g font-family="{FONT}">
-<rect x="18" y="18" width="{chip_w}" height="28" rx="14" fill="{NAVY}"/>
-<text x="{18 + chip_w/2}" y="37" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">{esc(chip)}</text>
-<text x="22" y="380" font-size="22" font-weight="700" fill="{NAVY}">{esc(short)}</text>
-{credit_svg(credit_text(p))}
-</g>
-</svg>
-'''
-
-
-def tile(uid, label):
-    """No allowed photo yet: a plain tile with the product's name (600x400 coordinates), never a pretend product."""
-    words, lines, cur = str(label).split(), [], ""
-    for w in words:
-        if len(cur) + len(w) + 1 > 18 and cur:
-            lines.append(cur); cur = w
-        else:
-            cur = (cur + " " + w).strip()
-    lines.append(cur)
-    lines = lines[:3]
-    y0 = 200 - (len(lines) - 1) * 26
-    text = "".join(f'<text x="300" y="{y0 + i * 52}" text-anchor="middle" font-size="40" font-weight="800" fill="{NAVY}">{esc(l)}</text>' for i, l in enumerate(lines))
-    return (f'<rect x="60" y="60" width="480" height="280" rx="28" fill="#F4F2EC"/>'
-            f'<rect x="60" y="60" width="480" height="280" rx="28" fill="none" stroke="#E3E1DB" stroke-width="2"/>'
-            f'<g font-family="{FONT}">{text}</g>')
+    if not p:
+        return ""
+    w, h = size(d, p)
+    return (f'<img src="{esc(url(d, p))}" alt="" width="{w}" height="{h}" loading="lazy" style="display:block;width:100%;height:100%;'
+            'object-fit:contain;border:0;margin:0;padding:0;box-shadow:none;border-radius:0;background:#fff;">')
 
 
 def image_credits(d, cards):
@@ -110,7 +102,7 @@ def image_credits(d, cards):
             lic = (f' (<a href="{esc(p["terms"])}" rel="nofollow noopener" target="_blank">license</a>)'
                    if "creativecommons.org" in (p.get("terms") or "") else "")
             out.append(f'<a href="{esc(p.get("source") or p["terms"])}" rel="nofollow noopener" target="_blank">{esc(label)}</a>{lic}')
-    return ("Image credits: product photos from " + "; ".join(out) + ", used under their press terms or Creative Commons licenses.") if out else ""
+    return ("Image credits: product photos from " + "; ".join(out) + ". Creative Commons photos are used under the licenses named. The other photos are the makers' own press photos; all rights stay with them.") if out else ""
 
 
 def main(post_dir):
@@ -129,7 +121,7 @@ def main(post_dir):
                 out = f.with_suffix(".jpg"); im.save(out, "JPEG", quality=85, optimize=True)
                 if out != f:
                     f.unlink(); p["file"] = (out.relative_to(ROOT) if p["file"].startswith("brand/") else out.relative_to(d)).as_posix(); renamed = True
-        status = "ok" if photo(d, c) else ("photo listed but not usable (file, credit, terms or uses missing)" if p else "no photo: name tile")
+        status = "ok" if photo(d, c) else ("photo listed but not usable (file, credit, terms or uses missing)" if p else "no photo: the card shows no picture")
         print(f"  {c['id']}: {status}")
     if renamed:
         (d / "cards.json").write_text(json.dumps(spec, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

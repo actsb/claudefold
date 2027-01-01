@@ -17,7 +17,7 @@ Six days is enough to see Ephesus, Pamukkale, Antalya, Cappadocia and Istanbul, 
 
 The times are gaps between our photos, so they include stops. This is a tour-group pace. Treat it as the minimum.
 
-!fig route | Schematic route map: Ephesus, Pamukkale, Antalya, Cappadocia by bus, then a flight to Istanbul | Three long bus legs and one flight. The ride to Kayseri airport isn't drawn, and positions are approximate.
+!fig route | Schematic route map: Ephesus, Pamukkale, Antalya, Cappadocia by bus, then a flight to Istanbul | Three long bus legs and one flight.
 
 ## Do Americans need a visa for Turkey?
 No, not for a vacation. US citizens with an ordinary passport can stay up to 90 days in any 180 without a visa, and the old e-visa is no longer needed ([Turkish foreign ministry](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa)). Your passport must be valid for at least 60 days beyond your permitted stay; the ministry suggests six months.

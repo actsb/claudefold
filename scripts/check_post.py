@@ -29,6 +29,41 @@ AMAZON_WARN = [
     ("Amazon rank or badge claim: prefer 'our top pick'", r"\bAmazon's\s+(?:#|No\.\s?)1\b|#1\s+(?:on|at)\s+Amazon\b|\bAmazon's\s+Choice\b|\bNo\.\s?1\s+(?:in|spot in)\s+Amazon|\bAmazon's\s+best[- ]selling\b"),
 ]
 
+FROZEN_UNTIL = "2027-01-16"      # ten posts in an index test keep their old HTML until this date; every other post is checked
+FROZEN = {"2026-11-tvs-with-the-fewest-ai-features", "2026-11-video-doorbells-without-a-subscription", "2026-11-heated-pad-vs-electric-blanket-vs-space-heater-cost",
+          "2026-12-humidifier-distilled-water-monthly-cost", "2026-11-kitchenaid-classic-vs-artisan-vs-artisan-mini", "2026-11-ninja-creami-vs-deluxe-vs-swirl",
+          "2026-12-sad-lamp-10000-lux-distance", "2026-12-bissell-little-green-vs-hoover-cleanslate-vs-spotclean-pro", "2026-12-power-bank-recalls-airline-rules-2026",
+          "2026-11-rechargeable-hand-warmer-recalls-2026"}
+PAGES = "https://actsb.github.io/claudefold/"
+
+
+def drawn(raw, slug=""):
+    """Everything drawn in a page (owner, December 31, 2026: real photos only, never a drawing). Small icons (viewBox up to
+    64 wide) and the YouTube Short embed are fine; a cover, pin or guide thumbnail must be in brand/real-covers.json."""
+    import json
+    root = pathlib.Path(__file__).resolve().parent.parent; out = []
+    real = json.loads((root / "brand" / "real-covers.json").read_text(encoding="utf-8")).get("covers", {})
+    for m in re.finditer(r"<svg\b[^>]*>.*?</svg>", raw, flags=re.S):
+        vb = re.search(r'viewBox="[\d.\-]+ [\d.\-]+ ([\d.]+)', m.group(0)); width = float(vb.group(1)) if vb else 999
+        if width > 64:
+            label = re.search(r'aria-label="([^"]*)"', m.group(0)); label = html.unescape(label.group(1))[:70] if label else f"{width:.0f} wide"
+            photo = "<image " in m.group(0) and "product render" not in label and "/photos/" in m.group(0)
+            out.append(("photo in an SVG frame with drawn labels" if photo else "drawing or name tile (inline SVG)", label))
+    for cls, what in (("vp-strip", "story strip"), ("vp-host\"", "host illustration"), ("vp-toon\"", "comic"), ("vp-figure", "infographic")):
+        if f'class="{cls}' in raw: out.append((what, f"class {cls.strip(chr(34))}"))
+    for tag in re.findall(r"<(?:img|video)\b[^>]*>", raw):
+        src = re.search(r'\b(?:src|poster)="([^"]+)"', tag); src = src.group(1).split("?")[0] if src else ""
+        if src.startswith("data:") or not src: continue           # the embedded pin: checked through its repo file
+        rel = src.replace(PAGES, "")
+        cov = re.match(r"(posts/[^/]+)/images/(?:cover|thumb|pin)(?:-\d+)?\.\w+$", rel)
+        if "/toon/" in rel or re.search(r"shorts/[\w-]*thumb", rel): out.append(("comic art", rel))
+        elif cov and cov.group(1) not in real and not (root / cov.group(1) / "src" / "post.txt").exists(): out.append(("cover, pin or thumbnail that is not a real photo", rel))
+        elif re.search(r"/images/(?:cards|strips)/|/images/(?!cover|thumb|pin|photos/)[\w-]+\.(?:svg|png)$", rel): out.append(("drawn picture", rel))
+    for pat in (r"illustrated persona", r"Skip the comic", r"Read the comic", r"[Ii]llustrations (?:and the comic )?are ours", r"comic(?:&rsquo;|')s (?:art|characters)", r"shown as name tiles"):
+        for m in re.finditer(pat, raw): out.append(("leftover sentence about drawings", m.group(0)))
+    return out
+
+
 class Balance(HTMLParser):
     def __init__(self):
         super().__init__(); self.stack=[]; self.errors=[]
@@ -87,6 +122,12 @@ def main(path):
     if re.search(r"/home/user/|home%2Fuser", raw): fails.append("an absolute container path leaked into a URL")
     if re.search(r'class="vp-imgslot"|IMAGE SLOT', raw): fails.append("a visible placeholder box (vp-imgslot / IMAGE SLOT) would show on the live page")
     if re.search(r"\bWRITE\b", re.sub(r"<!--.*?-->", " ", raw, flags=re.S)): fails.append("an unfinished WRITE marker would show on the live page")
+    slug = pathlib.Path(path).resolve().parent.name
+    pics = drawn(raw, slug)
+    if pics and slug in FROZEN and __import__("datetime").date.today().isoformat() <= FROZEN_UNTIL:
+        print(f"NOTE: {len(pics)} drawn pictures stay until {FROZEN_UNTIL} (index-test post)")
+    else:
+        for what, where in pics[:8]: fails.append(f"no drawings in posts ({what}): {where}")
     for f in fails: print("FAIL:", f)
     print("RESULT:", "FAIL" if fails else "PASS")
     sys.exit(1 if fails else 0)

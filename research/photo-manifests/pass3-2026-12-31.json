@@ -853,8 +853,8 @@
  },
  {
   "product": "Google Pixel 11 Pro (256 GB, unlocked)",
-  "status": "held",
-  "file": "",
+  "status": "owner-approved",
+  "file": "brand/photos/google-pixel-11-pro.jpg",
   "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Pixel-11ProXL_Family-Shot.width-2000.format-webp.webp",
   "source": "https://blog.google/products-and-platforms/devices/pixel/google-pixel-11-pro-xl/",
   "credit": "Source: Google.",
@@ -870,12 +870,13 @@
     "posts/2026-11-pixel-galaxy-black-friday-ai-subscription-bundles",
     "pixel-11-pro"
    ]
-  ]
+  ],
+  "permission": "owner-approved 2026-12-31, permission not confirmed. Verdict Picks post bodies only: no covers, no pins, no other site."
  },
  {
   "product": "Google Pixel 11 (256 GB, unlocked)",
-  "status": "held",
-  "file": "",
+  "status": "owner-approved",
+  "file": "brand/photos/google-pixel-11.jpg",
   "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Pixel_11_Family_Shot.width-2000.format-webp.webp",
   "source": "https://blog.google/products-and-platforms/devices/pixel/google-pixel-11-pro-xl/",
   "credit": "Source: Google.",
@@ -891,7 +892,8 @@
     "posts/2026-11-pixel-galaxy-black-friday-ai-subscription-bundles",
     "pixel-11"
    ]
-  ]
+  ],
+  "permission": "owner-approved 2026-12-31, permission not confirmed. Verdict Picks post bodies only: no covers, no pins, no other site."
  },
  {
   "product": "Kindle Paperwhite (2026, 16 GB)",
@@ -1000,8 +1002,8 @@
  },
  {
   "product": "Sonos Era 100 SL",
-  "status": "held",
-  "file": "",
+  "status": "owner-approved",
+  "file": "brand/photos/sonos-era-100-sl.jpg",
   "image_url": "https://d21buns5ku92am.cloudfront.net/70256/images/660862-Sonos%20Era%20100%20SL%20-%203q%20Hero%20White-b1f04a-original-1773118753.JPG",
   "source": "https://newsroom.sonos.com/en/assets/239412",
   "credit": "Sonos media kit",
@@ -1017,12 +1019,13 @@
     "posts/2026-11-smart-speakers-alexa-plus-cost-and-alternatives",
     "sonos-era-100-sl"
    ]
-  ]
+  ],
+  "permission": "owner-approved 2026-12-31, permission not confirmed. Verdict Picks post bodies only: no covers, no pins, no other site."
  },
  {
   "product": "Sonos Era 100",
-  "status": "held",
-  "file": "",
+  "status": "owner-approved",
+  "file": "brand/photos/sonos-era-100.jpg",
   "image_url": "https://d21buns5ku92am.cloudfront.net/70256/images/621715-era-100-hero-front-black-3c7598-original-1761219101.jpg",
   "source": "https://newsroom.sonos.com/en/assets/237147",
   "credit": "Sonos media kit",
@@ -1038,7 +1041,8 @@
     "posts/2026-11-smart-speakers-alexa-plus-cost-and-alternatives",
     "sonos-era-100"
    ]
-  ]
+  ],
+  "permission": "owner-approved 2026-12-31, permission not confirmed. Verdict Picks post bodies only: no covers, no pins, no other site."
  },
  {
   "product": "Sony Bravia 7 II 55-inch (K55XR70M2)",
@@ -1063,8 +1067,8 @@
  },
  {
   "product": "Sony WF-1000XM6",
-  "status": "held",
-  "file": "",
+  "status": "owner-approved",
+  "file": "brand/photos/sony-wf-1000xm6.jpg",
   "image_url": "https://mma.prnewswire.com/media/2902657/WF_1000XM6_Silver_CaseOpen2_Mid.jpg?p=original",
   "source": "https://www.prnewswire.com/news-releases/sony-electronics-launches-wf-1000xm6-truly-wireless-earbuds--the-best-noise-canceling1-with-premium-sound-302685878.html",
   "credit": "Sony Electronics / PRNewsfoto",
@@ -1077,10 +1081,23 @@
   "notes": "Image: Silver earbuds with open charging case, one bud floating above, white background. Quote is from the PR Newswire \"you will not\" list; no permission in the release. Sony press centre returned 403. Commons searched again (two queries): zero results.",
   "cards": [
    [
+    "posts/2026-09-best-wireless-earbuds",
+    "xm6"
+   ],
+   [
+    "posts/2026-09-prime-big-deal-days-2026",
+    "xm6"
+   ],
+   [
+    "posts/2026-10-black-friday-tech-car",
+    "xm6"
+   ],
+   [
     "posts/2026-11-black-friday-vs-cyber-monday-2026-which-day",
     "xm6"
    ]
-  ]
+  ],
+  "permission": "owner-approved 2026-12-31, permission not confirmed. Verdict Picks post bodies only: no covers, no pins, no other site."
  },
  {
   "product": "Hisense 75-inch H5 Roku TV (75H5R1)",
@@ -1807,12 +1824,12 @@
  },
  {
   "product": "Fanttik X8 Apex (built-in battery, 150 psi)",
-  "status": "held",
-  "file": "",
+  "status": "owner-approved",
+  "file": "brand/photos/fanttik-x8-apex.jpg",
   "image_url": "https://mma.prnewswire.com/media/1708273/X8_apex_pic.jpg?p=original",
   "source": "https://www.prnewswire.com/news-releases/fanttik-x8-apex-tire-inflator-enables-raging-inflation-speed-anytime-anywhere-301444907.html",
   "credit": "Fanttik press image via PR Newswire",
-  "terms": "",
+  "terms": "https://www.prnewswire.com/news-releases/fanttik-x8-apex-tire-inflator-enables-raging-inflation-speed-anytime-anywhere-301444907.html",
   "terms_quote": "none stated",
   "uses": [
    "web"
@@ -1821,10 +1838,15 @@
   "notes": "Image: Hands holding a black inflator with the yellow Fanttik logo, digital display and yellow-ringed round control pad, hose attached to a truck wheel. 1080x566. Model name is not legible on the unit; identified from the X8 APEX launch release and the matching control layout. Launch release on PR Newswire; page states no reuse permission; no Fanttik press room found (/pages/press and /pages/media-kit 404). Alternative file x8apex-alt-aventon.jpg (1500x1500, flat lay) is the Aventon co-branded edition from https://www.prnewswire.com/news-releases/aventon-and-fanttik-launch-x8-apex-inflator-301563822.html, also held.",
   "cards": [
    [
+    "posts/2026-10-gifts-car-lovers",
+    "x8apex"
+   ],
+   [
     "posts/2026-10-tire-inflator",
     "x8apex"
    ]
-  ]
+  ],
+  "permission": "owner-approved 2026-12-31, permission not confirmed. Verdict Picks post bodies only: no covers, no pins, no other site."
  },
  {
   "product": "Milwaukee M18 inflator 2848-20 (tool only)",
@@ -2337,8 +2359,8 @@
  },
  {
   "product": "Cosori TurboBlaze 6-Quart (CAF-DC601)",
-  "status": "held",
-  "file": "",
+  "status": "owner-approved",
+  "file": "brand/photos/cosori-turboblaze-6-quart.jpg",
   "image_url": "https://mma.prnewswire.com/media/2251496/COSORI_6_Quart_TurboBlaze_Air_Fryer.jpg",
   "source": "https://www.prnewswire.com/news-releases/cosori-unveils-the-next-generation-6-quart-turboblaze-air-fryer-301961219.html",
   "credit": "COSORI press image (PRNewswire)",
@@ -2354,7 +2376,8 @@
     "posts/2026-12-air-fryer-recalls-2026",
     "cosori-turboblaze"
    ]
-  ]
+  ],
+  "permission": "owner-approved 2026-12-31, permission not confirmed. Verdict Picks post bodies only: no covers, no pins, no other site."
  },
  {
   "product": "Cuisinart ClearView 4-qt Glass Basket Air Fryer (AFC-4)",
@@ -2418,5 +2441,190 @@
     "ninja-af101"
    ]
   ]
+ },
+ {
+  "product": "Oakley Meta Vanguard",
+  "cards": [
+   [
+    "posts/2026-09-best-smart-glasses",
+    "vanguard"
+   ]
+  ],
+  "status": "owner-approved",
+  "file": "brand/photos/oakley-meta-vanguard.jpg",
+  "kind": "brand",
+  "credit": "Oakley / EssilorLuxottica press image",
+  "source": "https://oakley-media-hub.prezly.com/essilorluxottica-and-meta-build-on-their-successful-partnershipwith-new-ai-glasses-that-offer-a-glimpse-into-the-future",
+  "image_url": "https://cdn.assets.prezly.com/71449d4d-b886-4b15-9ba9-61cf648a8c89/-/preview/-/format/auto/6.%20OAKLEY%20META%20VANGUARD%20BLACK%2024K%20PRIZM.png",
+  "terms": "https://oakley-media-hub.prezly.com/",
+  "terms_quote": "none stated",
+  "uses": [
+   "web"
+  ],
+  "checked": "2026-12-31",
+  "notes": "Held: no usage terms stated. Oakley's official media hub (Prezly, run by Oakley/EssilorLuxottica) has clean white-background studio shots under 'Download assets': 'OAKLEY META VANGUARD BLACK W/ PRIZM 24K' (linked above, 1638x2048 PNG preview), 'MATTE WHITE W/ PRIZM BLACK', 'MATTE WHITE W/ PRIZM SAPPHIRE' and 'MATTE BLACK W/ PRIZM ROAD', plus a 60 MB ZIP (https://cdn.assets.prezly.com/c58cedd4-ff3f-4b61-9b04-1eff6b482392/-/inline/no/OAKLEY%20META%20VANGUARD%20IMAGES.zip). But neither the release page nor the hub homepage states any usage terms or credit line, and Meta's version of the same launch is editorial/non-commercial only (see tech.json). Not saved to brand/photos. Card names no colour. To clear: email Oakley Global PR (Claire.Barry@luxottica.com, Linda.Andreoli@luxottica.com) or media@essilorluxottica.com and ask for written OK to use the studio shots on a monetized affiliate blog.",
+  "permission": "owner-approved 2026-12-31, permission not confirmed. Verdict Picks post bodies only: no covers, no pins, no other site."
+ },
+ {
+  "product": "Levoit Core 300 (plain model; shown for the Core 300-P)",
+  "status": "ok",
+  "file": "brand/photos/levoit-core-300.jpg",
+  "kind": "brand",
+  "credit": "Photo: Home Air Quality Guides, CC BY-SA 2.0, Wikimedia Commons (Levoit Core 300, rotated)",
+  "source": "https://commons.wikimedia.org/wiki/File:Air_Purifier_(Levoit_Core_300)_(49317752928).jpg",
+  "terms": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "uses": [
+   "web",
+   "social"
+  ],
+  "checked": "2026-12-31",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Air_Purifier_%28Levoit_Core_300%29_%2849317752928%29.jpg",
+  "terms_quote": "Creative Commons Attribution-Share Alike 2.0 Generic",
+  "notes": "Openly licensed; the credit names the plain Core 300. Rotated upright, no other change.",
+  "cards": [
+   [
+    "posts/2026-09-levoit-core-300p-air-purifier",
+    "levoit300"
+   ],
+   [
+    "posts/2026-10-black-friday-home-kitchen",
+    "levoit300"
+   ]
+  ]
+ },
+ {
+  "product": "Dyson V8 cordless stick vacuum",
+  "status": "ok",
+  "file": "brand/photos/dyson-v8.jpg",
+  "kind": "brand",
+  "credit": "Dyson V8 shown. Photo: Your Best Digs, CC BY 2.0, Wikimedia Commons",
+  "source": "https://commons.wikimedia.org/wiki/File:Dyson_V8_handstick_vacuum.jpg",
+  "terms": "https://creativecommons.org/licenses/by/2.0/",
+  "uses": [
+   "web",
+   "social"
+  ],
+  "checked": "2026-12-31",
+  "image_url": "https://commons.wikimedia.org/wiki/File:Dyson_V8_handstick_vacuum.jpg",
+  "terms_quote": "Creative Commons Attribution 2.0 Generic",
+  "notes": "Head and wand on a red rug, no people. Openly licensed.",
+  "cards": [
+   [
+    "posts/2026-10-black-friday-home-kitchen",
+    "stick-vac"
+   ]
+  ]
+ },
+ {
+  "product": "Hamilton Beach Temp Tracker slow cooker",
+  "status": "none",
+  "notes": "Commons has Hamilton_Beach_slow_cooker_with_thermometer.jpg (CC BY 2.0), but its page says model 33969, a different model. Not used.",
+  "cards": []
+ },
+ {
+  "product": "Anker SOLIX C1000 Gen 2",
+  "status": "held",
+  "source": "https://www.globenewswire.com/news-release/2025/08/19/3135729/0/en/anker-launches-solix-c1000-gen-2-its-most-versatile-compact-power-station-yet.html",
+  "terms": "https://www.ankersolix.com/policies/terms-of-service",
+  "terms_quote": "",
+  "checked": "2026-12-31",
+  "notes": "Found in a second search on December 31, 2026. Not used: the maker's own terms bar republishing its material.",
+  "cards": []
+ },
+ {
+  "product": "Bluetti Elite 200 V2",
+  "status": "held",
+  "source": "https://www.einpresswire.com/article/796589627/",
+  "terms": "https://www.bluettipower.com/policies/terms-of-service",
+  "terms_quote": "",
+  "checked": "2026-12-31",
+  "notes": "Found in a second search on December 31, 2026. Not used: the maker's own terms bar reproduction without written permission.",
+  "cards": []
+ },
+ {
+  "product": "Bluetti Elite 30 V2",
+  "status": "held",
+  "source": "https://www.einpresswire.com/article/836113702/",
+  "terms": "https://www.bluettipower.com/policies/terms-of-service",
+  "terms_quote": "",
+  "checked": "2026-12-31",
+  "notes": "Found in a second search on December 31, 2026. Not used: the maker's own terms bar reproduction without written permission.",
+  "cards": []
+ },
+ {
+  "product": "Roborock Qrevo Curv 2 Flow",
+  "status": "held",
+  "source": "https://prtimes.jp/main/html/rd/p/000000109.000085581.html",
+  "terms": "https://us.roborock.com/pages/user-agreement",
+  "terms_quote": "",
+  "checked": "2026-12-31",
+  "notes": "Found in a second search on December 31, 2026. Not used: the maker's user agreement bars commercial use.",
+  "cards": []
+ },
+ {
+  "product": "Technics EAH-AZ100",
+  "status": "held",
+  "source": "https://news.panasonic.com/jp/press/jn250108-1",
+  "terms": "https://holdings.panasonic/global/terms-of-use.html",
+  "terms_quote": "",
+  "checked": "2026-12-31",
+  "notes": "Found in a second search on December 31, 2026. Not used: the terms page could not be read (403).",
+  "cards": []
+ },
+ {
+  "product": "TOTO Washlet S2",
+  "status": "held",
+  "source": "https://www.totousa.com/press/toto-unveils-innovations-at-kbis-2025",
+  "terms": "https://www.totousa.com/terms-and-conditions",
+  "terms_quote": "",
+  "checked": "2026-12-31",
+  "notes": "Found in a second search on December 31, 2026. Not used: the maker's terms bar commercial use without written permission.",
+  "cards": []
+ },
+ {
+  "product": "Jackery Explorer 2000 v2",
+  "status": "held",
+  "source": "https://www.prnewswire.co.uk/news-releases/302374966.html",
+  "terms": "https://uk.jackery.com/policies/terms-of-service",
+  "terms_quote": "",
+  "checked": "2026-12-31",
+  "notes": "Found in a second search on December 31, 2026. Not used: advertising text on the image, UK version, and the maker's terms bar reproduction.",
+  "cards": []
+ },
+ {
+  "product": "Xreal One Pro",
+  "status": "held",
+  "source": "https://www.prnewswire.com/in/news-releases/302484617.html",
+  "terms": "https://us.shop.xreal.com/policies/terms-of-service",
+  "terms_quote": "",
+  "checked": "2026-12-31",
+  "notes": "Found in a second search on December 31, 2026. Not used: labelled One Series only, and the maker's terms bar reproduction.",
+  "cards": []
+ },
+ {
+  "product": "Rokid Glasses",
+  "status": "held",
+  "source": "https://www.prnewswire.com/news-releases/302547511.html",
+  "terms": "https://global.rokid.com/policies/terms-of-service",
+  "terms_quote": "",
+  "checked": "2026-12-31",
+  "notes": "Found in a second search on December 31, 2026. Not used: advertising graphic, and the maker's terms bar reproduction.",
+  "cards": []
+ },
+ {
+  "product": "Even Realities G2",
+  "status": "held",
+  "source": "https://www.prnewswire.com/news-releases/302725570.html",
+  "terms": "",
+  "terms_quote": "",
+  "checked": "2026-12-31",
+  "notes": "Found in a second search on December 31, 2026. Not used: shows one lens with simulated text, not the product.",
+  "cards": []
+ },
+ {
+  "product": "TOPDON BT100, Rain-X Latitude Water Repellency, Dreo Atom One, Roborock Q7 M5+, Dreame L50 Ultra, Viture Luma Pro, Ninja AF141/AF101, REDTIGER F7NP, Bissell Little Green 1400B, Hisense 75H5, LG C6, KOHLER PureWash M300, TUSHY Classic 3.0",
+  "status": "none",
+  "notes": "Second search on December 31, 2026 (maker newsrooms, PR Newswire, GlobeNewswire, web search of Commons and Flickr): no press or openly licensed photo of the exact model.",
+  "cards": []
  }
 ]

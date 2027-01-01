@@ -28,6 +28,18 @@
         "pick": "Era 100 SL in black or white. The \"SL\" is the model without microphones; the plain Era 100 looks the same and has mics.",
         "check": "Sold and shipped by a named retailer or Sonos, not a third-party seller; the box says Era 100 SL; keep the receipt, Sonos gives 30-day returns on its own store.",
         "label": "See today's price"
+      },
+      "photo": {
+        "file": "brand/photos/sonos-era-100-sl.jpg",
+        "kind": "brand",
+        "credit": "Sonos media kit",
+        "source": "https://newsroom.sonos.com/en/assets/239412",
+        "terms": "https://www.sonos.com/en-us/legal/terms-of-use",
+        "uses": [
+          "web"
+        ],
+        "checked": "2026-12-31",
+        "permission": "owner-approved 2026-12-31, permission not confirmed. Verdict Picks post bodies only: no covers, no pins, no other site."
       }
     },
     {
@@ -186,6 +198,18 @@
         "pick": "Era 100 (not the Era 100 Pro, an installer model, and not the SL).",
         "check": "Mic switch on the back; sold by Sonos or a named retailer, not a third-party seller.",
         "label": "See today's price"
+      },
+      "photo": {
+        "file": "brand/photos/sonos-era-100.jpg",
+        "kind": "brand",
+        "credit": "Sonos media kit",
+        "source": "https://newsroom.sonos.com/en/assets/237147",
+        "terms": "https://www.sonos.com/en-us/legal/terms-of-use",
+        "uses": [
+          "web"
+        ],
+        "checked": "2026-12-31",
+        "permission": "owner-approved 2026-12-31, permission not confirmed. Verdict Picks post bodies only: no covers, no pins, no other site."
       }
     }
   ],

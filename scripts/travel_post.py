@@ -64,12 +64,20 @@ def parse(folder):
     head, body = raw.split("\n---\n", 1)
     return dict((k.strip(), v.strip()) for k, v in (l.split(":", 1) for l in head.splitlines() if ":" in l)), body
 
-def figure(folder, name):
-    import cv2, numpy as np, travel_video as T
-    c = json.loads((folder / "src" / f"{name}.json").read_text(encoding="utf-8")); C = T.Canvas("long"); C.card = (0, 0, c.pop("w", 1200), c.pop("h", 720))
-    im = T.card(C, c, 99); a = im[:, :, 3]; ys = np.where(a.max(1) > 0)[0]; im = im[ys[0]:ys[-1] + 1]
-    al = im[:, :, 3:4] / 255.0; rgb = (im[:, :, :3] * al + 255 * (1 - al)).astype("uint8"); out = folder / "images" / f"{name}.png"; out.parent.mkdir(exist_ok=True)
-    cv2.imencode(".png", rgb[:, :, ::-1])[1].tofile(str(out)); return rgb.shape[1], rgb.shape[0]
+def figure_table(folder, name, cap=""):
+    """src/<name>.json as an HTML table: no drawn charts or route pictures in posts (owner, December 31, 2026)."""
+    c = json.loads((folder / "src" / f"{name}.json").read_text(encoding="utf-8")); e = lambda s: html.escape(html.unescape(str(s)), quote=False)
+    if c["kind"] == "route":
+        n = [x[0] for x in c["pts"]]; heads = ["Leg", "Time"]; rows = [[f"{n[l[0]]} to {n[l[1]]}", l[2] or "not timed"] for l in c["legs"]]
+    elif c["kind"] == "bars":
+        clock = all(str(r[2]).startswith("minute ") for r in c["rows"]); heads = ["Point", "On the clock"] if clock else ["Item", c.get("unit_head") or ("Price" if str(c["rows"][0][2]).startswith("$") else "Days" if "days" in str(c["rows"][0][2]) else "Time")]
+        rows = [[str(r[0]).replace("... +", "The two above +" if k == 2 else "All of those +") if str(r[0]).startswith("...") else r[0], r[2]] for k, r in enumerate(c["rows"])]
+    else: raise SystemExit(f"{folder.name}/{name}: no table form for kind {c['kind']}")
+    th = "".join(f'<th style="text-align:left;padding:10px 12px;background:#1B2A41;color:#fff;font-size:16px;">{e(x)}</th>' for x in heads)
+    tb = "".join(f'<tr><td data-col="{e(heads[0])}" style="padding:10px 12px;border-top:1px solid #ddd;font-weight:700;color:#1B2A41;">{e(r[0])}</td><td data-col="{e(heads[1])}" style="padding:10px 12px;border-top:1px solid #ddd;">{e(r[1])}</td></tr>' for r in rows)
+    src = " ".join(x for x in (inline(cap), e(re.sub(r"\s*Schematic:[^.]*\.", "", c.get("source", "")))) if x)
+    return (f'<h3 style="color:#1B2A41;font-size:1.15em;margin:1.2em 0 .4em;">{e(c["title"])}</h3><div class="vp-gridwrap" style="overflow-x:auto;margin:.6em 0 .4em;"><table class="vp-grid" style="width:100%;border-collapse:collapse;font-size:17px;border:1px solid #ddd;"><thead><tr>{th}</tr></thead><tbody>{tb}</tbody></table></div>'
+            f'<p style="font-size:15px;color:#555;margin:0 0 1.2em;">{src}</p>')
 
 def build(folder, preview=False):
     folder = pathlib.Path(folder).resolve(); m, body = parse(folder); slug = folder.name; out, faq, imgs = [], [], []
@@ -87,7 +95,7 @@ def build(folder, preview=False):
         elif l.startswith("!photo "):
             a = [x.strip() for x in l[7:].split("|")]; src = photo_src(a[0], preview); w, h = size(a[0]); imgs.append(src); out.append(fig(src, a[1], a[2] if len(a) > 2 else "", w, h))
         elif l.startswith("!fig "):
-            a = [x.strip() for x in l[5:].split("|")]; w, h = figure(folder, a[0]); src = (folder / "images" / f"{a[0]}.png").as_uri() if preview else f"{PAGES}/posts/{slug}/images/{a[0]}.png"; out.append(fig(src, a[1], a[2] if len(a) > 2 else "", w, h))
+            a = [x.strip() for x in l[5:].split("|")]; out.append(figure_table(folder, a[0], a[2] if len(a) > 2 else ""))
         elif l.startswith("!video "):
             a = [x.strip() for x in l[7:].split("|")]; kind, vid = a[0].split(); v = vids.get(vid, {}).get("video")
             if v:      # the player appears only once the scheduled video is public (its own release time)

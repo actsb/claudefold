@@ -578,7 +578,7 @@ def top_short(key, html):
     e = ids[ep]; vid, n = e["id"], ep[2:]
     title = e.get("title", "")
     ld = {"@context": "https://schema.org", "@type": "VideoObject", "name": f"{title} | Verdict Picks Toon Ep.{n}",
-          "description": e.get("caption") or f"Verdict Picks Toon, Episode {n}: the comic version of this guide.",
+          "description": e.get("caption") or f"Verdict Picks Toon, Episode {n}: this guide in one minute.",
           "thumbnailUrl": f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg", "uploadDate": e.get("uploaded", ids.get("uploaded", "")),
           "embedUrl": f"https://www.youtube.com/embed/{vid}", "contentUrl": f"https://youtube.com/shorts/{vid}"}
     if e.get("seconds"): ld["duration"] = f"PT{int(round(e['seconds']))}S"
@@ -587,7 +587,7 @@ def top_short(key, html):
              f'style="display:block;width:100%;max-width:340px;aspect-ratio:9/16;height:auto;margin:0 auto;border:0;border-radius:12px;background:#000;" '
              f'loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" '
              f'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>'
-             f'<p style="font-size:15px;color:#555;margin:.5em 0 0;">{e.get("caption") or f"Verdict Picks Toon, Episode {n}: the 60-second comic version of this guide."} '
+             f'<p style="font-size:15px;color:#555;margin:.5em 0 0;">{e.get("caption") or f"Verdict Picks Toon, Episode {n}: this guide in 60 seconds."} '
              f'<a href="https://youtube.com/shorts/{vid}">Watch on YouTube</a> (subtitles in 11 languages) · '
              f'<a href="{CHANNEL_SUB}">Subscribe to Prof H Lab</a> · <a href="/p/verdict-picks-toon.html">All episodes</a></p>'
              f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False, separators=(",", ":"))}</script></div>')

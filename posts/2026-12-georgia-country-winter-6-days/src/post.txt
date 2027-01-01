@@ -19,7 +19,7 @@ The times are gaps between our photos, so they include short stops. The 4 hours 
 
 The four-lane Rikoti highway between east and west Georgia opened in full at the end of December 2025 ([Civil Georgia](https://civil.ge/archives/716286)), so your drive may be shorter than ours. Check a map app.
 
-!fig route | Schematic route map: Tbilisi, Mtskheta, Uplistsikhe and Gori, Kutaisi, Batumi, Katskhi Pillar and back to Tbilisi | Our loop as a sketch, not to scale. Leg times are ours, with stops.
+!fig route | Schematic route map: Tbilisi, Mtskheta, Uplistsikhe and Gori, Kutaisi, Batumi, Katskhi Pillar and back to Tbilisi | Our loop. Leg times are ours, with stops.
 
 ## Do Americans need a visa for Georgia?
 No. The State Department says US citizens can stay up to 365 days without one, and that overstays are fined ([travel.state.gov](https://travel.state.gov/en/international-travel/travel-advisories/georgia.html)). Two rules matter more:

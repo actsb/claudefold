@@ -2,7 +2,7 @@
 """Scaffold and build a product-of-the-day post (see daily/README.md).
 
   python3 scripts/daily_post.py new <key>          # daily/queue.json entry → posts/<date>-<slug>/ + publisher entry, SEO config, hub card, promo and pin drafts
-  python3 scripts/daily_post.py build posts/<dir>  # cards, strips, cover, pin, infographics, assemble, SEO layer, build, check, PNGs
+  python3 scripts/daily_post.py build posts/<dir>  # photo cover and pin, comic art for the Short, assemble (figures as tables), SEO layer, build, check
 
 Queue entry (daily/queue.json → "queue": [...]):
   {"key": "lodge-skillet", "slug": "lodge-cast-iron-skillet-2026", "date": "2026-09-27", "status": "queued",
@@ -30,20 +30,6 @@ def run(*cmd, check=True):
         sys.exit(f"FAILED: {' '.join(str(c) for c in cmd)}\n{r.stdout[-600:]}\n{r.stderr[-600:]}")
     return r
 
-def cover_jpeg(src, dst):
-    """cover.png → JPEG that fits 1200×630, white background, no metadata, quality 82: ImageMagick when present, else Pillow
-    (installed on first use, since fresh containers may have neither)."""
-    if shutil.which("convert"):
-        run("convert", src, "-resize", "1200x630", "-background", "white", "-flatten", "-strip", "-quality", "82", dst); return
-    try:
-        from PIL import Image
-    except ImportError:
-        run(sys.executable, "-m", "pip", "install", "--quiet", "pillow")
-        from PIL import Image
-    im = Image.open(src).convert("RGBA"); im.thumbnail((1200, 630), Image.LANCZOS)
-    bg = Image.new("RGB", im.size, "white"); bg.paste(im, mask=im.getchannel("A"))
-    bg.save(dst, "JPEG", quality=82, optimize=True)
-
 def cmd_new(key):
     q = json.loads(QUEUE.read_text(encoding="utf-8"))
     e = next((x for x in q["queue"] if x["key"] == key), None)
@@ -63,7 +49,6 @@ def cmd_new(key):
              "buy_total": "The button shows today's price; as an Amazon Associate we earn from qualifying purchases, and it never changes what you pay.",
              "cards": [{"id": key, "category": e.get("category", "generic"), "name": e["name"], "short": e["short"],
                         "badge": "WRITE: category · why it is the value pick", "chip": "WRITE: three spec words",
-                        "art": {"shape": "tile", "label": e["short"]},   # until the card gets a licensed photo (README section 0, Images)
                         "price": "WRITE: a price band, or a non-Amazon price with source and date (never an Amazon price)",
                         "buy_if": "WRITE: who it is for", "skip_if": "WRITE: who should skip it and what to buy instead",
                         "owners": "WRITE: praise / complaints from owner reviews at non-Amazon retailers or forums, with source and date (never Amazon stars, counts or quotes)",
@@ -72,18 +57,12 @@ def cmd_new(key):
     (d / "cards.json").write_text(json.dumps(cards, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     cover = {"hero": key, "title_size": 66, "title": [e["short"] + ":", "WRITE: line two", "WRITE: line three"],
              "subtitle": ["WRITE: one sentence of what the guide answers,", "wrapped at about fifty characters per line,", "three lines at most."],
-             "footer": f"Product of the day · {e['name']} · Verdict Picks", "alt": f"{e['name']}: is it worth it, how to use it, and why Amazon is the place to buy it (Verdict Picks)",
-             "pin": ["WRITE: bullet one", "WRITE: bullet two", "WRITE: bullet three"], "url": url, "style": "bright", "products": [key]}
+             "footer": f"Product of the day · {e['name']} · Verdict Picks", "cover_photo": {"file": "WRITE: brand/photos/<file>.jpg, only when the hero card has no photo with uses \"social\"; else delete this key"},
+             "alt": f"{e['name']}: is it worth it, how to use it, and why Amazon is the place to buy it (Verdict Picks)",
+             "pin": ["WRITE: bullet one", "WRITE: bullet two", "WRITE: bullet three"], "url": url, "products": [key]}
     (d / "cover.json").write_text(json.dumps(cover, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    strips = {"strips": [{"id": "in-real-life", "card": key, "title": f"A day with the {e['short']} — in real life",
-                          "panels": [{"glyph": "clock", "head": "WRITE", "text": "WRITE", "host": {"pose": "present"}},
-                                     {"glyph": "check", "product": True, "head": "WRITE", "text": "WRITE"},
-                                     {"glyph": "warning", "head": "WRITE", "text": "WRITE"},
-                                     {"glyph": "sun", "head": "WRITE", "text": "WRITE", "host": {"pose": "thumbsup"}}]}]}
-    (d / "strips.json").write_text(json.dumps(strips, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    infos = [{"type": "steps", "name": "howto", "title": f"The {e['short']} in five minutes", "sub": "WRITE: what the steps get you", "footer": "WRITE: source (the manual, the brand's page)",
-              "items": [{"head": "WRITE", "body": "WRITE"} for _ in range(6)]},
-             {"type": "stores", "name": "stores", "title": "Where to buy it, and why Amazon usually wins", "sub": "WRITE: month, what was compared", "footer": "Prices and policies as seen in the month of writing; the buttons show today's.",
+    # comparison data the assembler writes as HTML tables (scripts/plain_facts.py), never as a picture
+    infos = [{"type": "stores", "name": "stores", "title": "Where to buy it, and why Amazon usually wins", "sub": "WRITE: month, what was compared", "footer": "Prices and policies as seen in the month of writing; the buttons show today's.",
               "rows": [{"store": "Amazon", "price": "WRITE", "ship": "WRITE", "returns": "WRITE", "note": "WRITE", "verdict": "win"},
                        {"store": "Walmart", "price": "WRITE", "ship": "WRITE", "returns": "WRITE", "note": "WRITE", "verdict": "ok"},
                        {"store": "Target", "price": "WRITE", "ship": "WRITE", "returns": "WRITE", "note": "WRITE", "verdict": "ok"},
@@ -134,7 +113,7 @@ def cmd_new(key):
     hub.write_text(h.replace(anchor, anchor + line, 1), encoding="utf-8")
     kind = "buying guide" if roundup else "product of the day"
     (ROOT / "promo").mkdir(exist_ok=True)
-    (ROOT / "promo" / f"{date}-{e['slug']}.md").write_text(f"# Promotion kit — {e['name']} ({kind}, {long_date})\n\nPost: {url}\nCover: `{d.relative_to(ROOT)}/images/cover.png` · Pin: `images/pin.png` · Share: `images/howto.png`, `images/stores.png`, `images/strips/in-real-life.png`\n\nDisclosure on every social post: \"Amazon links in the guide are paid links.\"\n\n## Pinterest (day 1)\nWRITE\n\n## X / Threads (day 1)\n1. WRITE\n2. WRITE\n\n## Facebook groups (day 2)\nWRITE\n\n## Reddit (comments only, day 3)\nWRITE\n\n## Search and indexing\nSearch Console → URL inspection → Request indexing; set the search description from post-meta.md.\n", encoding="utf-8")
+    (ROOT / "promo" / f"{date}-{e['slug']}.md").write_text(f"# Promotion kit — {e['name']} ({kind}, {long_date})\n\nPost: {url}\nCover: `{d.relative_to(ROOT)}/images/cover.jpg` · Pin: `images/pin.png`\n\nDisclosure on every social post: \"Amazon links in the guide are paid links.\"\n\n## Pinterest (day 1)\nWRITE\n\n## X / Threads (day 1)\n1. WRITE\n2. WRITE\n\n## Facebook groups (day 2)\nWRITE\n\n## Reddit (comments only, day 3)\nWRITE\n\n## Search and indexing\nSearch Console → URL inspection → Request indexing; set the search description from post-meta.md.\n", encoding="utf-8")
     pins = ROOT / "pinterest" / f"pins-{date[:7]}.md"
     if not pins.exists(): pins.write_text(f"# Pinterest pins — {date[:7]}\n\nBoard: Best of Amazon 2026 (plus the category board named per pin).\n\n"
                                          "**Approval:** a pin goes live only after the owner chooses it (Pinterest's Developer Guidelines). The owner adds "
@@ -142,19 +121,16 @@ def cmd_new(key):
                                          "`pin` with the post link (daily/pinterest-setup.md, step 8). Claude sessions never add the Approved field on their own.\n\n", encoding="utf-8")
     pins.write_text(pins.read_text(encoding="utf-8") + f"## {e['name']} — `{d.relative_to(ROOT)}/images/pin.png`\n\n**Title**\nWRITE\n\n**Description**\nWRITE #amazonfinds\n\n**Link**\n{url}\n\n**Alt text**\nWRITE\n\n---\n\n", encoding="utf-8")
     e["status"] = "writing"; QUEUE.write_text(json.dumps(q, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"scaffolded {d.relative_to(ROOT)} → {url}\nnext: edit cards.json, cover.json, strips.json, infographics.json, src/00-easy.html; then: python3 scripts/daily_post.py build {d.relative_to(ROOT)}")
+    print(f"scaffolded {d.relative_to(ROOT)} → {url}\nnext: edit cards.json, cover.json, infographics.json, src/00-easy.html; then: python3 scripts/daily_post.py build {d.relative_to(ROOT)}")
     if roundup:
         print(f"roundup: write src/00-easy.html on the structure of {model}/src/00-easy.html "
               f"(daily/README.md section 11); research candidates: {e.get('picks', 'see the queue entry')}")
 
 def cmd_build(post_dir):
     d = ROOT / post_dir
-    for s in ("product_cards.py", "story_strip.py", "make_cover.py", "make_pin.py", "daily_infographic.py"):
-        run("python3", ROOT / "scripts" / s, d)
     sys.path.insert(0, str(ROOT / "scripts"))
-    import link_cards
-    link_cards.write_thumb(d)          # images/thumb.svg: this guide's picture on cards elsewhere (More guides, the hub)
-    if (d / "webtoon.json").exists():  # the comic before the picks: SVG slices -> WebP, toon-<id>.json for <!--TOON:id-->
+    run("python3", ROOT / "scripts" / "photo_cover.py", d)   # cover.jpg, pin.png, thumb.jpg + brand/real-covers.json; stops when there is no real photo
+    if (d / "webtoon.json").exists():  # art for the day's Short only; it never goes into the post
         run("python3", ROOT / "scripts" / "webtoon.py", d)
     run("python3", ROOT / "scripts" / "assemble_post.py", d)
     cfg = json.loads((ROOT / "brand" / "seo-configs.json").read_text(encoding="utf-8"))
@@ -164,12 +140,8 @@ def cmd_build(post_dir):
     run("python3", ROOT / "scripts" / "build_post.py", d)
     r = run("python3", ROOT / "scripts" / "check_post.py", d / "post.html", "--min-words", "1500", check=False)
     print(r.stdout.strip().splitlines()[-4:] and "\n".join(r.stdout.strip().splitlines()[-4:]))
-    for sub in ("images", "images/cards", "images/strips"):
-        if (d / sub).exists(): run("node", ROOT / "scripts" / "render_png.mjs", d / sub)
-    if (d / "images" / "cover.png").exists():   # the post's <img> uses cover.jpg: small, crawlable, usable as og:image / image-search source
-        cover_jpeg(d / "images" / "cover.png", d / "images" / "cover.jpg")
     left = re.findall(r"WRITE[^<\"]{0,40}", (d / "post.html").read_text(encoding="utf-8"))
-    print(f"PNGs rendered; unfilled WRITE markers in post.html: {len(left)}")
+    print(f"unfilled WRITE markers in post.html: {len(left)}")
     if r.returncode: sys.exit(1)
 
 if __name__ == "__main__":

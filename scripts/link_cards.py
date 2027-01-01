@@ -62,38 +62,12 @@ def text_of(fragment):
     return html.unescape(re.sub(r"<[^>]+>", "", fragment)).strip()
 
 
-def art_thumb(svg):
-    """A product render as a thumbnail: no chip or name text, scaled to fill its box."""
-    svg = re.sub(r"^<\?xml[^>]*\?>\s*", "", svg.strip())
-    svg = re.sub(r"<g font-family=.*?</g>\s*", "", svg, flags=re.S)
-    return re.sub(r"<svg ", '<svg style="width:100%;height:100%;display:block;" ', svg, count=1)
-
-
 def write_thumb(d):
-    """posts/<dir>/images/thumb.svg: the cover's hero render without text, for guide cards on other pages (~5 KB)."""
-    import json
-    d = pathlib.Path(d)
-    cov = json.loads((d / "cover.json").read_text(encoding="utf-8")) if (d / "cover.json").exists() else {}
-    cards = json.loads((d / "cards.json").read_text(encoding="utf-8"))["cards"] if (d / "cards.json").exists() else []
-    import product_photos
-    for c in [next((c for c in cards if c["id"] == cov.get("hero")), None)]:   # the hero's real photo wins: images/thumb.jpg
-        p = product_photos.photo(d, c) if c else None
-        if p:
-            from PIL import Image
-            im = Image.open(product_photos.path(d, p)).convert("RGB"); im.thumbnail((560, 360))
-            bg = Image.new("RGB", (600, 400), "white"); bg.paste(im, ((600 - im.width) // 2, (400 - im.height) // 2))
-            out = d / "images" / "thumb.jpg"; bg.save(out, "JPEG", quality=82, optimize=True)
-            return out
-    (d / "images" / "thumb.jpg").unlink(missing_ok=True)   # older posts still link thumb.svg, so it is never removed
-    for cid in [cov.get("hero")] + [c["id"] for c in cards]:
-        f = d / "images" / "cards" / f"{cid}.svg"
-        if cid and f.exists():
-            svg = re.sub(r"<g font-family=.*?</g>\s*", "", f.read_text(encoding="utf-8"), flags=re.S)
-            out = d / "images" / "thumb.svg"
-            if not out.exists() or out.read_text(encoding="utf-8") != svg:
-                out.write_text(svg, encoding="utf-8")
-            return out
-    return None
+    """posts/<dir>/images/thumb.jpg comes from the post's real cover photo (scripts/photo_cover.py); nothing is drawn here."""
+    f = pathlib.Path(d) / "images" / "thumb.jpg"
+    if not f.exists():
+        raise SystemExit(f"{d}: no images/thumb.jpg. Run: python3 scripts/photo_cover.py {d} (it needs a real photo, never a drawing)")
+    return f
 
 
 def img_box(inner, w=120, h=80, href=None):

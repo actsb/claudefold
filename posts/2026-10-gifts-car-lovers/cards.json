@@ -95,6 +95,18 @@
         "pick": "Fanttik X8 APEX.",
         "check": "Check the model name; match the kit to the valve types you have; keep a stick gauge as a cross-check.",
         "label": "See today's price"
+      },
+      "photo": {
+        "file": "brand/photos/fanttik-x8-apex.jpg",
+        "kind": "brand",
+        "credit": "Fanttik press image (PR Newswire)",
+        "source": "https://www.prnewswire.com/news-releases/fanttik-x8-apex-tire-inflator-enables-raging-inflation-speed-anytime-anywhere-301444907.html",
+        "terms": "https://www.prnewswire.com/news-releases/fanttik-x8-apex-tire-inflator-enables-raging-inflation-speed-anytime-anywhere-301444907.html",
+        "uses": [
+          "web"
+        ],
+        "checked": "2026-12-31",
+        "permission": "owner-approved 2026-12-31, permission not confirmed. Verdict Picks post bodies only: no covers, no pins, no other site."
       }
     },
     {
