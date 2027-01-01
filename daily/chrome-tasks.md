@@ -373,7 +373,7 @@ YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ →
 
 ## Short ep39 (2026-12-31)
 Uploaded private with a publish time. Studio-only items:
-* **ep39** https://youtu.be/7KwW6MnUUA0, "Cosori & Gourmia Air Fryer Recalls: Flip Yours Over First! 🍟🔥", publishes Jan 1, 2027 18:00 New York.
+* **ep39** https://youtu.be/3p_S0yXfc_E (replaced Jan 1 with the new title and cover; the old 7KwW6MnUUA0 is deleted), "Your Air Fryer Could Be on a Recall List 🍟 Cosori & Gourmia", publishes Jan 1, 2027 18:00 New York.
   * Playlist: Verdict Picks Toon.
   * Related video: Season 6 (https://youtu.be/BjAu3txKrm8).
   * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.
