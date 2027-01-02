@@ -593,7 +593,8 @@
   "url": "https://youtube.com/shorts/3p_S0yXfc_E",
   "uploaded": "2027-01-01",
   "publish_at": "2027-01-01T23:00:00Z",
-  "replaced": "7KwW6MnUUA0"
+  "replaced": "7KwW6MnUUA0",
+  "comment": "UgwlCKnXUcOZN5LGmLZ4AaABAg"
  },
  "ep40": {
   "id": "1EibyxX4x3M",
@@ -620,5 +621,18 @@
   "url": "https://youtube.com/shorts/ySTGhDPZyq8",
   "uploaded": "2027-01-03",
   "publish_at": "2027-01-03T23:00:00Z"
+ },
+ "ep42": {
+  "id": "tJC99BmB7eU",
+  "post": "heated-blanket-recalls",
+  "title": "Your Heated Blanket Could Be a Fire Hazard! 🔥 JKMAX & OCTROT Recalls",
+  "caption": "Verdict Picks Toon, Episode 42: Biscuit Steals the Remote, in 36 seconds.",
+  "seconds": 35.8,
+  "built": "2027-01-02",
+  "plan": "content rules 2026-12-06; moving panels (owner request, 2026-12-30)",
+  "hook_type": "trap",
+  "url": "https://youtube.com/shorts/tJC99BmB7eU",
+  "uploaded": "2027-01-04",
+  "publish_at": "2027-01-04T23:00:00Z"
  }
 }
