@@ -382,7 +382,7 @@ Uploaded private with a publish time. Studio-only items:
 ## Pin the Prof H Lab comment (2027-01-01)
 YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep38 (https://youtu.be/Gz3HE4XcZRQ)
 
-## Google Gemini credits are used up (2027-01-01)
+## Google Gemini credits are used up (2027-01-01): solved, calls work again on 2027-01-02
 Every Gemini call answers HTTP 402, "Your prepayment credits are depleted". Comic art, moving panels, voices and translations need it, so no new Short can be built until credits are added at https://aistudio.google.com/billing. Short ep41 was finished without it: its ten translations were written in the daily session.
 
 ## Shorts ep40 and ep41 (2027-01-01)

@@ -621,5 +621,15 @@
   "url": "https://youtube.com/shorts/ySTGhDPZyq8",
   "uploaded": "2027-01-03",
   "publish_at": "2027-01-03T23:00:00Z"
+ },
+ "ep42": {
+  "id": null,
+  "post": "heated-blanket-recalls",
+  "title": "Your Heated Blanket Could Be a Fire Hazard! 🔥 JKMAX & OCTROT Recalls",
+  "caption": "Verdict Picks Toon, Episode 42: Biscuit Steals the Remote, in 36 seconds.",
+  "seconds": 35.8,
+  "built": "2027-01-02",
+  "plan": "content rules 2026-12-06; moving panels (owner request, 2026-12-30)",
+  "hook_type": "trap"
  }
 }
