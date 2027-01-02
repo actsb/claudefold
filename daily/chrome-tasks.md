@@ -399,3 +399,10 @@ Uploaded private with a publish time. No other video is waiting (ep11 stays on h
 
 ## Pin the Prof H Lab comment (2027-01-02)
 YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep39 (https://youtu.be/3p_S0yXfc_E)
+
+## Short ep42 (2027-01-02)
+Uploaded private with a publish time. No other video is waiting (ep11 stays on hold until the next deal event). Studio-only items:
+* **ep42** https://youtu.be/tJC99BmB7eU, "Your Heated Blanket Could Be a Fire Hazard! 🔥 JKMAX & OCTROT Recalls", publishes Jan 4, 2027 18:00 New York.
+  * Playlist: Verdict Picks Toon.
+  * Related video: Season 6 (https://youtu.be/BjAu3txKrm8).
+  * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.
