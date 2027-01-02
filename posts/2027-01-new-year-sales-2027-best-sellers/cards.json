@@ -1,0 +1,217 @@
+{
+  "category": "generic",
+  "buy_title": "The exact models, and the price to wait for",
+  "buy_total": "The buttons are paid links: as an Amazon Associate we earn from qualifying purchases, and it never changes what you pay. The prices in this guide come from other stores; if the button shows a higher price, buy where it is cheaper.",
+  "cards": [
+    {
+      "id": "little-green",
+      "category": "generic",
+      "name": "BISSELL Little Green 1400B Portable Carpet Cleaner",
+      "short": "Little Green 1400B",
+      "badge": "Buy now · $10 under its Black Friday price",
+      "chip": "48 oz tank · 9.65 lb · 15 ft cord",
+      "art": {
+        "shape": "tile",
+        "label": "Little Green 1400B"
+      },
+      "price": "$84.99 at Bissell, was $129.99 (Jan 2, 2027). $94.99 in Black Friday week (Bob Vila, Nov 24, 2026). Buy below $85.",
+      "buy_if": "you have pets, kids, a fabric couch or car seats: things you can't put in a washing machine.",
+      "skip_if": "you need whole-room carpet cleaning, a quiet machine (about 76 dB, Bob Vila) or old, set-in stains gone.",
+      "owners": "4.4 of 5 from 1,392 reviews at Bissell (Jan 2, 2027). Target owners praise how easy it is; the complaints are weak suction, a spray that stops and leaking tanks.",
+      "cta": "https://www.amazon.com/dp/B0016HF5GK?tag=verdictpicks-20",
+      "video": "",
+      "video_title": "",
+      "video_channel": "",
+      "video_why": "",
+      "buy": {
+        "tier": "Buy now",
+        "pick": "Little Green 1400B, the corded classic",
+        "check": "The model number is 1400B. The 3369, the Mini, the Cordless and the Pet Pro are different machines",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "roomba-105-combo",
+      "category": "generic",
+      "name": "iRobot Roomba 105 Combo (vacuum and mop)",
+      "short": "Roomba 105 Combo",
+      "badge": "Buy if you need one · 47% under list",
+      "chip": "LiDAR · app map · vacuum + mop · no dock",
+      "art": {
+        "shape": "tile",
+        "label": "Roomba 105 Combo"
+      },
+      "price": "$169.99 at iRobot, list $319.99 (Jan 2, 2027). The same $169.99 in Black Friday week. Buy below $170.",
+      "buy_if": "you want a first robot vacuum for hard floors and tidy rooms, and a light wipe with the mop.",
+      "skip_if": "you have cords, socks or a puppy on the floor, want real mopping, or want it to empty itself.",
+      "owners": "4.39 of 5 from 161 reviews at iRobot (Jan 2, 2027). Reviews.org found it gets stuck on clutter and smears sticky spills.",
+      "cta": "https://www.amazon.com/s?k=iRobot+Roomba+105+Combo+Y314020&tag=verdictpicks-20",
+      "video": "",
+      "video_title": "",
+      "video_channel": "",
+      "video_why": "",
+      "buy": {
+        "tier": "Buy if needed",
+        "pick": "Roomba 105 Combo, model Y314020",
+        "check": "Combo means vacuum and mop. The 105 Vac has no mop; the one with the AutoEmpty dock costs more",
+        "label": "See today's price"
+      }
+    },
+    {
+      "id": "pro3",
+      "category": "generic",
+      "name": "Apple AirPods Pro 3",
+      "short": "AirPods Pro 3",
+      "badge": "Wait · $50 above November",
+      "chip": "Noise cancelling · 5 tip sizes · USB-C",
+      "art": {
+        "shape": "tile",
+        "label": "AirPods Pro 3"
+      },
+      "price": "$199 at Walmart (Dec 31, 2026) and $199.99 at Target (Dec 30). $149 at both in Black Friday week. Buy below $180.",
+      "buy_if": "you use an iPhone and your old pair just died: $199 is still $50 under Apple's $249.",
+      "skip_if": "you can wait for the next big sale, or you use Android.",
+      "owners": "326 owners counted by ownersreview.com: 28 praise the noise cancelling, 24 dislike the tuning and 17 the fit.",
+      "cta": "https://www.amazon.com/dp/B0FQFB8FMG?tag=verdictpicks-20",
+      "video": "",
+      "video_title": "",
+      "video_channel": "",
+      "video_why": "",
+      "buy": {
+        "tier": "Wait",
+        "pick": "AirPods Pro 3: A3063, A3064 or A3065 under each bud",
+        "check": "Not the Pro 2. Buy from Apple or a major store",
+        "label": "See today's price"
+      },
+      "photo": {
+        "file": "brand/photos/apple-airpods-pro-3.jpg",
+        "kind": "brand",
+        "credit": "Photo: Burkhard Mücke, CC BY-SA 4.0, Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Airpods_Modell_Pro_3.jpg",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "uses": [
+          "web",
+          "social"
+        ],
+        "checked": "2026-11-01"
+      }
+    },
+    {
+      "id": "kitchenaid-artisan",
+      "category": "generic",
+      "name": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer (KSM150PS)",
+      "short": "KitchenAid Artisan",
+      "badge": "Wait · $30 above November",
+      "chip": "5 qt · 325 W · 10 speeds",
+      "art": {
+        "shape": "tile",
+        "label": "KitchenAid Artisan"
+      },
+      "price": "$379.99 at Walmart (Dec 31, 2026). $349.99 at Target and KitchenAid in Black Friday week. Buy below $350.",
+      "buy_if": "you bake most weeks and found your color at $350 or less.",
+      "skip_if": "you bake a few times a year: a hand mixer does that job, and the KitchenAid Classic costs less.",
+      "owners": "4.9 of 5 from 25,794 reviews at Target (Nov 27, 2026). Complaints: heavy to store, and the head bounces on stiff dough.",
+      "cta": "https://www.amazon.com/dp/B00005UP2P?tag=verdictpicks-20",
+      "video": "",
+      "video_title": "",
+      "video_channel": "",
+      "video_why": "",
+      "buy": {
+        "tier": "Wait",
+        "pick": "Artisan 5-quart tilt-head, model KSM150PSER (Empire Red)",
+        "check": "The model number starts KSM150. Colors have different prices",
+        "label": "See today's price"
+      },
+      "photo": {
+        "file": "brand/photos/kitchenaid-artisan-5-quart-tilt-head.jpg",
+        "kind": "brand",
+        "credit": "Photo: BenFrantzDale, CC BY-SA 2.0, Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Red_KitchenAid_Artisan.jpg",
+        "terms": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "uses": [
+          "web",
+          "social"
+        ],
+        "checked": "2026-11-01"
+      }
+    },
+    {
+      "id": "freesip",
+      "category": "generic",
+      "name": "Owala FreeSip 24 oz",
+      "short": "Owala FreeSip",
+      "badge": "Wait · $6 above November",
+      "chip": "Sip or chug · locks shut · steel",
+      "art": {
+        "shape": "tile",
+        "label": "Owala FreeSip"
+      },
+      "price": "$29.99 at Target (page copy, not dated). $23.97 at Walmart in Black Friday week. Buy below $25.",
+      "buy_if": "drinking more water is your January goal and you want one bottle that sips and chugs.",
+      "skip_if": "you want it for coffee, or you already own a bottle you use.",
+      "owners": "4.8 of 5 from 16,269 reviews at Target (page copy, not dated). Complaints: lids that break, and mold if the gasket is never cleaned.",
+      "cta": "https://www.amazon.com/dp/B085DTZQNZ?tag=verdictpicks-20",
+      "video": "",
+      "video_title": "",
+      "video_channel": "",
+      "video_why": "",
+      "buy": {
+        "tier": "Wait",
+        "pick": "FreeSip 24 oz, stainless steel",
+        "check": "Check the size: the 32 oz costs more. Limited colors are rarely discounted",
+        "label": "See today's price"
+      },
+      "photo": {
+        "file": "brand/photos/owala-freesip.jpg",
+        "kind": "brand",
+        "credit": "Photo: Dirt Smurf, CC0, Wikimedia Commons (32 oz shown)",
+        "source": "https://commons.wikimedia.org/wiki/File:Owala_Water_Bottle.jpg",
+        "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "uses": [
+          "web",
+          "social"
+        ],
+        "checked": "2026-11-01"
+      }
+    },
+    {
+      "id": "levoit300",
+      "category": "generic",
+      "name": "Levoit Core 300-P Air Purifier",
+      "short": "Levoit Core 300-P",
+      "badge": "Wait · $19 above November",
+      "chip": "222 sq ft · 143 CFM · quiet sleep mode",
+      "art": {
+        "shape": "tile",
+        "label": "Levoit Core 300-P"
+      },
+      "price": "$99.99 at Levoit, full price (Jan 2, 2027). $80.99 in its Black Friday sale. Buy below $85.",
+      "buy_if": "smoke, dust or a cold-season bedroom can't wait, and the room is under about 220 sq ft.",
+      "skip_if": "your room is open-plan, or you won't pay for a $29.99 filter every 6 to 8 months.",
+      "owners": "4.8 of 5 from 548 reviews at Best Buy and 4.6 of 5 from 581 at Target (Dec 15, 2026). Complaints: the filter bill and the small room size.",
+      "cta": "https://www.amazon.com/dp/B07VVK39F7?tag=verdictpicks-20",
+      "video": "",
+      "video_title": "",
+      "video_channel": "",
+      "video_why": "",
+      "buy": {
+        "tier": "Wait",
+        "pick": "Core 300-P in white; the first filter is inside",
+        "check": "The title says Core 300-P, not PlasmaPro 300-P",
+        "label": "See today's price"
+      },
+      "photo": {
+        "file": "brand/photos/levoit-core-300.jpg",
+        "kind": "brand",
+        "credit": "Photo: Home Air Quality Guides, CC BY-SA 2.0, Wikimedia Commons (Levoit Core 300, rotated)",
+        "source": "https://commons.wikimedia.org/wiki/File:Air_Purifier_(Levoit_Core_300)_(49317752928).jpg",
+        "terms": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "uses": [
+          "web",
+          "social"
+        ],
+        "checked": "2026-12-31"
+      }
+    }
+  ]
+}

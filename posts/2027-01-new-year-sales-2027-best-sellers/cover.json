@@ -1,0 +1,39 @@
+{
+  "hero": "little-green",
+  "title_size": 62,
+  "title": [
+    "New Year sales",
+    "2027: buy two,",
+    "wait on four"
+  ],
+  "subtitle": [
+    "Six best sellers, and what each one",
+    "costs now against Black Friday."
+  ],
+  "footer": "Deal guide · New Year 2027 · Verdict Picks",
+  "cover_photo": {
+    "file": "brand/photos/kitchenaid-artisan-5-quart-tilt-head.jpg",
+    "kind": "brand",
+    "credit": "Photo: BenFrantzDale, CC BY-SA 2.0, Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_KitchenAid_Artisan.jpg",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "uses": [
+      "web",
+      "social"
+    ],
+    "checked": "2026-11-01",
+    "subject": "product"
+  },
+  "alt": "Red KitchenAid Artisan stand mixer, one of six best sellers compared with their Black Friday prices (Verdict Picks)",
+  "pin": [
+    "Little Green $84.99: buy",
+    "Roomba 105 Combo $169.99: buy if needed",
+    "AirPods Pro 3 $199: wait"
+  ],
+  "url": "https://acts39.blogspot.com/2027/01/new-year-sales-2027-best-sellers.html",
+  "products": [
+    "little-green",
+    "roomba-105-combo",
+    "pro3"
+  ]
+}

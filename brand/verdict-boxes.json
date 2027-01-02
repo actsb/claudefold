@@ -635,5 +635,25 @@
   ],
   "checked": "January 1, 2027",
   "anchor": "cost"
+ },
+ "2027-01-new-year-sales-2027-best-sellers": {
+  "pick": "BISSELL Little Green 1400B",
+  "why": "The only one of six best sellers that costs less now than in Black Friday week.",
+  "lines": [
+   [
+    "Price line",
+    "$84.99 at Bissell on January 2, 2027 (list $129.99), against $94.99 in Black Friday week."
+   ],
+   [
+    "Model-number trap",
+    "Buy the 1400B. The cheaper Little Green at Walmart was the 3369, a different model."
+   ],
+   [
+    "Wait on these",
+    "AirPods Pro 3, KitchenAid Artisan, Owala FreeSip and Levoit Core 300-P cost $105.02 more together than in November."
+   ]
+  ],
+  "checked": "January 2, 2027",
+  "anchor": "compare"
  }
 }

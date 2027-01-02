@@ -2635,6 +2635,37 @@
    "picks": "why caulk turns black, the cleaning test (gel bleach vs mildew remover, label directions), when to recaulk, 100% silicone vs siliconized acrylic, the tools (remover, caulk, gun, tape); maker instructions and EPA/CDC mold guidance. Stores: Home Depot, Lowe's, Walmart, Target",
    "cluster": "bathroom",
    "source": "daily/strategy-2026-10-29.md (research/reader-demand-2026-10.md section 4)"
+  },
+  {
+   "key": "new-year-sales-2027",
+   "slug": "new-year-sales-2027-best-sellers",
+   "date": "2027-01-02",
+   "status": "writing",
+   "format": "roundup",
+   "model": "posts/2026-11-black-friday-2026-best-sellers",
+   "name": "New Year sales 2027: best sellers, buy or wait",
+   "short": "New Year sales 2027",
+   "category": "generic",
+   "art": {
+    "shape": "tile",
+    "label": "New Year sales 2027"
+   },
+   "search": "Bissell Little Green 1400B",
+   "title": "New Year Sales 2027: 6 Best Sellers vs Their Black Friday Prices (Buy 2, Wait on 4)",
+   "slug_title": "New Year Sales 2027 Best Sellers",
+   "labels": [
+    "Deals",
+    "Best Sellers",
+    "Buying Guide",
+    "Home",
+    "Amazon Finds"
+   ],
+   "hook": "Owner request 2027-01-02: most popular and most discounted New Year products",
+   "picks": "BISSELL Little Green 1400B, Roomba 105 Combo, AirPods Pro 3, KitchenAid Artisan, Owala FreeSip 24 oz, Levoit Core 300-P",
+   "cluster": "deals",
+   "source": "owner request, 2027-01-02",
+   "url": "https://acts39.blogspot.com/2027/01/new-year-sales-2027-best-sellers.html",
+   "dir": "posts/2027-01-new-year-sales-2027-best-sellers"
   }
  ]
 }

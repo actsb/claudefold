@@ -425,3 +425,10 @@ https://acts39.blogspot.com/2026/09/best-portable-power-stations-2026.html
 Anker SOLIX C1000 Gen 2 vs EcoFlow, Jackery, BLUETTI: measured watt-hours, cost per usable Wh, what fails first and a December buy-or-wait call.
 ```
 
+## New Year Sales 2027: 6 Best Sellers vs Their Black Friday Prices
+
+https://acts39.blogspot.com/2027/01/new-year-sales-2027-best-sellers.html
+
+```text
+Six 2026 best sellers vs their Black Friday prices. Two are worth buying in the New Year sales, four are worth waiting for.
+```
