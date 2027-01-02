@@ -5,86 +5,92 @@
  "seed": 41,
  "shots": [
   {
-   "say": "This mixer is $80 off. We'd still wait.",
+   "say": "Same KitchenAid mixer. $150 less, if you pick the right color.",
    "img": "kitchenaid-artisan-5-quart-tilt-head",
-   "big": "$80 off. Wait.",
-   "hl": "Wait.",
-   "tts": "This mixer is eighty dollars off. We'd still wait."
+   "big": "Same mixer. $150 less?",
+   "hl": "$150",
+   "tts": "Same KitchenAid mixer. A hundred and fifty dollars less, if you pick the right color."
   },
   {
-   "say": "The KitchenAid Artisan: was $459.99, now $379.99 at Walmart.",
+   "say": "At Target, most colors of the Artisan were $459.99 to $499.99.",
    "img": "plain",
    "card": {
     "kind": "list",
-    "title": "KitchenAid Artisan",
+    "title": "KitchenAid Artisan at Target",
     "rows": [
      [
-      "Listed before",
+      "Ice, White",
       "$459.99",
       0
      ],
      [
-      "Walmart, Dec 31",
-      "$379.99"
+      "Most other colors",
+      "$499.99",
+      0
      ]
     ],
-    "source": "Swikblog, Dec 31, 2026"
+    "source": "target.com, Jan 2, 2027"
    },
-   "tts": "The KitchenAid Artisan. Was four sixty, now three eighty at Walmart."
+   "tts": "At Target, most colors of the Artisan were four sixty to five hundred dollars."
   },
   {
-   "say": "But in November, Target had it for $349.99.",
+   "say": "But Hibiscus and Cardamom were $349.99. Same five quarts. Same mixer.",
    "img": "plain",
    "card": {
     "kind": "bars",
-    "title": "One question: November?",
+    "title": "Only the color changes",
     "rows": [
      [
-      "Target, Nov 27",
+      "Hibiscus, Cardamom",
       349.99,
       "$349.99",
       1
      ],
      [
-      "Walmart, Dec 31",
-      379.99,
-      "$379.99"
+      "Ice, White",
+      459.99,
+      "$459.99"
+     ],
+     [
+      "Most other colors",
+      499.99,
+      "$499.99"
      ]
     ],
-    "source": "target.com, Nov 27, 2026; Swikblog"
+    "source": "target.com, Jan 2, 2027"
    },
-   "tts": "But in November, Target had it for three fifty."
+   "tts": "But Hibiscus and Cardamom were three fifty. Same five quarts. Same mixer."
   },
   {
-   "say": "So ask three things. What did it cost in November? Is it the same model number? Is it really in stock?",
+   "say": "That's also the Black Friday price. So at $350 or less, buy.",
+   "img": "kitchenaid-artisan-5-quart-tilt-head",
+   "big": "Buy at $350 or less",
+   "hl": "$350",
+   "move": "out",
+   "tts": "That's also the Black Friday price. So at three fifty or less, buy."
+  },
+  {
+   "say": "Before you pay, click every color, match the model number, and check who the seller is.",
    "img": "plain",
    "card": {
     "kind": "list",
-    "title": "The sale sign test",
+    "title": "Before you pay",
     "rows": [
      [
-      "Price in November?",
+      "Click every color",
       "1"
      ],
      [
-      "Same model number?",
+      "Match KSM150",
       "2"
      ],
      [
-      "Really in stock?",
+      "Check the seller",
       "3"
      ]
     ],
     "source": ""
    }
-  },
-  {
-   "say": "For this mixer, our line is $350 or less.",
-   "img": "kitchenaid-artisan-5-quart-tilt-head",
-   "big": "Buy at $350 or less",
-   "hl": "$350",
-   "move": "out",
-   "tts": "For this mixer, our line is three fifty or less."
   },
   {
    "say": "Six best sellers, checked against November, at Verdict Picks.",

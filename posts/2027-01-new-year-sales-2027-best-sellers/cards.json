@@ -58,6 +58,45 @@
       }
     },
     {
+      "id": "kitchenaid-artisan",
+      "category": "generic",
+      "name": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer (KSM150PS)",
+      "short": "KitchenAid Artisan",
+      "badge": "Buy in the right color · same price as Black Friday",
+      "chip": "5 qt · 325 W · 10 speeds",
+      "art": {
+        "shape": "tile",
+        "label": "KitchenAid Artisan"
+      },
+      "price": "$349.99 at Target in Hibiscus and Cardamom; its other colors were $459.99 to $499.99 (Jan 2, 2027). $349.99 in Black Friday week. Buy below $350.",
+      "buy_if": "you bake most weeks and like one of the two cheaper colors.",
+      "skip_if": "you want red or silver today, or you bake a few times a year: a hand mixer does that job.",
+      "owners": "4.9 of 5 from 25,794 reviews at Target (Nov 27, 2026). Complaints: heavy to store, and the head bounces on stiff dough.",
+      "cta": "https://www.amazon.com/s?k=KitchenAid+Artisan+5+quart+stand+mixer+KSM150PS&tag=verdictpicks-20",
+      "video": "",
+      "video_title": "",
+      "video_channel": "",
+      "video_why": "",
+      "buy": {
+        "tier": "Buy if it's your color",
+        "pick": "Artisan 5-quart tilt-head, KSM150PS, in any color at $350 or less",
+        "check": "The model number starts KSM150. Every color has its own price, and some low prices come from outside sellers",
+        "label": "See today's price"
+      },
+      "photo": {
+        "file": "brand/photos/kitchenaid-artisan-5-quart-tilt-head.jpg",
+        "kind": "brand",
+        "credit": "Photo: BenFrantzDale, CC BY-SA 2.0, Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:Red_KitchenAid_Artisan.jpg",
+        "terms": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "uses": [
+          "web",
+          "social"
+        ],
+        "checked": "2026-11-01"
+      }
+    },
+    {
       "id": "pro3",
       "category": "generic",
       "name": "Apple AirPods Pro 3",
@@ -68,7 +107,7 @@
         "shape": "tile",
         "label": "AirPods Pro 3"
       },
-      "price": "$199 at Walmart (Dec 31, 2026) and $199.99 at Target (Dec 30). $149 at both in Black Friday week. Buy below $180.",
+      "price": "$199 at Walmart and $199.99 at Target (Jan 2, 2027). $149 at both in Black Friday week. Buy below $180.",
       "buy_if": "you use an iPhone and your old pair just died: $199 is still $50 under Apple's $249.",
       "skip_if": "you can wait for the next big sale, or you use Android.",
       "owners": "326 owners counted by ownersreview.com: 28 praise the noise cancelling, 24 dislike the tuning and 17 the fit.",
@@ -97,45 +136,6 @@
       }
     },
     {
-      "id": "kitchenaid-artisan",
-      "category": "generic",
-      "name": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer (KSM150PS)",
-      "short": "KitchenAid Artisan",
-      "badge": "Wait · $30 above November",
-      "chip": "5 qt · 325 W · 10 speeds",
-      "art": {
-        "shape": "tile",
-        "label": "KitchenAid Artisan"
-      },
-      "price": "$379.99 at Walmart (Dec 31, 2026). $349.99 at Target and KitchenAid in Black Friday week. Buy below $350.",
-      "buy_if": "you bake most weeks and found your color at $350 or less.",
-      "skip_if": "you bake a few times a year: a hand mixer does that job, and the KitchenAid Classic costs less.",
-      "owners": "4.9 of 5 from 25,794 reviews at Target (Nov 27, 2026). Complaints: heavy to store, and the head bounces on stiff dough.",
-      "cta": "https://www.amazon.com/dp/B00005UP2P?tag=verdictpicks-20",
-      "video": "",
-      "video_title": "",
-      "video_channel": "",
-      "video_why": "",
-      "buy": {
-        "tier": "Wait",
-        "pick": "Artisan 5-quart tilt-head, model KSM150PSER (Empire Red)",
-        "check": "The model number starts KSM150. Colors have different prices",
-        "label": "See today's price"
-      },
-      "photo": {
-        "file": "brand/photos/kitchenaid-artisan-5-quart-tilt-head.jpg",
-        "kind": "brand",
-        "credit": "Photo: BenFrantzDale, CC BY-SA 2.0, Wikimedia Commons",
-        "source": "https://commons.wikimedia.org/wiki/File:Red_KitchenAid_Artisan.jpg",
-        "terms": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "uses": [
-          "web",
-          "social"
-        ],
-        "checked": "2026-11-01"
-      }
-    },
-    {
       "id": "freesip",
       "category": "generic",
       "name": "Owala FreeSip 24 oz",
@@ -146,10 +146,10 @@
         "shape": "tile",
         "label": "Owala FreeSip"
       },
-      "price": "$29.99 at Target (page copy, not dated). $23.97 at Walmart in Black Friday week. Buy below $25.",
+      "price": "$29.99 at Target (Jan 2, 2027). $23.97 at Walmart in Black Friday week. Buy below $25.",
       "buy_if": "drinking more water is your January goal and you want one bottle that sips and chugs.",
       "skip_if": "you want it for coffee, or you already own a bottle you use.",
-      "owners": "4.8 of 5 from 16,269 reviews at Target (page copy, not dated). Complaints: lids that break, and mold if the gasket is never cleaned.",
+      "owners": "6,678 reviews for the black one at Target (Jan 2, 2027). Complaints: lids that break, and mold if the gasket is never cleaned.",
       "cta": "https://www.amazon.com/dp/B085DTZQNZ?tag=verdictpicks-20",
       "video": "",
       "video_title": "",

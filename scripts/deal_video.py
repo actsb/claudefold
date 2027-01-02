@@ -18,7 +18,7 @@ import travel_video as T, toon_voice as V
 ROOT = T.ROOT; T.OUT = ROOT / ".local" / "deals" / "video"; PH = ROOT / "brand" / "photos"
 V.VOICES["travel"] = ("Charon", "a friendly, straight-talking shopping adviser speaking to one friend, brisk and warm, with clear American English")
 CREDIT = {      # every photo here is openly licensed for reuse in a video, with the credit shown
-    "apple-airpods-pro-3": "Photo: Burkhard Mücke, CC BY-SA 4.0", "kitchenaid-artisan-5-quart-tilt-head": "Photo: BenFrantzDale, CC BY-SA 2.0",
+    "apple-airpods-pro-3": "Photo: Burkhard Mücke, CC BY-SA 4.0", "kitchenaid-artisan-5-quart-tilt-head": "Photo: BenFrantzDale, CC BY-SA 2.0 (another color)",
     "owala-freesip": "Photo: Dirt Smurf, CC0 (32 oz shown)", "levoit-core-300": "Photo: Home Air Quality Guides, CC BY-SA 2.0"}
 TOPIC = json.loads((ROOT / "shorts" / "deals" / "photo-credits.json").read_text(encoding="utf-8")) if (ROOT / "shorts" / "deals" / "photo-credits.json").exists() else {}
 _win = pathlib.Path("C:/Windows/Fonts").exists(); _F = {}; _font = T.font

@@ -5109,6 +5109,31 @@
    ]
   },
   {
+   "key": "kitchenaid-artisan-jan-2027",
+   "category": "kitchen",
+   "name": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer (KSM150PS) (New Year 2027)",
+   "guide": "new-year-sales-2027",
+   "card": [
+    "posts/2027-01-new-year-sales-2027-best-sellers",
+    "kitchenaid-artisan"
+   ],
+   "model": "Artisan 5-quart tilt-head, KSM150PS, in any color at $350 or less. The model number starts KSM150. Every color has its own price, and some low prices come from outside sellers.",
+   "street": "$349.99 at Target in Hibiscus and Cardamom; its other colors were $459.99 to $499.99 (Jan 2, 2027). $349.99 in Black Friday week. Buy below $350.",
+   "good": "$350 or less",
+   "great": "$300 or less",
+   "verdict": "ok",
+   "why": "The same $349.99 as Black Friday week, but only in two Target colors. The others were $459.99 to $499.99.",
+   "sources": "Target ($349.99 in Hibiscus and Cardamom, Jan 2, 2027); November prices as sourced in the guide",
+   "checked": "2027-01-02",
+   "stores": [
+    {
+     "name": "Target",
+     "url": "https://www.target.com/p/-/A-53021309",
+     "seen": "$349.99 in Hibiscus and Cardamom, Jan 2, 2027"
+    }
+   ]
+  },
+  {
    "key": "pro3-jan-2027",
    "category": "tech",
    "name": "Apple AirPods Pro 3 (New Year 2027)",
@@ -5118,43 +5143,18 @@
     "pro3"
    ],
    "model": "AirPods Pro 3: A3063, A3064 or A3065 under each bud. Not the Pro 2. Buy from Apple or a major store.",
-   "street": "$199 at Walmart (Dec 31, 2026) and $199.99 at Target (Dec 30). $149 at both in Black Friday week. Buy below $180.",
+   "street": "$199 at Walmart and $199.99 at Target (Jan 2, 2027). $149 at both in Black Friday week. Buy below $180.",
    "good": "under $180",
    "great": "$150 or less",
    "verdict": "wait",
    "why": "$50 above the $149 that Walmart, Best Buy and Target charged in Black Friday week.",
-   "sources": "Target ($199.99, Dec 30, 2026); November prices as sourced in the guide",
+   "sources": "Target ($199.99, Jan 2, 2027); November prices as sourced in the guide",
    "checked": "2027-01-02",
    "stores": [
     {
      "name": "Target",
      "url": "https://www.target.com/p/ap2022-true-wireless-bluetooth-headphones/-/A-85978609",
-     "seen": "$199.99, Dec 30, 2026"
-    }
-   ]
-  },
-  {
-   "key": "kitchenaid-artisan-jan-2027",
-   "category": "kitchen",
-   "name": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer (KSM150PS) (New Year 2027)",
-   "guide": "new-year-sales-2027",
-   "card": [
-    "posts/2027-01-new-year-sales-2027-best-sellers",
-    "kitchenaid-artisan"
-   ],
-   "model": "Artisan 5-quart tilt-head, model KSM150PSER (Empire Red). The model number starts KSM150. Colors have different prices.",
-   "street": "$379.99 at Walmart (Dec 31, 2026). $349.99 at Target and KitchenAid in Black Friday week. Buy below $350.",
-   "good": "under $350",
-   "great": "$300 or less",
-   "verdict": "wait",
-   "why": "$30 above Target's and KitchenAid's Black Friday-week price.",
-   "sources": "Walmart ($379.99, Dec 31, 2026 (reported)); November prices as sourced in the guide",
-   "checked": "2027-01-02",
-   "stores": [
-    {
-     "name": "Walmart",
-     "url": "https://www.walmart.com/ip/KitchenAid-Artisan-Series-5-Quart-Tilt-Head-Stand-Mixer-KSM150PS/15173448",
-     "seen": "$379.99, Dec 31, 2026 (reported)"
+     "seen": "$199.99, Jan 2, 2027"
     }
    ]
   },
@@ -5168,18 +5168,18 @@
     "freesip"
    ],
    "model": "FreeSip 24 oz, stainless steel. Check the size: the 32 oz costs more. Limited colors are rarely discounted.",
-   "street": "$29.99 at Target (page copy, not dated). $23.97 at Walmart in Black Friday week. Buy below $25.",
+   "street": "$29.99 at Target (Jan 2, 2027). $23.97 at Walmart in Black Friday week. Buy below $25.",
    "good": "under $25",
    "great": "$24 or less",
    "verdict": "wait",
    "why": "$6.02 above Walmart's Black Friday-week price of $23.97.",
-   "sources": "Target ($29.99, undated page copy); November prices as sourced in the guide",
+   "sources": "Target ($29.99, Jan 2, 2027); November prices as sourced in the guide",
    "checked": "2027-01-02",
    "stores": [
     {
      "name": "Target",
      "url": "https://www.target.com/p/owala-freesip-24oz-stainless-steel-water-bottle-black/-/A-80310908",
-     "seen": "$29.99, undated page copy"
+     "seen": "$29.99, Jan 2, 2027"
     }
    ]
   },

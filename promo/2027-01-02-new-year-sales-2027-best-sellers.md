@@ -6,10 +6,10 @@ Cover: `posts/2027-01-new-year-sales-2027-best-sellers/images/cover.jpg` · Pin:
 Disclosure on every social post: "Amazon links in the guide are paid links."
 
 ## Pinterest (day 1)
-Most New Year sales we checked cost more than Black Friday. Two best sellers are worth buying now and four are worth waiting for. (Amazon links in the guide are paid links.)
+We checked six best sellers against their Black Friday prices. Three are worth buying now and three are worth waiting for. (Amazon links in the guide are paid links.)
 
 ## X / Threads (day 1)
-1. Six best sellers cost $868.93 together in Black Friday week. In the New Year sales: $963.95. (Amazon links in the guide are paid links.)
+1. Six best sellers cost $868.93 together in Black Friday week. In the New Year sales: $933.95. (Amazon links in the guide are paid links.)
 2. The biggest discount, 47% on the Roomba 105 Combo, is also its usual sale price. (Amazon links in the guide are paid links.)
 
 ## Facebook groups (day 2)

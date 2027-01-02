@@ -47,7 +47,7 @@
    "hl": "November"
   },
   {
-   "say": "Two are worth buying. Four are worth waiting for. And we'll give you the number to wait for.",
+   "say": "Three are worth buying. Three are worth waiting for. And we'll give you the number to wait for.",
    "img": "plain",
    "card": {
     "kind": "list",
@@ -55,11 +55,11 @@
     "rows": [
      [
       "Worth buying now",
-      "2"
+      "3"
      ],
      [
       "Worth waiting for",
-      "4",
+      "3",
       0
      ]
     ],
@@ -72,7 +72,7 @@
    "card": {
     "kind": "title",
     "title": "Ad disclosure",
-    "note": "We may earn a commission from links. Prices: Dec 30 to Jan 2.",
+    "note": "We may earn a commission from links. Store prices: Jan 2, 2027.",
     "kicker": ""
    }
   },
@@ -214,7 +214,49 @@
    "hl": "Skip."
   },
   {
-   "say": "Now the four to wait for. Number one, AirPods Pro 3.",
+   "say": "Third, the KitchenAid Artisan. Here, the color is the discount.",
+   "img": "kitchenaid-artisan-5-quart-tilt-head",
+   "big": "Buy in the right color: KitchenAid Artisan",
+   "hl": "right",
+   "chapter": "Buy in the right color: KitchenAid Artisan"
+  },
+  {
+   "say": "At Target, Hibiscus and Cardamom were $349.99, the Black Friday price. Most other colors were $499.99. Same mixer.",
+   "img": "plain",
+   "card": {
+    "kind": "bars",
+    "title": "KitchenAid Artisan at Target",
+    "rows": [
+     [
+      "Hibiscus, Cardamom",
+      349.99,
+      "$349.99",
+      1
+     ],
+     [
+      "Ice, White",
+      459.99,
+      "$459.99"
+     ],
+     [
+      "Most other colors",
+      499.99,
+      "$499.99"
+     ]
+    ],
+    "source": "target.com, Jan 2, 2027"
+   },
+   "tts": "At Target, Hibiscus and Cardamom were three fifty, the Black Friday price. Most other colors were five hundred. Same mixer."
+  },
+  {
+   "say": "Want it in red? Wait for $350. And if you bake twice a year, a hand mixer will do.",
+   "img": "topic-kitchen-baking",
+   "big": "Other colors: wait for $350",
+   "hl": "$350",
+   "tts": "Want it in red? Wait for three fifty. And if you bake twice a year, a hand mixer will do."
+  },
+  {
+   "say": "Now the three to wait for. Number one, AirPods Pro 3.",
    "img": "apple-airpods-pro-3",
    "big": "Wait: AirPods Pro 3",
    "hl": "Wait:",
@@ -248,7 +290,7 @@
    }
   },
   {
-   "say": "In Black Friday week they were $149 at three big stores. At the end of December, Walmart was back at $199.",
+   "say": "In Black Friday week they were $149 at three big stores. On January second, Walmart was back at $199.",
    "img": "plain",
    "card": {
     "kind": "bars",
@@ -261,14 +303,14 @@
       1
      ],
      [
-      "Dec 31, Walmart",
+      "Jan 2, Walmart",
       199,
       "$199"
      ]
     ],
-    "source": "Doctor of Credit, Nov 23, 2026; Swikblog, Dec 31, 2026"
+    "source": "Doctor of Credit, Nov 23, 2026; walmart.com, Jan 2, 2027"
    },
-   "tts": "In Black Friday week they were a hundred and forty-nine dollars at three big stores. At the end of December, Walmart was back at one ninety-nine."
+   "tts": "In Black Friday week they were a hundred and forty-nine dollars at three big stores. On January second, Walmart was back at one ninety-nine."
   },
   {
    "say": "Our line: under $180. If your old pair just died, $199 still beats Apple's own price.",
@@ -279,51 +321,14 @@
    "tts": "Our line: under a hundred and eighty. If your old pair just died, one ninety-nine still beats Apple's own price."
   },
   {
-   "say": "Number two, the KitchenAid Artisan mixer.",
-   "img": "kitchenaid-artisan-5-quart-tilt-head",
-   "big": "Wait: KitchenAid Artisan",
-   "hl": "Wait:",
-   "chapter": "Wait: KitchenAid Artisan"
-  },
-  {
-   "say": "The New Year price at Walmart was $379.99. In November, Target had it for $349.99. Same mixer, $30 less.",
-   "img": "plain",
-   "card": {
-    "kind": "bars",
-    "title": "KitchenAid Artisan, 5 quart",
-    "rows": [
-     [
-      "Target, Nov 27",
-      349.99,
-      "$349.99",
-      1
-     ],
-     [
-      "Walmart, Dec 31",
-      379.99,
-      "$379.99"
-     ]
-    ],
-    "source": "target.com, Nov 27, 2026; Swikblog, Dec 31, 2026"
-   },
-   "tts": "The New Year price at Walmart was three eighty. In November, Target had it for three fifty. Same mixer, thirty dollars less."
-  },
-  {
-   "say": "Wait for $350 or less. And if you bake twice a year, a hand mixer will do.",
-   "img": "topic-kitchen-baking",
-   "big": "Buy at $350 or less",
-   "hl": "$350",
-   "tts": "Wait for three fifty or less. And if you bake twice a year, a hand mixer will do."
-  },
-  {
-   "say": "Number three, the Owala FreeSip. The New Year's resolution bottle.",
+   "say": "Number two, the Owala FreeSip. The New Year's resolution bottle.",
    "img": "owala-freesip",
    "big": "Wait: Owala FreeSip",
    "hl": "Wait:",
    "chapter": "Wait: Owala FreeSip"
   },
   {
-   "say": "The 24 ounce was $23.97 at Walmart in Black Friday week. Target's page shows $29.99, full price.",
+   "say": "The 24 ounce was $23.97 at Walmart in Black Friday week. On January second, Target charged $29.99.",
    "img": "plain",
    "card": {
     "kind": "bars",
@@ -336,14 +341,14 @@
       1
      ],
      [
-      "Target, latest page copy",
+      "Target, Jan 2",
       29.99,
       "$29.99"
      ]
     ],
-    "source": "The Target page copy we read had no date"
+    "source": "walmart.com, Nov 2026; target.com, Jan 2, 2027"
    },
-   "tts": "The twenty-four ounce was about twenty-four dollars at Walmart in Black Friday week. Target's page shows thirty, full price."
+   "tts": "The twenty-four ounce was about twenty-four dollars at Walmart in Black Friday week. On January second, Target charged thirty."
   },
   {
    "say": "Six dollars won't ruin you. If it gets you drinking water today, fine. Otherwise, wait for $25.",
@@ -354,12 +359,12 @@
    "tts": "Six dollars won't ruin you. If it gets you drinking water today, fine. Otherwise, wait for twenty-five."
   },
   {
-   "say": "Number four, the Levoit Core 300-P air purifier.",
+   "say": "Number three, the Levoit Core 300-P air purifier.",
    "img": "levoit-core-300",
    "big": "Wait: Levoit Core 300-P",
    "hl": "Wait:",
    "chapter": "Wait: Levoit Core 300-P",
-   "tts": "Number four, the Levoit Core three hundred P air purifier."
+   "tts": "Number three, the Levoit Core three hundred P air purifier."
   },
   {
    "say": "Levoit had it for $80.99 on Black Friday. On January second it was back to $99.99. No discount at all.",
@@ -392,7 +397,7 @@
    "tts": "But if smoke or dust is keeping you up this week, clean air now may be worth the extra nineteen dollars. Just budget for filters."
   },
   {
-   "say": "Now put all six in one cart. Black Friday week, $868.93. The latest prices, $963.95. That's 11% more.",
+   "say": "Now put all six in one cart. Black Friday week, $868.93. January second, $933.95. That's 7% more.",
    "img": "plain",
    "card": {
     "kind": "bars",
@@ -405,15 +410,15 @@
       1
      ],
      [
-      "Dec 30 to Jan 2",
-      963.95,
-      "$963.95"
+      "January 2",
+      933.95,
+      "$933.95"
      ]
     ],
     "source": "Verdict Picks, sum of the prices in this video"
    },
    "chapter": "All six in one cart",
-   "tts": "Now put all six in one cart. Black Friday week, about eight hundred and sixty-nine dollars. The latest prices, about nine hundred and sixty-four. That's eleven percent more."
+   "tts": "Now put all six in one cart. Black Friday week, about eight hundred and sixty-nine dollars. January second, about nine hundred and thirty-four. That's seven percent more."
   },
   {
    "say": "So before any sale sign, ask three things.",
@@ -457,7 +462,7 @@
    "tts": "We nearly led this video with a robot vacuum marked sixty-nine percent off. When we looked closer, both colors were sold out."
   },
   {
-   "say": "So: buy the Little Green if you have something to clean. Buy the Roomba if you wanted one anyway. Let the other four come to you.",
+   "say": "So: buy the Little Green if you have something to clean. Buy the Roomba or the mixer if you wanted one anyway. Let the other three come to you.",
    "img": "plain",
    "card": {
     "kind": "list",
@@ -472,13 +477,12 @@
       "If needed"
      ],
      [
-      "AirPods Pro 3",
-      "$180",
-      0
+      "KitchenAid Artisan",
+      "$350"
      ],
      [
-      "KitchenAid Artisan",
-      "$350",
+      "AirPods Pro 3",
+      "$180",
       0
      ],
      [

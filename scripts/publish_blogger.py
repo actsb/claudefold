@@ -444,7 +444,7 @@ POSTS = {
     },
     "new-year-sales-2027": {
         "dir": "posts/2027-01-new-year-sales-2027-best-sellers",
-        "title": "New Year Sales 2027: 6 Best Sellers vs Their Black Friday Prices (Buy 2, Wait on 4)",
+        "title": "New Year Sales 2027: 6 Best Sellers vs Their Black Friday Prices (Buy 3, Wait on 3)",
         "slug_title": "New Year Sales 2027 Best Sellers",
         "labels": ["Deals", "Best Sellers", "Buying Guide", "Home", "Amazon Finds"],
     },
