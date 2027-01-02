@@ -34,7 +34,7 @@
    "tts": "At Target, most colors of the Artisan were four sixty to five hundred dollars."
   },
   {
-   "say": "But Hibiscus and Cardamom were $349.99. Same five quarts. Same mixer.",
+   "say": "But Hibiscus and Cardamom were $349.99. Same size. Same mixer.",
    "img": "plain",
    "card": {
     "kind": "bars",
@@ -59,7 +59,7 @@
     ],
     "source": "target.com, Jan 2, 2027"
    },
-   "tts": "But Hibiscus and Cardamom were three fifty. Same five quarts. Same mixer."
+   "tts": "But Hibiscus and Cardamom were three fifty. Same size. Same mixer."
   },
   {
    "say": "That's also the Black Friday price. So at $350 or less, buy.",
