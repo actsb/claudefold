@@ -395,3 +395,7 @@ Uploaded private with a publish time. No other video is waiting (ep11 stays on h
   * Playlist: Verdict Picks Toon.
   * Related video: Season 6 (https://youtu.be/BjAu3txKrm8).
   * Pinned comment (Prof H Lab): posted automatically by youtube_comment.py once it is public; then pin it.
+
+
+## Pin the Prof H Lab comment (2027-01-02)
+YouTube Studio → Comments → the Prof H Lab comment on each video → ⋮ → Pin. ep39 (https://youtu.be/3p_S0yXfc_E)

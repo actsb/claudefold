@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Recall Check: US product recalls in our categories, from the CPSC's own data (daily/strategy-2026-10-29.md, section 4).
 
-Pulls this year's and last year's recalls from the CPSC SaferProducts API (public, no key), keeps the ones in our clusters
+Pulls every recall since January 2025 (START) from the CPSC SaferProducts API (public, no key), keeps the ones in our clusters
 (heating and sleep, kitchen, cleaning, power and batteries, car, pets, bathroom; never toys or children's products), and
 writes brand/pages/recall-check.html: a search box and one card per recall with the hazard, the models, the units, the
 remedy and a link to the CPSC notice. Where a recall names a product we cover, the card says so and links our guide.
@@ -19,6 +19,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 PAGE = ROOT / "brand" / "pages" / "recall-check.html"
 API = "https://www.saferproducts.gov/RestWebServices/Recall?format=json&RecallDateStart={start}"
 PAGE_URL = "/p/recall-check.html"
+START = "2025-01-01"   # fixed: a rolling "last year" dropped about 100 recalls of 2025 from the page on January 2, 2027
 
 # first match wins; the order puts specific words before general ones
 CLUSTERS = [
@@ -188,7 +189,7 @@ q.addEventListener("input",run);}})();
 
 def main():
     today = datetime.date.today()
-    start = f"{today.year - 1}-01-01"
+    start = START
     recalls = fetch(start)
     if len(recalls) < 50:
         sys.exit(f"only {len(recalls)} recalls from the CPSC API since {start}; page not rewritten")
