@@ -1,0 +1,91 @@
+{
+ "id": "ny3-roomba-47-off",
+ "format": "short",
+ "place": "Ad: we may earn a commission",
+ "seed": 37,
+ "shots": [
+  {
+   "say": "47% off this Roomba. Real deal, or not?",
+   "img": "plain",
+   "card": {
+    "kind": "stat",
+    "big": "47% OFF",
+    "note": "Roomba 105 Combo: real deal?",
+    "source": ""
+   },
+   "tts": "Forty-seven percent off this Roomba. Real deal, or not?"
+  },
+  {
+   "say": "The list price is $319.99. The New Year price is $169.99.",
+   "img": "plain",
+   "card": {
+    "kind": "list",
+    "title": "Roomba 105 Combo",
+    "rows": [
+     [
+      "List price",
+      "$319.99",
+      0
+     ],
+     [
+      "iRobot, Jan 2",
+      "$169.99"
+     ]
+    ],
+    "source": "irobot.com, Jan 2, 2027"
+   },
+   "tts": "The list price is three hundred and twenty dollars. The New Year price is one seventy."
+  },
+  {
+   "say": "Now look back. August, $169. Black Friday week, $169.99.",
+   "img": "plain",
+   "card": {
+    "kind": "list",
+    "title": "Same robot, earlier",
+    "rows": [
+     [
+      "Aug 31, Best Buy",
+      "$169"
+     ],
+     [
+      "Nov 27, iRobot",
+      "$169.99"
+     ],
+     [
+      "Jan 2, iRobot",
+      "$169.99"
+     ]
+    ],
+    "source": "Slickdeals; irobot.com"
+   },
+   "tts": "Now look back. August, one sixty-nine. Black Friday week, one seventy."
+  },
+  {
+   "say": "So this isn't a special price. It's the usual sale price.",
+   "img": "topic-living-room-wood-floor",
+   "big": "The usual sale price",
+   "hl": "usual"
+  },
+  {
+   "say": "Still fair for a first robot on hard floors. But socks, cords or a puppy? Skip it. It can get stuck.",
+   "img": [
+    "topic-living-room-rug",
+    "topic-puppy-on-rug"
+   ],
+   "big": "Puppy? Skip it.",
+   "hl": "Skip",
+   "tts": "Still fair, for a first robot on hard floors. But socks, cords, or a puppy? Skip it. It can get stuck."
+  },
+  {
+   "say": "Five more best sellers, checked the same way, at Verdict Picks.",
+   "img": "plain",
+   "card": {
+    "kind": "title",
+    "title": "Verdict Picks",
+    "note": "acts39.blogspot.com",
+    "kicker": "Full price list"
+   },
+   "pad": 0.5
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "ny2-little-green",
+ "format": "short",
+ "place": "Ad: we may earn a commission",
+ "seed": 23,
+ "shots": [
+  {
+   "say": "Don't give up on that stained couch yet.",
+   "img": "topic-dog-on-sofa",
+   "big": "Keep that stained couch",
+   "hl": "Keep"
+  },
+  {
+   "say": "This machine sprays cleaner, loosens the mess, and sucks it back out.",
+   "img": "plain",
+   "card": {
+    "kind": "list",
+    "title": "BISSELL Little Green",
+    "rows": [
+     [
+      "1. Sprays cleaner",
+      "Spray"
+     ],
+     [
+      "2. Loosens the mess",
+      "Scrub"
+     ],
+     [
+      "3. Pulls it into a tank",
+      "Suck"
+     ]
+    ],
+    "source": "Model 1400B"
+   }
+  },
+  {
+   "say": "It's the BISSELL Little Green, and it costs less now than in Black Friday week.",
+   "img": "plain",
+   "card": {
+    "kind": "bars",
+    "title": "Little Green 1400B",
+    "rows": [
+     [
+      "Black Friday week",
+      94.99,
+      "$94.99"
+     ],
+     [
+      "Jan 2, at Bissell",
+      84.99,
+      "$84.99",
+      1
+     ]
+    ],
+    "source": "Bob Vila, Nov 24, 2026; bissell.com, Jan 2, 2027"
+   }
+  },
+  {
+   "say": "The catch? It's loud, the tank is small, and some owners report leaks.",
+   "img": "topic-dog-on-carpet",
+   "big": "Loud. Small. Some leaks.",
+   "hl": "leaks"
+  },
+  {
+   "say": "And check the number. You want 1400B. The cheaper 3369 is a different machine.",
+   "img": "plain",
+   "card": {
+    "kind": "stat",
+    "big": "1400B",
+    "note": "not the 3369",
+    "source": ""
+   },
+   "tts": "And check the number. You want fourteen hundred B. The cheaper thirty-three sixty-nine is a different machine."
+  },
+  {
+   "say": "Price notes and complaints are in our guide at Verdict Picks.",
+   "img": "plain",
+   "card": {
+    "kind": "title",
+    "title": "Verdict Picks",
+    "note": "acts39.blogspot.com",
+    "kicker": "Full price list"
+   },
+   "pad": 0.5
+  }
+ ]
+}

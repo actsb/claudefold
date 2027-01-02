@@ -1,0 +1,89 @@
+{
+ "id": "ny1-airpods-pro-3",
+ "format": "short",
+ "place": "Ad: we may earn a commission",
+ "seed": 11,
+ "shots": [
+  {
+   "say": "Don't pay one ninety-nine for AirPods Pro 3 yet.",
+   "img": "apple-airpods-pro-3",
+   "big": "$199? Not yet.",
+   "hl": "$199",
+   "tts": "Don't pay a hundred and ninety-nine dollars for AirPods Pro 3 yet."
+  },
+  {
+   "say": "In Black Friday week, Walmart, Best Buy and Target all had them for $149.",
+   "img": "plain",
+   "card": {
+    "kind": "bars",
+    "title": "AirPods Pro 3",
+    "rows": [
+     [
+      "Black Friday week",
+      149,
+      "$149",
+      1
+     ],
+     [
+      "Dec 31, Walmart",
+      199,
+      "$199"
+     ]
+    ],
+    "source": "Doctor of Credit, Nov 23, 2026; Swikblog, Dec 31, 2026"
+   },
+   "tts": "In Black Friday week, Walmart, Best Buy and Target all had them for a hundred and forty-nine dollars."
+  },
+  {
+   "say": "Five weeks later, the same earbuds cost $50 more.",
+   "img": "apple-airpods-pro-3",
+   "big": "+$50 in 5 weeks",
+   "hl": "+$50",
+   "move": "out",
+   "tts": "Five weeks later, the same earbuds cost fifty dollars more."
+  },
+  {
+   "say": "So here is our line. Under $180, buy. At $150 or less, don't wait.",
+   "img": "plain",
+   "card": {
+    "kind": "list",
+    "title": "Our price line",
+    "rows": [
+     [
+      "Under $180",
+      "Buy"
+     ],
+     [
+      "$150 or less",
+      "Buy fast"
+     ],
+     [
+      "$199",
+      "Wait",
+      0
+     ]
+    ],
+    "source": ""
+   },
+   "tts": "So here is our line. Under a hundred and eighty, buy. At a hundred and fifty or less, don't wait."
+  },
+  {
+   "say": "Old pair just died? $199 still beats Apple's $249.",
+   "img": "apple-airpods-pro-3",
+   "big": "Need them now? OK.",
+   "hl": "OK.",
+   "tts": "Old pair just died? A hundred and ninety-nine still beats Apple's two forty-nine."
+  },
+  {
+   "say": "We track the price to wait for on six best sellers at Verdict Picks.",
+   "img": "plain",
+   "card": {
+    "kind": "title",
+    "title": "Verdict Picks",
+    "note": "acts39.blogspot.com",
+    "kicker": "Full price list"
+   },
+   "pad": 0.5
+  }
+ ]
+}

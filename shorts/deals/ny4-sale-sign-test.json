@@ -1,0 +1,101 @@
+{
+ "id": "ny4-sale-sign-test",
+ "format": "short",
+ "place": "Ad: we may earn a commission",
+ "seed": 41,
+ "shots": [
+  {
+   "say": "This mixer is $80 off. We'd still wait.",
+   "img": "kitchenaid-artisan-5-quart-tilt-head",
+   "big": "$80 off. Wait.",
+   "hl": "Wait.",
+   "tts": "This mixer is eighty dollars off. We'd still wait."
+  },
+  {
+   "say": "The KitchenAid Artisan: was $459.99, now $379.99 at Walmart.",
+   "img": "plain",
+   "card": {
+    "kind": "list",
+    "title": "KitchenAid Artisan",
+    "rows": [
+     [
+      "Listed before",
+      "$459.99",
+      0
+     ],
+     [
+      "Walmart, Dec 31",
+      "$379.99"
+     ]
+    ],
+    "source": "Swikblog, Dec 31, 2026"
+   },
+   "tts": "The KitchenAid Artisan. Was four sixty, now three eighty at Walmart."
+  },
+  {
+   "say": "But in November, Target had it for $349.99.",
+   "img": "plain",
+   "card": {
+    "kind": "bars",
+    "title": "One question: November?",
+    "rows": [
+     [
+      "Target, Nov 27",
+      349.99,
+      "$349.99",
+      1
+     ],
+     [
+      "Walmart, Dec 31",
+      379.99,
+      "$379.99"
+     ]
+    ],
+    "source": "target.com, Nov 27, 2026; Swikblog"
+   },
+   "tts": "But in November, Target had it for three fifty."
+  },
+  {
+   "say": "So ask three things. What did it cost in November? Is it the same model number? Is it really in stock?",
+   "img": "plain",
+   "card": {
+    "kind": "list",
+    "title": "The sale sign test",
+    "rows": [
+     [
+      "Price in November?",
+      "1"
+     ],
+     [
+      "Same model number?",
+      "2"
+     ],
+     [
+      "Really in stock?",
+      "3"
+     ]
+    ],
+    "source": ""
+   }
+  },
+  {
+   "say": "For this mixer, our line is $350 or less.",
+   "img": "kitchenaid-artisan-5-quart-tilt-head",
+   "big": "Buy at $350 or less",
+   "hl": "$350",
+   "move": "out",
+   "tts": "For this mixer, our line is three fifty or less."
+  },
+  {
+   "say": "Six best sellers, checked against November, at Verdict Picks.",
+   "img": "plain",
+   "card": {
+    "kind": "title",
+    "title": "Verdict Picks",
+    "note": "acts39.blogspot.com",
+    "kicker": "Full price list"
+   },
+   "pad": 0.5
+  }
+ ]
+}

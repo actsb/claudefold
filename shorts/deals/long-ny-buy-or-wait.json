@@ -1,0 +1,512 @@
+{
+ "id": "long-ny-buy-or-wait",
+ "format": "long",
+ "place": "Ad: we may earn a commission",
+ "seed": 7,
+ "thumb": {
+  "img": [
+   "apple-airpods-pro-3"
+  ],
+  "lines": [
+   [
+    "It was $149",
+    0
+   ],
+   [
+    "Now $199",
+    1
+   ],
+   [
+    "Wait?",
+    0
+   ]
+  ]
+ },
+ "shots": [
+  {
+   "say": "This New Year sale sign says 47% off. And the price is exactly what it was on Black Friday.",
+   "img": "plain",
+   "card": {
+    "kind": "stat",
+    "big": "47% OFF",
+    "note": "...and the same price as Black Friday",
+    "source": ""
+   },
+   "chapter": "The sale sign problem",
+   "tts": "This New Year sale sign says forty-seven percent off. And the price is exactly what it was on Black Friday."
+  },
+  {
+   "say": "So we took six products people really bought last year, and put the price now next to the price in November.",
+   "img": [
+    "apple-airpods-pro-3",
+    "kitchenaid-artisan-5-quart-tilt-head",
+    "owala-freesip",
+    "levoit-core-300"
+   ],
+   "big": "6 best sellers. Now vs November.",
+   "hl": "November"
+  },
+  {
+   "say": "Two are worth buying. Four are worth waiting for. And we'll give you the number to wait for.",
+   "img": "plain",
+   "card": {
+    "kind": "list",
+    "title": "The result",
+    "rows": [
+     [
+      "Worth buying now",
+      "2"
+     ],
+     [
+      "Worth waiting for",
+      "4",
+      0
+     ]
+    ],
+    "source": ""
+   }
+  },
+  {
+   "say": "We may earn a commission if you buy through our links. That doesn't change the verdicts.",
+   "img": "plain",
+   "card": {
+    "kind": "title",
+    "title": "Ad disclosure",
+    "note": "We may earn a commission from links. Prices: Dec 30 to Jan 2.",
+    "kicker": ""
+   }
+  },
+  {
+   "say": "First, the one that got cheaper. The BISSELL Little Green, model 1400B.",
+   "img": "topic-dog-on-sofa",
+   "big": "Buy: BISSELL Little Green",
+   "hl": "Buy:",
+   "chapter": "Buy: BISSELL Little Green 1400B",
+   "tts": "First, the one that got cheaper. The BISSELL Little Green, model fourteen hundred B."
+  },
+  {
+   "say": "It's a small carpet cleaner for couches, car seats and stairs. All the things you can't put in a washing machine.",
+   "img": "plain",
+   "card": {
+    "kind": "list",
+    "title": "What it is for",
+    "rows": [
+     [
+      "Couch and cushions",
+      "Yes"
+     ],
+     [
+      "Car seats and stairs",
+      "Yes"
+     ],
+     [
+      "A whole room of carpet",
+      "No",
+      0
+     ]
+    ],
+    "source": ""
+   }
+  },
+  {
+   "say": "In Black Friday week, Bissell sold it for $94.99. On January second, $84.99.",
+   "img": "plain",
+   "card": {
+    "kind": "bars",
+    "title": "Little Green 1400B, at Bissell",
+    "rows": [
+     [
+      "Black Friday week",
+      94.99,
+      "$94.99"
+     ],
+     [
+      "January 2",
+      84.99,
+      "$84.99",
+      1
+     ]
+    ],
+    "source": "Bob Vila, Nov 24, 2026; bissell.com, Jan 2, 2027"
+   },
+   "tts": "In Black Friday week, Bissell sold it for about ninety-five dollars. On January second, about eighty-five."
+  },
+  {
+   "say": "Now the complaints. It's loud. The suction is modest. And some owners report a leaking tank.",
+   "img": "topic-dog-on-carpet",
+   "big": "Loud. Small. Some leaks.",
+   "hl": "leaks."
+  },
+  {
+   "say": "So run it with plain water on day one, while a return is still easy.",
+   "img": "plain",
+   "card": {
+    "kind": "title",
+    "title": "Day one: plain water",
+    "note": "Check for leaks while you can still return it",
+    "kicker": ""
+   }
+  },
+  {
+   "say": "And match the number. Walmart had a cheaper Little Green, but that was the 3369. A different machine.",
+   "img": "plain",
+   "card": {
+    "kind": "stat",
+    "big": "1400B",
+    "note": "not the 3369",
+    "source": ""
+   },
+   "tts": "And match the number. Walmart had a cheaper Little Green, but that was the thirty-three sixty-nine. A different machine."
+  },
+  {
+   "say": "Second, the biggest discount. The Roomba 105 Combo. It vacuums and mops, and iRobot has it for $169.99.",
+   "img": "topic-living-room-wood-floor",
+   "big": "Buy if you need one: Roomba 105 Combo",
+   "hl": "Buy",
+   "chapter": "Buy if you need one: Roomba 105 Combo",
+   "tts": "Second, the biggest discount. The Roomba one-oh-five Combo. It vacuums and mops, and iRobot has it for a hundred and seventy dollars."
+  },
+  {
+   "say": "The list price is $319.99. That's where the 47% comes from.",
+   "img": "plain",
+   "card": {
+    "kind": "stat",
+    "big": "47%",
+    "note": "under a $319.99 list price",
+    "source": "irobot.com, Jan 2, 2027"
+   },
+   "tts": "The list price is three hundred and twenty. That's where the forty-seven percent comes from."
+  },
+  {
+   "say": "But Best Buy had it for $169 in August. And it was $169.99 in November. This is its usual sale price.",
+   "img": "plain",
+   "card": {
+    "kind": "list",
+    "title": "Roomba 105 Combo",
+    "rows": [
+     [
+      "Aug 31, Best Buy",
+      "$169"
+     ],
+     [
+      "Nov 27, iRobot",
+      "$169.99"
+     ],
+     [
+      "Jan 2, iRobot",
+      "$169.99"
+     ]
+    ],
+    "source": "Slickdeals, Aug 31, 2026; irobot.com"
+   },
+   "tts": "But Best Buy had it for a hundred and sixty-nine in August. And it was a hundred and seventy in November. This is its usual sale price."
+  },
+  {
+   "say": "It's a fair first robot for hard floors and tidy rooms.",
+   "img": "topic-living-room-rug",
+   "big": "Good: hard floors, tidy rooms",
+   "hl": "Good:"
+  },
+  {
+   "say": "Reviews dot org found it bumps into clutter, and the mop smeared sticky spills. If your floor has cords, socks or a puppy, skip it.",
+   "img": "topic-puppy-on-rug",
+   "big": "Cords, socks, puppy? Skip.",
+   "hl": "Skip."
+  },
+  {
+   "say": "Now the four to wait for. Number one, AirPods Pro 3.",
+   "img": "apple-airpods-pro-3",
+   "big": "Wait: AirPods Pro 3",
+   "hl": "Wait:",
+   "chapter": "Wait: AirPods Pro 3"
+  },
+  {
+   "say": "They show up on all four NBC Select reader lists we checked from last year. So yes, people really buy them.",
+   "img": "plain",
+   "card": {
+    "kind": "list",
+    "title": "On NBC Select reader lists, 2026",
+    "rows": [
+     [
+      "June Prime Day",
+      "Yes"
+     ],
+     [
+      "October Prime Day",
+      "Yes"
+     ],
+     [
+      "Cyber Monday",
+      "Yes"
+     ],
+     [
+      "Full year",
+      "Yes"
+     ]
+    ],
+    "source": "NBC Select readers only, not all US sales"
+   }
+  },
+  {
+   "say": "In Black Friday week they were $149 at three big stores. At the end of December, Walmart was back at $199.",
+   "img": "plain",
+   "card": {
+    "kind": "bars",
+    "title": "AirPods Pro 3",
+    "rows": [
+     [
+      "Black Friday week",
+      149,
+      "$149",
+      1
+     ],
+     [
+      "Dec 31, Walmart",
+      199,
+      "$199"
+     ]
+    ],
+    "source": "Doctor of Credit, Nov 23, 2026; Swikblog, Dec 31, 2026"
+   },
+   "tts": "In Black Friday week they were a hundred and forty-nine dollars at three big stores. At the end of December, Walmart was back at one ninety-nine."
+  },
+  {
+   "say": "Our line: under $180. If your old pair just died, $199 still beats Apple's own price.",
+   "img": "apple-airpods-pro-3",
+   "big": "Buy under $180",
+   "hl": "$180",
+   "move": "out",
+   "tts": "Our line: under a hundred and eighty. If your old pair just died, one ninety-nine still beats Apple's own price."
+  },
+  {
+   "say": "Number two, the KitchenAid Artisan mixer.",
+   "img": "kitchenaid-artisan-5-quart-tilt-head",
+   "big": "Wait: KitchenAid Artisan",
+   "hl": "Wait:",
+   "chapter": "Wait: KitchenAid Artisan"
+  },
+  {
+   "say": "The New Year price at Walmart was $379.99. In November, Target had it for $349.99. Same mixer, $30 less.",
+   "img": "plain",
+   "card": {
+    "kind": "bars",
+    "title": "KitchenAid Artisan, 5 quart",
+    "rows": [
+     [
+      "Target, Nov 27",
+      349.99,
+      "$349.99",
+      1
+     ],
+     [
+      "Walmart, Dec 31",
+      379.99,
+      "$379.99"
+     ]
+    ],
+    "source": "target.com, Nov 27, 2026; Swikblog, Dec 31, 2026"
+   },
+   "tts": "The New Year price at Walmart was three eighty. In November, Target had it for three fifty. Same mixer, thirty dollars less."
+  },
+  {
+   "say": "Wait for $350 or less. And if you bake twice a year, a hand mixer will do.",
+   "img": "topic-kitchen-baking",
+   "big": "Buy at $350 or less",
+   "hl": "$350",
+   "tts": "Wait for three fifty or less. And if you bake twice a year, a hand mixer will do."
+  },
+  {
+   "say": "Number three, the Owala FreeSip. The New Year's resolution bottle.",
+   "img": "owala-freesip",
+   "big": "Wait: Owala FreeSip",
+   "hl": "Wait:",
+   "chapter": "Wait: Owala FreeSip"
+  },
+  {
+   "say": "The 24 ounce was $23.97 at Walmart in Black Friday week. Target's page shows $29.99, full price.",
+   "img": "plain",
+   "card": {
+    "kind": "bars",
+    "title": "Owala FreeSip, 24 oz",
+    "rows": [
+     [
+      "Walmart, Black Friday week",
+      23.97,
+      "$23.97",
+      1
+     ],
+     [
+      "Target, latest page copy",
+      29.99,
+      "$29.99"
+     ]
+    ],
+    "source": "The Target page copy we read had no date"
+   },
+   "tts": "The twenty-four ounce was about twenty-four dollars at Walmart in Black Friday week. Target's page shows thirty, full price."
+  },
+  {
+   "say": "Six dollars won't ruin you. If it gets you drinking water today, fine. Otherwise, wait for $25.",
+   "img": "owala-freesip",
+   "big": "Buy at $25 or less",
+   "hl": "$25",
+   "move": "out",
+   "tts": "Six dollars won't ruin you. If it gets you drinking water today, fine. Otherwise, wait for twenty-five."
+  },
+  {
+   "say": "Number four, the Levoit Core 300-P air purifier.",
+   "img": "levoit-core-300",
+   "big": "Wait: Levoit Core 300-P",
+   "hl": "Wait:",
+   "chapter": "Wait: Levoit Core 300-P",
+   "tts": "Number four, the Levoit Core three hundred P air purifier."
+  },
+  {
+   "say": "Levoit had it for $80.99 on Black Friday. On January second it was back to $99.99. No discount at all.",
+   "img": "plain",
+   "card": {
+    "kind": "bars",
+    "title": "Levoit Core 300-P, at Levoit",
+    "rows": [
+     [
+      "Black Friday sale",
+      80.99,
+      "$80.99",
+      1
+     ],
+     [
+      "January 2",
+      99.99,
+      "$99.99"
+     ]
+    ],
+    "source": "levoit.com, Nov 2026 and Jan 2, 2027"
+   },
+   "tts": "Levoit had it for eighty-one dollars on Black Friday. On January second it was back to a hundred. No discount at all."
+  },
+  {
+   "say": "But if smoke or dust is keeping you up this week, clean air now may be worth the extra $19. Just budget for filters.",
+   "img": "topic-bright-bedroom",
+   "big": "Smoke or dust now? Don't wait.",
+   "hl": "Don't",
+   "tts": "But if smoke or dust is keeping you up this week, clean air now may be worth the extra nineteen dollars. Just budget for filters."
+  },
+  {
+   "say": "Now put all six in one cart. Black Friday week, $868.93. The latest prices, $963.95. That's 11% more.",
+   "img": "plain",
+   "card": {
+    "kind": "bars",
+    "title": "All six in one cart",
+    "rows": [
+     [
+      "Black Friday week",
+      868.93,
+      "$868.93",
+      1
+     ],
+     [
+      "Dec 30 to Jan 2",
+      963.95,
+      "$963.95"
+     ]
+    ],
+    "source": "Verdict Picks, sum of the prices in this video"
+   },
+   "chapter": "All six in one cart",
+   "tts": "Now put all six in one cart. Black Friday week, about eight hundred and sixty-nine dollars. The latest prices, about nine hundred and sixty-four. That's eleven percent more."
+  },
+  {
+   "say": "So before any sale sign, ask three things.",
+   "img": "topic-warm-living-room",
+   "big": "The sale sign test",
+   "hl": "test",
+   "chapter": "The sale sign test"
+  },
+  {
+   "say": "What did it cost in November? Is it the same model number? And is it really in stock?",
+   "img": "plain",
+   "card": {
+    "kind": "list",
+    "title": "The sale sign test",
+    "rows": [
+     [
+      "Price in November?",
+      "1"
+     ],
+     [
+      "Same model number?",
+      "2"
+     ],
+     [
+      "Really in stock?",
+      "3"
+     ]
+    ],
+    "source": ""
+   }
+  },
+  {
+   "say": "We nearly led this video with a robot vacuum marked 69% off. When we looked closer, both colors were sold out.",
+   "img": "plain",
+   "card": {
+    "kind": "stat",
+    "big": "69% OFF",
+    "note": "and sold out when we checked",
+    "source": "Dreame Aqua10 Ultra Roller, Jan 2, 2027"
+   },
+   "tts": "We nearly led this video with a robot vacuum marked sixty-nine percent off. When we looked closer, both colors were sold out."
+  },
+  {
+   "say": "So: buy the Little Green if you have something to clean. Buy the Roomba if you wanted one anyway. Let the other four come to you.",
+   "img": "plain",
+   "card": {
+    "kind": "list",
+    "title": "Save this list",
+    "rows": [
+     [
+      "Little Green 1400B",
+      "Buy"
+     ],
+     [
+      "Roomba 105 Combo",
+      "If needed"
+     ],
+     [
+      "AirPods Pro 3",
+      "$180",
+      0
+     ],
+     [
+      "KitchenAid Artisan",
+      "$350",
+      0
+     ],
+     [
+      "Owala FreeSip 24 oz",
+      "$25",
+      0
+     ],
+     [
+      "Levoit Core 300-P",
+      "$85",
+      0
+     ]
+    ],
+    "source": ""
+   },
+   "pad": 1.2,
+   "chapter": "The list to save"
+  },
+  {
+   "say": "The sources and the exact model numbers are in our guide, linked below. Which one are you waiting for?",
+   "img": "plain",
+   "card": {
+    "kind": "title",
+    "title": "Verdict Picks",
+    "note": "Link in the description",
+    "kicker": "Full guide"
+   },
+   "pad": 1.5
+  }
+ ]
+}
